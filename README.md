@@ -1,1 +1,246 @@
-# -2
+# DSH 工作区
+
+本机（Windows 10 · Intel x64）AI 工具链的**配置记录与排错手册**。
+
+这里不是代码项目，而是一份"以后出问题能照着查"的知识库：每个目录对应一次真实的
+环境搭建过程，**记录了踩过的坑、根因和验证方式**，而不是只写"怎么做"。
+
+> 📌 所有内容基于本机实测（2026-10-11 ~ 10-12）。凡标注"实测""验证"的结论都有原始输出支撑。
+
+---
+
+## 目录结构
+
+| 目录 | 内容 | 解决什么问题 |
+|---|---|---|
+| [`cc-switch-vscode/`](cc-switch-vscode/README.md) | CC Switch × VS Code 接入说明 + 一键体检脚本 | 让 VS Code 的 Claude Code 扩展走 DeepSeek 端点，而不是 Anthropic 官方 |
+| [`workbuddy-dsh/`](workbuddy-dsh/安装记录.md) | DSH × WorkBuddy Connect 插件安装记录 | 给 DeepSeek Harness 接入 WorkBuddy AI 的模型分组 |
+| `README.md` | 本文件 | 仓库总览 + 本机 Git / VS Code 环境配置 |
+
+---
+
+## 一、本机 Git 与 VS Code 环境
+
+这部分是为解决"VS Code 里 Git 用不了"而完整配置的，**已全部验证通过**。
+
+### 1.1 Git for Windows
+
+| 项目 | 值 |
+|---|---|
+| 版本 | **2.56.0.windows.2**（x64） |
+| 安装位置 | `C:\Users\15450\AppData\Local\Programs\Git` |
+| 安装方式 | **仅当前用户**（`PrivilegesRequired=none`，无需管理员） |
+| 安装包校验 | SHA256 `52188F91…6592D60F6`，数字签名者 `CN=Johannes Schindelin`（**Valid**） |
+
+**怎么打开 Git Bash：**
+
+- **推荐**：桌面上的 **Git Bash** 快捷方式（参数 `--cd-to-home`）
+- 或 `Win+R` 输入 `git-bash`
+- 开始菜单 → Git Bash
+
+> ⚠️ 在 CMD / PowerShell 里敲 `bash` 命中的是 `C:\Windows\system32\bash.exe`（**WSL 的 bash**），
+> 不是 Git 的 bash。要进 Git Bash 请用上面的方式。
+
+### 1.2 Git 全局配置
+
+```ini
+# C:\Users\15450\.gitconfig
+[user]
+	name = trendsoi769
+	email = trendsoi769@gmail.com
+[init]
+	defaultBranch = main
+[core]
+	quotepath = false      # 中文文件名不再显示成 \345\256\211 这种八进制转义
+	autocrlf = true        # 检出用 CRLF、提交存 LF，避免跨机器 diff 噪音
+[pull]
+	rebase = false         # 上游分叉时默认走合并，不弹警告
+[push]
+	autoSetupRemote = true # 推送新分支不必再写 -u
+```
+
+系统级还配有 `[credential] helper = manager`（Git Credential Manager），
+凭据由 GCM 托管，**不需要手动存密码**。
+
+### 1.3 VS Code 配置（`%APPDATA%\Code\User\settings.json`）
+
+| 配置项 | 值 | 作用 |
+|---|---|---|
+| `terminal.integrated.defaultProfile.windows` | `Git Bash` | 打开终端直接进 Git Bash |
+| `terminal.integrated.profiles.windows` | Git Bash / Command Prompt / PowerShell | 三个终端都保留，下拉可切 |
+| `git.path` | `…\Programs\Git\cmd\git.exe` | **绝对路径**（见下方陷阱） |
+| `git.autofetch` / `autoStash` / `enableSmartCommit` | `true` | 后台抓取、自动暂存、直接提交全部改动 |
+| `git.confirmSync` | `false` | 点同步不弹确认框 |
+| `git.openRepositoryInParentFolders` | `always` | 子目录里也能看到父目录的仓库 |
+| `git.mergeEditor` | `true` | 冲突时显示"采用当前/传入"按钮，不用手改 `<<<<<<<` |
+| `merge-conflict.codeLens` / `decorators` | `true` | 冲突位置高亮 + 顶部快捷操作 |
+| `claudeCode.disableLoginPrompt` | `true` | 第三方供应商下不提示登录 Anthropic 账号 |
+
+---
+
+## 二、踩过的坑（重点）
+
+这几条都是**实际卡住过**的，根因不直观，记下来备用。
+
+### 坑 1：git.path 不支持 ${env:...} 变量 ⭐
+
+```jsonc
+// ❌ 这样写 VS Code 永远找不到 Git，面板一直提示"下载适用于 Windows 的 Git"
+"git.path": "${env:LOCALAPPDATA}\\Programs\\Git\\cmd\\git.exe"
+
+// ✅ 必须写绝对路径
+"git.path": "C:\\Users\\15450\\AppData\\Local\\Programs\\Git\\cmd\\git.exe"
+```
+
+VS Code 的 Git 扩展**不会展开变量**，它拿字面量当路径去 spawn 子进程。日志里的原话：
+
+```
+正在验证在以下位置找到的 git: "${env:LOCALAPPDATA}\Programs\Git\cmd\git.exe"
+Unable to find git on the PATH: ... Error: spawn ... ENOENT
+[main] Failed to create model: Error: Git installation not found.
+```
+
+> 对照记：`${env:...}` 在 `terminal.integrated.profiles` 里**是有效的**（终端层面会展开），
+> 只有 `git.path` 这类"直接当可执行文件路径"的配置项不吃这套。两个地方行为不一致，最容易踩。
+
+**怎么自查**：`Ctrl+Shift+P` → `Developer: Show Logs` → 选 `Git`，看它到底在 spawn 哪个路径。
+
+### 坑 2：下错了 CPU 架构 —— 选 x64，不要 arm64
+
+ARM64 安装包在 Intel/AMD 机器上会直接弹：
+
+> This program does not support the version of Windows your computer is running.
+
+同一台机器上还可能躺着其他下错的 arm64 包（例如 `blender-*-windows-arm64.msi`），
+**下载时认准 `x64` / `64-bit`**。
+
+**怎么查本机架构**：
+
+```powershell
+$env:PROCESSOR_ARCHITECTURE      # AMD64 = x64；ARM64 = ARM
+```
+
+### 坑 3：settings.json 报"文件被压缩、无法原子替换"（Win32 1175）
+
+VS Code 正在运行时编辑 `%APPDATA%\Code\User\settings.json`，外部工具做**原子替换**会失败：
+
+```
+ReplaceFileW EIO (Win32 1175): ...\settings.json
+```
+
+**绕过方式**：不要用"写临时文件再 rename"的方式，改为**直接覆盖原文件内容**（in-place write）即可。
+另外 VS Code 打开着也没关系 —— 它会自动重载外部改动的设置。
+
+### 坑 4：从 DSH 的 shell 启动 VS Code 会静默失败
+
+DeepSeek Harness 本身是 Electron 应用，会把 `ELECTRON_RUN_AS_NODE=1` 传给子进程。
+带着它启动 `Code.exe`，Electron 退化成纯 Node：**无参数时立刻以 ExitCode=0 退出**
+（看起来像"启动失败但没报错"），带参数时报 `bad option: --xxx`。
+
+```powershell
+Remove-Item Env:\ELECTRON_RUN_AS_NODE          # 启动前必须清掉
+Start-Process "$env:LOCALAPPDATA\Programs\Microsoft VS Code\Code.exe"
+```
+
+### 坑 5：.ps1 脚本必须存成 UTF-8 **with BOM**
+
+本机 Windows PowerShell 5.1 对无 BOM 的 `.ps1` 会按 ANSI(GBK) 解码，
+脚本里的中文会把字符串引号撑破，报莫名其妙的语法错误。
+
+**怎么验证**：
+
+```powershell
+$b = [IO.File]::ReadAllBytes('.\check-cc-switch-vscode.ps1')
+($b[0..2] | ForEach-Object { $_.ToString('X2') }) -join ' '   # 应为 EF BB BF
+```
+
+---
+
+## 三、Git 使用速查
+
+### 日常（VS Code 里点按钮即可）
+
+1. 改文件 → 左侧 **源代码管理** 面板出现改动
+2. 写提交信息 → 点 **✓ 提交**
+3. 点 **同步更改**（或状态栏的 ↻）推送
+
+### 命令行
+
+```bash
+git status                 # 看当前状态
+git add -A                 # 暂存全部改动
+git commit -m "说明"        # 提交
+git push                   # 推送（已配 autoSetupRemote，不用写 -u）
+git log --oneline --graph  # 看历史
+git pull                   # 拉取远端
+```
+
+### 遇到分叉（本地和远端各有提交）
+
+```bash
+git pull --no-rebase       # 合并（本仓库已默认这个行为）
+# 有冲突就用 VS Code 的合并编辑器点按钮解决，然后：
+git add -A && git commit
+```
+
+---
+
+## 四、🔒 安全须知（重要）
+
+### 本仓库**不含**任何密钥
+
+`.gitignore` 明确排除了以下内容，**请勿删除这些规则**：
+
+```gitignore
+cc-switch-vscode/backup-*/    # 含真实 API Key 的文件备份
+backup-*/
+*.db  *.sqlite  *.sqlite3   # CC Switch 数据库内含各供应商密钥
+.env  .env.*
+*.pem  *.key  *.pfx
+id_rsa*  id_ed25519*
+.git-credentials
+```
+
+`cc-switch-vscode/backup-20261011-221654/` 目录里有：
+
+- `claude-settings.json` —— 含**真实的 DeepSeek API Key**（`ANTHROPIC_AUTH_TOKEN`）
+- `cc-switch.db` —— 225 KB SQLite 数据库，内含**全部供应商凭据**
+
+**这些文件只能留在本机，绝不能提交。** 一旦进入 Git 历史，即使事后删除也永远留在历史里，
+想彻底清除必须重写整个仓库历史。
+
+### 放新文件前的自查
+
+`.gitignore` 能挡住上面列出的**类型**，但挡不住"一个新命名的密钥文件"。放之前扫一遍：
+
+```bash
+git add -A
+git diff --cached | Select-String -Pattern 'sk-[A-Za-z0-9]{20,}|ghp_[A-Za-z0-9]{25,}|PRIVATE KEY'
+git commit -m "说明"
+```
+
+---
+
+## 五、排错索引
+
+| 现象 | 去哪里看 |
+|---|---|
+| VS Code 提示"下载适用于 Windows 的 Git" | 坑 1（`git.path` 变量陷阱） |
+| VS Code 终端打开是 WSL / 弹窗要装 WSL | 设置里的 `terminal.integrated.profiles.windows`，WSL 已移除 |
+| 安装包报"不支持当前 Windows 版本" | 坑 2（架构选错） |
+| 改 `settings.json` 报 Win32 1175 | 坑 3（原子替换失败） |
+| 从 DSH 启动 VS Code 没反应 | 坑 4（`ELECTRON_RUN_AS_NODE`） |
+| CC Switch 切换供应商后没生效 | 见 [`cc-switch-vscode/README.md`](cc-switch-vscode/README.md) 第四节 |
+| 请求返回 400 / 401 | 见 [`cc-switch-vscode/README.md`](cc-switch-vscode/README.md) 第五节排错表 |
+| 模型选择器里没有 WorkBuddy AI 分组 | 见 [`workbuddy-dsh/安装记录.md`](workbuddy-dsh/安装记录.md) 第九节 |
+
+---
+
+## 六、修改记录
+
+| 日期 | 内容 |
+|---|---|
+| 2026-10-11 | CC Switch × VS Code 接入（修 `deepseek flash[1M]` 模型名导致 HTTP 400 的 Bug） |
+| 2026-10-11 | DSH × WorkBuddy Connect `0.7.2` 插件安装（修 pnpm 构建脚本 + bundles 未写入两个坑） |
+| 2026-10-12 | 安装 Git for Windows 2.56.0.2（x64）；VS Code 接入 Git Bash + Git |
+| 2026-10-12 | 建立本仓库，配置 `.gitignore` 隔离密钥文件，首次推送 |
