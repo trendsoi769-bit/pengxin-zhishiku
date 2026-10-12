@@ -2,7 +2,7 @@ import os, re, sys
 from pypdf import PdfReader
 
 SRC = r"C:\Users\15450\Desktop\文献"
-OUT = r"C:\Users\15450\Documents\deepseek-harness\default-workspace\lit-cruise-6\texts"
+OUT = r"C:\Users\15450\Documents\deepseek-harness\default-workspace\lit-cruise-6\游船设计"
 os.makedirs(OUT, exist_ok=True)
 
 # 用法: python extract_lit.py          -> 提取全部
