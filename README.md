@@ -17,6 +17,7 @@
 | [`workbuddy-dsh/`](workbuddy-dsh/安装记录.md) | DSH × WorkBuddy Connect 插件安装记录 | 给 DeepSeek Harness 接入 WorkBuddy AI 的模型分组 |
 | [`thesis-cruise-pss/`](thesis-cruise-pss/README.md) | 唐依璠硕士论文分析（游船产品服务系统视角下的文化体验设计）+ 还原全文 + 提取脚本 | 把一份字体映射损坏的扫描版 CNKI 论文变成可检索文本并梳理其逻辑脉络 |
 | [`lit-cruise-6/`](lit-cruise-6/README.md) | 游船设计六篇文献分析（场所记忆 / 文化基因 AHP / 视觉认知 / 在地文化 / 自动泊船 / 晚明文人审美） | 提炼六篇文献重点，并串联成一条完整的游船设计方法链 |
+| [`ASD儿童康复产品设计/`](ASD儿童康复产品设计/README.md) | ASD 儿童康复产品设计 15 篇文献分析（AHP 权重 / 联觉 / 视觉提示 / 教育戏剧 / 实体交互 / 眼动 ERP）+ 全文 + CAJ 转换器 | 为毕业设计建立需求权重依据与八步全链路设计流程，同时给出知网 CAJ/KDH 的可用转换方案 |
 | [`check-git-setup.ps1`](check-git-setup.ps1) | Git / Git Bash / VS Code 集成健康自检 | 一条命令确认这套 Git 环境是否还正常 |
 | `README.md` | 本文件 | 仓库总览 + 本机 Git / VS Code 环境配置 |
 

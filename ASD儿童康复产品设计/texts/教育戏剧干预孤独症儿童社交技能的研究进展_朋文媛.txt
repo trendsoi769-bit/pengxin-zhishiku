@@ -1,0 +1,811 @@
+
+===== PAGE 1 =====
+2025年8月
+理论与研究
+教育戏剧干预孤独症儿童社交技能的研究进展
+朋文媛
+【摘要】教育戏剧作为一种干预手段，通过模拟社交情境为孤独症儿童提供了社交互动的机会。梳理教育
+戏剧在孤独症儿童社交技能干预中的研究进展发现，教育戏剧对孤独症儿童的社交技能具有积极影响，且
+教学模式灵活，强调专家介入及教师先备能力培训，数据收集方式多样，以社交量表为主。未来研究应扩大
+样本量，在不同文化背景下验证教育戏剧干预的适应性，并结合混合方法研究，以深化对教育戏剧干预机制
+的理解，优化干预效果。
+【关键词】教育戏剧；孤独症儿童；社交技能
+【中图分类号】G760
+【作者简介】朋文媛，讲师，合肥幼儿师范高等专科学校学前教育系（合肥，230011），ztpengwenyuan@163.com。
+一、引言
+社交技能是指个体能够融入其所处社会环境的
+一种能力，具体表现为用积极的行为去融入社会，能
+够理解自身以及周围人的感受与想法，进而与周围人
+展开有效的互动。社交技能一般包括情感表达、礼
+貌、同理心、自信、同伴关系、人际问题解决以及学术
+社交技能等多种维度［1］。孤独症谱系障碍（Autism
+Spectrum Disorder，以下简称“孤独症”）儿童的社会
+性发展表现为其在社会互动中呈现的行为模式、情
+绪情感及认知能力，这些方面会随着年龄的增长而
+不断变化［2］。美国疾病控制与预防中心统计数据显
+示，2022年美国的孤独症儿童发病率为1/31［3］。根据
+2024 年发布的第五版《中国孤独症教育康复行业发
+展状况报告》，我国孤独症儿童发病率为1%，全国孤
+独症儿童约有240万［4］。由于社会认知能力较低、社
+会情感缺乏、社会行为异常，孤独症儿童在多种情境
+下表现出持续性的社交和互动缺陷。
+相关研究表明，孤独症儿童社交技能的干预有
+社会故事法、同伴介入法、视频示范法［5］和教育戏剧
+法等多种不同的方法。其中，社会故事法是将孤独
+症儿童感到困难的社会情境撰写成故事，描述特定
+情境中的社会线索以及环境要求的适当反应，暗示、
+提醒和引导儿童产生符合社会情境的行为、社交技
+能和语言等，帮助他们在自然情境中正确反应及适
+应生活［6］。社会故事法有助于孤独症儿童社交技能
+的发展，但在改善主动发起社交行为等方面效果并
+不理想［7］。同伴介入法是通过对普通儿童进行社交
+技能训练及其他相关引导，例如在社交游戏场景中
+给予提示和赞扬，来改善孤独症儿童的社交互动和
+技能表现［8］，但同伴介入法的干预效果更依赖“合适”
+的同伴。视频示范法是将由成人或同伴表演的目标
+行为或者孤独症儿童自身的正确目标行为过程录制
+成视频供孤独症儿童反复观看、模仿学习，进而提
+高孤独症儿童目标行为的干预方法［9］，适用于视觉
+学习型孤独症儿童。与前述三种以应用行为分析
+（Applied Behavior Analysis，简称ABA）为基础的干
+预方法不同，教育戏剧则属于一种把戏剧以及剧场
+技巧结合起来的教学方法。这种方法遵循自然学习
+规律，通过自发开展的集体活动和外部互动，在有计
+划的教学框架范畴内，采用创造性戏剧、即兴表演、
+角色扮演等多种方式，进行模仿与游戏。参与其中
+的人员能够全方位地运用自身的想象力，将自己内
+心的想法充分地表达出来，并且可以在实践操作过
+程中进行学习，以此来促使智力水平以及生活技能
+得到提升［10］。研究表明，教育戏剧对孤独症儿童社
+交技能的发展和提升具有良好的应用效果［11］。因
+【基金项目】本文为合肥幼儿师范高等专科学校重点科研项目“视频示范对孤独症儿童假装游戏技能的干预
+研究”
+（hykyzd202405）的研究成果。
+55
+
+===== PAGE 2 =====
+2025年8月
+理论与研究
+此，本研究梳理了国内外关于教育戏剧在提升孤独
+症儿童社交技能方面的实证研究成果，并在此基础
+上提出了未来的研究方向和实践建议，旨在为相关
+理论探讨和教学实践提供参考。
+二、研究方法
+首先，研究者以“drama in education”
+“social skills”
+“children with autism”“autism spectrum disorders”
+“ASD”等为关键词，在Proquest、Web of Science、
+EBSCO、Science Direct、Springer Link 等外文数据库
+中进行检索，以“戏剧”
+“教育戏剧”
+“孤独症儿童”
+“自闭症”等关键词在中国知网进行文献检索，并将
+筛选条件定义为：发表在同行评议的期刊上，发表
+年份为1990—2025 年。本研究首先搜集了388 篇
+相关文献，用文献管理软件EndNote 识别并标记具
+有相同DOI、标题、作者及发表信息的重复文献并去
+重；随后，手动比对文献的标题、作者、期刊名称、卷
+期号及发表年份等关键信息，排除软件未能识别的
+重复文献，确保每篇文献仅纳入一次，提升文献筛
+选的效率与准确性，筛选出明确提及“drama in
+education”
+“drama education”或“教育戏剧”的文献共
+计30篇；然后，进一步深入阅读，挑选出涉及教学干
+预或教学方法的文献，最终筛选出13篇实证研究文
+献。为确保文献的全面性，通过对这些文献引用的
+参考文献进行回溯检查，补充了遗漏的文献，最终
+确定了16篇符合条件的实证研究文献。
+三、研究结果
+研究对收集的16篇文献进行梳理分析，从研究
+者、年份、研究对象、实验设计、数据收集方式、干预
+目标、干预手段、干预效果方面进行归纳总结，具体
+情况见表１。
+表1
+文献统计表
+序号
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+作者（年份）
+Goldstein，et al.
+（1992）
+Neufeld
+（2012）
+Kempe，et al.
+（2012）
+Loyd D
+（2013）
+Corbett，et al.
+（2014）
+Dogru
+（2015）
+D’Amico，et al.
+（2015）
+Naniwadekar，
+et al.（2016）
+Beadle-
+Brown，et al.
+（2018）
+So，et al.
+（2019）
+研究对象
+6名3岁7个月—
+5岁普通儿童，5
+男、1女；3名孤
+独症儿童
+3名7—9岁孤
+独症儿童，3男
+孤独症儿童，
+2女
+10名8—16岁
+孤独症儿童，
+4男、6女
+12名8—17岁
+孤独症儿童，
+9男、3女
+1名6岁孤独症
+儿童，1女
+6名6—12岁孤
+独症儿童，6男
+8名孤独症儿童
+22名7—14岁
+孤独症儿童
+26名4—6岁
+孤独症儿童
+实验设计
+单一被试中的跨情
+境多基线设计
+单一被试中的跨被
+试多基线设计
+定性研究中的案例
+研究方法
+案例研究法
+前测-后测设计
+单一被试者设计中
+的多基线跨行为实
+验设计和无控制组
+的前后测设计
+单组前后对照实验
+设计
+实验组和对照组前
+后测准实验设计
+单组前后对照
+实验设计
+随机对照组
+实验设计
+数据收集方式
+观察法
+定量和定性数
+据收集
+案例
+观察法、访谈
+法、问卷法
+量表
+PKBS
+和自制测量
+量表
+活动清单、
+家长和教师的
+报告
+量表、问卷法和
+访谈法
+观察法、测试法
+干预目标
+儿童的沟通
+互动能力
+孤独症儿童的社交游
+戏、符号游戏、启动、启
+动反应和联合参与
+孤独症儿童的
+社交能力
+孤独症儿童参与教育
+戏剧的感受
+改善孤独症儿童的社
+交互动
+孤独症儿童的社交沟
+通行为和教学前技能
+孤独症儿童的社交
+技能
+孤独症儿童的社交沟
+通技能
+孤独症儿童的社交、沟
+通和想象行为
+孤独症儿童的手势沟
+通和叙事能力
+干预手段
+教育戏剧
+教育戏剧
+教育戏剧
+教育戏剧
+基于同伴干预
+的教育戏剧
+教育戏剧
+教育戏剧
+教育戏剧
+教育戏剧
+基于机器人的
+教育戏剧
+干预效果
+积极,
+泛化
+积极
+积极
+积极
+积极
+积极
+积极
+积极
+积极
+积极
+56
+
+===== PAGE 3 =====
+2025年8月
+理论与研究
+序号
+11
+12
+13
+14
+15
+16
+作者（年份）
+Corbett，et al.
+（2019）
+金京，等
+（2020）
+So，et al.
+（2020）
+Stratou E，
+et al.（2023）
+So，et al.
+（2023）
+Robinson，
+et al.（2025）
+研究对象
+77名8—16岁
+孤独症儿童，
+59男、18女
+19名6—14岁
+孤独症儿童
+23名4—6岁孤
+独症儿童，
+20男、3女
+10名6—10岁
+孤独症儿童，8
+男、2女
+18名6—8岁孤
+独症儿童
+4名9—15岁孤
+独症儿童，4男
+实验设计
+随机对照组
+实验设计
+随机对照
+实验设计
+随机分组
+对照实验
+行动研究
+阶梯式楔形设计
+定性的、探索性的
+多信息源设计
+数据收集方式
+访谈法、
+量表、
+神经生理测量
+测验法、
+观察法
+评估量表、
+社会效度问卷、
+调查
+问卷调查法、
+观察法
+测验法、观察
+法、问卷法
+访谈法、观察法
+干预目标
+孤独症儿童的社交认
+知和行为
+孤独症儿童的情绪理
+解能力
+孤独症儿童的共同注
+意和游戏技能
+孤独症儿童的社交
+技能
+孤独症儿童的联合
+注意力
+孤独症儿童的社会
+情感健康
+干预手段
+基于同伴的教
+育戏剧
+教育戏剧
+基于机器人的
+教育戏剧
+教育戏剧
+基于机器人的
+教育戏剧
+教育戏剧
+干预效果
+积极
+积极
+积极
+积极
+积极，维
+持
+积极
+注：①序号1、8、9、10、12、15 文献未报告孤独症儿童性别，序号3、8 文献未报告孤独症儿童年龄；②PKBS，Preschool and
+Kindergarten Behavior Scales，学前和幼儿园行为量表。
+续表1
+（一）教育戏剧在孤独症儿童社交技能干预中
+效果积极
+研究显示，借助角色扮演等活动，教育戏剧为
+孤独症儿童搭建了一个结构化的学习平台，助力其
+发展社会互动、社会认知、情绪管理以及联合注意
+等方面的社交技能。
+第一，增强社会互动。例如，Stratou等人通过教
+育戏剧干预了10 名年龄在6 至10 岁之间的孤独症
+儿童，结果显示，这些孤独症儿童在同伴问题、礼貌
+问题和主动提供帮助等维度存在统计学上的显著
+性差异，进而证明了教育戏剧干预对孤独症儿童社
+交技能的发展和改善是有效的［12］。Dogru 通过对1
+名接受融合教育的6岁孤独症儿童进行教育戏剧干
+预发现，教育戏剧对孤独症儿童早期社交技能的发
+展有积极的影响。在介入干预后，儿童出现听从指
+令、共同注意和轮流等待行为的频率显著提升，且
+效果能够得到泛化和维持［13］。这些行为不但在干
+预期间实现了提升，而且在干预结束之后依旧能够
+持续地保持下去，这充分表明教育戏剧对于孤独症
+儿童早期社交技能的发展的确有着极为显著的积
+极影响。
+第二，提升社会认知。Corbett 通过2 周的教育
+戏剧干预发现，孤独症儿童在面部加工、社会意识
+和社会认知方面存在显著差异（p<0.05）。在干预过
+程中，孤独症儿童与熟悉同伴的互动时间显著增
+加（p<0.05），而与治疗环境外的新同伴的互动时间
+保持稳定［14］。金京等人通过研究发现，经过教育戏
+剧干预，孤独症儿童表情识别维度前后测平均得分
+的提升率为11.11%，信念理解维度前后测平均得分
+的提升率达到33.33%，情绪线索理解维度前后测平
+均得分的提升率为100.00%［15］。Beadle-Brown 等人
+通过教育戏剧干预发现，孤独症儿童在情绪识别任
+务方面，基线和最终随访之间正确识别情绪的数量
+的增加具有统计学意义［16］。Corbett等人通过随机对
+照组实验设计对77名8—16岁孤独症儿童实施教育
+戏剧干预，研究结果显示，实验组（n=44）在《发育神
+经心理学评估》（A Develpmental Neuropsychological
+Assesment，简称NEPSY）心理理论（言语）子测试中的
+表现明显优于对照组（n=33），对面孔记忆的神经证
+据增加，并能与新同伴进行更多的合作游戏和言语
+互动，表明教育戏剧有助于改善孤独症儿童的社会
+认知和行为［17］。
+第三，加强情绪管理。D’Amico 等人对6 名孤
+独症儿童的教育戏剧干预结果显示，孤独症儿童的
+多动/注意力不集中子量表的平均得分差异有统计
+学意义（M=4.33，SD=3.82），t（5）=2.77，p<0.05，自我控
+制和责任分量表均分差异接近显著。孤独症儿童
+有机会通过戏剧表达自己，并与他人分享自己的情
+绪和想法，这可能有助于管理孤独症儿童的情绪并
+减少情绪爆发的可能性［18］。Naniwadekar 用教育戏
+57
+
+===== PAGE 4 =====
+2025年8月
+理论与研究
+剧对8名孤独症儿童进行干预，研究结果明确显示，
+教育戏剧对孤独症儿童的社交和情感技能教学是
+有益的，交流领域的平均值从干预前的21.75 提高
+到干预后的46.25［19］。Neufeld 的研究表明，通过教
+育戏剧干预，3 名孤独症儿童的社交游戏和象征性
+游戏技能均有所提高，能够自发地参与他人的活
+动。照料者也认为儿童在日常生活中的社交行为
+有显著的变化。例如，当儿童看到他的同伴时会表
+现得很兴奋，会和家长说同伴的故事，能够玩假装
+游戏，且在游戏过程中能听取他人的意见［20］。
+Robinson 通过对4 名9—15 岁孤独症儿童进行研究
+发现，教育戏剧干预对孤独症儿童的社会情感健康
+体验具有积极影响［21］。
+第四，提高联合注意。So 等人通过对照组实验
+发现，干预组孤独症儿童在测试后比测试前出现了
+更多的启动联合注意行为［22］，证实将机器人技术与
+教育戏剧相结合的干预举措能够切实提升孤独症
+儿童的叙事能力，同时还可进一步改善其社交互动
+以及沟通技巧。So 等人通过随机分组对照实验，对
+23 名4—6 岁孤独症儿童进行基于机器人的教育戏
+剧干预，结果显示，戏剧干预可以增强孤独症儿童
+的共同注意，改善游戏行为［23］。So 等人通过阶梯式
+楔形实验研究发现，借助机器人辅助的教育戏剧干
+预能提高孤独症儿童的联合注意能力，且积极学习
+成果能保持1—2个月［24］。上述研究成果充分表明，
+教育戏剧凭借多种不同的途径，为孤独症儿童创设
+了颇为丰富的社交学习契机，不但在干预实施期间
+收获了极为显著的成效，而且在干预结束之后也能
+够持续维持这种良好的效果，进而为孤独症儿童社
+交技能的发展提供了有力的支撑。
+（二）教学模式灵活，且以小组教学形式为主
+教育戏剧的教学设计环节把教育戏剧的核心
+元素很好地凸显了出来，其在时间、步骤、形式方面
+都具备很强的灵活性。
+第一，教学时间灵活。在已有的相关研究中，开
+展教育戏剧活动所持续的时长并没有固定的标准，
+其时长的跨度也比较大，短则仅有一周，长的能达到
+3 个月之久，并且每天开展活动的时间也存在差异，
+大致在30 分钟到2 小时这个区间范围内。例如，
+Dogru对参与者实施了长达16周的干预举措，每周进
+行2次，每次持续的时间大概在20至35分钟之间［25］。
+金京等人针对实验组的孤独症儿童开展了以情绪理
+解为主题的教育戏剧集体教学干预活动，此次干预
+为期3 周，每周安排5 课时（上课时间从周一到周
+五），每课时的时长设定为90分钟［26］。
+第二，教学设计灵活。教育戏剧的本质是通过
+惊喜和新奇来吸引学生，是一种灵活的教学方法，
+它可以创造一种教学情境，是孤独症儿童练习重要
+社交技能的“安全环境”。关于戏剧活动的设计与
+实施步骤，多数文献中只呈现了活动的基本形式，
+对教学的详细步骤与策略并无明确的限定，有少数
+研究对干预的实施有较为详细的描述。例如，
+Goldstein 等人围绕联欢会、魔术秀和宠物店三个场
+景，设计了简短的社交戏剧脚本，每个场景中包括3
+个角色，每组中的3 名儿童分别扮演不同的人物进
+行对话。在教学过程中，教师为儿童提供不同程度
+的辅助［27］。Kempe 等人的教育戏剧干预中，教师通
+过精心设计结构化任务和问题，如设定新学生加入
+班级的情境，让学生决定新学生的身份和特点，引
+发了生动有趣的讨论，激发了学生参与和思考的热
+情。孤独症儿童在干预中体验了一系列技术和技
+能，包括舞台表演、即兴表演、叙述、合唱、面具、木
+偶、仪式和角色写作。在干预过程中，教师和学生
+作为参与者共同制作、表演和反思不断演变的教育
+戏剧。教师还针对不同学生的特点和需求提供个
+性化支持，如对于凯特琳，通过直接、开放式问题引
+导她参与；对于安娜，则采用更具身体性的方式，让
+她有机会以非语言方式表达自己［28］。
+第三，教学形式灵活。教育戏剧的教学形式极
+具灵活性，这种特点在教学过程中表现得淋漓尽
+致。例如，金京等人对孤独症儿童开展了为期3 周
+的以情绪理解为主题的教育戏剧干预。研究以热
+身、引入、剧场表演与画面定格等为主要活动形式，
+通过思路追踪、讨论、角色扮演、放松及总结环节，
+引导儿童专注于自身与他人，激发儿童兴趣，深入
+观察场景并进行反思，缓解儿童紧张情绪并巩固学
+习成果，助力其提升情绪理解与社交能力［29］。在
+Stratou 等人的研究中，教育戏剧教学形式的灵活性
+体现在三个阶段。第一阶段通过简短游戏热身，增
+进儿童间的了解，激发参与动机，营造愉快氛围，同
+时培养其社会心理和沟通能力，为接触教育戏剧做
+好准备。第二阶段进入戏剧化阶段，角色和情境的
+58
+
+===== PAGE 5 =====
+2025年8月
+理论与研究
+创造围绕主题展开，儿童通过扮演角色、即兴创作，
+探索主题和情感。此阶段灵活运用道具、材料、舞
+台布景和乐器，丰富戏剧体验。第三阶段，儿童自
+主评估干预效果，通过活动表达对团队成果的看
+法，培养反思能力。这种分阶段、多形式的教学设
+计，充分展现了教育戏剧教学形式的灵活性［30］。
+（三）强调专家介入及教师先备能力培训
+专家的介入和教师先备能力的培训在开展教
+育戏剧活动的过程中至关重要。专家的介入可以
+确保教育戏剧活动的设计和实施符合教育目标和
+学生的需求。根据Şenol等人的研究，教育戏剧计划
+应由儿童发展、学前教育、特殊教育、戏剧和教育课
+程发展等领域的专家进行审议。专家将评估教育
+戏剧草案是否有助于知识习得和表征能力的发展、
+学习过程的优化、戏剧环节互动技巧的提升以及合
+作和分享行为的培养。此外，根据专家的意见和建
+议，教育戏剧活动应通过增加儿童身体活动等方式
+进行安排［31］。
+教师的先备能力培训聚焦于提升教师对教育
+戏剧的理解和实施技能。Duygu 等人研究发现，教
+师在开展教学活动之前，会依据既定的目标行为以
+及课程具体内容着手备课，精心设计活动方案，并
+且展开小组层面的讨论，随后再让戏剧方面的专家
+进行审核，针对语言的表述方式、活动的难易程度
+等展开讨论并作出相应的修改［32］。基于此，教师所
+接受的培训应当把课程设计、教学方法以及评估策
+略等诸多方面都涵盖在内。Miller 等人的研究同样
+着重强调了针对教师的前期培训事宜。教育戏剧
+活动的具体实施者需要在前期接受时长不少于3小
+时的集中训练，而且必须由2 名戏剧专家分别独立
+地对活动设计进行评定，评定内容包括活动内容的
+新颖程度以及难度水平等方面［33］。这足以说明教
+师所接受的培训还应当把对教育戏剧活动设计的
+评估以及反馈等内容囊括其中，以此来确保活动的
+有效性及适宜性。
+（四）数据收集的方式多样且以社交量表为主
+16 篇文献数据收集的方式多样，主要运用了测
+验法、观察法、访谈法和问卷调查法。其中使用测
+验法的研究对参与者目标行为变化的数据进行了
+采集，且多数使用与社交相关的量表进行测验，包
+括《社交技能量表》《社交技能评定系统》《社交技能
+评定量表》《沃克-麦康奈尔社交能力和学习适应量
+表》和《学前幼儿行为量表》等。其中，
+《社交技能量
+表》由Riggio 于1986 年开发，Yuksel 在1989 年对该
+量表进行修订并使用。该量表由6 个分量表组成，
+包括情绪表达、情绪敏感性、情绪控制、社交表达、
+社交敏感性以及社交控制，共90 个项目；每个分量
+表包括15 个题目。《社交技能评定量表》是由
+Avcıoğlu于2003年所开发的5点量表，目标群体是4
+—6 岁的儿童，主要对改善社会交往的重要社交技
+能水平进行测量。该量表包括9 项重要技能，分别
+对应9 个分量表：人际交往技能、控制冲动行为、应
+对同伴压力、自控能力、口语阐释能力、接受结果技
+能、倾听技能、设定目标技能、完成任务技能，共包
+括62个项目［34］。
+16篇文献中，有8篇文献还综合运用了测验、访
+谈、问卷调查法和观察法中的两种或三种方式进行
+数据收集。例如，Loyd 等人的研究使用了已有的
+《社交技能量表》对参与者社交水平的变化进行测
+量，同时运用结构性访谈来了解实验组中的儿童对
+戏剧活动的体验和看法［35］。Neufeld 在研究中使用
+观察记录表收集参与者游戏技能的变化情况，同时
+对参与者的照料人员进行访谈，了解儿童在日常生
+活中社交方面的变化，此外还运用量表来测量儿童
+读取外部情绪线索的能力［36］。Kempe 等人为了解
+戏剧教学的效果，在每个教学时段结束后，均对上
+课教师和学生进行访谈，以了解学生参与戏剧教学
+的情况及社交能力的发展［37］。
+四、讨论
+（一）教育戏剧成功实施的关键因素
+成功实施教育戏剧依赖于多个关键因素，包括
+灵活的教学设计、教师的专业培训以及专家的介
+入。考虑到实施的现实条件和孤独症儿童的实际
+需求，教师可以灵活地调节教育戏剧活动的整体设
+计。由于教育戏剧的灵活性且孤独症干预的从业
+人员多数缺乏对教育戏剧的系统性学习和理解，因
+此教师先备能力的培训变得格外重要。教师的先
+备能力培训应当侧重于提升教师在教育戏剧方面
+的理论基础、实践操作技能以及评估方面的能力，
+提高干预实施的忠诚度，确保干预实施的质量。基
+于教育戏剧的灵活性以及教师专业培训的需求，专
+家的介入主要集中在教育戏剧活动的设计、评估以
+59
+
+===== PAGE 6 =====
+2025年8月
+理论与研究
+及反馈等环节。通过专业化的支持以及培训活动，
+能够提高教育戏剧实际实施的质量，进而更好地促
+进孤独症儿童实现自身的发展。
+（二）教育戏剧实施的灵活性
+教育戏剧的教学时间、教学设计和教学形式非
+常灵活，能够有效地适应不同孤独症儿童不同发展
+阶段的需求。这种灵活性为教育戏剧带来了显著
+的优势，如适应性、可扩展性、创新性和参与度的提
+升，使得教育戏剧能够根据孤独症儿童的个体差异
+和特定需求进行调整。例如，Loyd 对10 名孤独症
+学生进行访谈，结果显示，10 名学生中有6 名学生
+都认为戏剧是学校活动中自己最喜欢的活动。有
+的学生表示：
+“当我表演的时候感觉很好，我为我的
+表演而感到自豪。”有的学生则说：
+“在表演时，我
+有些紧张，但我感觉很自豪、很开心。”其中1 名学
+生还对戏剧活动的环节表达了自己的偏好，认为表
+演的过程十分有趣，但他并不喜欢热身环节。所有
+的学生都清楚在戏剧活动的过程中自己所表演的
+内容，其中4 名学生表示自己能够意识到在戏剧活
+动中团队合作的重要性，这说明学生已经真正地参
+与了戏剧活动［38］。
+尽管具体实施步骤和策略各异，但大多数教育
+戏剧活动均遵循一定的结构化流程，包括热身、引
+入、主要活动和总结。研究者主要从专家审议、教
+师培训、明确教学目标以及量化评估标准四个方面
+确保教学质量的控制和干预效果的最大化。通过
+这种方式，教育戏剧可以作为一种有效的干预手
+段，为不同背景和需求的孤独症儿童提供支持，同
+时确保干预的科学性和有效性。然而，也有研究表
+明，教育戏剧的灵活性确实也给研究带来一定的挑
+战，包括标准化实施的难度、教学质量的不一致性、
+资源需求的增加以及项目可持续性等问题［39］，在今
+后的研究中应进一步加以探究。
+（三）教育戏剧研究的局限性
+尽管教育戏剧在孤独症儿童的社交技能干预
+中显示出显著的应用价值，但其研究仍面临一些局
+限性。
+首先，现有研究样本量较小。已有研究中，除
+一个研究样本量为77名孤独症儿童之外，其他研究
+的样本量在1—26 名儿童之间，多数研究的样本量
+为1—10 名儿童。同时，虽然社交技能的覆盖范围
+较广，但研究者在目标设定过程中，多选择社交领
+域中的细分技能，例如情绪识别、联合注意等。以
+上方面对研究结果的普遍性和可推广性产生了一
+定的限制。
+其次，干预措施在不同文化背景下的适应性和
+适用性尚未得到充分验证。教育戏剧本身发源于
+现代戏剧传统较为浓厚的欧美国家，它要求儿童运
+用想象力，增加创意表达，通过动作、手势、临时创
+作、角色扮演等活动探索多方面的人类经验，戏剧
+也常被视为课程教学领域的一种手段，是教学的重
+要媒介之一。在前述分析中，研究也多集中于美
+国、英国等国家，而教育戏剧在我国的应用起步较
+晚，国内研究者将此方法应用于孤独症儿童社交干
+预的实证研究较少，该方法在国内的适用性仍需进
+一步探讨。
+五、结论与建议
+（一）结论
+研究表明，教育戏剧对孤独症儿童的社交技能
+发展具有积极影响，主要集中于社会互动、社会认
+知、情绪管理以及联合注意等方面。儿童早期的学
+习主要是通过模仿、扮演和戏剧游戏等方式进行
+的，而戏剧本质上恰恰也是一种社交行为。通过参
+与戏剧活动，儿童能够更好地理解他人的心理，更
+容易做出适宜的社交行为。同时，适应不同儿童的
+需求是教育戏剧有效应用的关键之一，因此教育戏
+剧的实施具有高度的灵活性，主要体现在教学时
+间、设计和形式的灵活性上。此外，为确保在保持
+灵活性的同时提升干预的一致性和有效性，应重视
+专家介入和教师先备能力培训。
+（二）建议
+当前已有研究仍存在一定的局限性，主要表现
+为样本量较小和本土化应用不足。未来的研究可
+以尝试加大样本量，除单一被试研究设计之外，可
+采用诸如控制组前后测等群组实验设计，以增强结
+果的可靠性和普遍性。此外，研究者也应考虑使用
+混合方法研究，结合定量和定性数据，以获得更全
+面的研究成果。
+为加强教育戏剧在我国孤独症儿童社交干预
+中的本土化应用，可先从具有实际需求和实现场景
+的幼儿园和小学着手，尝试将教育戏剧整合、纳入
+常规课程，并鼓励一线教师开展相关的行动研究，
+60
+
+===== PAGE 7 =====
+2025年8月
+理论与研究
+总结实践经验。在此基础上，提炼核心目标及评估
+标准，进一步开展相关实证研究。同时，在幼儿园
+及学校的教师培训规划中，建议加入教育戏剧的相
+关内容，提升教师对教育戏剧理念的认知和实践操
+作能力。
+【参考文献】
+［1］Tonetto L M，Pereira A S，Koller S H，et al. Desig-
+ning toys and play activities for the development of
+social skills in childhood［J］. The Design Journal，
+2020（2）：199-217.
+［2］向松柏，王崇高，林宛儒. 社交机器人对孤独症
+儿童社会性发展干预效果的元分析［J］.中国特殊教
+育，2024（12）：21-31.
+［3］Shaw K A，Williams S，Patrick M E，et al. Preval-
+ence and early identification of autism spectrum dis-
+order among children aged 4 and 8 years-autism and
+developmental disabilities monitoring network，16 sites，
+United States，2022［J］.MMWR，Surveillance Summ-
+aries，2025（SS-2）：1-22.
+［4］五彩鹿孤独症研究院. 中国孤独症教育康复行
+业发展状况报告：第5 部［R］. 北京：光明日报出版
+社，2024：202.
+［5］沈朱逸，严文静，宋佳婧，等. 自闭症儿童社交
+技能干预方法研究综述［J］. 教育观察，2023（24）：
+118-121.
+［6］王永固，张庆，黄智慧，等. 社会故事法在孤独症
+儿童社交障碍干预中的应用［J］. 中国特殊教育，
+2015（4）：45-50.
+［7］郭丽欣，郭强，曹漱芹. 孤独症儿童绘本干预的
+实证研究探析［J］.现代特殊教育，2023（14）：62-69.
+［8］McConnell S R. Interventions to facilitate social
+interaction for young children with autism：review of
+available research and recommendations for educati-
+onal intervention and future research［J］. Journal of Au-
+tism and Developmental Disorders，2002（4）：351-372.
+［9］连福鑫，贺荟中. 美国自闭症儿童融合教育研究
+综述及启示［J］.中国特殊教育，2011（4）：30-36+47.
+［10］张晓华. 教育戏剧理论与发展［M］. 台北：心理
+出版社，2004：19-20.
+［11］［34］Avcıoğlu H.The effectiveness of cooperative
+learning and drama techniques in aquisition of social
+skills by the children with intellectual［J］. Education
+and Science，2012（163）：110-125.
+［12］［30］Stratou E，Aristotelis K，Gamvroula A，et al.
+The effect of drama in education on social skills deve-
+lopment of children with autism spectrum disorders
+（ASD）［J］. International Journal of Caring Sciences，
+2023（1）：464-473.
+［13］［25］［32］Dogru S S Y. The effect of creative
+drama on pre-teaching skills and social communi-
+cation behaviors of children with autism［J］. Studies
+on Ethno-Medicine，2015（2）：181-189.
+［14］Corbett B A，Swain D M，Coke C，et al. Improve-
+ment in social deficits in autism spectrum disorders
+using
+a
+theatre-based，peer-mediated
+intervention
+［J］. Autism Research，2014（1）：4-16.
+［15］［26］［29］金京，李闻戈，黎辛舒，等. 教育戏剧
+对自闭症儿童情绪理解能力的教学成效研究［J］.现
+代特殊教育，2020（10）：51-57.
+［16］Beadle-Brown J，Wilkinson D，Richardson L，et
+al. Imagining autism：feasibility of a drama-based
+intervention on the social，communicative and imagi-
+native behaviour of children with autism［J］. Autism，
+2018（8）：915-927.
+［17］Corbett B A，Ioannou S，Key A P，et al. Treatment
+effects in social cognition and behavior following a
+theater-based intervention for youth with autism［J］.
+Developmental Neuropsychology，2019（7）：481-494.
+［18］D’Amico M，Lalonde C，Snow S. Evaluating the
+efficacy of drama therapy in teaching social skills to
+children with autism spectrum disorders［J］. Drama
+Therapy Review，2015（1）：21-39.
+［19］Naniwadekar K，Ravi A，Sreevidya M. Impact of
+drama as a therapy for teaching social-communication
+skills on children with ASD［J］. International Journal
+of Education and Psychological Research，2016（4）：
+48-51.
+［20］［36］［39］Neufeld D J. Integrated drama groups：
+promoting symbolic play，empathy，and social engage-
+ment with peers in children with autism［D］. Berkeley：
+University of California，2012.
+61
+
+===== PAGE 8 =====
+2025年8月
+理论与研究
+［21］Robinson E，Crane L. Examining the impact of
+drama-based sessions on the social emotional well-
+being of autistic pupils in a special school：a multii-
+nformant qualitative study［J］.British Journal of Special
+Education，2025（4）：1-15.
+［22］So W C，Cheng C H，Lam W Y，et al. Robot-
+based play-drama intervention may improve the nar-
+rative abilities of Chinese-speaking preschoolers with
+autism spectrum disorder［J］. Research in Develop-
+mental Disabilities，2019（95）：103515.
+［23］So W C，Cheng C H，Lam W Y，et al. A robot-
+based play-drama intervention may improve the joint
+attention and functional play behaviors of Chinese-
+speaking preschoolers with autism spectrum disorder：
+a pilot study［J］. Journal of Autism and Developmen-
+tal Disorders，2020（2）：467-481.
+［24］So W C，Cheng C H，Law W W，et al. Robot dramas
+may improve joint attention of Chinese-speaking low-
+functioning children with autism：stepped wedge trials
+［J］. Disability and Rehabilitation：Assistive Techno-
+logy，2023（2）：195-204.
+［27］Goldstein H，CIsar C L. Promoting interaction
+during sociodramatic play：teaching scripts to typical
+preschoolers and classmates with disabilities［J］. Jour-
+nal of Applied Behavior Analysis，1992（2）：265-280.
+［28］［37］Kempe A，Tissot C.The use of drama to teach
+social skills in a special school setting for students
+with autism［J］.Support for Learning，2012（3）：97-102.
+［31］Şenol F，Metin E. Examining the effectiveness of
+drama education program on the interaction and social
+skills of children in preschool classes applying inclu-
+sive practices［J］. Education and Science，2021（208）：
+189-212.
+［33］Miller H，Rynders J E，Schleien S J. Drama：a
+medium to enhance social interaction between students
+with and without mental retardation［J］.Mental Retar-
+dation，1993（4）：228．
+［35］［38］Loyd D. Gaining views from pupils with
+autism about their participation in drama classes［J］.
+British Journal of Learning Disabilities，2013（1）：8-15.
+Research Progress on the Use of Drama in Education for Social Skills Intervention in
+Children With Autism Spectrum Disorder
+PENG Wenyuan
+Abstract：Drama in education，utilized as an intervention strategy，offers children with autism spectrum
+disorder the chance to practice social interactions through simulated social scenarios. A review of the literature
+on the role of drama in education in enhancing social skills among children with ASD reveals that such
+interventions have a positive impact on their social competencies. The teaching models are adaptable，
+highlighting the importance of expert participation and the training of teachers’pre-competency skills. Data
+collection methods are diverse，predominantly employing social scales. Future studies should broaden the
+sample size and assess the adaptability of drama-based interventions in various cultural settings. Furthermore，
+combining mixed methods，researches will deepen the comprehension of the intervention mechanisms of
+drama in education and refine the effectiveness of such interventions.
+Key words：drama in education；children with autism spectrum disorder；social skills
+Author：PENG Wenyuan，lecturer，Department of Early Childhood Education，Hefei Preschool Education
+College（Hefei，230011），ztpengwenyuan@163.com.
+（责任编辑：张彩霞）
+62
