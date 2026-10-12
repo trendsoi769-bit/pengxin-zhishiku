@@ -13,9 +13,22 @@
 
 | 目录 | 内容 | 解决什么问题 |
 |---|---|---|
-| [`cc-switch-vscode/`](cc-switch-vscode/README.md) | CC Switch × VS Code 接入说明 + 一键体检脚本 | 让 VS Code 的 Claude Code 扩展走 DeepSeek 端点，而不是 Anthropic 官方 |
+| [`cc-switch-vscode/`](cc-switch-vscode/README.md) | CC Switch × VS Code 接入说明 + 体检脚本 `check-cc-switch-vscode.ps1` | 让 VS Code 的 Claude Code 扩展走 DeepSeek 端点，而不是 Anthropic 官方 |
 | [`workbuddy-dsh/`](workbuddy-dsh/安装记录.md) | DSH × WorkBuddy Connect 插件安装记录 | 给 DeepSeek Harness 接入 WorkBuddy AI 的模型分组 |
+| [`check-git-setup.ps1`](check-git-setup.ps1) | Git / Git Bash / VS Code 集成健康自检 | 一条命令确认这套 Git 环境是否还正常 |
 | `README.md` | 本文件 | 仓库总览 + 本机 Git / VS Code 环境配置 |
+
+### 一键自检
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File .\check-git-setup.ps1
+```
+
+检查 6 项：Git 本体与架构 → VS Code `git.path` 配置 → 提交身份 → 仓库与远端同步 →
+**密钥防护**（确认敏感文件仍被忽略）→ Git Bash 运行环境。加 `-NoNetwork` 可跳过联网检查。
+
+> 和 `cc-switch-vscode/check-cc-switch-vscode.ps1` 一样，本机执行策略是 `Restricted`，
+> 必须带 `-ExecutionPolicy Bypass`；且 `.ps1` 文件本身要保持 **UTF-8 with BOM**（见坑 5）。
 
 ---
 
