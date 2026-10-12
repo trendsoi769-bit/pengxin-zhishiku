@@ -60,12 +60,25 @@ def collect(targets):
     return out
 
 
+def normalize(data: bytes) -> bytes:
+    """按 core.autocrlf=true 的语义把工作区的 CRLF 还原成仓库中的 LF。
+
+    这一步很关键：git 常规提交时会在入库前把 CRLF 转成 LF，而本脚本是直接
+    把文件字节写成 blob。若不归一化，同一文件会产生与常规提交不同的 blob，
+    下次 git fetch/push 就会因为「内容看似相同但哈希不同」而分叉。
+    二进制文件（含 NUL 字节）不做处理。
+    """
+    if b"\x00" in data[:8000]:
+        return data
+    return data.replace(b"\r\n", b"\n")
+
+
 def main():
     if len(sys.argv) < 3:
         raise SystemExit(__doc__)
     msg, targets = sys.argv[1], sys.argv[2:]
-    files = collect(targets)
-    print(f"待提交 {len(files)} 个文件，{sum(len(v) for v in files.values()):,} 字节")
+    files = {k: normalize(v) for k, v in collect(targets).items()}
+    print(f"待提交 {len(files)} 个文件，{sum(len(v) for v in files.values()):,} 字节（已按 autocrlf 归一化行尾）")
 
     ref = req("GET", f"/repos/{REPO}/git/ref/heads/{BRANCH}")
     parent_sha = ref["object"]["sha"]

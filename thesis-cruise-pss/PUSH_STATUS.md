@@ -37,6 +37,24 @@
 | `api.github.com:443` | ✅ 通 → **最可靠通道** |
 | `codeload.github.com:443` | ✅ 通 |
 
+### ⚠️ 已修复的坑：API 推送会导致历史分叉（行尾符）
+
+**现象**：用 API 推送后再恢复常规 `git push`，会被拒（non-fast-forward），
+`git diff` 显示相关文本文件「全部行都被改写」，但肉眼内容完全一样。
+
+**原因**：本机 `core.autocrlf=true`。git 常规提交会在入库前把工作区的 CRLF 转成 LF，
+而 API 脚本最初直接写入了工作区的 **CRLF** 字节，于是同一文件产生了**不同的 blob 哈希**。
+
+**修复**：`push_via_api.py` 已加入 `normalize()`，提交前把 CRLF 还原为 LF
+（含 NUL 字节的二进制文件跳过）。若再遇到分叉，处理办法：
+
+```bash
+git fetch origin main
+git reset --hard origin/main      # 以远端为准（内容等价，仅行尾不同）
+git cherry-pick <只含新内容的提交>  # 或重新提交新文件
+git push origin main
+```
+
 ### API 兜底推送方法
 
 当 `github.com:443` 不通而 `api.github.com` 可用时：
