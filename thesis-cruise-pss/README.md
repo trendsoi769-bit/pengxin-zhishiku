@@ -15,6 +15,8 @@
 | `scripts/decode_pdf.py` | 核心脚本：绕过损坏字体映射，按 ToUnicode CMap 解码全部页面 |
 | `scripts/ocr_pages.py` | 用 Windows 内置 OCR（`winsdk`，zh-Hans-CN）逐页识别扫描图 |
 | `scripts/make_docx.py` | 由分析报告 Markdown 生成 Word 交付件 |
+| `scripts/push_via_api.py` | 网络兜底：`github.com:443` 不通时，用 GitHub Git Data API 完成等价于 push 的提交 |
+| `PUSH_STATUS.md` | 各通道可用性、排查记录与 API 兜底推送方法 |
 | `ocr/pNNN.txt` | 135 个页面的 OCR 结果，用于补回字体缺字的标题与图注 |
 
 ## 这份 PDF 为什么需要特殊处理
