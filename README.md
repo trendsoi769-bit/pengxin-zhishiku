@@ -14,6 +14,7 @@
 | 目录 | 内容 | 解决什么问题 |
 |---|---|---|
 | [`cc-switch-vscode/`](cc-switch-vscode/README.md) | CC Switch × VS Code 接入说明 + 体检脚本 `check-cc-switch-vscode.ps1` | 让 VS Code 的 Claude Code 扩展走 DeepSeek 端点，而不是 Anthropic 官方 |
+| [`git-bash-fix/`](git-bash-fix/README.md) | 桌面 Git Bash 图标修复记录（Git 2.56 的 `mingw64` → `ucrt64` 路径变更）+ 快捷方式扫描/修复脚本 | 桌面 Git Bash 图标变成空白纸图标 |
 | [`workbuddy-dsh/`](workbuddy-dsh/安装记录.md) | DSH × WorkBuddy Connect 插件安装记录 | 给 DeepSeek Harness 接入 WorkBuddy AI 的模型分组 |
 | [`thesis-cruise-pss/`](thesis-cruise-pss/README.md) | 唐依璠硕士论文分析（游船产品服务系统视角下的文化体验设计）+ 还原全文 + 提取脚本 | 把一份字体映射损坏的扫描版 CNKI 论文变成可检索文本并梳理其逻辑脉络 |
 | [`lit-cruise-6/`](lit-cruise-6/README.md) | 游船设计六篇文献分析（场所记忆 / 文化基因 AHP / 视觉认知 / 在地文化 / 自动泊船 / 晚明文人审美） | 提炼六篇文献重点，并串联成一条完整的游船设计方法链 |
@@ -53,6 +54,11 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\check-git-setup.ps1
 - **推荐**：桌面上的 **Git Bash** 快捷方式（参数 `--cd-to-home`）
 - 或 `Win+R` 输入 `git-bash`
 - 开始菜单 → Git Bash
+
+> 🔧 **2026-10-14 修复**：该快捷方式（桌面 + 开始菜单）的**图标路径**原本指向
+> `…\Git\mingw64\share\git\git-for-windows.ico`，而 2.56 的安装布局已改名为 **`ucrt64`**，
+> 文件不存在 → 图标显示成**空白纸**。已改指到 `ucrt64` 下的真实文件并验证（详见
+> [`git-bash-fix/README.md`](git-bash-fix/README.md)）。功能一直是正常的，坏的只有图标。
 
 > ⚠️ 在 CMD / PowerShell 里敲 `bash` 命中的是 `C:\Windows\system32\bash.exe`（**WSL 的 bash**），
 > 不是 Git 的 bash。要进 Git Bash 请用上面的方式。
@@ -246,6 +252,7 @@ git commit -m "说明"
 | 安装包报"不支持当前 Windows 版本" | 坑 2（架构选错） |
 | 改 `settings.json` 报 Win32 1175 | 坑 3（原子替换失败） |
 | 从 DSH 启动 VS Code 没反应 | 坑 4（`ELECTRON_RUN_AS_NODE`） |
+| 桌面 Git Bash 图标是**空白纸** | 图标路径指向已不存在的 `Git\mingw64\…`（2.56 改名为 `ucrt64`）→ 见 [`git-bash-fix/README.md`](git-bash-fix/README.md) |
 | CC Switch 切换供应商后没生效 | 见 [`cc-switch-vscode/README.md`](cc-switch-vscode/README.md) 第四节 |
 | 请求返回 400 / 401 | 见 [`cc-switch-vscode/README.md`](cc-switch-vscode/README.md) 第五节排错表 |
 | 模型选择器里没有 WorkBuddy AI 分组 | 见 [`workbuddy-dsh/安装记录.md`](workbuddy-dsh/安装记录.md) 第九节 |
@@ -260,3 +267,4 @@ git commit -m "说明"
 | 2026-10-11 | DSH × WorkBuddy Connect `0.7.2` 插件安装（修 pnpm 构建脚本 + bundles 未写入两个坑） |
 | 2026-10-12 | 安装 Git for Windows 2.56.0.2（x64）；VS Code 接入 Git Bash + Git |
 | 2026-10-12 | 建立本仓库，配置 `.gitignore` 隔离密钥文件，首次推送 |
+| 2026-10-14 | 修复桌面 + 开始菜单 Git Bash 快捷方式的图标路径（`mingw64` → `ucrt64`，Git 2.56 布局变更）；新增 `git-bash-fix/` |
