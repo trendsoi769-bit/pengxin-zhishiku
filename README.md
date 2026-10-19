@@ -80,10 +80,16 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\check-git-setup.ps1
 	rebase = false         # 上游分叉时默认走合并，不弹警告
 [push]
 	autoSetupRemote = true # 推送新分支不必再写 -u
+[http "https://github.com/"]
+	proxy = http://127.0.0.1:23292  # 只给 GitHub 挂本机代理，直连 TLS 会被重置（见坑 6）
 ```
 
 系统级还配有 `[credential] helper = manager`（Git Credential Manager），
 凭据由 GCM 托管，**不需要手动存密码**。
+
+> 上面那条 `http.https://github.com/.proxy` 是 2026-10-19 才加的。**不配它 `git push`
+> 会被 RST 打断**（凭据没问题、SSH 也通，纯粹是出站 TLS 被重置）——
+> 根因、验证方法与撤销方式见下方 **坑 6**。
 
 ### 1.3 VS Code 配置（`%APPDATA%\Code\User\settings.json`）
 
@@ -177,6 +183,53 @@ $b = [IO.File]::ReadAllBytes('.\check-cc-switch-vscode.ps1')
 ($b[0..2] | ForEach-Object { $_.ToString('X2') }) -join ' '   # 应为 EF BB BF
 ```
 
+### 坑 6：端口能连、却推不上去 —— GitHub 的 TLS 被重置
+
+`github.com:443` 能完成 TCP 握手，但任何 git 网络操作都失败：
+
+```
+fatal: unable to access 'https://github.com/trendsoi769-bit/-2.git/':
+        Recv failure: Connection was reset
+```
+
+三个常见误判先排除掉：
+
+| 怀疑对象 | 实测 | 结论 |
+|---|---|---|
+| 凭据失效 | 凭据管理器里有 `git:https://github.com`，GCM 能取到 token | ✅ 凭据是好的 |
+| 只封了 22 端口 | `ssh.github.com:443` 能连上，返回 `Permission denied (publickey)` | ✅ SSH 通道也通 |
+| 仓库/账号问题 | 同一仓库、同一 token **走代理立刻成功** | ❌ 与仓库无关 |
+
+**根因**：出站 TLS 被重置（RST）—— 握手看似成功，请求发不出去。这和仓库早前记的
+"GitHub 443 封锁"是同一件事，区别只是这次找到了稳定绕法。
+
+**解决**：只给 `https://github.com` 挂本机代理（mihomo / dln 的混合端口 `23292`），
+不动全局 `http.proxy`、也不碰 `credential.helper`：
+
+```powershell
+git config --global http.https://github.com/.proxy http://127.0.0.1:23292
+
+# 先只读探测，确认通了再推
+git -c http.proxy=http://127.0.0.1:23292 ls-remote origin -h refs/heads/main
+```
+
+VS Code 的源代码管理调的是同一个 `git.exe`、读同一份 `~/.gitconfig`，
+**配完在 VS Code 里点「同步更改」直接可用**，不用改 VS Code 设置。
+
+- **撤销**：`git config --global --unset http.https://github.com/.proxy`
+- **前提**：代理必须在跑。代理关掉后报 `Connection refused`，别误判成账号/仓库问题。
+- **别图省事**：不要用 `git config --global http.proxy`（全局代理），会把不在代理规则里的站点一起拖慢。
+
+**备用通道（完全不依赖代理）**：把 `~/.ssh/id_ed25519.pub` 授权到 GitHub
+（<https://github.com/settings/ssh/new>），再把远端换成 SSH：
+
+```bash
+git remote set-url origin git@github.com:trendsoi769-bit/-2.git
+```
+
+`~/.ssh/config` 已经把 `github.com` 指向 `ssh.github.com:443`（22 端口常被墙，443 通），
+所以这条路不依赖代理，也不受上面的 RST 影响。
+
 ---
 
 ## 三、Git 使用速查
@@ -253,6 +306,7 @@ git commit -m "说明"
 | 安装包报"不支持当前 Windows 版本" | 坑 2（架构选错） |
 | 改 `settings.json` 报 Win32 1175 | 坑 3（原子替换失败） |
 | 从 DSH 启动 VS Code 没反应 | 坑 4（`ELECTRON_RUN_AS_NODE`） |
+| `git push`/`ls-remote` 报 **Recv failure: Connection was reset** | 坑 6（GitHub TLS 被重置 → 只给 `github.com` 挂 `23292` 代理） |
 | 桌面 Git Bash 图标是**空白纸** | 图标路径指向已不存在的 `Git\mingw64\…`（2.56 改名为 `ucrt64`）→ 见 [`git-bash-fix/README.md`](git-bash-fix/README.md) |
 | Gemini 只剩落地页，提示 **isn't currently supported in your country** | 代理节点出口 IP 不被 Google 认（换节点即恢复）→ 见 [`gemini-zh/README.md`](gemini-zh/README.md) |
 | Gemini 能打开，但发消息/生图失败，弹 **Something went wrong** | 机房 IP 被 Gemini 接口拒，必须换**家宽**节点 → 见 [`gemini-zh/README.md`](gemini-zh/README.md) 第三节 |
@@ -274,3 +328,5 @@ git commit -m "说明"
 | 2026-10-14 | 修复桌面 + 开始菜单 Git Bash 快捷方式的图标路径（`mingw64` → `ucrt64`，Git 2.56 布局变更）；新增 `git-bash-fix/` |
 | 2026-10-17 | 修复 Gemini 桌面版「不支持所在国家」（代理节点出口 IP 被 Google 拒，`02 美国` → `日本 A`）；新增 `gemini-zh/` |
 | 2026-10-17 | 修复 Gemini「能打开但发消息/生图失败，弹 Something went wrong」：机房节点被接口拒，改用 `01 台湾 家宽`（HiNet 家宽）后文字与生图均正常 |
+| 2026-10-19 | 修复 GitHub 直连被重置：仅对 `https://github.com` 配置 `http.proxy=127.0.0.1:23292`，VS Code 源代码管理恢复推送/拉取（坑 6） |
+| 2026-10-19 | 把积压的 `git-bash-fix/`（15 个文件）与 `gemini-zh/`（11 个文件）拆成两次提交并推送，工作区 27 个文件 / +885 行全部入库 |

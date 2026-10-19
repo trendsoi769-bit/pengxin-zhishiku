@@ -43,3 +43,6 @@ $RECYCLE.BIN/
 *.bak[0-9]*
 *~
 ~$*
+
+# ---- 本机截图解读图（只留本地，不进库）----
+vscode-screenshot-review.png
