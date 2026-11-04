@@ -1,0 +1,4322 @@
+
+===== PAGE 1 =====
+单位代码
+10635
+学
+号
+012015306000062
+博士学位论文
+论文题目：自闭症谱系障碍儿童的自我认
+知发展特点及神经机制研究
+论文作者：王弋戈
+指导教师：冯廷勇教授
+学科专业：应用心理学
+研究方向：自闭症谱系障碍儿童
+提交论文日期：2022 年04 月05 日
+论文答辩日期：2022 年05 月29 日
+学位授予单位：西南大学
+中国重庆
+2022 年05 月
+
+===== PAGE 2 =====
+目  录 
+1.文献综述 .................................................................................................. 1 
+1.1 自闭症谱系障碍 ............................................................................... 1 
+1.1.1 自闭症谱系障碍的概述 ............................................................. 1 
+1.1.2 自闭症的早期筛查与诊断 ......................................................... 2 
+1.1.3 自闭症的认知功能理论 ............................................................. 4 
+1.2 自我认识的概述 ............................................................................... 8 
+1.2.1 自我的分类 ................................................................................. 8 
+1.2.2 儿童自我认知研究及其范式 ..................................................... 9 
+1.2.3 自我相关的认知神经机制 ....................................................... 14 
+1.2.4 自闭症自我认知研究综述 ....................................................... 19 
+2.问题提出与研究方案 ........................................................................... 25 
+2.1 问题提出 ......................................................................................... 25 
+2.2 研究方案 ......................................................................................... 28 
+2.3 研究意义与创新 ............................................................................. 29 
+3 研究一 自闭症儿童自我认知的发生发展特点 ................................ 31 
+3.1 实验 1 自闭症儿童即时镜像自我认知发展特点 ...................... 31 
+3.1.1 实验目的及假设 ....................................................................... 31 
+3.1.2 研究方法 ................................................................................... 31 
+3.1.3 实验结果 ................................................................................... 33 
+3.1.4 讨论 ........................................................................................... 35 
+3.2 实验 2 自闭症儿童延迟镜像自我认知发展特点 ...................... 36 
+3.2.1 实验目的 ................................................................................... 36 
+3.2.2 实验方法 ................................................................................... 36 
+3.2.3 实验结果 ................................................................................... 38 
+3.2.4 讨论 ........................................................................................... 39 
+4 研究二 自闭症儿童身体自我认知及眼动加工模式 ........................ 41 
+4.1 实验 3 自闭症儿童融合自我面孔的识别和眼动加工模式 ...... 41 
+4.1.1 实验目的及假设 ....................................................................... 41 
+4.1.2 研究方法 ................................................................................... 42 
+4.1.3 实验结果 ................................................................................... 45 
+4.1.4 讨论 ........................................................................................... 48 
+4.2 实验 4 被动和主动条件,自闭症儿童对自我面孔的眼动加工 . 50 
+4.2.1 实验目的及假设 ....................................................................... 50 
+4.2.2 研究方法 ................................................................................... 50 
+
+===== PAGE 3 =====
+4.2.3 实验结果 ................................................................................... 53 
+4.2.4 讨论 ........................................................................................... 57 
+5 研究三 自闭症儿童心理自我的加工机制及自我相关效应 ............ 61 
+5.1 实验 5 自闭症儿童听觉自我名字认知神经机制：基于 ERP 的
+研究 ...................................................................................................... 62 
+5.1.1 实验目的及假设 ....................................................................... 62 
+5.1.2 研究方法 ................................................................................... 62 
+5.1.3 ERP 结果 ................................................................................... 64 
+5.1.4 讨论 ........................................................................................... 66 
+5.2 实验 6 自闭症儿童自我相关效应：基于 ERP 的研究 ........... 67 
+5.2.1 实验目的及假设 ....................................................................... 67 
+5.2.2 研究方法 ................................................................................... 67 
+5.2.3 ERP 结果 ................................................................................... 69 
+5.2.4 讨论 ........................................................................................... 71 
+6 研究总结与讨论 .................................................................................. 73 
+6.1 研究总结 ......................................................................................... 73 
+6.2 研究总讨论 ..................................................................................... 75 
+6.2.1 自闭症儿童身体自我 ............................................................... 75 
+6.2.2 自闭症儿童心理自我 ............................................................... 77 
+6.3 研究不足与展望 ............................................................................. 79 
+6.4 研究总结论 ..................................................................................... 80 
+参考文献 ................................................................................................... 81 
+
+===== PAGE 4 =====
+摘
+要
+I
+自闭症谱系障碍儿童的自我认知发展特点及
+神经机制研究
+应用心理学专业
+博士研究生
+王弋戈
+指导教师冯廷勇教授
+摘
+要
+自闭症谱系障碍(Autism spectrum disorder, ASD) 是一种严重的神经异质性发
+育障碍类疾病，其临床特征主要表现为社交障碍、言语和非言语交流缺陷、兴趣
+受限和重复刻板行为(American Psychiatric Association, 2013)。美国自闭症和发育
+障碍疾病监控网络提供的数据表明，2016 年ASD 的患病率为1.85%，而2018 年
+的调查结果显示其患病率已达到2.27 %, 即每44 个儿童中就有1 例患者，增长趋
+势十分明显(Maenner et al., 2020; Maenner et al., 2021)。2019 年发布的《中国自闭
+症教育康复行业发展状况报告Ⅲ》显示，我国约有超过1000 万的ASD 人群，其
+中0-14 岁儿童患者约200 多万，且每年以近20 万的数字递增。ASD 患病率的逐
+年增加，给患者家庭和社会带来了巨大的经济压力和社会负担。近年来，研究者
+认为遗传因素在解释ASD 发病中占主导作用，少部分是由环境等因素引起：双生
+子同病率的元分析发现，遗传因素对解释ASD 发病的贡献比例为64%～91% (Tick,
+Bolton, Happé, Rutter, & Rijsdijk, 2016)；一项基于人群的跨国列队研究指出，ASD
+的遗传率约为80%，表明人群中ASD 发病率的变化主要是受遗传因素影响(Bai et
+al., 2019)。该病始于幼儿早期并贯穿整个生命周期，从大脑可塑性的角度出发，早
+期诊断并及时干预尤为重要。ASD 儿童的核心症状之一是社交障碍，而社交能力
+的发展与自我发展密不可分。大量研究表明，儿童自我认知的发展具有重要意义，
+是发展出很多其它认知能力的基础。如果ASD 儿童在早期就表现出自我认知发展
+异常，使其缺乏自我-他人关系认知经验，进而阻碍其社会交往能力的发展。如此
+恶性循环，最终会导致大脑对社会信息的加工异常。目前，对ASD 低龄儿童自我
+认知发展的研究较为缺乏，而对其认知神经机制的研究则更少。自我认知是一个
+多维度多层次的复杂心理建构，主要包括生理、心理和社会自我认知三方面，但
+社会自我认知更多依赖于个体社会互动而建构，因此，本论文主要探讨ASD 低龄
+儿童在身体和心理方面的自我认知发展特点及心理自我的认知神经机制。通过三
+个系列研究，从低水平生理自我的识别到更高水平的心理自我的认知加工，旨在
+探讨ASD 儿童自我认知能力的发展特点。研究一，采用行为研究，探讨我国ASD
+儿童自我认知的发生发展特点; 研究二，采用眼动追踪技术(eye-tracking
+
+===== PAGE 5 =====
+摘
+要
+II
+technique)，探究ASD 儿童对身体自我（自我面孔）的认知及眼动加工模式；研究
+三，采用事件相关电位（event-related potential, ERP）技术，考察ASD 儿童心理自
+我（自我名字）的加工机制以及自我相关效应。
+在研究一中，为探究我国ASD 儿童自我认知的发生发展特点，共开展了两个
+实验。实验1 采用镜像自我认知范式(mirror self-recognition, MSR)，横向考察90
+名ASD 儿童即时镜像自我认知能力的发展。结果显示：（1）24-47 个月ASD 儿
+童MSR 任务的通过率为48%，48-71 个月(平均心理年龄3.8 岁) 通过率上升至
+83%，到达72-95 个月(平均心理年龄5.1 岁) 通过率为94%。由此可见，ASD 儿童
+发展出即时镜像自我认知能力的年龄显著晚于正常发展(typical developing, TD )
+儿童的年龄(18-24 个月)；（2）以总样本量做分析(男孩53 名，女孩37 名)，ASD
+女孩MSR 任务的通过率(81%) 显著高于ASD 男孩(60%);（3）在观察镜中自己
+时，表现出积极和中性情绪的ASD 儿童，其通过率显著高于表现出负性情绪的
+ASD 儿童。随后，实验2 采用延迟自我认知范式(delayed self-recognition, DSR) 进
+一步考察了23 名平均心理年龄4.7 岁ASD 儿童的镜像自我认知发展水平。结果显
+示：（1）ASD 组在提示后仍未能表现出标记导向行为的人数(26%) 显著多于心
+理年龄匹配TD 组(4%)；（2）ASD 儿童自发表现出标记导向行为的比例显著低
+于TD 儿童(ASD：8.7%；TD：34.8%)；（3）通过提示后，ASD 组在DSR 任务
+表现上有所提升，趋于正常水平。以上结果表明，ASD 儿童能够发展出初级自我
+认知能力，但和TD 儿童比发生年龄较晚；在延迟自我认知任务上，与心理年龄匹
+配的TD 儿童相比，ASD 儿童需要更多提示才能顺利通过DSR 任务。
+在研究二中，为探究ASD 儿童身体自我认知的发展，利用面孔融合技术
+(morphing technique) 将自我和他人面孔(自我-熟悉人；自我-陌生人) 按不同比例
+（0%，20%，40%，60%，80%，100%），制作一系列介于自我和熟悉面孔、自
+我和陌生面孔之间的融合图像。实验3 采用面孔识别范式和眼动追踪技术，考察
+74 名3-7 岁儿童(ASD 组24 名；心理年龄匹配对照组25 名；生理年龄匹配对照
+组25 名) 在不同融合比例下，对自我面孔的识别能力及眼动加工模式。通过拟合
+心理测量函数(psychometric function) 并算出面孔判断偏差(50%比例下被试的识
+别表现) 和心理曲线图斜率(steepness) 来估计被试对自我面孔的识别表现。结果
+发现：（1）识别自我面孔时，ASD 儿童在50% 反应率(回答为“自我面孔”的
+比例) 对应的融合比例(平均数± SD = 53 ± 8.12%) 和两个对照组无显著差异(心
+理年龄匹配TD：55% ± 6.78%；生理年龄匹配TD：56 ± 7.54 %)；其心理曲线图斜
+率和两个对照组同样无显著差异；同时，三组被试对感兴趣区(眼、口、鼻) 的总
+注视时长占比(proportion total fixation duration, TFD) 差异均不显著；（2）识别陌
+生面孔时，ASD 组在50%反应率下的融合比例显著高于两个对照组(ASD: 56.11 ±
+
+===== PAGE 6 =====
+摘
+要
+III
+8.94%; 心理年龄匹配TD: 48.37 ± 7.08%; 生理年龄匹配TD: 44.84 ± 7.82%)；其心
+理曲线图斜率显著低于两组TD 对照组；此外，与两个对照组相比，ASD 组对模
+糊陌生面孔眼睛TFD 占比显著减少，表明3-7 岁ASD 儿童虽然对自我面孔的识别
+和眼动加工趋于正常，但在模糊陌生面孔的识别和眼动加工上存在缺陷。实验4
+采用被动范式(无任何明确要求) 和主动范式(即要求儿童主动识别)，考察24 名
+ASD 儿童对自我面孔的注视加工模式。眼动指标为TFD 占比, 注视点数量占比
+(proportion fixation counts, FC)，以及首次注视时长(first fixation duration, FFD)。结
+果显示：（1）无论面孔类型，在被动观察面孔时，ASD 儿童对眼睛的TFD 和FC
+占比显著低于TD 儿童；而主动观察面孔时，其对眼部区域的FFD，TFD 和FC 占
+比均有显著增长，且达到了与生理年龄匹配TD 组相当的水平；（2）更重要的是，
+ASD 儿童在面孔识别中眼睛的TFD/FC 占比，与其症状的严重程度呈负相关，即
+眼部注视越少的儿童，则自闭症症状越严重。这些结果表明，通过融合技术操控
+自我面孔的知觉程度，ASD 儿童在自我面孔识别上和识别中的眼动加工没有明显
+受损，说明3-7 岁ASD 儿童具备较为典型的身体自我认知；值得注意的是，对自
+我面孔眼部的正常化加工，需要有明确的任务要求才能达到。
+在研究三中，为了探究ASD 儿童心理自我认知的发展，实验5 利用ERP 技术，
+采用“唤名” 范式，探究ASD 儿童心理自我(自我名字) 的认知神经机制。结果
+发现：（1）在早期阶段，相对于陌生人名字，ASD 儿童对自我名字在左侧额叶表
+现出更大的N1 波幅，可能反映了对其的熟悉性；（2）与陌生人的名字相比，TD 组
+在加工自己名字时，诱发出波幅更大的P3 和LPP；而ASD 组则没有表现出此效
+应，即加工自我和陌生名字时在P3 和LPP 成分上诱发相当的波幅。实验6 为了探
+究ASD 儿童自我相关效应，采用“唤名-注意” 范式考察ASD 儿童唤名条件下影
+响物品图片加工的时间进程。结果显示：（1）在右侧中央顶叶，较陌生人名字相
+比，ASD 组和TD 组对唤自己名后出现的物品图片的加工诱发波幅更小的N2，说
+明自我相关信息更容易被检索和自动化加工；（2）两组儿童对唤自己名后出现的
+物品图片，比唤陌生人名字后出现的物品图片，在中央顶叶两半球诱发波幅更大
+的P3；（3）与陌生人名字条件相比，自我名字条件下的物品图片加工，在前中部
+诱发更大的LPP 波幅。更大的P3 和LPP 波幅反映了更多的注意资源投入，即儿
+童对唤名后出现的物品图片倾注更多的注意资源。这些结果表明，ASD 儿童对自
+我名字加工表现可能存在异常，但唤名对注意的影响与TD 儿童无显著差异，表现
+出自我相关效应，这说明ASD 儿童心理自我加工存在缺陷，但并非完全受损。
+本论文按自我发展的时间进程，通过三个研究深入考察了ASD 儿童自我认知
+(身体自我和心理自我)的发展特点及心理自我的认知神经机制。综合而言，本研究
+发现：（1）ASD 儿童具备初级自我认知能力，在生理年龄48-71 个月(平均心理年
+
+===== PAGE 7 =====
+摘
+要
+IV
+龄3.8 岁)时，80%以上的ASD 儿童能通过MSR 任务；ASD 儿童同样能够完成DSR
+任务，但其延迟自我认知的水平显著低于TD 儿童，即较少的出现自发性的标记导
+向行为，需提示后才能完成；（2）ASD 儿童身体自我的认知趋于正常化发展：对
+自我面孔的识别和识别中的眼动加工模式，与对照组相比无显著差异，说明其具
+备对自我面孔记忆的心理表征；值得说明的是，在被动观看条件下，ASD 儿童表
+现出眼部注视受损，需要有明确的任务要求才能达到正常化加工；（3）ASD 儿童
+对自我名字的加工异常主要表现在中/晚期阶段(更小的P3 和LPP 波幅)，缺乏高
+级认知功能的参与；但ASD 儿童表现出自我相关效应，即与陌生人名字启动条件
+相比，对唤自己名后出现的物品图片会投入更多的注意和认知资源，这说明对ASD
+儿童而言，自我相关信息具有相对于他人信息的加工优势/熟悉度。本论文从身体
+自我和心理自我两大方面，探究了ASD 儿童自我认知的发展特点及心理自我的认
+知神经机制，这对于探明ASD 儿童自我认知发展特点及其自我意识的建构具有一
+定的科学价值，同时也对其自我认知发展的干预具有现实的指导意义。
+关键词：自闭症谱系障碍儿童：生理自我：心理自我：眼动：ERP
+
+===== PAGE 8 =====
+Abstract
+V
+Self-awareness in young children with autism
+spectrum disorder and its neural mechanism
+Supervisor: Prof Tingyong Feng
+Major: Applied Psychology
+PhD Candidate: Yige Wang
+Abstract
+Autism spectrum disorder (ASD) is a severe neurodevelopmental disorder
+characterized by impairments in reciprocal social interaction and communication, as
+well as restricted interests and repetitive behaviors (American Psychiatric Association,
+2013)。According to the latest data from the Autism and Developmental Disabilities
+Monitoring Network (ADDM), ASD prevalence has risen to 2.27% (1/44) in 2018, up
+from about 1.85% in 2016, indicating a very obvious growth trend (Maenner et al., 2020;
+Maenner et al., 2021). The newest report on the development of ASD educational
+rehabilitation industry in China (Ⅲ) reveals that there are over 10 million ASD
+individuals, across all cities in China, of which the number of ASD among 0-14 years
+old children has researched two million, and grows at an annual rate of 200,000. Given
+the high ASD prevalence rate, this undoubtedly brings a huge economic burden to their
+families and the society. Recently, some researchers believe that genetic factor plays a
+dominant role in explaining the incidence of autism, with less emphasis on potential
+environmental causes. The meta-analytic heritability estimates were substantial, ranging
+from 64% to 91% (Tick, Bolton, Happé, Rutter, & Rijsdijk, 2016); using population
+data from five countries, the heritability of ASD was approximately 80%, which
+indicated that the variation in ASD occurrence in the population is mostly owing to
+inherited genetic influences (Bai et al., 2019). This disorder originates in early life, and
+generally lasts throughout an individual’s life, thus early diagnosis and interventions are
+particularly important. The core symptoms of ASD children are impairments in social
+interaction, however, past research indicated that the development of social skills is
+inseperable from the development of self-awareness. It was suggested that emergence of
+self-awareness in early childhood is of great significance, which has been known as the
+
+===== PAGE 9 =====
+Abstract
+VI
+basis for the development of many other cognitive abilities. If young children with ASD
+show atypical development of self-awareness at an early stage, which would cause
+difficulties in self-other discrimination that may negatively impact a child’s social brain
+development. However, there is a lack of systematic research exploring self-awareness
+in young children with ASD, and few studies has investigated its neural mechanism.
+Self-awareness is multi-dimensional, incorporating awareness of ourselves in terms of
+at least physical, social and psychological aspects. The social-self construction relies
+more on one’s daily social interaction experiences, which has been found to be severely
+impaired in ASD. Therefore, this research aimed to explore the development of physical
+and psychological self-awareness in young ASD children: the physical self is
+represented by self-face processing, and the auditory own name processing represents
+the psychological self. Due to the lack of behavior responses to hearing one’s own name
+in young ASD children, event-related potential was utilized to explore the dynamic time
+course of self-name processing. The thesis consists three series of studies that explored
+the development of self-awareness in young ASD children, and the extent to which
+impairments in self-awareness may be domain-specific. The purpose of the studies
+reported in the thesis was (1) to investigate the characteristics and onset of
+self-awareness in young ASD children; (2) to examine the awareness of physical self
+(self-face) in ASD children, and its eye-gaze patterns during own face exploration; (3)
+to characterize psychological self through the comparison between self-name and a
+stranger’s name, as well as the possible self-relevance effects in ASD children.
+In the study 1, two experiments were carried out to explore the characteristics of
+the occurrence and development of self-recognition in young ASD children. We first
+adopted the mirror self-recognition (MSR) paradigm as an index of ASD children’s
+sense of “object self”, to investigate their immediate self-recognition ability (90 subjects
+assigned to three age groups: 24-47 months; 48-71 months; 72-95 months. The results
+showed: (1) the pass rate of the MSR task for ASD children between the age of 24 and
+47 months was 48%, increased to 83% for ASD among 48-71 months (mean mental age
+= 3.8 years old) and 94% for ASD among 72-95 months. As it shows that over 80% of
+ASD children by 48 months of age pass the test by touching or removing the rough,
+indicating a developmental lag compared to typical developing children (normally by 24
+months of the age); The self-recognition ability of young ASD girls (81%) was
+significantly higher than that of ASD boys (60%); ASD children who showed positive
+and neutral emotions wen looking at themselves in the mirror, their pass rate were
+
+===== PAGE 10 =====
+Abstract
+VII
+significantly higher than those who displayed negative emotions. Subsequently,
+experiment 2 used delayed self-recognition paradigm (DSR) to further investigate the
+development level of self-recognition in ASD children. The results showed that: (1) the
+number of ASD children who failed to show marked- directed behavior after being
+prompted (26%) was significantly more than that of VA-matched TD children (4%); (2)
+the ASD group showed significantly lower spontaneous marked-directed behavior than
+the TD group (ASD: 8.7%; TD: 34.8%); (3) prompts significantly improves ASD
+children’s DSR performance. The results show that ASD children develop primary
+self-recognition ability, but the onset of the age is delayed; the developmental level of
+DSR is significantly lower than of the control group. That is, ASD children need
+prompts to successfully pass the task.
+In the study 2, in order to explore the physical self-awareness in children with ASD,
+the morphing technique was used to create a series of face morphs between self and
+familiar faces, and between self and unknown faces. Each morphing continuum
+procedure at 20% step sizes (from 0% morphing of a face to 100% morphing of another
+face). Experiment 3 employed eye tracking and morphing technique to measure face
+recognition involving identification of face morphs and to record eye movements during
+the task. Three groups of children participated in the study, comprising 24 with ASD
+(aged from 4-7 years), 25 VA-matched TD controls (aged from 3-4 years), and 25
+chronological age (CA)-matched TD controls (aged from 4-6 years). Two metrics from
+the fitted psychometric curves were used to compare the identification of morphed self
+faces: the morphing level at which 50% response (X
+half) of face judgement; the
+steepness of the psychometric curve. The results showed that: the performance in
+self-face recognition were comparable across groups, with no difference in X half for
+self-face response (ASD: mean ± SD = 53% ± 8.12%; VA-matched TD = 55% ± 6.78%;
+CA-matched TD: 56% 7.54 %), as well as the slope of self-face recognition; Also, no
+significant difference was found for the proportion total fixation duration (TFD) for
+AOIs (eyes, nose, mouth) during own face exploration across groups. However, ASD
+children (56.11 ± 8.94%) had a significantly larger X half for unknown-face responses
+compared to TD controls (VQ-matched TD: 48.37 ± 7.08%; CA-matched TD: 44.84 ±
+7.82%), suggesting that ASD children were more likely to judge unknown faces as “self”
+or “familiar”; the ASD group exhibited a significant reduction in eye-region fixation
+when recognizing ambiguous unknown faces, relative to both TD groups. The results
+provide evidence of a selective impairment in the identification of unknown faces in
+
+===== PAGE 11 =====
+Abstract
+VIII
+ASD children when the perceptual demand increased, without abnormality in self and
+familiar face recognition. Experiment 4 adopted passive and active paradigms to further
+examine the visual scanning patterns when viewing self-faces. The measurements of
+total fixation duration (TFD), fixation count (FC), and first fixation duration (FFD) were
+collected. The results showed: ASD children exhibited reduced eye-looking in passive
+viewing, but displayed increased FFD, proportional TFD/FC to the eyes when instructed
+to identify faces. More importantly, the proportional eye-looking (TFD and FC) in ASD
+during facial recognition was negatively related to the autism symptoms severity,
+suggesting that young ASD children who showed less attention devoting to the eye
+region for facial recognition tended to have more severe symptoms. These findings
+provide evidence for the intact physical self in young ASD children, showing typical
+self-face recognition and eye gaze pattens during recognition. Worth noting, young
+ASD children adopt similar face scanning strategies (e.g., bias to eyes) as TD children
+only when eye gaze is required to complete a task.
+In the study 3, in order to explore the development of psychological self-awareness
+in young ASD children, experiment 5 adopted ERP technique to explore the cognitive
+neural mechanism of psychological self-awareness (self-name) in young ASD children.
+The results showed: 1) the own name elicited stronger N1 amplitudes than other’s name
+in the ASD group, reflecting a familiarity effect; 2) larger P3 and LPP amplitudes were
+observed specifically for own names in TD controls, indicating enhanced attention
+allocation to one’s own name; however, these effects were absent in the ASD group.
+Experiment 6 investigate the effects of self-relevance on following stimuli processing in
+ASD children, to examine whether hearing one’s own name would influence stimulus
+processing as compared to hearing a stranger’s name. The pattern of results for the
+different conditions was highly similar between groups, which showed: 1) the ERP to
+stimuli preceded by a stranger’s name had a lower N2 (190-250ms) amplitudes at right
+central-parietal than the ERP to stimuli preceded by the own name, suggesting less
+top-down cognitive resources consumption; 2) a clear enhanced P3 (280-350ms)
+component over central-parietal sites was observed for the own name condition,
+compared to other’s name condition; 3) larger LPP (800-1000ms) at frontal sites for the
+own name than the other name condition across groups. Increased P3 and LPP
+amplitudes reflected automatic evaluation process, in which more neural resources were
+needed to reason the novel visual information coming out after hearing one’s own name.
+The above results indicate atypical self-name processing in the ASD group, but the
+
+===== PAGE 12 =====
+Abstract
+IX
+effects of self-relevance are present during higher-order stages of cognitive processing,
+indicating that the psychological self in young children with ASD is defective but not
+completely diminished.
+The current thesis examined the development of self-awareness (physical and
+psychological self) and cognitive neural mechanisms in ASD children through three
+series of studies. Overall, we found that: 1) ASD children have primary self-awareness,
+who generally pass the rough test by 48 months (mean mental age = 3.8 years old); In
+the DSR task, ASD children were more likely to require prompts in order to elicit
+mark-directed behavior, as compared to VA-matched TD controls; 2) the performance
+in self-face recognition was comparable across groups, indicting relatively intact
+physical self-recognition. Worth noting, ASD children displayed typical eye gaze
+patterns when asked to recognize faces, but exhibited diminished attention to the eyes of
+faces in passive viewing; 3) the abnormal processing of self-name manifested in the
+middle/late stage (smaller P3 and LPP amplitudes), indicating lack of higher-order
+cognitive processes involved in attention and affection toward the own name. However,
+ASD children are able to orient more attention toward visual stimuli following the own
+name vs. a stranger’s name, emphasizing the presence of attention self-bias/familiarity.
+In summary, this thesis explores the self-awareness in young ASD children in terms of
+physical and psychological aspects, which provides a deeper understanding of
+occurrence and development of self-awareness in this population, and provides
+reference for further exploration. We believe that our results have significant
+implications for the development of early interventions targeting in social functioning.
+Key words: ASD children; physical self; psychological self; eye-tracking; ERP
+
+===== PAGE 13 =====
+1.文献综述
+1
+1.文献综述
+1.1 自闭症谱系障碍
+1.1.1 自闭症谱系障碍的概述
+自闭症谱系障碍(Autism spectrum disorder, ASD) 是一种异质性的神经发育
+障碍性疾病，其临床特征主要表现为社交障碍、言语和非言语交流缺陷、兴趣受
+限和重复刻板行为(American Psychiatric Association, 2013)。20 世纪40 年代，Leo
+Kanner (1943) 和Hans Asperger (1944) 首次对自闭症患者的临床症状进行详细记
+录，他们都指出该群体无法正常进行社交互动，其社交障碍会持续至成人期，同
+时还表现出动作的刻板性，以及对一致性的强烈渴望。值得一提的是，两位学者
+都选择自闭(autistic) 一词来描述定义这些患者，该词源自于希腊语“autos”，表示
+“自我”
+(self)，突出了其重要行为特征——自我封闭，避免与外界联系。
+近几十年，随着诊断标准的修订和公众意识的提高，及诊断工具的有效利用
+等因素，ASD 的确诊率呈持续增长趋势，从罕见的精神障碍发展成一种常见的发
+育障碍性疾病。美国疾病控制和预防中心(U.S. Centers for Disease Control and
+Prevention, CDC) 的数据显示，从2000 年首次评估到2018 年，其患病率持续增长
+了近20 年，且存在于所有种族、民族和社会经济群体中。美国自闭症和发育障碍
+疾病监控网络(Autism and Developmental Disabilities Monitoring, ADDM) 提供的
+数据表明，2016 年的患病率为1.85%，相当于每54 位儿童中就有1 例患者，而2018
+年的调查结果就从1/54 上升到1/44 (Maenner et al., 2020; Maenner et al., 2021)。流
+行病学研究表明，全世界大约有1%的人口为ASD患者(Baird et al., 2006; Brugha et
+al., 2011)。其中，男孩的患病率约是女孩的3 - 4 倍(Loomes, Hull, & Mandy, 2017;
+Maenner et al., 2020)。2019 年发布的《中国自闭症教育康复行业发展状况报告Ⅲ》
+显示，我国有超1000 万的ASD 人群，并且每年以近20 万的数量增长。此外，自
+闭症康复训练是一项长期持续的家庭开销，往往需要一名家庭成员全职照料，因
+而导致家庭收入锐减。2021 年的一项研究指出，中国ASD 儿童家庭平均支出为
+116134.44/年。对于低收入家庭来说，总支出占家庭收入的比重为210%，严重的
+收支失衡使不少家庭陷入困境；即便是对于高收入家庭，其总支出占家庭收入的
+比重也高达56% (赵亚楠et al., 2021)。面对ASD 患病率的逐年增多，无论对患者
+家庭还是社会，都带来了巨大的负担。
+自闭症的高发率迫切需要早诊断早干预。虽然其症状在早期发展阶段已有所
+显现(Hyman et al., 2020)，但在2012 至2019 年期间ASD 儿童平均诊断年龄仍然
+在5 岁左右，范围在近3-6 岁之间(van’t Hof et al., 2021)。导致诊断延误的原因诸
+
+===== PAGE 14 =====
+1.文献综述
+2
+多，黎文倩等人（2018）收集了2011 年至2017 年期间，重庆医科大学附属儿童
+医院1691 例ASD 确诊儿童的临床资料。应用多元线性回归分析发现，儿童的突
+显症状，居住地区和其父母受教育程度对其诊断年龄有显著影响。由于大脑发育
+在早期发展阶段可塑性最强，尽早进行有效的筛查与诊断，对改善ASD 的症状和
+整体功能至关重要。世界卫生组织建议对儿童发育进行密切监测，以便第一时间
+筛查出潜在ASD 病患，并将此作为常规妇幼保健的重要部分。因我国人口基数较
+大，且专科人员有限，早期的全面筛查仍存在挑战。
+目前尚无特效药物可以治疗自闭症。针对其行为问题和一些伴发症状(如，注
+意缺陷多动障碍，癫痫)，有效的干预措施和合理的药物应用，对患者有一定程度
+的改善。由于ASD 患者个体之间差异较大，其表现出的症状特征，以及轻重程度
+都不相同。因此，早期干预通常是多角度地，包含父母介导/同伴干预，音乐，游
+戏，以及针对患者个体情况定制的训练疗法。大量研究证实了早期密集干预，在
+语言、认知和适应性功能上能获得更好的愈后(Hadders-Algra, 2021)。行为干预策
+略侧重于其社会交流和行为问题上，如，社会交互缺陷，借助类似早期介入丹佛
+模式(early start denver model, ESDM), 孤独症以及相关障碍儿童治疗教育课程
+(treatment and education of autistic and communication related handicapped children,
+TEACCH), 以及以Lovaas/应用行为分析(applied behavior analysis, ABA) 为基础
+的集中而全面的干预方式。Warren 等人(2011) 的综述表明，以Lovaas 为基础的
+早期强化干预，以及ESDM 可以有效提高其核心发展领域并减少异常行为。
+1.1.2 自闭症的早期筛查与诊断
+自闭症具有高遗传性的特点，始于早期并贯穿整个生命周期，尽管一些症状
+可能在发育后期才充分表现出来。早期强化干预能有效改善ASD 儿童在语言、认
+知功能，以及行为上的缺陷(Hadders-Algra, 2021; Kretch, Franchak, & Adolph, 2014;
+Schreibman et al., 2015)。结合行为和神经心理学量表，早期筛查与临床观察，目前
+已经能够对18 个月儿童进行ASD 鉴别诊断(Johnson, Onwuegbuzie, & Turner,
+2007)，较之前提出的三岁才能确诊有了显著地提高(Filipek et al., 2000)。ASD 早
+期行为表现的调查主要基于回溯性研究，或透过父母报告和家庭录影分析等方式，
+但这类研究存在一定局限性，大多视频是在特定环境条件下拍摄，如，一岁生日
+派对时(Osterling & Dawson, 1994)，无法客观、全面地描述该儿童的发育状况。
+早期家族性研究发现，ASD 患者的兄弟姐妹比一般人的患病率高数十倍(Micali,
+Chakrabarti, & Fombonne, 2004)，因而被证实该病具有高的遗传性，其遗传概率大
+约为83% (Sandin et al., 2017)。研究者将研究对象从ASD 患者转移到其年幼同胞，
+高风险前瞻性纵向研究成为ASD 早期识别的重要研究范式。
+
+===== PAGE 15 =====
+1.文献综述
+3
+Zwaigenbaum 等人(2015) 回顾ASD 早期识别的研究，总结出两岁前ASD 核
+心症状的早期表现: （1）对社会性刺激加工的减弱，主要表现在受损的社交注意
+和沟通；（2）唤名反应的减少或缺失，是12 个月前最为有效的识别特征，能有效
+的区分出ASD 儿童和正常儿童，以及其它发展障碍儿童；（3）非典型性的物品操
+作，尤其是对物品较长的视觉探索，如旋转车轮，对齐排列；（4）非典型性的肢
+体动作，主要表现在身体，手臂，手指上的重复性动作，如，拍手，弹手指，来
+回踱步; （5）较少参与和发起共同注意。对高风险儿童展开共同注意发育水平的
+针对性评估，可能有助于ASD 早期识别。值的注意的是，有研究者指出，ASD 幼
+儿在一岁前行为上的表现看似没有缺陷，但其潜在症状可能已经存在(Rogers,
+2009; Zwaigenbaum, Bryson, & Garon, 2013)，而在12 至24 个月之间与低风险幼儿
+的行为差异增长最为显著(Wolff et al., 2019)。
+针对高风险婴幼儿的筛查，目前已发展出较多有效工具。临床上通常将这些
+工具分为两个级别：级别一的筛查，主要目的在于从TD 儿童中，找出疑似ASD
+的患者，多半用于社区门诊或者例行儿童保健中；级别二的筛查，则是对高风险
+儿童进行重点识别，更适用于儿童医院专科医生门诊。目前常用一级别筛查工具
+有：幼儿自闭症筛查量表(the Checklist for Autism in Toddlers, CHAT) (Baird et al.,
+2000; Baron-Cohen et al., 1996), 修订版幼儿自闭症筛查量表
+(The Modified
+Checklist for Autism in Toddlers, M-CHAT) (Robins, Fein, Barton, & Green, 2001), 及
+其修订版M-CHAT-R/F (Robins, Fein, & Barton, 2009); 沟通与象征行为量表
+(Communication and Symbolic Behavior Scales: Developmental Profile, CSBS：DP)
+(Wetherby & Prizant, 2002)等。这些工具中M-CHAT 和M-CHAT-R/F 的研究最为深
+入，有研究表明中文版M-CHAT-R/F 对我国ASD 儿童识别的敏感性和特异性分别
+为0.963 和0.860 (Guo et al., 2019)，其有效性表明它适用于中国ASD 群体。二级
+识别工具有：2 岁期自闭症识别量表(Screening Tool for Autism in Two-Year-Olds,
+STAT) (Stone, Coonrod, & Ousley, 2000)，幼儿期自闭症检测(Autism Detection in
+Early Childhood, ADEC) (Young, 2007)等。在二级识别中被诊断为疑似ASD的孩子，
+需要及时转介到医院由专科医生进行进一步诊断，随之确认为干预对象。
+国际上常用的临床诊断工具是：自闭症诊断访谈量表-修订版(Autism
+Diagnostic Interview-Revised, ADI-R) (Rutter et al. 2003)和自闭症诊断观察量表
+(Autism Diagnostic Observation Schedule, ADOS)(Lord et al., 2000)。ADI-R 是用于诊
+断和鉴定ASD 的采访工具，由专业评估者按标准化程序，以采访儿童抚养者的形
+式进行逐项评分。该量表在评判ASD 症状时具有高操作性和客观性，因而被国际
+上广泛应用。ADOS 是一种半结构化的诊断工具，由专业评估者在一系列标准化
+的活动情境下，通过观察儿童自由游戏中的表现和对玩具材料的使用，对其沟通、
+
+===== PAGE 16 =====
+1.文献综述
+4
+社会交往，以及想象能力等表现加以评估。修订版ADOS-2 增加了幼儿模块，适
+用于12-30 月学龄前，且不受语言影响。也就是说，有/无语言的幼儿都可以更精
+确更早的作出诊断。这一量表的使用年龄范围从1 岁婴儿至成年人群。ADOS 和
+ADI-R 结合，被国际上作为诊断ASD 的“黄金标准” 使用。遗憾的是，这两种量
+表在我国临床尚未被广泛应用，一是量表操作时间过长，很难满足国内临床就诊
+现状，二是具备此工具操作资格者依旧稀缺。
+我国普遍采用自闭症行为量表(Autism Behavior Checklist, ABC) (Krug, Arick,
+& Almond, 1980)、儿童自闭症评估量表(Childhood Autism Rating Scale，CARS)
+(Schopler & Reichler, 1980) 进行自闭症的辅助诊断。ABC 量表包含57 个项目，涵
+盖社交和自理能力、身体和物体使用、人际交互、语言、和感官特征等维度，其
+分数主要用于判断自闭症症状的严重程度。CARS 量表是由临床医生对受试者进行
+多方面发展评定，涉及人际关系、情感反应、对外界变化的适应、模仿行为等。
+有研究基于我国ASD 群体调查发现，相较于ABC 来说，CARS 更适合中国ASD
+群体(Chu et al., 2020)，ABC 较难将自闭症与其它发育障碍区别开来(Rellini, 2004)。
+需要说明的是，国内已逐渐有相关从业者开始将ADI-R 和ADOS 应用于科研测评，
+若加强在我国临床上的应用，或许能有效提高未来ASD 儿童早期诊断的准确率。
+迄今为止，自闭症的病因仍不明确。该病的发病机制和临床症状具有高度异
+质性，当下研究还未能发现这种疾病的统一生物学指标，如，特定基因，脑结构。
+因此，对ASD 的筛查与诊断大多是基于儿童行为特征的直接或间接观察，其准确
+性和主观性很难不受影响。一方面ASD 在症状上个体差异显著，部分儿童在早期
+并无稳定的异常行为表现，如，言语交流、刻板动作，这也是造成误诊或延迟诊
+断的原因之一。另一方面由于ASD 是一种复杂的发展障碍，其行为和言语方面的
+征兆可能会随着年龄的增长发生很大变化。标准化筛查工具的年龄适用性或许无
+法全面覆盖其症状的多元性。目前，大量研究者试图利用眼动追踪技术探索ASD
+儿童的社交障碍，指出ASD 儿童存在视觉注视异常，表现在共同注意延迟或缺失、
+面孔注视减少、目光注视回避，这些行为异常已被证明有一定的临床适用性(Klin,
+Jones, Schultz, Volkmar, & Cohen, 2002; Moore, Reidy, & Heavey, 2016; Pierce et al.,
+2016)。眼动追踪范式在评估干预的有效性上具有重要价值(Bacon et al., 2020)。通
+过收集客观的生物标记指标，可能有助于未来ASD 早期临床的鉴别。
+1.1.3 自闭症的认知功能理论
+用于解释ASD 患者核心症状的认知理论模型主要包括：心理理论假设(the
+Mindblindness hypothesis)、弱中央统合理论(Weak central coherence theory，WCC)、
+执行功能障碍(Executive function theory, EF)。其中，心理理论假设在解释其异常
+
+===== PAGE 17 =====
+1.文献综述
+5
+的社会交往功能上占主导。早在1983 年Wimmer 和Perner 将心理理论定义为理解
+他人对客观世界有自己独有的信念和解释，即能够理解自我和他人的心理状态(如
+信念、意图和愿望) 不一样，并用以解释和推测他人行为的能力，例如，吃了辣的
+食物接下来会去喝水。大约18 个月时，儿童形成初步的元表征能力，心理理论逐
+渐开始发展(Leslie & Roth, 1993)。正常发展(typical developing, TD) 儿童在4 岁
+左右就可以掌握错误信念的表征，5 岁能稳定通过标准化任务(Beaudoin, Barra,
+Dupraz, Mollier-Sabet, & Guerraz, 2020; Wellman, Cross, & Watson, 2001) 。
+Baron-Cohen 等人(1985) 的研究指出ASD 群体心理理论发展受损，与TD 和智力
+障碍儿童相比，80%的ASD 儿童未能通过错误信念任务。许多研究都为该群体心
+理理论受损提供了证据，即便其心理年龄已超过4 岁，依然无法通过错误信念任
+务
+(Ozonoff, Pennington, & Rogers, 1991) ，错误归因
+(Perner, Frith, Leslie, &
+Leekam, 1989)，欺骗任务(Sodian & Frith, 1992)等。高功能ASD (high functioning
+autism, HFA) 患者同样表现出不同程度的心理理论缺陷，该理论较好地解释了
+ASD 谱系障碍社会交互相关的症状(Baird et al., 2000)。
+值得说明的是，心理理论的缺失并不只存在于ASD 群体。其它疾病的患者，
+比如，多动症(Bora & Pantelis, 2016)、语言障碍(Stanzione & Schick, 2014)、精神
+分裂症(Brüne, 2005)，同样缺乏心理理论，且这一理论不能覆盖ASD 个体在非社
+交情境下的行为异常，因而心理理论假设无法独立用于解释ASD 群体。此外，有
+研究发现ASD 儿童可以通过语言形式的外显心理理论任务。元分析证据表明，心
+理理论与语言能力有一定关联性，较高语言能力的HFA 患者更容易通过错误信念
+任务
+(Baron-Cohen, Leslie, & Frith, 1985; Happé, 1995; Shield, Pyers, Martin, &
+Tager-Flusberg, 2016)。然而，在处理复杂的情境时则无法通过测试，可见其心理理
+论的受损并非完全因为语言方面的缺陷(Senju et al., 2010)。有研究者认为ASD 患
+者在涉及需要利用外界信息(如，视觉注视，身体姿势) 进行推断的内隐心理理论
+任务中存在缺陷(Lombardo et al., 2010)。部分HFA 患者(高的智力/语言水平) 在
+信念归因过程中可能依赖语言介导进行推理，从而推断出他人的心理状态和行为。
+Senju 等人(2009) 利用眼动追踪技术发现，在完成无语言提示错误信念任务时，
+TD 组会将视觉注意转向有助于理解的事物；而ASD 组在此视觉信息加工过程中
+存在缺陷。研究者认为即便是HFA 患者也不能自发归因他人的心理状态，该群体
+对社会性信息的感知仍是受损的，但补偿性策略的使用让部分HFA 患者能够通过
+外显心理理论任务(Senju & Johnson, 2009)。
+利用标准化心理理论任务，大量研究围绕ASD 个体对他人心理理论的理解与
+推断。Wimmer 和Perner 最初对心理理论的定义包含了理解自我心理状态的概念，
+但Baron-Cohen 所提出心理理论缺失假设，主要关注ASD 个体如何从他人外部信
+
+===== PAGE 18 =====
+1.文献综述
+6
+息特征读取社会信息。而模拟理论(Simulation Theory) 认为识别他人心理状态的
+能力取决于是否能识别自己的心理状态，继而模拟他人的心理状态并预测其行为
+(Goldman, 2006)。个体在推断他人心理状态时，会通过对自己情绪、动机、和推理
+的理解，利用自我表征来理解他人的状态和行为。对他人心理状态的预测通常以
+自我观点为起点(Epley, Keysar, Van Boven, & Gilovich, 2004)。即使是婴幼儿，也
+会用自我体验作为理解他人视觉感知的基础(Meltzoff & Brooks, 2008)。学前儿童
+在理解他人观点上也受自我获取的信息影响，当他们获取的信息越多，越容易高
+估他人对此的了解(Birch & Bloom, 2003; Taylor, Esbensen, & Bennett, 1994)。虽然
+大量心理理论的研究都集中在他人心理状态的认知上，部分研究者逐渐开始关注
+ASD 患者自我心理理论的发展，指出这一群体在自我心理理论上也可能存在缺陷
+(Baron‐Cohen, 1991)。William 和Happé (2009) 的研究为此提供了重要线索，与
+询问他人相关问题的错误信念任务相比，ASD 群体更容易在询问自我相关问题的
+错误信念任务中出错。在虚拟射击游戏中，ASD 儿童比TD 儿童更倾向于报告他
+们是故意射中其它目标(Phillips, Baron‐Cohen, & Rutter, 1998)。类似结果也同样
+指出，在诱发膝跳反射后，ASD 儿童通常会称此动作是有意为之(Williams, 2010)，
+说明该群体在区分自己无意和有意的行为较为困难。较为重要的是，Goldman (2013)
+提出想象力是模拟他人心理状态的基础，通过建立自我表征来理解他人的心理状
+态。假装游戏是心理表征能力的一个突出体现，它依赖于现实状态和假装状态进
+行区分的能力，如，从玩具茶杯里饮茶，类似基础能力的缺失可能是导致ASD 患
+者无法揣摩他人心理状态的原因(Baron-Cohen, Wheelwright, Hill, Raste, & Plumb,
+2001; Craig & Baron-Cohen, 1999)。
+部分已经通过心理理论任务的ASD 患者依然表现出社会动机不足的特点，说
+明采用心理理论缺陷观点难以全面有效的解释ASD 个体的社交障碍。Chevallier
+等人(2012) 提出了社会动机理论，即ASD 个体心理理论受损以及社会交互中存
+在的缺陷可能是早期社会动机不足的产物。该理论试图从基因、行为、和生物学
+的角度解释ASD 群体社交缺陷，指出ASD 儿童社会动机的神经机制发育异常，
+表现出对社会性信息注意的忽视(Chita-Tegmark, 2016; Falck-Ytter & von Hofsten,
+2011; Greene et al., 2019)，使其无法从中获得奖赏价值，最终导致ASD 儿童在大脑
+发育敏感期缺乏社会性信息的输入和社会交往的经验。这一缺陷反向影响负责社
+会动机的脑区发育，包括杏仁核、纹状体、眼眶叶皮层、腹内侧前额叶区等脑区，
+最终导致该群体的社交发展异常(Kohls, Antezana, Mosner, Schultz, & Yerys, 2018)。
+社会动机理论的观点得到了很多行为和脑神经研究结果的支持(Clements et al.,
+2018; Wang, Peng, Shao, & Feng, 2022;王磊,贺荟中,毕小彬,周丽, &范晓壮,2021)。
+
+===== PAGE 19 =====
+1.文献综述
+7
+上述理论围绕ASD 社交缺陷展开探讨，针对其非社会性领域内的异常行为,
+弱中央统合理论(WCC)给出了可能的解释(Frith & Happé, 1994)。我们在处理外界
+输入的信息时，会在大脑的中央信息处理系统中进行整合加工和概括。将局部的
+细节整合为一个整体，获得更全面且有意义的信息。该理论认为ASD 的认知加工
+方式更倾向微细节和局部的信息处理，而非从刺激和情境中提取全局意义。这种
+局部处理风格反应了其主管资源整合的中央信息处理系统的失能，继而导致认知
+偏差。其细节加工偏好的认知风格在感知觉、视空间、和语义水平上均得到证实(段
+蕾& 莫书亮, 2010)。WCC 理论较好解释了ASD 个体所表现出的部分行为异常，
+特别是对某些事物的持续专注(如: 车轮，零件)。值得说明的是，这种加工模式
+并非完全是认知劣势，在处理整体情境时，无法全局分析和整合信息，将会在部
+分功能运转上表现出认知障碍，如，面孔/表情识别；而一些需要局部意义加工的
+任务，类似积木测验上(block design tasks)，ASD 组的表现则明显优于TD 组。有
+研究指出，虽然ASD 个体更倾向于对细节加工，但是通过努力或明确指示也可以
+完成整体信息的提取(Rajendran & Mitchell, 2007)。被要求进行全局加工时，他们
+可以自主地调整加工策略
+(Hayward et al., 2012; Koldewyn, Jiang, Weigelt, &
+Kanwisher, 2013; Lahaie et al., 2006)，表明ASD 对视觉信息处理具有一定的灵活性。
+针对ASD 表现出来的重复性刻板动作等行为，Ozonoff 和McEvoy (1994) 提
+出的执行功能障碍理论(EF) 给出了解释。执行功能是指一系列高级认知控制过程，
+包括计划、抑制、计划、工作记忆、认知灵活性。正常执行功能的运转对于排除
+干扰，持续保持特定目标是必不可缺的，且能够保证个体有效地对外界事件作出
+回应。有研究者观察到ASD 的行为症状与大脑前额叶和其它执行功能相关脑区受
+损后的症状相似，继而提出ASD 执行功能紊乱的观点。该理论解释了ASD 个体
+所出现的刻板行为，对环境一致性的渴望，不同刺激间注意转换缺损等非社会性
+行为问题。大量研究证明了ASD 在执行功能的子成分上(如: 认知灵活性，工作
+记忆) 存在缺陷(Demetriou et al., 2018)。这些功能的异常导致ASD 出现抑制控制
+困难，计划调节能力不足，记忆容量有限等，继而造成缺乏目标导向行为。不过，
+这种缺陷不具备普遍性，不同被试在不同子项目上存在不同程度的缺陷。特别值
+得说明的是，ASD 患者常伴随多动症、强迫症、注意力缺陷等共病，同时，有研
+究指出多动症、强迫症、精神分裂症儿童也具备不同程度的执行功能损伤，且较
+难从不同的障碍中区分出ASD 个体(Geurts, Verté, Oosterlaan, Roeyers, & Sergeant,
+2004; Yerys, Hepburn, Pennington, & Rogers, 2007)。综上所述，执行功能紊乱是否
+是ASD 的核心认知障碍，还是因共病引起的需要进一步讨论区分。由于患者之间
+的症状差异显著，很难建立出独立且统一的自闭症认知功能理论，因此，不同理
+论间的结合能更加全面的解释ASD 患者所表现出的核心症状。
+
+===== PAGE 20 =====
+1.文献综述
+8
+1.2 自我认识的概述
+没有感知，我永远无法捕捉到自我，而除了感知之外我从未观察到别的东西。
+——大卫·休谟
+在心理学领域中，自我是最重要的研究对象之一。具备感知自我的能力是这
+一课题的研究基础。早期心理学家William James (1890) 提出自我是一切与自我相
+关事物的总和，即我的情绪、我的感受、我的身体，甚至是我的物品等的参与统
+合成了一个经验自我，揭示了自我与各个知觉间的关系。
+1.2.1 自我的分类
+自我的认知结构独立于其它认知结构，具有复杂性和独特性的特点(Kircher et
+al., 2000; Northoff et al., 2006)。James (1890)首次从科学心理学角度阐述了自我概念，
+指出自我的二元性，即主我(I) 与客我(Me) 两方面：主我是主观的我，进行中
+的意识流；客我是作为思维对象的自我。又将客我分为许多不同的方面，包括物
+质自我(material self)、社会自我(social self)、和精神自我(spiritual self)。其中，
+物质自我指个人身体以及属性的认知，是自我发展的基础。至此之后，众多西方
+心理学家从不同的角度对自我开启了深入探索，例如，Cooley (1902) 从社会学取
+向的观点出发，提出镜像自我(looking-glass self) 和投射自我(reflected self) 的概
+念，认为自我是在社会交往中形成的，并探讨了社会结构(如，他人观点，环境) 对
+自我形成的影响；Sullivan (1953) 强调家庭成员对自我形成的重要性，指出儿童受
+家庭成员的影响，发展出三种成分的自我系统：好我(来自他人的正向反馈)、坏
+我(来自负向评价) 和非我(来自他人的强烈反对)；而精神分析学派则强调认知结
+构与自我的关系，Shavelson 等人(1976) 认为除了社会经验，对经验的理解也同
+样影响自我的形成，即个体对自我的感知。总之，心理学家们一致认为自我是一
+个有层次、多维度的心理建构(黄希庭，2004)。
+近十几年来，研究者基于对自我的定义和大量实证研究，将自我按不同维度
+进行了划分。Gillihan 和Farah (2005) 将自我分为两大方面：身体和心理自我。前
+者是个体对自我躯体的认知，如，面孔、胳膊，或整个身体，反映了低水平的自
+我识别；后者是指个体对自己心理属性的意识、情感和评价，以及第一人称视角
+的自我(详情见图1)，常通过自我参照加工来探究个体的自传体记忆和自我知识，
+包括对人格特征形容词进行判断及自我名字的加工(Carmody & Lewis, 2006；Liu,
+Li, Li, Lou, & Chen, 2019)。心理自我反映了更高级的自我认知加工。Northoff 等人
+(2006) 将自我按领域展开分类，认为主要包括以下维度：身体的，记忆的，情绪
+
+===== PAGE 21 =====
+1.文献综述
+9
+的，空间的，面孔的，言语和解读的，社会的，以及行动代理和所有权。此外，
+还有研究者将自我分为行动代理(对自我行动的感知)，自我识别，人格特征，自
+传体记忆，情绪(包括内感受和对身体状态的觉知)，以及评价判断(如，主观选
+择和偏好)，并将其归纳为知觉化自我(如，自我识别，行动代理等基于感知层面
+的) 和概念化自我(如，人格特征，情绪等基于认知加工的) 两方面(Morin &
+Michaud, 2007)。这一观点和Gillihan 等人(2005) 的分类相似，都是从最基础的自
+我识别到更为高级的自我认知加工，其区别仅限于类别命名的差异。从儿童发展
+角度来讲，黄希庭(2004) 将自我分为身体自我(body self)、物质自我(material
+self)、心理自我(mental self) 和社会自我(social self)。身体和物质自我，是指个
+体对自我躯体部分和躯体外自我的识别，其中，身体自我是儿童自我发展最基础
+的部分，而社会自我的发展晚且大多依赖社会交互而形成。可见，过往研究基于
+不同方面的自我，采用不同形式展开，突出了自我被概念化以及研究上的多样性。
+由于自我认知发展对儿童社交发展至关重要(Lewis, Brooks-Gunn, & Jaskir,
+1985; Lewis & Brooks‐Gunn, 1979)。从发展、功能等角度研究不同自我的加工具
+有重要意义，尤其是对社会功能受损的ASD 群体。在接下来的综述和研究中，本
+文将按常用的身体和心理自我的分类对儿童自我认知的发展进行概述。
+1.2.2 儿童自我认知研究及其范式
+自我认知并非出生就具备(Courage, Edison, & Howe, 2004)。研究者认为，其
+发展过程从对自我身体的识别，逐步发展出对自我心理属性的全面认识，是一个
+循序渐进的过程(Fivush, Habermas, Waters, & Zaman, 2011; Rochat, 2003; Zelazo &
+Sommerville, 2001)。儿童自我认知的研究范式主要包括视觉偏好(visual preference
+paradigm)、镜像自我认知(mirror self-recognition, MSR)、面孔识别(face recognition
+图1.自我的分类(Gillihan & Garah, 2005)
+
+===== PAGE 22 =====
+1.文献综述
+10
+paradigm) 、唤名
+(own name paradigm) 、访谈法
+(interview) 、物品的所有权
+(ownership paradigm), 以及自我参照范式(self-reference paradigm) 。
+1.2.2.1 身体自我
+研究指出，婴儿在一岁前就已经熟悉自己的面孔(Bahrick, Moss, & Fadil, 1996;
+Nielsen, Dissanayake, & Kashima, 2003; Nitta & Hashiya, 2021)，并把它看作是熟悉
+的社会性刺激，表示其对主体我有了初步的认识。一系列研究采用视觉偏好范式，
+对4–9 个月婴儿的视觉自我认知进行了探索(Bahrick et al., 1996; Legerstee,
+Anderson, & Schaffer, 1998; Rochat & Striano, 2002)。结果显示，与自我图片相比，
+一岁以下婴儿对同伴表现出更多的注视偏好。婴儿对新异面孔刺激的偏好(Hunter
+& Ames, 1988)，说明其具备辨别自己(熟悉面孔) 和他人面孔的能力。需要强调的
+是，自我感知并不等同于自我认知：自我感知是指能够区分自己和他人外在特征
+和活动上的差异；自我认知则需要个体对镜子中反射的自己表现出自我导向行为。
+随着年龄的增长，幼儿逐渐能够在镜子中识别自己，即能够通过镜像自我认
+知(MSR)任务，这一举动被看作是自我认知发生的重要指标。经典MSR 范式是由
+Amsterdam (1972) 首次应用在婴儿身上，趁其不注意时，用口红在鼻子上做个红
+点标记，然后观察他们照镜子时的反应。一般在18-24 个月，幼儿会对着镜子触摸
+自己的鼻子(Amsterdam, 1972; Anderson, 1984; Nielsen et al., 2003)。在这个时间点
+之前，大部分幼儿对镜子中的自己表现出像对同伴一样的社交行为(如，微笑，发
+声)，只有触摸并试图抹去红点才表示其能够把自我当作客体来观察和评判。杨丽
+珠和刘凌(2008) 采用微观发生设计，对我国15 名婴儿纵向追踪观察9 个月发现，
+婴儿最先通过MSR 任务，稍晚才能完成照片自我识别。由此可见，通过MSR 任
+务表明其具备初步的自我认知能力，是自我发展的基础。
+视觉自我认知的出现被普遍认为是自我认知发生的重要指标，且幼儿言语自
+我认知和一些其它认知领域皆基于视觉自我认知的出现后发展而来。例如，通过
+MSR 测试的幼儿比未通过的幼儿，在语言表达上更多的使用区分自我(主语和宾
+语的“我，我的”) 和他人(“你”，“你的”) 等词语(Courage et al., 2004; Lewis &
+Ramsay, 2004)。另外，前文内容指出，小于一岁的婴儿对新异刺激(如，同伴图像)
+比对自我图像表现出更多视觉注视。Nielsen 等人(2003) 的长期跟踪研究发现，
+到儿童能够通过MSR 的时候，则对自我面孔表现出更多的视觉偏好，说明自我认
+知得到了初步的发展(Filipek et al., 2000)。除此之外，幼儿对他人情绪的共情行为
+(如，分享、安慰) 同样与镜像自我认知的发生有关(Bischof-Köhler, 1991; Johnson,
+1982)。近期的一项研究，调查了16-26 个月幼儿是否能够理解自己与他人的关系。
+看到父母额头或者脸颊上有贴纸，所有将贴纸贴在自己额头/脸颊上的幼儿，都选
+
+===== PAGE 23 =====
+1.文献综述
+11
+择了与父母脸上相匹配的位置。表明幼儿具备自我-他人比较的能力，而这一能力
+的出现也与镜像自我认知有关(Kampis, Wiesmann, Koop, & Southgate, 2020)。尽管
+MSR 任务是婴幼儿自我发生发展的经典范式，有研究者认为通过此测试需要婴幼
+儿执行相对复杂的大动作，低于18 个月的婴儿也许对鼻子上的红点感到惊讶，但
+可能缺乏作出对应动作的能力，同时一些研究指出，身体自我的发展在个体18 个
+月之前就有了初步的认识(Lewis et al., 1985; Rochat & Striano, 2002)。
+后来研究采用延迟镜像自我认知(Delayed self-recognition, DSR) 范式探讨了
+儿童时间延展性自我，即自我识别在时间线上的稳定性。这一概念包含了个体对
+过去、现在，和未来自我状态的多重表征，其发展在一定程度上依赖于元表征和
+对时间理解的能力(Lind & Bowler, 2009; Povinelli, 2001)。DSR 范式是由MSR 发
+展而来。在这个测试中，实验者先和被试玩分心游戏，游戏中拍其额头以示表扬，
+并偷偷将贴纸贴在被试额头上，整个分心游戏的过程被录像。2-3 分钟后，给被试
+观看录像，其中包含了贴纸的全过程，观察并记录是否有撕掉自己额头上贴纸等
+行为反应。和MSR 测试一样，出现触摸或撕掉贴纸的行为被认为通过了此测验。
+这个测验旨在确定被试是否理解过去的自我(视频里的我) 和现在的自我(看视
+频的我) 之间的因果关系。具备时间延展性自我的儿童，能够将过去的我和当下的
+我统一起来，能够理解不管个体特征或心理状态如何改变，“我” 还是“我自己”。
+值得说明的是，延迟自我认知的发展显著的晚于镜像自我认知，一般在3-5 岁左右
+才能顺利通过这项测试(Povinelli, Landau, & Perilloux, 1996)。Suddendorf 等人
+(2007) 指出18/20 的2 岁幼儿能够通过MSR 测试任务，但只有7/20 的儿童通过了
+DSR 任务，3 岁开始逐渐发展出具备完成此测试的其它认知能力(Perner, 1991;
+Povinelli & Eddy, 1995)，如，自我元表征。这一能力对低龄幼儿在不同领域(如，
+假装游戏、心理理论) 的发展变化中起着关键作用。后来的研究者对DSR 范式进
+行了一定的拓展，例如，呈现影像媒介和延迟时间长度的改变(Povinelli & Simon,
+1998)，其核心依然是探索幼儿是否具有时间延续性自为认知的能力。
+通过MSR 任务反映出个体具备自我/他人表征的基础能力，但无法推断出躯体
+方面的自我较他人而言具有特殊性。从自我独特性角度出发，有研究者采用面孔
+识别范式，探讨个体躯体方面的自我加工优势。该范式是向被试单一呈现或配对
+呈现自我/他人面孔，让被试判断面孔的身份，使用加工的准确率、速度以及情绪
+唤起强度等指标作为因变量展开。研究指出，自我面孔在识别速度上显著优于其
+它面孔(Bortolon & Raffard, 2018; Jublie & Kumar, 2021)。与熟悉人面孔相比，儿
+童对自我面孔的加工更精细，更多的看面部的主要特征(Hills, 2018)。在识别自我
+面孔和身体部位的准确率显著高于他人面孔和身体部位识别的准确率(Gessaroli,
+Andreini, Pellegri, & Frassinetti, 2013)。
+
+===== PAGE 24 =====
+1.文献综述
+12
+1.2.2.2 心理自我
+相对于身体自我而言，心理自我属于一种高级认知加工，主要涉及自我知识
+(如，自传体信息、自我相关的语义/情境记忆) 和第一人称视角(如，人格特征形
+容词、自己的名字)(Gillihan & Farah, 2005; Uddin, 2011; Tateuchi, Itoh, & Nakada,
+2012)。视觉自我认知研究提供了幼儿自我认知发生的证据，但仅验证了最为基础
+的自我认知发展水平，类似黑猩猩(Gallup, 1970)，人猿(Patterson & Cohn, 1994)
+等动物也可以通过MSR 任务。由于婴幼儿能力有限，例如，言语，执行复杂运动
+的能力，导致可用范式较少。因此，在心理学领域中，关于自我的研究更多围绕
+心理方面的自我展开，通常借助自我参照加工来探究心理自我的加工，而对于尚
+未获得语言能力的幼儿，相关研究则较为缺乏。
+Broughton (1978) 应用访谈法(interview) 调查发现，从身体自我发展出较为
+成熟的心理自我大概在儿童7 岁左右。早期阶段，多数幼儿会将自我归纳为身体
+的一部分，例如，当被问到自我是什么的时候，回答“自我在自己的脑袋里”。等
+到儿童7 岁时，他们更多关注心理层面(如，自己的情绪和感受)，而不再是身体
+方面的自我(Guardo & Bohan, 1971)。Damon 等人(1991) 从个体对自我特征理解
+的角度描述自我发展，不同于一些发展心理学家的观点，他认为儿童的自我的发
+展并非完全按照“从身体到心理” 这样的绝对原则进行。贯穿整个发展阶段，儿童
+都能或多或少的表现出身体和心理自我的认知，其差异只是水平不同而已。随后，
+运用访谈法对4-18 岁儿童青少年群体进行了调研，指出自我理解的发展有四个水
+平：第一水平是基于身体的自我意识，如，我的个子，我的性别；第二水平将自
+我视为行动的驱动，与他人比较的能力；第三水平是将自我视为一种社会产物，
+强调赋有社会关系含义的分类，更多的运用人格特征，心理状态等回答；第四水
+平是系统的信念与计划，反应了个体的想法、道德信念及信仰等，形成较为复杂
+的且系统的自我体系。前两个水平更多考察了身体自我，而后两个水平则与心理
+自我有关。其结论同样支持前期研究的论点，表明7 岁左右是第二水平到第三水
+平的转折点，即从身体自我逐渐发展出心理自我。
+过往关于心理自我的研究更多围绕个人特质、自传体记忆等方面，且大部分
+采用自我参照范式展开(Hu et al., 2016)。Roger 等人(1977)。自我参照效应
+(self-reference effect, SRE) 是指将记忆材料与自我或自我相关的信息联系时，记忆
+效果显著优于其它条件的一种效应。大量实证研究基于Rogers 等人(1977)最初的
+范式扩展出不同任务的自我参照范式，例如，在以人格形容词为实验材料时，要
+求被试判断这些形容词是否在形容自己，还是其它自己熟悉的人，如，“可爱” 是
+否是在描述你自己？“善良”是否是在描述你姐姐？或者将自我/他人与名词相联系，
+
+===== PAGE 25 =====
+1.文献综述
+13
+如, “老师” 是否是你/他人曾向往的职业？总之，自我参照编码的记忆表现显著优
+于他人参照编码。基于自我参照效应证实了不同年龄段群体自我的独特性
+(Symons & Johnson, 1997; 石金红& 侯海娇, 2014)。针对儿童期个体的自我参照
+效应，Halpin 等人(1984) 发现6 岁儿童在完成经典的自我参照任务时，由于较难
+正确理解人格特征形容词，在完成任务上存在一定的难度，从而出现了记忆的地
+板效应。也有研究发现，5 - 7 岁儿童在进行自我参照、他人参照、语义参照等任
+务编码时，在自我参照时表现出更好的记忆成绩(Cunningham, Brebner, Quinn, &
+Turk, 2014)。过往实验结果存在差异性。有研究者认为，经典的自我参照范式并不
+适用于评估7 岁以下儿童，儿童在心理方面的自我发展可能更早期就已存在。有
+研究指出2-4 岁幼儿已经能够认识到自己的情绪(El-Sheikh, Cummings, & Goetsch,
+1989; Lewis, Sullivan, Stanger, & Weiss, 1989)，即使无法语言表达自己的情绪，也
+会在表现出与情绪相对应的行为, 如看到不愉快的刺激时，会捂住自己的眼睛。
+有研究运用源判断任务，通过对记忆信息的评估和决策，考察个体对自我/他
+人注意的编码程度。将陈述项目与自己/他人联结作为来源记忆，随后对新旧陈述
+项目进行判断。结果发现，4–5 岁儿童在自我条件下，其判断成绩显著优于他人
+条件下(Crawley, Newcombe, & Bingman, 2010; Kovacs & Newcombe, 2006)。王海旭
+等人(2019) 从纵向发展角度进行探索，结果发现，3–4 岁儿童在主体源判断上表
+现出自我参照效应，其他人参照源判断随年龄的增长逐渐提高，而自我参照源判
+断成绩则未发生变化。表明在3-4 岁间，幼儿的源判断能力已经发展的较为完善。
+在经典SRE 范式的基础上，Sui 和Zhu (2005) 对范式进行了改进，使用了主体作
+为客体的编码方式，让儿童看带有自己/他人面孔的图片，并回答问题“谁指向了这
+个物体?”，分心测试后再进行自由回忆和源判断任务(哪些物体图片是自己的，哪
+些是他人的？)。结果发现，在自己和他人指向的物品中，4 岁儿童在回忆成绩上
+没有差异，而5 岁儿童则表现出自我参照效应。
+近期的研究采用物品所有权范式，即我的物品同我一样有特殊的认知加工，
+被认为是自我的延伸(Beggan, 1992)，证实了心理自我可能在更小的年龄就已经出
+现(Cunningham, Vergunst, & Macrae, 2013)。对自我物品产生所有权的意识，可能
+是最浅表的心理自我表现，两岁孩子已表现出一定的所有权意识，例如，用“我
+的”, “你的” 来指代物体，并且独立于是否真正持有来判断所有者与物体之间的关
+系
+(Fasig, 2000; Friedman, Van de Vondervoort, Defeyter, & Neary, 2013; Saylor,
+Ganea, & Vázquez, 2011)。在心理层面上，所有权构成了物品和自我之间的自传式
+联结，一旦这种关系被塑造，那么，物品将会被整合到个体的自我概念中，在记
+忆的表现以及物品评价等方面都高于其它类似物品。Ross 等人(2011) 通过将物品
+和自我进行关联，例如，呈现“我”拍皮球的图片。结果发现，与他人编码物品
+
+===== PAGE 26 =====
+1.文献综述
+14
+比较，3 岁半儿童在自我参照编码的物品上，表现出更好的回忆成绩。对TD 儿童
+来说，3-5 岁普遍存在自我参照效应(Andrews, Murphy, & Dunbar, 2020; Bennett &
+Sani, 2008; Cunningham et al., 2013)。这种加工优势也存在于熟悉面孔识别上，但
+自我面孔优势强于熟悉面孔，表明自我面孔具有独特性(Keyes & Brady, 2010; Sui
+& Humphreys, 2013)，说明个体对自我面孔有更强的心理表征，促进了任务的表现
+(Burton, Jenkins, & Schweinberger, 2011; Johnston & Edmonds, 2009)。
+除了借助自我参照范式来探究心理自我加工以外，自我名字作为自传体信息
+的重要组成部分，同样是表征心理自我的有效方式。自我名字具有高社会性和适
+应性，与自我的内在意义紧密相连(Tacikowski, Brechmann, Marchewka, Jednoryg,
+Dobrowolny, & Nowicka, 2011)。有研究表明，听到自己的名字与完成人格特征形容
+词判断，两者具有相似的神经基础，所激活脑区包括内侧额叶皮层和上颞叶皮层
+(Carmody & Lewis, 2006)。也就是说，简单的听觉呈现自己的名字就能反应出高级
+心理自我线索。该简单范式适用于探索婴幼儿心理自我认知的发展，通常不需要
+婴幼儿对任务作出反应。相关的行为研究表明，4.5 个月大婴儿就对自我名字表现
+出偏好(Mandel, Jusczyk, & Pisoni, 1995)，婴儿在被叫到他们名字时会选择性的转
+头。Imafuku 等人(2014)的研究发现，与唤他人名字相比，无论是母亲还是陌生人
+进行唤名，6 个月大的婴儿对自我名字存在显著偏好。尽管研究指出婴儿期就对自
+我名字的感知更敏感，但只能说明其对自我名字可能具备了一定的熟悉性。针对
+儿童群体的唤名反应，其在记忆，注意力或其它认知加工领域的探究较为匮乏。
+1.2.3 自我相关的认知神经机制
+1.2.3.1 自我相关的ERP 研究
+大量的行为研究证明了自我相关信息的重要性与独特性(Devue & Brédart,
+2011; Sui & Gu, 2017; Sui & Humphreys, 2015)。儿童自我认知的发展，可参考的行
+为指标依然有限。随着社会认知神经科学的蓬勃发展，自我相关信息，如，自我
+面孔，自我名字(subject’s own name, SON)，的认知神经机制引起了认知神经科学
+家的关注，成为当前心理学的研究热点。事件相关电位(Event-related potential, ERP)
+被广泛运用在自我相关信息的加工(Zhou et al., 2010)，其高时间分辨率的优点，
+使我们能够有效的观察到个体对自我信息加工的实时过程。本章节将从身体自我
+到心理自我的相关神经机制进行阐述，其中身体自我主要围绕自我面孔展开描述。
+因自我面孔是独一无二的，与他人面孔的差异性更为显著，同时受其它因素影响
+较小，从而能更有效地反映出身体自我的加工。心理自我的脑神经研究主要围绕
+自我参照效应框架下和自我名字的神经机制研究。
+
+===== PAGE 27 =====
+1.文献综述
+15
+自我面孔所诱发的ERP 成分主要集中在N170，P3，N2pc (posterior-contralateral)
+(Ma, Chen, & Wang, 2013)。Gaharel 等人(2005) 指出，相较于一般熟悉和陌生人
+面孔，观看尤为熟悉的面孔(自我和母亲面孔) 诱发出更大的N170 波幅。Keyes
+等人(2010b) 发现在前额和后侧枕叶区，自我面孔较他人面孔出现增强的N170
+波幅。有研究者指出，N170 反映了面孔结构的编码，也可以是对类别信息的加工，
+因此, 自我面孔所诱发的N170，可能更多的反映了个体对自我和他人身份信息的
+识别(Jacques & Rossion, 2006; Miyakoshi, Kanayama, Iidaka, & Ohira, 2010)。早期
+快速加工证实了自我面孔具有特殊性(Geng, Zhang, Li, Tao, & Xu, 2012)。值得说
+明的是，这一成分在自我面孔的研究中并不稳定。有研究发现，自我面孔和他人
+面孔在N170 上所诱发的潜伏期和波幅没有差别(Alzueta, María, P. C., & Capilla,
+2019; Gunji, Inagaki, Inoue, Takeshima, & Kaga, 2009; Sui, Zhu, & Han, 2006)。采用
+熟悉(非自我面孔) 和陌生面孔作为刺激材料，N170 在面孔的熟悉度上不敏感
+(Bentin & Deouell, 2000; Tanaka & Pierce, 2009)。结论的不一致并不能排除自我面
+孔诱发的N170 成分的可靠性，研究间任务要求(面孔作为背景信息还是主要信息)
+和刺激(如，采用的面孔角度不同) 存在较大差异，对结果有一定的影响。
+P3 成分在自我相关信息上得到了较为稳定一致的结果，反映了个体对自我相
+关信息更强的注意分配。有关自我面孔的ERP 研究显示，在被动观看条件下，自
+我面孔较其它熟悉面孔诱发出更大波幅的P3 (Gunji et al., 2009; Lu, Li, Gao, &
+Yang, 2020; Tacikowski, Jednorog, Marchewka, & Nowicka, 2011)。Sui 等人(2006)
+考察了自我面孔识别的神经机制是否受注意的影响。结果发现，在注意和非注意
+两种条件下，自我面孔较其它面孔均在额叶皮层诱发更大的P3 波幅，反映了面孔
+知觉编码后的自我-他人面孔区分，且对自我面孔的加工不受注意的影响。另外，
+自我面孔的加工在早期N2pc 成分上诱发更大的波幅(Bola, Paź, Doradzińska, &
+Nowicka, 2020; Wyjcik, Nowicka, Kotlewska, & Nowicka, 2018)，表明了自我面孔和
+他人（包含熟悉人）面孔注意分配的差异，反映自我面孔自动化的早期加工过程。
+自我参照框架下对自我相关信息编码主要表现在LPP (late positive potential)，
+是一种晚期正向慢波，反映了个体进一步的认知加工、刺激评估，以及持续性注
+意和记忆提取(Hajcak, MacNamara, & Olvet, 2010)。基于成人被试的自我参照研究
+发现，在对刺激编码阶段，自我参照比他人参照在400–1000ms 间诱发更大的LPP
+波幅(Hudson, Wilson, Green, Itier, & Henderson, 2020; Pereira, Sampaio, & Pinheiro,
+2021; Shestyuk & Deldin, 2010)。研究者认为，早期LPP 阶段(400-600ms) 波幅的
+稳定增强反映了刺激的显著性。自我相关信息作为自我的一部分，具有显著的情
+绪意义，而后期LPP 阶段(通常在600-1200 ms) 反映了情感编码以及记忆存储。
+除此之外，一些采用自我参照范式的研究发现，个体表现出自我积极偏向，即更
+
+===== PAGE 28 =====
+1.文献综述
+16
+倾向将积极的特征(如，积极的人格形容词) 视为自己的，而那些消极的特征则是
+与自己无关的。在ERP 研究中，较消极刺激相比，对积极地信息编码，表现出更
+大的LPP 波幅(Hudson et al., 2020; Shestyuk & Deldin, 2010)。过往研究几乎是基于
+成人，Hudson 等人(2021)首次考察了9-12 岁儿童自我参照效应加工的时间进程。
+结果发现，儿童在自我编码比他人编码，在顶叶区诱发了波幅更大的LPP。
+自我名字是自我的具象化表征，与心理自我密切相关。行为研究对自我名字
+的加工优势得到了重复证实(Moray, 1959; Conway et al., 2001; Harris et al., 2004;
+Yang, Wang, Gu, Gao, & Zhao, 2013)。自我名字的ERP 研究，通过不同的范式在听
+觉通道(Berlad & Pratt, 1995; Doradzinska et al., 2020; Folmer & Yingling, 1997;
+Holeckova, Fischer, Giard, Delpuech, & Morlet, 2006; Key, Jones, & Peters, 2016; Liu,
+Li, Li, Lou, & Chen, 2019; Perrin, GarcÕғa-Larrea, Mauguiqre, & Bastuji, 1999)和视觉
+通道上
+(Eichenlaub, Ruby, & Morlet, 2012; Nowicka, Cygan, Tacikowski,
+Ostaszewski, & Kus, 2016; Tacikowski & Nowicka, 2010), 分别发现自我名字较其它
+词汇诱发出更大的P3 波幅。而P3 波形又分为两种：P3a, 是早期出现的正相电位，
+是对刺激的定向反应和对刺激的区分，主要分布在额叶中央；P3b，晚出现的正向
+电位，反映了对刺激的注意分配和记忆过程，主要分布在顶叶区。在听觉通道上，
+晚期成分LPP 对自己的名字同样表现出显著地增强(Key et al., 2016; Tamura,
+Mizuba, & Iramina, 2016)。另外，使用oddball 范式来研究自我和他人名字加工差
+异的神经机制，还诱发了更大的MMN (mismatch negativity) 波幅，反映了自我相
+关刺激在早期阶段时对注意的自动捕获。除了晚期成分以外，在早期感知加工上，
+自我名字较他人名字诱发出更大的N1 和P2 波幅(Müller & Kutas, 1996; 刘凤英,
+袁加锦, & 李红, 2011)，更小的N2 波幅(Chen et al., 2011)。尽管研究之间范式及
+图2. 自我名字加工的ERP 成分
+
+===== PAGE 29 =====
+1.文献综述
+17
+年龄段有所不同，但在P3 成分上的结果相对稳定(Gray, Ambady, Lowenthal, &
+Deldin, 2004)，表明自我名字的独特性受外界因素影响较小。
+关于自我相关的ERP 研究，还包括很多从其它方面展开的，诸如，手掌(Su et
+al., 2010)、身体所有权(Tsakiris, 2010)、物主代词(Zhou et al., 2010)、同种族面孔
+(Sun, Zhang, Yang, Bentin, & Zhao, 2014)。自我是一个多维度的复杂系统，而自我
+面孔、自我名字、自我参照等领域的结合，能丰富我们对自我的认知。
+1.2.3.2 自我相关的FMRI 研究
+大量研究采用功能性磁共振成像技术(functional magnetic resonance imaging,
+fMRI) 以及正电子断层扫描(positron emission tomography, PET) 考察自我的认知
+神经基础(Gillihan & Farah, 2005; Hu et al., 2016; Northoff et al., 2006)，试图找出与
+自我相关的特异性脑区及脑网络。本章节将从身体自我到心理自我的认知神经基
+础进行概述：身体自我的认知神经基础以自我面孔作为刺激材料；心理自我选择
+最为广泛使用的自我参照任务展开探讨。
+根据神经性理学研究发现，自我面孔的加工存在右半球加工优势(Keenan et
+al., 1999; Platek & Gallup, 2002)。在Keenan 等人(2000)的实验中，给接受左/右半球
+麻醉处理的病人呈现用自我和他人照片合成出来的图，并要求被试对其进行记忆。
+随后等被试清醒后，进行自由回忆看到了谁。结果表明，左半球被麻醉的被试更
+多的说自己；而右半球被麻醉的被试4/5 称看到的是他人。但脑成像研究结果并不
+完全一致，关于自我面孔神经基础的元分析表明自我面孔识别是双侧表征，只是
+右半球优势更为突出。结果指出，参与的脑区主要分布在右侧顶上小叶(superior
+parietal lobule, SPL), 枕上/中回(superior/ middle occipital gyrus, SOG，MOG)，中
+央后回(postcentral gyrus)，额中回(middle frontal gyrus, MFG)，额下回(inferior
+frontal gyrus, IFG)，双侧梭状回(fusiform gyrus, GF)，脑岛(insula)，以及左侧前
+丘脑
+(Precuneus) 等
+(Guan, Zhao, & Na, 2021; Hu et al., 2016; Platek, Wathne,
+Tierney, & Thomson, 2008)。需要说明的是，不同的研究采用的实验设计不同，因
+而涉及的脑区范围较广且存在一定的差异性。与实验范式相结合来解读结果发现，
+在与早期知觉自我面孔相关的脑区中，梭状回的激活是参与知觉自我面孔特征
+(Platek et al., 2008)，同时反映了自我面孔物理特征的表征，以及对身份的快速确定
+(Ma & Han, 2012)。此外，枕叶皮层的激活更多的由于对自我面孔的注意捕获，相
+对于其它面孔而言，自我面孔具有更强的注意加工(Morita et al., 2017)。而对自我
+面孔进行更近一步的加工时，如，情绪的唤起和意义的解读，更多的涉及脑岛，
+额区(Morita et al., 2008; Uddin, Kaplan, Molnar-Szakacs, Zaidel, & Iacoboni, 2005)。
+
+===== PAGE 30 =====
+1.文献综述
+18
+除了最基础的知觉自我面孔加工以外，对自我面孔的深入加工可能并非单一脑区
+独立功能的运用，而是脑区间的协同配合(Morita et al., 2014)。
+大量的FMRI 研究采用自我参照范式探索心理自我认知的加工。Northoff 等
+人(2006) 的元分析对自我参照过程的脑区进行了总结，指出了自我参照加工的核
+心区域—皮层中线结构(cortical midline structure, CMS) (大致结构如图3 所示)。个
+体在完成自我参照任务时，不管自我参照的刺激的类别(如，语言，面孔，情绪图
+片)，和唤起的自我认知程度(内隐/外显) 等因素如何变化，均会在MPFC 及其它
+CSM 结构内的区域有显著激活。其中，内侧前额叶(MPFC) 被认为是自我相关的
+神经基础，是负责对自我相关刺激进行编码的脑区。近期的一篇元分析使用基于
+坐标的激活似然性估计(activation likelihood estimation, ALE) 的方法, 对以往自
+我相关信息加工的脑成像进行分析，研究按身体自我(自我面孔) 和心理自我(自
+参照加工) 进行收集(Hu et al., 2016)。结果发现，自我面孔主要涉及右半球外侧脑
+区；而自我参照的加工则激活了CMS 中的脑区，特别是扣带回(anterior cingulate
+cortex) 和额上回(superior frontal cortex)。重要的是，背侧前扣带回(dorsal anterior
+congulate cortex)，左侧额下回(left inferior frontal gyrus)，以及脑岛(insula) 在身体
+和心理自我这两方面的加工上均有激活。
+图3. 皮层中线结构(CMS) 示意图(Northoff et al., 2006)
+
+===== PAGE 31 =====
+1.文献综述
+19
+1.2.4 自闭症自我认知研究综述
+1.2.4.1 自闭症身体自我认知发展特点
+Leo Kanner (1943) 和Hans Asperger (1944) 首次定义ASD 的时候，就指出其
+症状特征与自我存在一定的内在联系。早期心理学家和临床医生认为，ASD 患者
+表现出极端的自我中心。后来的心理学家逐步发现，对自我的过度关注，可能是
+因为他们不能区分自己和他人(Frith, 2003)。自我认知与社会交互能力的发展是相
+辅相成的，由于自我认知发展异常，从而无法将自己融入到社交环境中。对于ASD
+低龄儿童来说，自我认知上所存在的缺陷，会造成早期社交经验的缺乏，影响其
+社交相关的脑区正常发展。因此，有研究者逐渐将研究领域从关注ASD 社交障碍
+的外在表象到其潜在因素，如，自我认知的缺陷。
+ASD 低龄儿童的自我相关研究主要围绕其镜像自我认知能力的发展。研究指
+出，在匹配心理年龄的情况下，大部分ASD 儿童能够通过MSR 任务(Ferrari &
+Matthews, 1983)。如前文所述，TD 儿童通常在18-24 个月之间便能顺利通过MSR
+任务，而ASD 儿童在心理年龄3-4 岁左右(Carmody & Lewis, 2012)，说明该群体
+具备基本的即时镜像自我认知能力，但在年龄上晚于TD 儿童。同时，有研究者指
+出心理年龄并不能独立解释幼儿早期在视觉自我认知上表现的延迟，自我认知的
+表现与社交能力、客体永存性的认知也有着密切关系。另外，视觉自我认知的发
+展还受文化影响，如父母的教养方式(Broesch, Callaghan, Henrich, Murphy, &
+Rochat, 2010; Keller, KÄrtner, Borke, Yovsi, & Kleis, 2005)。两篇研究对我国ASD 儿
+童镜像自我认知展开探讨，指出ASD 儿童在3 岁之后，指向自身的行为显著增加
+(陈顺森，2012)。周念丽等人(2004) 考察了我国6 名ASD 幼儿，指出在心理年龄
+2 岁左右能够从视觉上对自我和他人进行区分，对自我面孔的注视时间更长，且表
+现出更多的积极情绪。然而，由于被试量较少，很难表明我国ASD 儿童自我认知
+的发生年龄。在自我面孔的加工上，有研究指出，无论面孔类型，ASD 在初期视
+觉加工上和TD 儿童无显著差异(Schauder et al., 2019)，指出其自我感知能力可能
+未受损，差异主要表现在加工的中后期。
+Lind 和Bowler (2009) 指出平均心理年龄在6.18 岁的ASD 儿童，能够完成
+延迟镜像自我认知（DSR）测试，但在自我理论相关测试，以及第一人称的使用
+上存在不足。Dissannayake 等人(2010) 指出心理年龄在5-9 岁的ASD 儿童具备延
+迟自我认知能力，对自我面孔在记忆上留有表征。前文关于TD 儿童的综述指出，
+能够通过DSR 测试与个体的元表征的能力发展有关。ASD 儿童能顺利通过DSR
+测试，却无法通过与常用来测验元表征的“错误信念任务”，说明ASD 儿童的延迟
+自我认知与元表征之间缺乏因果关系，也可能是通过了其它策略完成此测验。
+
+===== PAGE 32 =====
+1.文献综述
+20
+Dunphy-Lelii 和Wellman (2012) 的研究同样指出，心理年龄在3-5 岁的ASD 儿童
+能够顺利通过DSR 测试任务，但在自我-他人动作记忆任务上则显著低于TD 儿童。
+对过去、现在，以及未来自我具有自我一致性这一概念的获得，需要自我相关记
+忆的积累与整合。有研究者指出，通过DSR 任务并不代表他们完全理解了现实的
+我与视频我之间一致性的关系，即自我的跨时间空间层面。可能是利用策略，比
+如，视频里的我和现实的我物理特征一致(如，同样的衣服)。顾筠筠(2014) 通过
+延长DSR 任务里的延迟时间，采用延迟7 天后给被试看视频。结果发现，平均心
+理年龄5 岁ASD 儿童的延迟自我能力显著低于心理年龄匹配TD，且自我认知表
+述中更少使用第一人称代词。说明ASD 儿童无法将录像中的我和现实中的我统一
+在一起。总之，ASD 儿童能够发展出初级自我表征，即任何时间点自我状态即时
+表现的认知，而延迟自我认知的能力，即不同时间点的自我整合为一个连续性自
+我表征，还需要更多研究进一步的验证(Povinelli & Simon, 1998)。
+有研究借助眼动追踪设备(eye-tracking technique) 探究ASD 对自我面孔的注
+视加工偏好。结果发现，9-16 岁ASD 儿童首次注视自我面孔的时长显著短于其它
+面孔，说明自我面孔诱发出注意的优先性(Gillespie-Smith, Doherty-Sneddon,
+Hancock, & Riby, 2014)。还有研究发现，4-5 岁ASD 儿童，表现出对自我面孔的注
+视偏好，对同伴和陌生人则没有表现(Sanefuji & Ohgami, 2011)。Sessaroli 等人
+(2013) 采用视觉配对实验范式，让平均年龄12.8 岁的ASD 儿童对自我和他人身体
+部位(如，手、脚) 或面孔(如，眼睛、嘴巴) 部位进行配对。结果发现，较他人
+身体部位比，ASD 儿童对自我身体部分的识别准确率更高。Uddin 等人(2008) 采
+用FMRI 探究了高功能自闭症（HFA）大龄儿童自我面孔加工神经机制。结果发现，
+ASD 儿童对自我面孔加工所激活的脑区和年龄与智商匹配的TD 儿童相似。与TD
+儿童不一样的是，ASD 儿童在加工他人面孔时，右侧额下回(right inferior frontal
+gyrus, IFG) 的激活水平较低，说明ASD 儿童对面孔的加工存在选择性受损。此外，
+Cygan 等人(2014) 采用ERP 对ASD 成人自我面孔的加工进行了探讨。结果发现，
+与陌生面孔比，ASD 在加工自我和熟悉人面孔时诱发更强的P3 波幅，但对自我和
+熟悉面孔的加工相似。整体而言，ASD 个体对自我面孔的加工具有优势性。
+相关研究进一步延伸至对自我行为的监控能力和对自我操作记忆的探查，通
+过要求个体区分自我行为和他人发起的行为，或者对自我错误进行纠正，来探究
+ASD 儿童对自我行为的监控能力(Russell & Jarrold, 1999)。和自我参照效应不同的
+是，其编码主要发生在于生理方面的自我而不是心理方面的自我。基于TD 群体的
+研究指出，当个体在做一系列动作并要求被记住时，其记忆结果显著优于未亲自
+操作条件下(Engelkamp & Zimmer, 1989)，被称之为操作效应(enactment effect)。
+Russell和Jarrold (1999) 发现ASD儿童在回忆自己/他人是否将卡片放在网格上时，
+
+===== PAGE 33 =====
+1.文献综述
+21
+其记忆成绩显著差于TD 儿童和中度学习困难儿童(均语言智力匹配)。另外，ASD
+儿童较其他两组儿童比，在源记忆(哪些卡片是自己放的，哪些是他人) 上表现出
+更大困难。研究指出ASD 群体在自我监控能力和回忆任务上存在缺陷(Farrant,
+Blades, & Boucher, 1998; Hala, Rasmussen, & Henderson, 2005; Millward, Powell,
+Messer, & Jordan, 2000; Wojcik, Allen, Brown, & Souchay, 2011)。有研究发现相反结
+果，即ASD 儿童对观察到的操作行为记忆表现优于自我操作的表现(Millward et
+al., 2000; Russell & Jarrold, 1999)，表明ASD 儿童缺乏自我操作效应。然而，Willia
+和Happé (2009) 使用与Russel 和Jarrold (1999) 类似的范式发现，不管高功能还
+是低功能ASD 儿童，在区分是自我还是他人引起导致的环境变化中，都表现出对
+自己行为的记忆优势。其它研究指出，ASD 在自我行为监控上和TD 群体没有差
+异(Hill & Russell, 2002)，且在记忆表现上呈现出自我操作优势(Grainger, Williams,
+& Lind, 2014b; Hare, Mellor, & Azmi, 2007; Lind & Bowler, 2009; Maras, Memon,
+Lambrechts, & Bowler, 2013; Zalla et al., 2010)。值得提出的是，Zalla 等人的研究
+(2010) 发现，在新/旧判断、源记忆实验任务上，组间没有差异；而在自由回忆任
+务中，ASD 组的表现差于对照组。说明任务的难度，如，记忆类型，可能影响ASD
+群体的整体表现。总的来说，大多研究结果支持ASD 具备操作效应和行为监控能
+力，表明ASD 个体对身体自我的认知可能未受损(Lind, 2010)。
+1.2.4.2 自闭症心理自我认知发展特点
+自我操作导致的记忆优势说明个体开始逐步从身体自我向心理自我发展。心
+理自我的研究大多采用自我参照范式(Lind, 2010)。过往研究指出，ASD 个体对人
+格形容词进行自我参照编码时，其记忆成绩和他人参照编码无显著差异；对照组
+则表现出自我参照效应(Henderson et al., 2009; Lombardo, Barnes, & Baron-Cohen,
+2007; Toichi et al., 2002)。Henderson 等人(2009) 探究了高功能自闭症(HFA) 儿
+童在自我参照效应上的表现。结果发现，和TD 儿童不同的是，HFA 儿童在自我
+和他人条件下差异不显著。值得说明的是，Lombardo 等人(2007) 的研究发现ASD
+成人在判断虚拟人物(哈利波特) 的人格特质时和TD 组无显著差异，但在判断自
+己和好朋友时，其表现则低于对照组。为了更好的对比组间的自我参照效应，研
+究者用自我的成绩减去好朋友/哈利波特的成绩发现，当自我和好朋友做比较时，
+组间差异不显著。也就是说，ASD 组在某种程度上表现出自我参照效应，只是和
+对照组比有所下降。可见，ASD 在对编码/提取自我相关信息表现较差，尤其是
+ASD 儿童。还有研究者指出，ASD 个体缺乏自我正面偏见(self positivity bias)，
+表现在较少把自己和正面词性归在一起(Burrows, Laird, & Uddin, 2016)。
+
+===== PAGE 34 =====
+1.文献综述
+22
+近年来，研究者采用物品的所有权范式探究了ASD 群体自我认知的发展。最
+初，Grisdale 等人(2014) 要求ASD 和匹配了生理年龄，语言和非语言能力的TD
+群体对图片进行分类整理：一个篮子的图片属于被试(自我)，一个篮子里的图片
+属于研究员(他人)，然后测试被试对图片的记忆表现。结果发现，对照组对属于
+自己图片的回忆显著高于属于研究者的图片；而ASD 组对两类图片的回忆表现没
+有显著差异。也就是说，ASD 组未能像TD 组一样表现出自我优势效应。Hartley
+和Fisher (2018) 的研究发现，ASD 儿童对赋予给自己的玩具并没有表现出对物品
+的喜爱，更多的将它换成其它的物品；而TD 儿童则表现出对自己物品的明显偏好，
+并且很少进行交换。两组被试在源记忆上表现相似。有意思的是，ASD 和TD 儿
+童都表现出对由自己所选物品的喜好，但和TD 儿童不一样的是，ASD 对自己的
+物品和外形一样的其它物品偏好相似，说明ASD 儿童缺乏对属于自己物品的稳定
+偏好。提取自我相关知识能力的缺失可能导致所有权效应受损，从而表现出对物
+品物理特征的偏好，而不是这个玩具属于谁。Hartley 等人(2021) 调查了ASD 儿
+童通过语言线索辨别所有权(如，这是“你的”吗？)，以及他们对所有权的理解。
+结果发现，和对照组相比，ASD 儿童在用语言线索辨别所有权上的准确率更低，
+且ASD 组更少的保护自己的所有权权益。然而使用固定名称的时候，如，这是杰
+克的午餐盒，ASD 儿童源记忆正确率和TD 儿童相似。结果说明，ASD 组在通过“你
+的”, “我的” 等词语辨认物品和自己/他人的关系上存在困难。在使用和理解人称代
+词上表现异常(Tager-Flusberg & Sullivan, 1994)。Wuyun (2020) 等人采用所有权范
+式考察了ASD、TD 和智障儿童的物品所有权效应。结果发现，自己取回属于“我
+的”图片，或在虚拟动作执行条件下(带有自己/他人头像的卡通指向图片)，较“他
+的”物品图片相比，三组儿童均对属于“我的”图片表现出更好的记忆成绩。这
+一结果说明ASD 儿童虽然在心理自我的加工上存在障碍，但采用动作执行或虚拟
+动作想象等策略，仍能表现出自我加工优势。
+神经影像学研究结果为ASD 群体心理自我受损提供了证据，但大多来自于成
+人群体。Cheng 等人(2015) 基于全脑静息态功能连接分析了418 名ASD 患者和
+509 名匹配的TD 个体。结果发现，涉及面部表情、心理理论、以及自我/他人区分
+的大脑皮层区域间的连接性降低。Uddin (2011) 的元分析回顾了ASD 群体在身体
+和心理两方面自我的脑神经研究，结果显示，患者心理自我相关的大脑区域存在
+异常，主要表现在内侧前额叶(mPFC)。Lombardo 等人(2010) 采用FMRI 探究了
+ASD 群体区分自我和他人时的神经活动，区分的内容包括对身体的判断(如，眉
+毛)，和对心理特征的判断(如，他人心理)。结果发现，生理和智力匹配的TD 群
+体，自我参照加工的脑区涉及中扣带皮层(middle cingulate cortex) 以及腹内侧前
+额叶(ventromedial prefrontal cortex，vmPFC)；而ASD 群体vmPFC 的激活在加工
+
+===== PAGE 35 =====
+1.文献综述
+23
+自我和他人信息时没有显著差异，且该脑区与低层次表征相关的区域(如，躯体感
+觉皮层) 间的功能连接显著减少。除此之外，vmPFC 的激活与儿童早期社交障碍
+的严重程度相关。在区分自我-他人时，vmPFC 缺乏反应的被试，在早期的社交障
+碍程度最为严重。早前，有研究对vmPFC 病变的患者进行探索，发现其很多症状
+表现与ASD 有相似性，如，对自我他人能力的受损，指出自我受损可能是ASD
+很多社交行为异常的神经基础(Tager-Flusberg & Sullivan, 1994)。上述研究指出
+ASD 群体在心理方面的自我存在一定程度的缺陷(Kennedy & Courchesne, 2008;
+Lombardo & Baron‐Cohen, 2010; Pfeifer et al., 2013)。
+自我名字作为自传体信息的重要组成部分，与心理自我有着紧密联系。ASD
+幼儿对自我名字缺乏稳定的行为反应，被认为是早期筛查的重要指标之一。出乎
+意料的是，对其认知神经机制的研究较少。直至近年来，Cygan 等人(2014) 探究
+了ASD 成人对视觉自我面孔和名字加工的神经机制。结果发现，对照组在视觉自
+我面孔和自我名字上表现出显著的自我偏好效应：相对于熟悉人，名人和陌生人，
+诱发出更高的P3 波幅；而ASD 组在加工自我和熟悉人表现相似，表明ASD 在加
+工注意分配上受个人熟悉性因素调控。Nijhof 等人(2018) 采用odd-ball 范式调查
+了ASD 成人听觉通道自我名字的神经机制。结果发现，和他人名字相比，对照组
+在加工自我名字时，在LPP 成分上诱发了更大的波幅，说明对自我名字存在注意
+优势；而ASD 组缺乏此效应，说明了ASD 成人在心理层面区分自我和他人上可
+能受损。Nowick 等人(2016) 调查了HFA 成人对视觉自我名字加工的神经机制。
+结果发现，和熟悉名字加工比，HFA 对自我名字的加工在P3 波幅上表现相似；而
+对照组在自我名字加工上则表现出增强的P3 波幅。通过定向传递函数(Direct
+Transfer Function, DTF) 方法发现，ASD 组在额叶区内的连接较弱，枕部区域内的
+连接较强。Nijhof (2021)采用注意瞬脱(Attention blink)范式，首次探究了自我名字
+对注意力的影响。结果发现，当自我名字为第二靶刺激(T2) 时，和他人名字相比，
+ASD 和TD 组均表现出注意瞬脱有所减少的情况。ERP 结果表明，在自我名字条
+件下，ASD 和TD 成人的脑神经活动显著高于陌生人名字启动下，主要表现在增
+强的N2 和P3 成分上，说明较ASD 对自我相关信息存在优势效应。
+总之，不少实证研究指出ASD 个体在心理自我的加工上存在缺陷，但大多证
+据来自于成人群体。对于ASD 儿童，Thomas 等人(2019) 的研究结果指出，和对
+照组一样，ASD 儿童同样表现出听觉自我名字的加工优势。由于缺乏其它可对比
+研究，ASD 儿童是否在发展早期就表现出心理自我加工缺陷，还需要进一步验证。
+
+===== PAGE 36 =====
+
+===== PAGE 37 =====
+2.问题提出与研究方案
+25
+2.问题提出与研究方案
+2.1 问题提出
+自闭症谱系障碍是一种严重的广泛发育性障碍。从2000 年首次评估到2018 年，
+患病率持续增长了近20 年，2018 年的调查数据指出，每44 个儿童中就有1 例患
+者(Maenner et al., 2021)。自闭症儿童的日常照料与长期干预的开销，同样给患者
+家庭和社会造成了巨大负担。许多研究指出，早期的及时诊断和干预能获得更好
+的愈后。因此，对其早期症状的深入探索是关键。ASD 诊断的核心症状之一是社
+交障碍，Frith (2003) 提出“无我假说” 理论(“absent self” hypothesis), 指出其社交
+障碍的潜在因素可能是自我认知缺陷。ASD 自我相关的研究涉及内容较广，有研
+究者试图将不一致的结果通过概念化的归类，整合到自闭症自我的认知模型当中，
+提出该群体在心理方面的自我加工存在异常，而在身体自我的加工上无损(Uddin,
+2011; Williams, 2010)。后来研究者进一步指出，ASD 个体在加工自我相关信息的
+早期阶段(first-order) 无缺陷，而是在后期阶段(second-order) 对自我信息的加工
+受到影响，如，提取自我相关信息进行评估。到目前为止，一种研究者普遍认同
+的观点是ASD 个体的自我认知并非完全受损，需要从不同方面的自我和不同的年
+龄段进行探讨。儿童早期自我认知的发展是很多其它认知能力发展的基础，尤其
+是社会交互相关能力，如，心理理论。由于范式和被试的局限性，ASD 低龄儿童
+自我认知发展的系统研究较为缺乏，对其认知神经机制的研究则更少。然而该群
+体早期自我认知发展的探索在临床干预上具有重要意义，尽早采用训练和对应的
+干预措施可能有助于促进自闭症儿童的社交能力，因此，对ASD 儿童群体自我认
+知发展进行系统的研究很有必要。心理学家们一致认为自我是一个多维度、多层
+次的心理建构，主要包括生理、心理和社会自我三大方面，是一个极其复杂的系
+统。身体自我从属于生理自我，是指个体对身体部位，如，面孔、躯体，声音等
+个体特征的认知，过往研究大多采用自我面孔的加工来表征身体自我的加工；心
+理自我则是个体对自己心理属性的认知，如，情感，信念等对自我相关知识的认
+知和加工。先前研究多采用自我参照范式对此进行探究，同时，自我名字也是表
+征心理自我的有效方式(Arslan et al., 2020; Gillihan & Farah, 2005; Parise, Friederici,
+& Striano, 2010)。由于社会自我的发展更大的依赖社会交互而构建，且发生时间较
+晚，因此，本论文主要探究ASD 低龄儿童身体和心理方面的自我认知发展：以自
+我面孔加工表征身体自我的加工，听觉自我名字的加工表征心理自我的加工。通
+过三个系列研究，从低水平生理自我的识别到更高水平的心理自我的认知加工，
+旨在探讨ASD 低龄儿童自我认知能力的发展特点。
+
+===== PAGE 38 =====
+2.问题提出与研究方案
+26
+从自我的时间发展进程来讲，镜像自我认知是发展出其它自我认知的基础
+(Suddendorf, Simcock, & Nielsen, 2007)。因此，研究一探讨我国ASD 儿童镜像自我
+认知的发生发展特点。镜像自我认知又根据媒介物和时间延迟的不同，分为即时
+镜像自我认识(mirror self-recognition, MSR) 和延迟镜像自我认知范式(delayed
+self-recognition, DSR)。一般来讲，TD 幼儿在18-24 个月就发展出镜像自我认知能
+力(e.g., Amsterdam, 1972; Lewis & Brooks-Gunn, 1979；刘凌，杨丽珠，2010)。随
+后，在3-5 岁左右逐渐发展出延迟镜像自我认知(Povinelli et al., 1996)。基于国外
+ASD 儿童的研究指出，虽然在年龄上有所延迟，但ASD 儿童能够发展出镜像自我
+认知(Carmody & Lewis, 2012; Spiker & Ricks, 1984)。值得提出的是，文化对儿童
+镜像自我认知的发生有一定影响，如，不同的教养模式(Broesch et al., 2010; Keller
+et al., 2005)，并且男女幼儿在语言自我认知上的发展有所不同，即女孩的发展早于
+男孩(Stipek, Gralinski, & Kopp, 1990; 刘凌. & 杨丽珠., 2010)。在我国文化背景下，
+仅两篇研究对ASD 儿童镜像自我认知展开探讨，由于被试量偏少，很难表明其自
+我认知的发生年龄(周念丽& 方俊明, 2004; 陈顺森，2012)。对于ASD 儿童延迟
+镜像自我认知，有研究指出，平均心理年龄6.18 岁的ASD 儿童能通过DSR 任务，
+即能够理解过去的我与现在的我是同一个体(Lind & Bowler, 2009)。我国学者顾筠
+筠(2015) 采用7 天延迟DSR 范式，考察16 名ASD 儿童延迟镜像自我认知，结
+果发现，5-10 岁ASD 儿童延迟镜像自我认知的能力显著落后于心理年龄匹配的
+TD 儿童。总体而言，我国ASD 儿童自我认知的发生发展研究较少，该群体镜像
+自我认知的发生年龄有待进一步探讨。另外，因ASD 男女的发病率为3 ~ 4:1，存
+在显著的男多女少现象，国内外研究大多存在男女不平衡的现象，缺乏对ASD 儿
+童镜像自我认知能力性别差异的探讨。因此，研究一通过两个实验展开：实验1
+采用MSR 范式，探究我国90 名ASD 儿童（男生53 名；女生37 名）即时镜像自
+我认知的发生发展；在实验1 的基础上，实验2 采用DSR 范式，进一步探讨23
+名平均心理年龄为4.7 岁ASD 儿童延迟镜像自我认知的发展。
+自我面孔常用来表征身体自我。研究二采用面孔识别范式，探究ASD 儿童身
+体自我（自我面孔）的认知及眼动加工模式。有研究者指出，ASD 群体在感知和
+识别自我面孔上没有受损(Uddin, 2011)，对自我面孔表现出视觉偏好(Sanefuji &
+Ohgami, 2011; 周念丽& 方俊明, 2004)。仅一篇研究探讨了9-16 岁ASD 儿童观
+看自我面孔时的眼动加工模式(Gillespie-Smith et al., 2014)，指出其对眼睛、嘴巴
+的注视时长和对照组没有差异。然而，ASD 低龄儿童是否具备自我面孔记忆的心
+理表征？在识别和他们储存记忆有偏差的自我面孔时，他们在判断面部特征是否
+和记忆中的面孔匹配时的表现如何？以及在区分自我-他人面孔时的眼动加工模式
+是否正常化？这些问题还尚不清楚。研究二通过两个实验探究ASD 儿童身体自我
+
+===== PAGE 39 =====
+2.问题提出与研究方案
+27
+认知及眼动加工模式，均以ASD 低龄儿童作为研究对象。同时应用面孔融合技术
+(morphing technique) 和眼动追踪设备(eye-tracking technique) 相结合，以考察其
+对自我面孔识别的敏感性。实验3 考察3-7 岁ASD 儿童对自我-陌生人、自我-熟
+悉人融合面孔的识别，以及识别时的眼动加工模式，并和两个对照组(心理年龄匹
+配和生理年龄匹配TD 儿童) 进行对比，同时，对比ASD 儿童在识别和加工自我
+面孔和其它面孔(熟悉和陌生人) 上的表现差异。大量研究指出，ASD 群体缺乏对
+社会性刺激(如，面孔) 的加工动机，为此，实验4 深入探究在被动和主动条件下，
+ASD 儿童对自我面孔的眼动加工模式。
+自我名字的加工是表征心理自我加工的有效方式(Gillihan & Farah, 2005)。早
+期的唤名反应对个体社会能力的发展极其重要，通常用于发起社交互动，或提示
+外部世界的一些重要信息，不难理解为什么婴儿期对自我名字就表现出偏好
+(Mandel et al., 1995)。唤名反映是ASD 儿童早期诊断的重要行为指标之一，即对自
+我名字缺乏持续稳定的行为反应。因此，研究三选择自我名字的加工来表征心理
+自我的加工，探究ASD 儿童对自我名字加工的神经机制以及自我相关效应。对
+ASD 儿童听觉自我名字的加工机制进行考察，能够在其行为表现缺失的情况下提
+供脑神经方面的证据。过往研究对ASD 心理自我的探索大多采用自我参照加工范
+式，以记忆为表现形式，且大多基于成人群体，而ASD 儿童心理自我的研究尤为
+缺乏。近年来，两篇研究考察了ASD 群体听觉自我名字加工的神经机制，但结果
+并不一致(Nijhof, Dhar, Goris, Brass, & Wiersema, 2018; Thomas et al., 2019)，且缺
+乏其它可对比的研究。此外，关于ASD 自我相关信息对其他认知领域(如，注意
+力) 的影响研究偏少。Nijhof 等人(2021)采用注意瞬脱(Attention blink) 研究范式，
+首次探究了ASD 成人自我名字对注意力的影响。结果发现，当自我名字为第二靶
+刺激(T2) 时，与其他名字相比，ASD 和TD 组均表现出注意瞬脱有所减少的情况。
+ERP 分析结果表明，自己名字的加工优势主要反映在增强的N2 和P3 波幅，为
+ASD 成人在注意方面的自我偏好可能无损提供了最初证据。综上所述，ASD 儿童
+心理自我的研究较为缺乏，因此，需要更多的研究采用不同的范式进行探究。由
+于本研究对象为ASD 低龄儿童，在完成任务上具备一定的困难，并且注意力持久
+度有限。因此，研究三采用被动范式(无需做任何反应) 展开调查，包含两个ERP
+实验：实验5 探索了ASD 儿童对心理自我（自我名字）加工的神经机制；实验6
+采用“唤名-注意” 范式，进一步探索了ASD 儿童的自我相关效应。
+
+===== PAGE 40 =====
+2.问题提出与研究方案
+28
+2.2 研究方案
+本文按自我认知的时间发展进程，从低水平生理自我的识别到更高水平的心
+理自我认知的认知加工，通过三个系列研究，采用行为观察、眼动追踪和ERP 设
+备，旨在探讨ASD 低龄儿童自我认知的发展特点及神经机制。具体框架见图4。
+研究一：ASD 低龄儿童镜像自我认知的发生发展特点
+在中国文化背景下，采用镜像自我认知范式，实验1 横向探究我国90 名ASD
+儿童即时镜像自我认知的发生发展特点。将被试分为24-47 个月，48-72 个月，72-95
+个月三个年龄段进行考察。随后在此基础上，实验2 采用延迟自我认知范式，进
+一步探究了23 名平均心理年龄4.7 岁ASD 儿童的延迟自我认知能力。其目的是为
+了考察ASD 低龄儿童从实时自我识别到延时自我识别的任务表现。
+研究二：ASD 儿童身体自我认知及眼动加工模式
+采用自我面孔的加工来表征身体自我的加工。首先，实验3 应用面孔融合技
+术和眼动追踪设备，采用面孔识别范式，考察3-7 岁ASD 儿童对融合自我面孔的
+识别，同时探究其在区分自我-他人面孔时的眼动加工模式。为了更深入的理解
+ASD 儿童对自我面孔的加工，实验4 采用被动(无明确任务) 和主动(要求对面孔
+识别) 范式，进一步考察ASD 儿童对自我面孔的眼动加工模式。
+研究三：ASD 儿童心理自我加工的神经机制及自我相关效应
+图4. 研究框架
+
+===== PAGE 41 =====
+2.问题提出与研究方案
+29
+采用自我名字的加工来表征心理自我的加工，包含两个ERP 实验：实验5 采
+用唤名范式探索ASD 儿童听觉自我名字加工的神经机制；实验6 采用“唤名-注意”
+范式探究ASD 儿童自我相关效应，即对唤自我名字后的物品图片加工的时间过程，
+其目的是为了考察ASD 儿童对自我相关信息是否存在注意的优先加工优势。
+2.3 研究意义与创新
+在理论意义方面，本论文对ASD 儿童自我认知的发展进行了深入探究。首先
+考察ASD 儿童自我认知能力的发生年龄，进一步探究其身体自我认知及眼动加工，
+最后考察心理自我加工的认知神经机制。这一系列研究有助于丰富对ASD 儿童自
+我认知相关的研究理论，为该群体自我建构提供了可参考性证据。在实践意义方
+面，由于自我发展和社交发展密不可分，ASD 儿童所表现出的社交障碍，可能是
+由于缺乏对自我和他人异同性的基本认识。因此，本研究有助于理解其在社交障
+碍上的潜在问题。记录眼动追踪和生理指标的研究结果，有希望为ASD 幼儿早期
+诊断提供比较直观的辅助性评估依据，为早期干预的发展具有现实的指导意义。
+本文的创新点主要在于（1）考察在中国文化背景下，ASD 儿童镜像自我认知
+的发生发展特点。有研究指出，文化对自我认知的发生有一定的影响，而先前的
+研究主要基于欧美国家ASD 儿童。较少的研究基于我国ASD 儿童展开，且已有
+的两篇研究被试量偏少（均10 人以下)；（2）采用融合技术和眼动追踪设备，深
+入探索ASD 儿童对自我面孔的认知和眼动加工模式，这可以帮助我们更好的了解
+ASD 儿童在需要建立和提取自我面孔的心理表征上是否存在缺陷。此外，创新性
+的探索了其在被动和主动观看条件下，对自我面孔的眼动加工模式，这可以帮助
+我们了解ASD 群体存在的面孔加工缺陷的潜在因素；（3）对自我名字缺乏稳定的
+行为反应，是自闭症早期诊断的重要指标之一。然而，ASD 儿童对自我名字加工
+的内在机制仍不太明确。本文借助脑电设备揭示了ASD 儿童心理自我(听觉自我
+名字) 加工的时间进程，同时还考察了自我相关效应，这也是该论文的独特之处。
+
+===== PAGE 42 =====
+
+===== PAGE 43 =====
+3 研究一自闭症儿童自我认知的发生发展特点
+31
+3 研究一自闭症儿童自我认知的发生发展特点
+先前研究大多采用镜像自我认知和言语自我认知范式对儿童自我认知的发生
+展开考察：前者通过镜子等不同媒介物考察婴幼儿对自己的识别；后者通过自我
+参照性言语探究其自我认知能力，如，“我”，“我的” 等自我相关表述。由于ASD
+低龄儿童语言能力受限，其早期自我认知相关的研究更多从视觉通道展开。镜像
+自我认知(mirror self-recognition, MSR) 的发展经由即时识别到延迟识别这一过程，
+是自我认知发生的最早指标，也是最为关键的早期标记。正常发展(typical
+developing, TD) 儿童在18-24 个月之间发展出即时自我认知(Amsterdam, 1972;
+Lewis & Brooks‐Gunn, 1979; 刘凌& 杨丽珠., 2010)，该任务需要儿童对客体自
+我有明确的理解才能通过。随后，研究者在MSR 范式的基础上拓展出延迟自我认
+知范式(delayed self-recognition, DSR)，用于探究儿童跨时间的镜像自我认知能力。
+有研究指出，镜像自我认知的发生发展受文化影响(Broesch et al., 2010; Keller
+et al., 2005)。基于国外群体的研究结果指出，ASD 儿童能够发展出镜像自我认知
+能力，因被试年龄的不同，该能力的发生有所差异(Carmody & Lewis, 2012; Spiker
+& Ricks, 1984)。仅两篇研究探讨了我国ASD 儿童镜像自我认知能力，样本量均偏
+低(周念丽& 方俊明, 2004；陈顺森，2012)，因此，对于我国ASD 儿童自我认
+知的发生发展需要更多的数据支持。另外，刘凌等人(2010) 的研究指出，婴儿镜
+像自我认知发展存在性别差异，即女孩的自我认知能力高于男孩。因自闭症具有
+男多女少的特点，缺乏对该群体镜像自我认知能力性别差异的探索。本研究拟通
+过两个实验，从即时到延迟两方面，探讨我国ASD 儿童镜像自我认知的发生发展。
+3.1 实验1 自闭症儿童即时镜像自我认知发展特点
+3.1.1 实验目的及假设
+本实验的主要目的是探究在中国文化背景下，ASD 儿童即时镜像自我认知的
+发生发展特点，对90 名2-7 岁自闭症儿童(男孩53 名，女孩37 名) 展开探讨。
+3.1.2 研究方法
+3.1.2.1 被试
+总共有98 名ASD 儿童参与实验，分别来自重庆、四川共3 所残联指定的自
+闭症干预机构，纳入标准为：（1）生理年龄在2-7 岁；（2）具有临床专家明确诊断
+书，且符合DSM-5 自闭症谱系障碍的诊断标准；（3）自闭症行为量表(the Autism
+Behavior Checklist, ABC) 总分≥53；（4）无其它遗传性疾病和严重并发症(如，癫
+
+===== PAGE 44 =====
+3 研究一自闭症儿童自我认知的发生发展特点
+32
+痫，脑性瘫痪)；（5）视力正常。辅助量表包含自闭症行为量表(the Autism Behavior
+Checklist, ABC) (Volkmar et al., 1988) 和心理教育评估量表(the Psychoeducational
+Profile 3rd ed., PEP-3; Schopler et al. 2005)。采用皮博迪图片词汇测试(Peabody
+Picture Vocabulary Test, PPVT) (Dunn & Dunn, 2007) 对被试的语言能力和心理年龄
+进行评估(仅评估了36 个月以上ASD 儿童的心理年龄)。6 名被试由于ABC 量表
+得分处于ASD 诊断范围之外而排除，同时排除2 名伴随其它遗传性疾病，及严重
+并发症的被试，最终纳入分析的有90 名ASD 儿童。被试信息见表1。
+大量研究采用纵向和横向设计考察了TD 儿童镜像自我认知的发展，其结果高
+度一致，发现镜像自我认知的发生在18~24 个月，超过70%儿童通过触摸或者擦
+掉标记来进行自我参照(Amsterdam, 1972; Lewis & Brooks‐Gunn, 1979；Lewis &
+Ramsay, 2004; Nielsen, Dissanayake, & Kashima, 2003；Nielsen & Dissanayake, 2004)。
+我国学者刘凌等人(2010)的研究同样指出，我国婴幼儿自我认知在15-24 个月间发
+生。因此，本实验将此年龄范围作为对照标准。因ASD 患者具有高度异质性，无
+法获得自我认知发生的确切年龄，因而按年龄将参与者分为三组：24~47 个月(男
+生24 名，女生15 名)，48~71 个月(男生20 名，女生14 名)，72~95 个月(男生9
+名，女生8 名)。本次测验得到被试监护人的知情同意。
+表1 被试的基本信息
+自闭症儿童
+总人数
+平均年龄
+(月)
+PPVT 测验
+原始值
+心理年龄
+(月)
+自闭症行为量表
+(ABC)
+24-47 个月
+39 (女15)
+38.61 (7.17)
+/
+/
+58.28 (18.83)
+48-71 个月
+34 (女14)
+59.52 (8.75)
+32.21 (9.89)
+45.71 (5.37)
+56.09 (19.24)
+72-95 个月
+17 (女8)
+78.12 (7.94)
+54.12 (8.52)
+61.62 (8.82)
+58.71 (17.96)
+3.1.2.2 实验设计
+采用经典MSR 任务(点红测验) 考察ASD 儿童镜像自我认知的发生发展。对
+数线性模型纳入的因素变量包括年龄，性别，情绪表现，探索其与MSR 的关系。
+3.1.2.3 实验材料
+实验材料含Canon 数码摄像机，放置于参与者面部的正前方，远距离拍摄。其
+它材料有镜子一面(40 × 60cm)，白色毛巾，大红色口红，奖励品及玩具若干。为
+了保证低龄儿童的注意力不被其它物品所吸引，实验在一个空置且安静的教室里
+进行。教室一端的正上方有监控录像机一台，聚焦儿童和实验者全身。
+
+===== PAGE 45 =====
+3 研究一自闭症儿童自我认知的发生发展特点
+33
+3.1.2.4 实验程序
+实验前一天，治疗师陪同被试去实验室玩耍，熟悉环境和主试。正式实验时，
+被试随家长/治疗师来到实验室，主试拿出玩具和幼儿互动。5 分钟后，主试收起
+玩具，提出要和被试分享其它东西。随后拿出被盖住的镜子，掀开后让被试在镜
+子前自由活动5 分钟，正对的摄像机能清晰录制其和镜子互动时的面部表情和上
+半身动作。接着主试拿走镜子并盖住，和被试玩耍积木玩具，询问“可以把红色积
+木给我吗？”。假装表扬轻拍其额头，并悄悄将涂抹在手指上的红色口红抹在被试
+额头处。然后和被试继续玩耍2-3 分钟左右，确保未因红点而出现相关异常行为，
+如，有意识摸头。分心时间结束后，将镜子再次拿出摆放在被试面前，观看其在
+注视镜子总时长大于30s 内的反应。被试一旦转移注意力，或出现回避等行为，主
+试则轻拍镜面提醒其注视，整个过程中确保镜子里只有被试一个人的映像。
+3.1.2.5 实验分析
+本实验对ASD 儿童反应的评估包含镜像自我认知能力以及情绪表现。
+1) 镜像自我认知：认知者(recognizer) — 能够在30s 内看镜子，朝向镜子触
+摸自己的额头，或说出一些关于自己额头红点的话，比如，“擦掉”，或喊出自己名
+字；未能认知者(non-recognizer) — 30s 内没有表现出以上行为。
+2）情绪表现：对情绪的评估是指其在观察镜子里自己的情绪反应。参考Spike
+和Ricks (1984) 研究的评定标准，将其编码为积极情绪、消极情绪和中性情绪。
+其中，积极情绪主要表现为微笑、大笑、鬼脸等含有嘴角上扬类表情；消极情绪
+则主要表现为哭闹、撅嘴、发脾气；中性情绪则主要表现为无明显情绪表现的看。
+主试和一名对实验目的及假设不知情的观察者，对MSR 任务(yes/no) 和情绪
+表现(积极、消极、中性) 进行评定，两名独立观察者的结果100%一致。采用SPSS
+25 进行卡方检验和对数线性模型进行分析。
+3.1.3 实验结果
+3.1.3.1 即时镜像自我认知
+结果发现，不同年龄组的即时镜像自我认知能力存在差异，χ2 (2, N = 90) =
+15.591, p < 0.001。由表1 可见，24~47 个月组的通过率为48%，48~71 个月上升至
+83%，到达72~95 个月时通过率为94%。由于21 名小龄被试没有PPVT 数据, 考
+察了69 名ASD 儿童语言能力(PPVT 原始值) 对镜像自我认知能力的影响。结果
+发现，通过MSR 任务ASD 儿童(M =38.00, SD = 14.38) 的语言能力显著高于未通
+过者(M = 29.06, SD = 12.83)，t  = 2.159, p < 0.05。
+
+===== PAGE 46 =====
+3 研究一自闭症儿童自我认知的发生发展特点
+34
+表2. 组间MSR 任务表现描述性统计
+组别(年龄)
+总数
+自我认知
+通过
+未通过
+N．
+%
+N.
+%
+24 - 47 个月
+39
+19
+48
+20
+52
+48 - 72 个月
+34
+28
+83
+6
+17
+72 - 95 个月
+17
+16
+94
+1
+6
+考察ASD 儿童镜像自我认知能力的性别差异。最优对数线性模型的选择纳入
+分析变量含年龄(1-24-47 个月；2-48-71 个月；3-72-95 个月)、性别(1-男孩; 2-女
+孩)、镜像自我认知(1-认知者；2-未能认知者)。最终模型拟合优度检验结果, G2 =
+1.80, df = 4, p > 0.05，且一般标准化残差均在(± 1.96) 范围内，说明模型拟合效果
+良好。即性别× 自我认知，X2 = 5.98, df = 2, p < 0.05，年龄× 自我认知，X2 = 16.64,
+df = 2, p < 0.001，的交互效应具有统计意义。详细检验结果发现，以整体样本量做
+分析，镜像自我认知发展存在性别差异(Z = 4.60, p < 0.001)，即ASD 女孩的MSR
+任务通过率(81%) 显著高于ASD 男孩(60%)；24-47 个月组与48-72 个月组( Z =
+-2.59, p < 0.05)，和72-95 个月组(Z = -2.92, p < 0.01) 在未通过频数上有显著差异，
+而48-72 个月和72-95 个月组间差异未达到显著水平(p = 0.097)。可见，ASD 儿童
+在生理年龄48-71 个月时(平均心理年龄3.8 岁) 已普遍具备镜像自我认知能力，
+且该能力的发展存在性别差异。
+3.1.3.2 情绪表现
+探讨其观看镜子时的情绪反应与镜像自我认知的关系。最优线性模型需纳入变
+量性别(1-男孩; 2-女孩)、情绪反应(1-积极情绪; 2-消极情绪; 3-中性情绪)、镜像
+自我认知(1-认知者；2-未能认知者)。最终模型的拟合优度检验结果，G2 = 4.63, df
+= 4, p > 0.05，即得到情绪反应与镜像自我认知，X2 = 17.33, df = 2, p < 0.001，性别
+与镜像自我认知存在交互作用。结合模型参数估计发现，表现出负性情绪反应的
+儿童，与积极和中性情绪反应儿童相比, MSR 任务通过率显著更低；未通过MSR
+任务的儿童，其情绪反应差异不显著(ps > 0.05)。也就是说，通过MSR 任务的
+ASD 儿童，在观察镜中自我的时候更容易表现出积极和中性情绪。
+表3. 自闭症儿童在观察镜中自我的情绪表现
+组别(N)
+通过
+未通过
+积极
+消极
+中性
+积极
+消极
+中性
+N (%)
+N (%)
+N (%)
+N (%)
+N (%)
+N (%)
+男生(55)
+13 (40)
+4 (13)
+15 (47)
+3 (14)
+13 (62)
+5 (24)
+女生(37)
+17 (55)
+4 (13)
+10 (32)
+2 (29)
+4 (57)
+1 (14)
+
+===== PAGE 47 =====
+3 研究一自闭症儿童自我认知的发生发展特点
+35
+3.1.4 讨论
+本实验横向探究了我国ASD 儿童即时镜像自我认知的发生。结果表明，24~47
+个月组的通过率为48%，48-72 个月组(平均心理年龄3.8 岁) 通过率为83%，到
+达72~95 个月时通过率为94%。可见，ASD 儿童在48-72 个月时(平均心理年龄
+3.8 岁) 普遍发展出镜像自我认知能力，即能把即时观察到的自我形象，与已匹配
+的心理模型进行比较，说明已具备最基础的身体自我意识，但和TD 儿童的发生年
+龄比(一般在18-24 个月发生) 较为迟缓。该结果和部分心理年龄相当的国外群体
+研究结果相似(Carmody & Lewis, 2012)，说明ASD 儿童镜像自我认知发生年龄的
+差异，可能更多地与心理年龄有关。此外，与自我图片相比，TD 儿童在两岁前更
+倾向观察同龄他人的面孔图像，到能够通过MSR 任务的时候，则对自我图片表现
+出更多的视觉偏好(Nielsen, Dissanayake, & Kashima, 2003), 由此说明通过MSR
+任务首先需要对自己的面部特征产生兴趣，而过往研究指出ASD 个体较少注视面
+孔，这也可能间接增强了任务难度。此外，儿童在两岁形左右成次级表征(secondary
+representation)，即具备使用心理模型的能力(Perner, 2003)，婴幼儿心理先具备“应
+该”在镜中看到什么形象，才能意识到其与当前知觉的镜像差异，次级表征是视
+觉自我认知的表征基础。目前尚不清楚ASD 儿童在次级表征的形成是否发育迟缓
+(Nielsen, Suddendorf, & Dissanayake, 2006)，因而使得视觉自我认知能力发展较晚。
+对数线性模型分析结果指出，镜像自我认知存在显著的性别差异，即ASD 女
+孩镜像自我认知能力比男孩更高。TD 幼儿视觉自我认知性别差异的研究结果并不
+一致，多数未发现显著的性别差异。刘凌等人(2009) 基于我国正常发展婴儿，指
+出18 个左右女婴的MSR 任务表现显著高于男婴，但随着年龄的增长，自我认知
+发展的性别差异逐渐不显著。所发现的性别差异可能与镜子的曝光度、我国父母
+的教养方式有关。Gallup (1977) 指出，在镜子前曝光三天足以让黑猩猩表现出镜
+像自我识别能力。由于文化更强化女孩“漂亮” “可爱” 等刻板印象，从而更倾向
+引导女孩观察自己在镜子中的样子，如，“看看这个发型好看吗？”。另一种可能的
+解释是，ASD 男孩能够识别出镜子中的自己，但缺乏擦去口红的动机，较ASD 女
+孩而言，其对外表的在意度更低。但这一解释可能存在争议，因ASD 儿童对一致
+性有强烈的渴求，如果能够识别出镜子里的自己，他们可能更倾向于擦掉红点，
+以保持自己原有形象(Spiker & Ricks, 1984)。由于ASD 男多女少的特点，过往研
+究存在显著性别不平衡现象(Carmody & Lewis, 2012; Reddy, Williams, Costantini,
+& Lan, 2010; Spiker & Ricks, 1984)。因此，本实验结果缺乏可对比研究，ASD 儿童
+镜像自我认知发展过程中的性别差异还需要进一步证实。
+
+===== PAGE 48 =====
+3 研究一自闭症儿童自我认知的发生发展特点
+36
+在情绪表现上，我们发现通过MSR 任务的ASD 儿童，在观看镜子中的自己
+时，表现出更多的积极和中性情绪(认知者：87%；未能认知者：40%)，较少出现
+负性情绪(认知者：13%；未能认知者：60%)；而未通过的ASD 儿童中，其情绪
+反应之间未发现差异。和过往研究结果相似，Spike 等人(1984) 考察了平均年龄
+为7.7 岁ASD 儿童的即时镜像自我认知能力。结果显示，ASD 儿童在观看自我面
+孔时，79%的情绪反应为中性情绪，且表现出积极情绪的儿童全部通过了MSR 任
+务。在我国，周念丽等人(2004) 发现48-60 个月的ASD 儿童，在对录像自我进
+行识别时，表现出更大的关注和积极情绪。在一定程度上说明通过MSR 任务的
+ASD 儿童对自我面孔存在注视偏好。
+综上可见，ASD 儿童具备镜像自我认知能力，并随年龄的增长而发展，表明
+我国大部分(超过80%) ASD 儿童在48-72 个月(平均心理年龄3.8 岁) 已具备初
+级自我认知，但其发展较TD 儿童比有所延迟(一般发生在18-24 个月)。本实验强
+调性别在探讨ASD 儿童自我认知的必要性，采用横向较大样本取样为我国ASD
+儿童即时镜像自我认知的发生发展提供了可参考数据。值得强调的是，本实验未
+从亚型角度探讨ASD 儿童在自我认知发展上是否存在差异，且分组年龄的涵盖范
+围较大，所观测到的结果较为宽泛。因此，有必要采用纵向研究，将ASD 低龄
+儿童按能力分组，追踪其自我认知能力的发生发展，或者采用单一被试研究，系
+统地分析其早期自我认知的发展及其影响因素。
+3.2 实验2 自闭症儿童延迟镜像自我认知发展特点
+3.2.1 实验目的
+实验1 结果显示，我国ASD 儿童具备初级自我认知能力，且女孩的自我认知
+能力水平高于男孩。本实验采用延迟镜像自我认知(delayed self-recognition, DSR)
+任务，进一步考察我国ASD 儿童是否能发展出时间延展性的自我认知能力。
+3.2.2 实验方法
+3.2.2.1 被试
+TD儿童延迟自我认知的发生大致在3-5岁之间(Povinelli, Landau, & Perilloux,
+1996；Dunphy-Lelii & Wellman, 2012)。因此，本实验从残联指定自闭症干预机构
+招募，选取28 名平均心理年龄为4.7 岁的ASD 儿童参与实验。所有被试均有临床
+专家的明确诊断书，且符合DSM-5 有关自闭症谱系障碍的诊断标准。辅助量表包
+含自闭症行为量表(the Autism Behavior Checklist, ABC) (Volkmar et al., 1988)，心
+理教育评估量表(the Psychoeducational Profile 3rd ed., PEP-3; Schopler et al. 2005)
+
+===== PAGE 49 =====
+3 研究一自闭症儿童自我认知的发生发展特点
+37
+和皮博迪图片词汇测试(Peabody Picture Vocabulary Test, PPVT) (Dunn & Dunn,
+2007)。其中，皮博迪图片词汇测试(PPVT) 用于测量儿童的心理年龄。3 名ASD
+被试在识别前就感知到额头部的贴纸，2 名ASD 未能通过录像中自己的识别而排
+除，最终人数为23 名ASD 儿童(男孩20 名，女孩3 名)。通过本地幼儿园招募了
+23 名心理年龄和性别匹配的TD 儿童(男孩19 名，女孩4 名)，有证据表明当前或
+过去有精神疾病、严重头部受伤或癫痫发作史，以及自闭症家族史的TD 儿童不纳
+入实验。所有被试的视力正常（戴眼镜者被排除），且未能通过MSR 任务的被试
+被排除。结束测验后，每位参与者都得到了贴纸/小玩具车做为奖励。本次测验得
+到儿童监护人的知情同意，由治疗师陪同完成。
+表4 被试的基本信息
+组别
+总人数
+年龄范围
+(月)
+生理年龄
+(月)
+心理年龄
+(PPVT)
+自闭症
+23 (男20; 女3)
+48-96
+71.96 (13.75)
+55.95 (9.17)
+对照组
+23 (男19; 女4)
+30-64
+48.22 (9.60)
+55.26 (9.53)
+3.1.2.2 实验设计
+单因素实验设计。自变量是组别(ASD，TD)，因变量是DSR 任务得分，同时
+将DSR 表现作为分类变量进行分析，探索自闭症儿童延迟自我认知能力的水平。
+3.2.2.3 实验材料
+一部Canon 数码摄像机放置于参与者面部的正前方，远距离拍摄，能够清晰聚
+焦到儿童的面部和上半身。轻薄贴纸、奖励品若干。便携式电脑用于播放视频，
+监控录像机一台，固定在房间一侧的上方，能够聚焦儿童和实验者全身。
+3.2.2.4 实验程序
+实验前，治疗师陪同被试去实验室玩耍，熟悉环境和主试。正式实验时，被试
+先自行玩积木，随后主试加入与被试进行互动，并告知完成一些游戏后，可以得
+到贴纸做为小奖励。被试需将简单形状的积木放在对应的拼板上，每当成功完成
+一个，轻拍其额头以示表扬，如若不能完成，主试依旧在其玩耍积木时轻拍额头
+给予鼓励。这样的动作重复2-3 次，让被试对此动作感到习惯，悄悄将一个轻薄贴
+纸粘在被试的前额上方头发处。随后拿出蜡笔和本子，待被试随意创作2-3 分钟后，
+主试说：“我们一起来看个录像，好吗？”。用便携式电脑播放录制的视频。由于部
+分ASD 儿童的注意力较为分散，在整个观看期间，通过治疗师的协助(轻敲屏幕
+提示“看这里”)，尽可能确保每位被试的注意力持续停留在视频上。录像从贴纸
+
+===== PAGE 50 =====
+3 研究一自闭症儿童自我认知的发生发展特点
+38
+前开始播放，主试指着屏幕中被试的影像问道“这是谁呀？”，如果被试无反应，则
+继续问“可以告诉我这是谁吗？”。等到贴纸出现后，引导被试注视视频中的自己，
+如果10s 内被试没有反应，则指着影像里的贴纸给出提示1: “这是什么？”。如果
+被试没有反应，则给出提示2: “好像是个贴纸耶，可以取给我吗？”。如果还没有
+反应，则该问题重复再问一次。所有参与者按流程进行实验，全过程被录像记录。
+3.2.2.5 实验分析
+本实验任务的评估主要围绕ASD 儿童延迟镜像自我认知能力：
+首先，被试需对录像中的自我进行识别(未贴贴纸时)，如果儿童正确回答出
+自己名字/昵称，或指向自己，则表示能通过识别录像中过去的自己。如果儿童无
+法识别录像中的自己，则不参与到下一步的数据分析。
+然后，对DSR 任务进行评分编码，如果儿童自发地出现标记导向行为，即触
+摸或拿掉额头上的贴纸，得3 分；提示1 后出现标记导向行为得2 分；提示2 后
+出现标记导向行为得1 分；全程无手摸贴纸行为，得0 分，这里DSR 得分是连续
+变量。同时，也可将其作为类别变量(自发出现/提示1/提示2/失败) 展开分析
+(Lind & Bowler, 2009)，探究延迟自我认知在不同水平上的组别差异。共两个评分
+者：主试和一名对实验假设不知情观察者，除主试对所有儿童编码外，另一名观
+察者采用随机抽取的方式对每组25%的被试进行编码。DSR 任务表现评分者信度
+系数为
+k = 0.92。极少数不一致的地方经过讨论后达成共识，如，一位ASD 幼儿
+在提示2 以后摸自己额头，但未取下贴纸。
+3.2.3 实验结果
+在贴纸未出现前，首先考察ASD 儿童是否能识别录像中的自己。结果显示，
+全部TD 儿童都能识别出录像中的自己，而2 名ASD 儿童未能顺利识别，因此未
+参与到进一步的数据分析。未通过DSR 任务的儿童中，ASD 儿童有6 人(26%) 在
+给予提示后仍未能通过该任务; 而TD 组仅1 位(4%) 儿童完全未表现出标记导向
+行为。由此可见，自闭症组6/23 名儿童在跨时间的自我认知上存在缺陷，说明和
+心理年龄匹配TD 儿童比，其延迟镜像自我认知能力更低，Fisher 精确检验在失败
+率上组间差异显著(p = 0.047)。
+
+===== PAGE 51 =====
+3 研究一自闭症儿童自我认知的发生发展特点
+39
+为了对比两组儿童在每个提示类别条件下的表现(详情见表5)，将标记指向行
+为分为自发、提示1、提示2、失败四个类别进行卡方检验，考察ASD 儿童延迟
+镜像自我认知能力的水平。结果指出，组间差异显著，X2 = 9.467, df = 3, p < 0.05。
+分别在自发和未通过两个类别上差异显著，即ASD 儿童更少地自发出现标记导向
+行为, 需要更多的提示才能顺利通过该任务。另外，为了考察ASD 儿童延迟自我
+认知能力的发展，我们将DSR 任务表现看作连续变量分析，进行Mann-Whitney U
+检验。结果显示，ASD 儿童(M = 1.39, SD = 0.94)在DSR 测验平均得分表现上与
+TD 儿童(M = 1.96, SD = 0.92) 未达到统计学显著，说明通过提示后，ASD 组在
+DSR 任务表现上有所提升，趋于正常水平(图5)。
+表5. DSR 任务表现
+DSR 水平
+自闭症组(组内%)
+对照组(组内%)
+自发性标记导向行为
+2 (9%)
+8 (35%)
+提示1
+10 (43%)
+9 (39%)
+提示2
+5 (22%)
+5 (22%)
+未通过
+6 (26%)
+1 (4%)
+3.2.4 讨论
+本实验结果显示，ASD 儿童自发表现出标记导向行为的比例显著低于心理年
+龄匹配TD 儿童(ASD：M = 9%；TD：M = 35%)；而通过提示后，ASD 儿童在
+DSR 任务表现上有所提升且趋于正常水平。这与Lind 和Bowler (2009) 的研究结
+果不一致，该研究指出平均心理年龄为6.18 岁ASD 儿童能够顺利通过DSR 任务，
+且不需要更多的提示诱发该行为。结果的不一致性可能与被试的年龄(本实验选取
+图5. DSR 任务得分
+
+===== PAGE 52 =====
+3 研究一自闭症儿童自我认知的发生发展特点
+40
+平均心理年龄为4.7 岁左右ASD 儿童)，以及对照组匹配方式不同有关。值得说明
+的是，和即时镜像自我认知实验结果相似，ASD 儿童未在普遍认为的生理年龄3-5
+岁左右获得此能力，发展较TD 儿童迟缓。更重要的是，即便是平均心理年龄到达
+5 岁左右的ASD 儿童，也需要更多提示才能顺利通过DSR 任务，这可能与ASD
+儿童是否发展出DSR 任务需要的认知能力有关(如，元认知)。
+有研究者指出，自发地摸前额贴纸和提示后摸贴纸的标记导向行为可能反映
+了不同的潜在能力：自发出现该行为最能表明个体已经具备时间自我概念，能够
+建立起“过去我” 和“现在我” 之间的联系；而提示后出现的标记导向行为，可能
+是给予线索后的产物。提示为ASD 儿童提供了对应的搜索策略，引发其思考“我
+被要求寻找贴纸，那贴纸一定在某个地方，也许我应该检查一下视频里额头的位
+置”，继而诱导出标记导向行为。在本实验中，2 名ASD 儿童在被提示“可以把贴
+纸给我吗？”，两次以后，其试图从视频中自己的额头处取下贴纸，说明在被要求
+寻找贴纸后，引发了极其刻意地“找” 贴纸的行为。另外，顾筠筠(2014) 采用7
+天延迟自我认知范式指出，ASD 儿童时间自我认知的发展存在障碍，其DSR 得分
+显著低于对照组。不同延迟时长的自我认知范式结果间的差异表明，对于ASD 儿
+童是否能够理解“过去” 和“现在” 的我二者之间的因果关系还需要进一步探讨。
+此外，ASD 儿童被认为在自传体记忆有损(Crane & Goddard, 2008; Crane, Goddard,
+& Pring, 2010)。因此，有可能在7 天DSR 任务中，ASD 儿童由于缺乏类似能力而
+导致无法完成任务；而3 分钟延迟任务降低了跨时间的长度，使其能够顺利通过。
+对ASD 儿童跨时间自我认知能力的考察还需要符合该群体更有效的研究范式。
+综上所述，与心理年龄匹配的TD 儿童相比，ASD 儿童需要更多提示才能通
+过DSR 任务，说明其延迟自我认知水平可能存在不同的程度损伤。因此，进行纵
+向或者单被试的长期追踪研究很有必要，考察ASD 发展出延迟自我能力与其他相
+关能力发展间的关联，如，时间认知，从而更好的理解ASD 儿童的自我认知缺陷。
+
+===== PAGE 53 =====
+4 研究二自闭症儿童身体自我认知及眼动加工模式
+41
+4 研究二自闭症儿童身体自我认知及眼动加工模式
+研究一结果显示，虽然在发生年龄上有所延迟，但ASD 儿童具备初级自我认
+知。过往研究常借助自我面孔来探究身体自我的加工(Gillihan & Farah, 2005)。面
+孔识别是日常社交中最基本的技能，能帮助个体区分自我和他人，是社会交往必
+不可少的能力(Keenan, Wheeler, Platek, Lardi, & Lassonde, 2003; Sui et al., 2006)。
+有研究指出，ASD 个体能够在人脸识别中区分出自我面孔，对自我面孔表现出注
+视偏好(Sanefuji & Ohgami, 2011)，且在识别自我面孔时神经网络的激活没有发现
+异常(Uddin et al., 2008)。ASD 低龄儿童是否具备自我面孔记忆的心理表征？在识
+别和他们储存记忆有偏差的自我/他人面孔时，他们在判断面部特征是否和记忆中
+的面孔匹配时的表现如何？以及在区分自我-他人面孔时的眼动加工模式是否正常
+化？这些问题目前还不明确，且少有研究探索该群体对自我面孔的眼动加工模式。
+两篇研究调查了ASD 个体对熟悉面孔(仅一篇包含自我面孔) 的眼动加工模
+式。Sterling 等人(2008) 探究了ASD 成人在被动观看熟悉面孔时的眼动加工模式。
+结果发现，该群体在加工熟悉面孔时同样表现出眼睛注视受损；Gillespie-Smith 等
+人(2014) 探究了9-16 岁ASD 儿童对自我面孔的眼动加工，指出其在观察自我面
+孔时，对眼睛和嘴巴部位的注视和对照组相似。实验3 扩大先前研究范围，探讨
+ASD 低龄儿童对不同含比例自我面孔的识别与眼动加工模式，同时与其它面孔的
+识别和加工进行比较。大量研究表明，ASD 缺乏对面部刺激的注意力偏好。更确
+切的说，是对面孔注视加工模式存在异常，最主要的特征就是眼睛注视减少，无
+法通过眼睛提取所需要的信息
+(Chita-Tegmark, 2016; Falck-Ytter, Bolte, &
+Gredeback, 2013; Falck-Ytter & von Hofsten, 2011; Papagiannopoulou, Chitty,
+Hermens, Hickie, & Lagopoulos, 2014)，但这些眼动证据大部分都来自于被动观察范
+式，且基于对陌生面孔的加工。部分带有明确任务的研究(如，要求被试区分面孔)
+则发现ASD 儿童的眼动加工模式无损(Chawarska & Shic, 2009; Fedor et al., 2018;
+Wilson, Palermo, & Brock, 2012)。研究者强调实验内容对眼睛注视的影响，因此，
+实验4 将采用被动和主动范式，探究ASD 儿童自我面孔的眼动加工模式。
+4.1 实验3 自闭症儿童融合自我面孔的识别和眼动加工模式
+4.1.1 实验目的及假设
+研究一指出ASD 儿童在4-5 岁间(平均心理年龄3.8 岁) 已普遍发展出镜像自
+我认知能力，本实验进一步探究ASD 低龄儿童身体自我(自我面孔) 的认知和眼
+
+===== PAGE 54 =====
+4 研究二自闭症儿童身体自我认知及眼动加工模式
+42
+动加工模式。应用面孔融合技术(morphing technique) 和眼动追踪设备，探究其对
+含有不同比例自我面孔的识别及眼动加工模式与对照组表现的差异。
+4.1.2 研究方法
+4.1.2.1 被试
+三组儿童参与本实验，包括28 名ASD 儿童(26 名男性：2 名女性，范围= 4-7
+岁)，29 名生理年龄匹配的TD 儿童(27 名男性：2 名女性，范围= 4-6 岁)，及26
+名心理年龄匹配的TD 儿童(24 名男性：2 名女性，范围= 3-4 岁)。其中，4 名
+ASD 儿童由于无法口头报告识别答案和无法继续完成实验(如，哭闹，不愿意继
+续) 被剔除，总共5 名对照组(4 名生理年龄匹配TD 和1 名心理年龄匹配TD) 被
+试因为极端眼动数据而被剔除。最后纳入分析的有ASD 组24 名，心理年龄和生
+理年龄匹配TD 组各25 人。ASD 儿童从当地医院（自闭症干预中心）招募而来，
+由获取临床资格证的专科医生(也是获得ADI-R 操作认证的研究员)，依据美国精
+神障碍诊断手册第五版(DSM-5) 和多年的经验进行诊断，并通过标准化测试进一
+步评估：ADI-R 和CARS (详情见表1)。心理年龄由皮博迪图片词汇测试(Peabody
+Picture Vocabulary Test, PPVT) (Dunn & Dunn, 2007) 进行评估，其他测试包含心理
+教育评估量表(the Psychoeducational Profile 3rd ed., PEP-3; Schopler et al. 2005)。
+TD 组被试通过学校附属幼儿园招募而来，对照组儿童及其家族没有精神障碍史，
+且没有任何心理障碍疾病或者行为的异常。所有被试视力正常，本实验不包括戴
+眼镜或做过视力矫正的儿童。父母或其主要照料者签署知情同意书，受试者的个
+人身份信息(如，自我面孔图片) 将被完全保密。被试信息见表6。
+表6. 被试的人口统计信息状况
+测量内容
+ASD
+(n=24)
+语言能力匹配TD
+(n=25)
+生理年龄匹配TD
+(n=25)
+P 值
+(ASD vs. TDs)
+性别(男:女)
+年龄(月)
+心理年龄a
+CARSb
+22:2
+61.63 (4.75)
+52.90 (8.35)
+33.70 (1.79)
+23:2
+49.20 (2.03)
+56.51 (7.09)
+--
+23:2
+62.04 (5.24)
+78.12(13.66)
+--
+--
+VQ: < 0.001; CA: 0.773
+VQ: 0.139; CA: < 0.001
+ADI-Rc
+社交互动
+19.35 (4.35)
+--
+--
+--
+语言交流
+14.34 (3.97)
+--
+--
+--
+重复刻板动作
+D scaled
+4.61 (2.65)
+2.46 (0.87)
+--
+--
+--
+--
+--
+--
+注：a 心理年龄由皮博迪图片词汇测试-IV (PPVT-IV; Dunn & Dunn, 2007) 评估；bCARS = 自闭症儿童评定量表；cADI-R 由具有资
+格证的临床医生操作; dD scale 是指36 个月之前出现的显著发育异常。
+
+===== PAGE 55 =====
+4 研究二自闭症儿童身体自我认知及眼动加工模式
+43
+4.1.2.2 实验设计
+采用面孔识别范式，组内变量是融合比例(60%, 80%, 100%)，面孔类别(自我，
+熟悉，陌生人) 和面部特征(眼，口，鼻)，组间变量是组别(ASD, 心理年龄匹配
+TD，生理年龄匹配TD)。实验采用自我-熟悉人融合，自我-陌生人融合方式进行多
+方面探讨。熟悉人-陌生人融合作为参考刺激，判断其识别能力是否受熟悉性影响。
+4.1.2.3 实验材料
+每个被试的面孔材料都是独立制作，包含三个阶段。首先，在同一地方不同时
+间拍摄两张被试的正面照片。为了避免由于重复曝光而引发的熟悉效应，选取了
+两名不同熟悉人和两名陌生人的面孔照片。熟悉人面孔选取的是被试较亲近的同
+学（至少认识一年，且工作日每天在一起7 小时左右）。其熟悉度由治疗师根据
+日常观察进行判断。陌生面孔选取年龄和性别匹配从未见过的面孔。随后，所有
+照片使用Adobe Photoshop 软件进行编辑，匹配亮度，并剪裁图片仅保留面部信息，
+去除视觉线索（如，头发，痣，斑点）。所有面孔图片都保留了生态有效性，没有
+经过灰度处理。因为预实验中，我们发现ASD 幼儿在识别灰度面孔上存在难度。
+最后使用Fanta-morph 软件生成三种类型的融合面孔：自我-熟悉融合面孔，自我-
+陌生人融合面孔，以及熟悉人-陌生人融合面孔。总之，两张被试的自我面孔图片
+(拍摄于不同时间点) 将分别与两张熟悉面孔和陌生面孔融合，加上两张熟悉面孔
+与两张陌生面孔的融合，形成6 组面孔序列，包含24 张变形面孔(按20%，40%，
+60%，80%提取) 和6 张原始面孔，总共30 张图片刺激。融合面孔示意图见图6B。
+图6. 面孔识别任务。（A）任务流程和面孔感兴趣区（AOIs）。为了吸引幼儿的注意，十字注视点用玩具车图
+片替代；（B）实验中使用的融合面孔的示例图。所用面孔并非本实验参与者，面孔图的使用得到了父母应允。
+
+===== PAGE 56 =====
+4 研究二自闭症儿童身体自我认知及眼动加工模式
+44
+4.1.2.4 实验程序
+在面孔识别的过程中，被试坐在距离23 寸液晶显示器约60 厘米的位置。眼
+动仪使用的是Tobii公司生产的TX300（300Hz, 1920 × 1080像素），凝视精度为0.4°。
+眼动采集软件是配套的Tobii studio，用于呈现面孔刺激，执行5 点校准，定义面
+孔感兴趣区(area of interest, AOI)。校准时使用的目标点为卡通小猫，动态的且能
+发出声音，从而吸引儿童的注意。校准过程将重复进行直到满意为止。在正式实
+验开始前，研究者会通过口头陈述，将实验任务解释一遍，确认被试明白任务要
+求。随后进行6 个试次的练习试验，其中包含3 张原始面孔，以确保低龄儿童(尤
+其是ASD 儿童) 能够区分原图条件下的面孔类别。
+通过校准后开始完成实验任务。被试需要区分呈现的融合面孔是属于“自我”，
+“同学”，还是“陌生人”，其口头回答由两名研究者手动记录。实验刺激包含30 张
+彩色面孔图片，每个面孔在显示器中央(视觉角度～8.6 × 10.5°) 的白色背景上显
+示5s。刺激随机呈现，被试在图像消失后给予答案。刺激间的间隔没有明确的时
+间限制(图6A)。被试口头回答完问题后，研究者按任意键开始下一个试次。每个
+刺激的开始前出现的十字注视点由一个玩具小汽车替代，以吸引孩子们的注意力。
+4.1.2.5 实验分析
+当前研究使用R-studio 软件Quickspy 里的logistic function 函数拟合出每个被
+试的心理测量曲线图(psychometric curve)。每组按不同融合比例、不同面孔反应
+率的平均值生成一个心理曲线图，采用以下两个指标比较三组儿童对融合自我、
+他人和陌生人面孔的识别表现：首先是面孔判断偏差(face judgement bias)，即50%
+比例下被试的识别表现，判断其50%反应率下偏向融合序列里的哪一个面孔；第
+二个指标是曲线图的斜率(steepness)，斜率越陡表明面孔身份的判断越精准。面
+孔正确率的判断是根据融合占比例来的，例如，40%自我-60%熟悉人的融合面孔，
+其正确回答应该是“熟悉人”。另外，我们还进一步探究了融合方式(如，60%自
+我面孔是由自我-熟悉人和自我-陌生人融合而成) 对正确率的影响。对面孔识别的
+分析应用了混合设计方差分析(mixed-design ANOVA)，Kruskal-Wallis 和独立样本
+T 检验。事后检验应用了Bonferroni 校正。
+眼动数据的分析基于总注视时间长度(total fixation duration, TFD) 进行计算。
+本实验选取最为广泛使用的面部特征（眼睛、鼻子、嘴巴）作为AOIs，常用于探
+索面孔的加工模式。根据前人研究方法，通过算出每个AOI 所占面孔总注视时长
+的百分比，来避免由于被试间总注视时常不一致而对分析结果产生的偏差。在融
+合序列中，高于或等于60%占比例的融合面孔被归纳为某一面孔，因此，每类面
+孔的融合占比例为60%，80%，100% 三个水平。采用3 (面孔类别：自我，熟悉
+
+===== PAGE 57 =====
+4 研究二自闭症儿童身体自我认知及眼动加工模式
+45
+人，陌生人) × 3 (融合水平：60%，80%, 100% ) × 3 (面部特征：眼口鼻) × 3 (组别：
+ASD，生理年龄匹配TD，心理年龄匹配TD) 混合设计方差分析。另外，我们应
+用Pearson 相关分析考察不同感兴趣区的总注视比例与识别准确率之间的关系。所
+有数据应用SPSS 25 和R studio 软件(版本1.4；1717) 进行统计分析。
+4.1.3 实验结果
+4.1.3.1 面孔识别
+被试需完成融合面孔识别任务，其结果采用心理曲线图(psychometric curve)
+的指标进行分析。被识别为“自我”，“熟悉人”，或“未知” 面孔的反应比例均随
+着融合比例的函数而递增，也就是说，每个面孔类别在融合比例为100%的时候反
+应率最高，而在占比率为60% (最为模凌两可的条件) 时最低。我们运用logistic
+function 计算出各类面孔50%反应率所对应的融合比例作为探索指标之一。混合设
+计方差分析结果发现，面孔类别的主效应显著，F (2, 142) = 5.766, p < 0.01, η
+2
+p =
+0.075, 面孔类别和组别间的相互作用显著，F (4, 142) = 5.531, p < 0.001, η
+2
+p = 0.135。
+事后检验采用Bonferroni 校正发现，在识别融合自我和熟悉人面孔时，ASD 组和
+两个对照组差异不显著(ps > 0.05)；然而，ASD 儿童对陌生面孔50%的反应率(M
+± SD = 56.11 ± 8.94%) 显著高于对照组(心理年龄匹配TD: 48.37 ± 7.08%, t (1,
+47)  = 3.366, p = 0.002;
+生理年龄匹配
+TD: 44.84 ± 7.82%, t (1, 47) =
+4.702, p = 0.001), 表明ASD 儿童在区分50%陌生-熟悉人融合面孔时，其边界线更
+靠近陌生人。也就是说，更倾向于将陌生面孔判断为“自我”或“熟悉人” (见图7)。
+图7. 心理曲线图
+
+===== PAGE 58 =====
+4 研究二自闭症儿童身体自我认知及眼动加工模式
+46
+把心理曲线图的斜率作为因变量指标探索组间识别差异时，我们应用
+Kruskal-Wallis 进行检验(数值非正态分布)。结果发现，ASD 儿童在“自我” 和“熟
+悉” 面孔识别时，其心理曲线图斜率和两个对照组均没有差异。但在判断陌生面
+孔时，其斜率显著低于两个对照组(心理年龄匹配TD: t = 4.363, p < 0.001; 生理年
+龄匹配TD: t = 2.920, p < 0.01, Bonferroni 校正)。结果说明ASD 儿童在判断自我和
+熟悉面孔时，其识别表现趋于正常，而识别陌生面孔时敏感度和准确性较低。
+4.1.3.2 融合方式对识别的影响
+过往研究指出，个体在识别熟悉-陌生人融合面孔比两个陌生面孔之间融合所
+花费的时间更长，且出错率更高(Chauhan, Kotlewska, Tang, & Gobbini, 2020)。本
+实验对面孔刺激同样采用了不同的融合方式，如，60%自我面孔，是由自我-陌生
+人以及自我-熟悉人融合而来。因此，我们将探究融合方式是否会影响ASD 和TD
+儿童对自我面孔识别的正确率。采用重复测量方差分析，探索其在不同融合方式
+下对自我面孔-他人面孔的识别表现，其中，100%面孔为未融合过的原始面孔因而
+不加入分析，自变量融合水平为60%，80%。
+自我面孔的分析结果发现，组别的主效应不显著，F (2, 71) = 0.371, p = 0.692,
+η
+2
+p = 0.010, 融合水平的主效应显著，F (1, 71) = 77.408, p < 0.001, η
+2
+p = 0.522，即
+80%自我面孔的正确率显著高于60%自我面孔，以及融合方式主效应显著，F (1, 71)
+= 60.874, p < 0.001, η
+2
+p = 0.462，即自我-陌生人融合的正确率显著高于自我-熟悉人
+融合。同时，我们发现了融合水平与融合方式之间的交互作用显著，F (1, 71) =
+23.544, p < 0.001, η
+2
+p = 0.249。经Bonferroni 校正事后检验发现，无论是在哪个融合
+水平，自我-陌生人融合面孔的正确率均比自我-熟悉人融合面孔高(见图8A)。对
+于熟悉面孔的分析，其结果和自我面孔结果相似，组别主效应不显著，F (2, 71) =
+0.879, p = 0.420, η
+2
+p = 0.024, 融合水平的主效应显著，F (1, 71) = 71.616, p < 0.001,
+η
+2
+p = 0.502，即80%自我面孔的正确率显著高于60%自我面孔，以及融合方式主效
+应显著，F (1, 71) = 8.269, p < 0.01, η
+2
+p = 0.104，即熟悉人-陌生人融合的正确率显
+著高于熟悉人-自我融合(见图8B)。此外还发现融合水平与融合方式的交互作用显
+著，F (1, 71) = 7.898, p < 0.01, η
+2
+p = 0.100，指出60%熟悉人-自我融合面孔的识别
+率优于60% 熟悉人-陌生人面孔。值得重点说明的是，陌生面孔的分析结果发现，
+组别主效应显著，F (2, 71) = 19.363，p < 0.001, η
+2
+p = 0.353，即ASD 儿童识别陌生
+面孔的正确率显著低于其他对照组，融合水平主效应显著，F (1, 71) = 30.879, p <
+0.001, η
+2
+p = 0.303，同时还发现这两个因素之间的交互作用显著，F (2, 71) = 7.462, p
+< 0.01, η
+2
+p = 0.174。事后检验分析结果发现，无论在哪种融合方式，ASD 儿童在识
+别60%陌生人面孔均显著差于TD 组(见图8C)。
+
+===== PAGE 59 =====
+4 研究二自闭症儿童身体自我认知及眼动加工模式
+47
+上述结果指出，在自我和熟悉面孔条件下，无论融合方式如何，ASD 儿童和
+两个对照组的识别表现无显著差异。其面孔识别困难主要表现在对陌生面孔的识
+别，尤其是在最为模糊的条件下(60% 陌生面孔)，且不受融合方式影响。
+4.1.3.3 眼动分析
+探究ASD 儿童区分自我-他人面孔时的眼动加工模式。采用混合设计方差分析，
+组内变量为面孔类别(自我，熟悉人，陌生人)，面孔特征(眼口鼻)，融合水平(60%，
+80%，100%)，组间变量为组别(ASD，心理年龄匹配TD，生理年龄匹配TD)，因
+变量为总注视时长占面孔注视总时长的占比。结果显示，组别主效应显著(ASD
+组< TD 组)，F (2, 71) = 8.471, p < 0.01, η
+2
+p = 0.193, 脸部特征主效应显著(眼睛>
+鼻子、嘴巴)，F (2, 104) = 72.794, p < 0.001, η
+2
+p = 0.506, 同时还发现了四个变量间
+的交互作用，F (16, 568) = 1.746, p < 0.05, η
+2
+p = 0.048。事后检验(Bonferroni 校正)
+结果指出，ASD 组与对照组的差异主要表现在对模糊陌生面孔眼睛部位的注视显
+著减少(心理年龄匹配TD: t (47) = -3.474, p = 0.001, Cohen’s d = 0.993; 生理年龄匹
+配TD：t (47) = -3.259, p = 0.002, Cohen’s d = 0.970)。在鼻子和嘴巴的总注视比例上，
+组间差异不显著(ps > 0.05)(见图9)。另外，两个TD 组在扫描不同融合图片的视
+觉加工模式上具有相似性。眼动结果对上述的面孔识别表现进行了补充说明，ASD
+儿童在自我面孔识别时，表现出典型的自我面孔眼动加工模式，对于眼睛注视的
+回避，主要表现在识别高模糊条件下的陌生人面孔。
+图8. 不同融合方式面孔识别的正确率
+
+===== PAGE 60 =====
+4 研究二自闭症儿童身体自我认知及眼动加工模式
+48
+4.1.4 讨论
+本实验通过融合技术操纵面孔感知的难度，在更大范围内考察了ASD 儿童自
+我面孔的识别能力，以及他们在区分自我-他人面孔时的眼动加工模式。实验结果
+表明，ASD 儿童表现出典型的自我面孔识别和识别时的眼动加工模式，然而，在
+融合陌生面孔的判断上则表现出显著的不足。这种识别能力受损可能归因于注视
+模式异常，与TD 组相比较，ASD 组在识别模糊的陌生面孔时表现出显著的眼睛
+注视减少。两组对照组的注视模式均不受面孔类型和融合水平影响—他们始终在
+眼睛上表现出比其他面部区域更高的注视时长。由此可见，ASD 低龄儿童具有选
+择性面孔识别困难，可能与对其加工模式异常有关。
+我们发现ASD 儿童在识别模糊自我面孔时，无论融合的对象是熟悉还是陌生
+面孔，其表现均和两组对照组一致，说明ASD 儿童具备对自我面孔记忆的心理表
+征，从简单到精细自我面孔的加工，其表现呈正常化发展趋势。而ASD 儿童在识
+别模糊陌生面孔上存在困难，无论融合的对象是熟悉还是陌生面孔。其决策边界
+(50% 反应率)更靠近陌生面孔，在识别过程中出现强烈的熟悉/自我面孔偏差。心
+图9. 不同面孔和融合水平下ASD 和TD 儿童对AOIs 的平均注视时长
+
+===== PAGE 61 =====
+4 研究二自闭症儿童身体自我认知及眼动加工模式
+49
+理曲线图斜率的结果发现，在识别陌生面孔时，ASD 儿童具有较浅的面孔类别边
+界(shallower category boundary)，指出ASD 儿童在陌生面孔识别上存在困难且具
+有更多的不确定性。与早期研究(大多基于陌生面孔) 结果相似，即与对照组相比，
+ASD 个体识别陌生面孔的表现更差，特别是需要对面孔进行精细加工(Tang et al.,
+2015; Weigelt, Koldewyn, & Kanwisher, 2012)。由于在识别自我和熟悉面孔时没有发
+现组间差异，那么，陌生面孔识别受损的结果可以解释为对新面孔存在非典型性
+面孔编码(Pellicano, Jeffery, Burr, & Rhodes, 2007; Rhodes, Jeffery, Taylor, & Ewing,
+2013)。此外，在模凌两可的识别条件下，决策更多的取决于对此面孔记忆的心理
+表征，而不是所呈现刺激的物理特征，说明ASD 儿童在创建和提取自我/熟悉面孔
+的物理表征上可能未受损，但对于陌生面孔则存在困难，从而导致ASD 儿童在判
+断模糊陌生面孔时犯更多的错误。对于ASD 低龄儿童来说，自我/熟悉和陌生的面
+孔识别差异揭示了早期面孔持续暴露的重要性。
+大量累积证据表明了眼睛在面孔识别中的重要性(Itier, Alain, Sedore, &
+McIntosh, 2007; Laidlaw & Kingstone, 2017)。本实验探究了ASD 儿童对融合面孔进
+行身份判断时的眼动加工模式。结果发现，虽然ASD 组总体上表现出对眼睛的注
+视有些许降低，但仅在模糊陌生面孔识别时与对照组才达到显著性差异。这一结
+果与面孔识别结果相辅，即ASD 儿童在模糊陌生面孔识别上存在困难。该结果说
+明ASD 儿童在面孔识别期间眼睛回避的主要原因更多与动机以及注意力参与程度
+有关，而不是能力上的缺陷导致。自我/熟悉面孔可能从一定程度上增强了ASD 儿
+童的社交动机，促进了熟悉面孔的加工，从而导致其接近正常或正常的表现。值
+得说明的是，ASD 儿童对鼻子和嘴巴的注视时长和TD 组相当（详情见图9），表
+明他们仍将注意力分配到模糊陌生面孔的面部特征上，但减少了向上的注视，即
+眼睛的区域。可能是因为该面孔与熟悉面孔相似，引起ASD 儿童的不安，从而避
+免直视此类面孔的眼睛以减轻不适感，进而影响到面孔识别的准确性。来自神经
+影像学研究同样支持这一解释，有研究发现，ASD 个体杏仁核的激活与眼睛注视
+之间, 以及杏仁核与梭状回面孔区(Fusiform face area, FFA) 存在正相关关系
+(Dalton et al., 2005; Kliemann, Dziobek, Hatri, Baudewig, & Heekeren, 2012)，表明杏
+仁核可能通过眼睛注视方向来影响FFA (George, Driver, & Dolan, 2001)。
+本实验利用面孔融合和眼动追踪技术，探究了ASD 儿童对自我面孔认知及眼
+动加工模式，表明即使在模凌两可的条件下，ASD 儿童仍然能够识别出自我和熟
+悉人面孔，其表现和心理年龄匹配TD 以及生理年龄匹配TD 没有显著差异。目前
+结果补充了过往的研究发现，为ASD 儿童身体自我(对脸和身体的意识) 发展可
+能无损这一观点提供了进一步证据(Grainger, Williams, & Lind, 2014a; Lind &
+Bowler, 2009; Dawson & Mckissic, 1984)，同时首次指出ASD 低龄儿童对自我面孔
+
+===== PAGE 62 =====
+4 研究二自闭症儿童身体自我认知及眼动加工模式
+50
+的眼动加工模式趋向正常化。眼动结果表明，其对模糊陌生面孔识别时注意力有
+所缺乏，尤其是对眼睛区域，可能是导致该面孔识别异常的原因。值得说明的是，
+当前研究没有发现ASD 儿童对模糊陌生面孔识别率和其眼睛的注视时长之间存在
+显著的相关，但表现出对面孔及面孔主要特征的总注视时长减少，这可以作为未
+来研究的假设，用于解释ASD 儿童选择性面孔识别困难。该结果表明临床上所观
+察到的陌生面孔识别异常可能归因于加工动机不足或是出现主动回避行为，特别
+是眼部区域(Corden, Chilvers, & Skuse, 2008; Dalton et al., 2005; Kliemann et al.,
+2012)。总之，目前的研究建议针对ASD 儿童面孔加工异常的早期干预侧重于加强
+新面孔的加工，而非所有面孔类型。自我/熟悉面孔可用于促进面孔/情绪感知能力
+训练，ASD 低龄儿童对熟悉面孔表现出较为典型的眼动加工模式，这可能使他们
+能够适当理解面部相关线索，促进社会交互能力的发展。
+当前研究存在一些局限。首先，研究结果无法表明选择性面孔识别损伤的潜
+在机制。尚不清楚是否是增强的情绪反应导致陌生面孔的处理异常(眼神注视减
+少)。未来研究有必要基于ASD 儿童群体探索其对不同面孔加工的神经机制。另外，
+面孔识别任务需要被试进行口头反馈，实验结果是基于有语言、且功能较高的ASD
+儿童获得，不能代表自闭症谱系障碍的全部范围。最后，由于ASD 患者男多女少，
+本实验主要招募的男性儿童。先前证据表明，面孔识别存在性别差异，即女性在
+面孔识别上存在优势(Harrop et al., 2019; Rhodes et al., 2013)。未来研究应考虑
+ASD 群体异质性问题，采用更大更全面的样本进行探索。总之，当前实验发现在
+不同感知难度下，ASD 儿童能够顺利区分自我-他人面孔，且发展的年龄和生理年
+龄匹配TD 儿童无差异，说明其对自我面孔的认知呈正常发展趋势。ASD 儿童仅
+在识别模糊陌生面孔时表现出困难，同时对眼睛注视的减少。这一结果可能是由
+于在识别过程中对面孔的定向注意及动机减少的原因。本研究结果同时强调了在
+研究ASD 群体面孔的识别和加工特点时，细分面部类型以及任务难度的重要性。
+4.2 实验4 被动和主动条件，自闭症儿童对自我面孔的眼动加工
+4.2.1 实验目的及假设
+实验3 结果显示，ASD 低龄儿童在自我面孔的识别和眼动加工模式上趋于正
+常。而大量研究表明，ASD 缺乏对社会性刺激(如，眼睛) 的主动加工。因此，本
+实验采用被动和主动范式，进一步考察ASD 儿童对自我面孔的眼动加工模式。
+4.2.2 研究方法
+4.2.2.1 被试
+
+===== PAGE 63 =====
+4 研究二自闭症儿童身体自我认知及眼动加工模式
+51
+通过我校附属医院招募了28 名ASD 儿童。实验3 结果发现，ASD 儿童在自
+我面孔认知和加工上与生理年龄匹配TD 组相似，因此，本实验仅采用生理年龄匹
+配TD 儿童作为对照组，从重庆市某幼儿园中-大班招募了29 名性别与年龄匹配的
+TD 儿童。ASD 的诊断标准和对照组儿童的筛选要求与实验3 一致(见表7，其中
+三名ASD 儿童没有可用的ADI-R 测试数据)。4 名ASD 儿童因遗漏数据过多、测
+试结果不完整等原因不满足分析条件而排出。3 名TD 儿童由于采集上的技术问题
+被剔除，最后共计24 名ASD 儿童和26 名TD 儿童的数据纳入了分析。
+表7. 被试的人口统计信息状况
+统计信息
+ASD
+(n=24)
+TD
+（n = 26）
+t 值
+(ASD vs. TD)
+p 值
+(ASD vs. TD)
+性别(男: 女)
+年龄(月)
+智力水平a
+语言能力b
+CARSc
+22:2
+59.44 (6.82)
+96.84 (9.89)
+51.16 (12.25)
+34.06 (2.58)
+24:2
+62.00 (5.49)
+102.54 (7.30)
+79.15 (11.27)
+--
+--
+-1.480
+-2.348
+-8.498
+--
+--
+0.145
+0.023
+0.000
+ADI-Rd
+社交互动
+18.28 (4.01)
+--
+--
+语言交流
+14.00 (3.78)
+--
+--
+刻板动作
+D scale
+4.14 (2.63)
+2.71 (1.01)
+--
+--
+--
+--
+注：a智力水平由韦氏学龄前儿童智力量表第四版(Wechsler, 2014b); b 语言能力由皮博迪图片词汇测试-IV (PPVT-IV; Dunn &
+Dunn, 2007) 测量；cCARS = ASD 儿童评定量表；dADI-R 由具有资格证的临床医生操作.
+4.2.2.2 实验设计
+本实验采用被动(无任何明确要求)和主动范式(即要求儿童主动识别)，进一步考
+察ASD 儿童对自我面孔的眼动加工模式。其中，任务(被动，主动)、面孔类别(自
+我，熟悉人，陌生人)为自变量。眼动指标为因变量，包括以下指标：总注视时长
+占比(proportion total fixation duration, TFD)，注视点数量占比(proportion fixation
+counts，FC)，以及首次注视时长(first fixation duration, FFD)。
+4.2.2.3 实验材料
+融合面孔图片的准备，眼动数据的采集过程和实验3 一致。每个参与者分别具
+有两组相似的面部刺激，由2 张自我面孔，2 张熟悉人面孔和2 张陌生人面孔分别
+融合成，形成两组面孔图。每组各15 张，分别随机用于被动和主动范式。使用相
+似但不同的面孔，是为了避免重复观察对结果引起偏差。
+
+===== PAGE 64 =====
+4 研究二自闭症儿童身体自我认知及眼动加工模式
+52
+4.2.2.4 实验程序
+本实验使用Tobii 公司生产的TX300 眼动追踪设备(23 英寸，60cm 的观看距
+离注视角度为52.0° × 26.8°) 记录儿童在观察面孔时的注视轨迹，其像素为1920 ×
+1080，凝视精度0.4°。配套的Tobii studio 软件用于呈现刺激材料，使用带声音的
+动画图像执行五点校准，并定义了四个感兴趣区(Area of interest, AOI)：全脸、眼
+睛、鼻子、嘴巴。校准过程尽可能满足5 个点的校准合格才会开始眼动程序，该
+过程重复至达到满意程度为止。AOIs 的选择基于过往面部加工模式的常用感兴趣
+区域。先前研究指出，ASD 对眼部和面部区域的注视减少。因此，本实验对ASD
+儿童在这两个区域的表现尤为感兴趣。
+当前实验包含两个任务：被动观看和主动观看面孔，在两个任务之间有短暂
+的休息时间。每个被试的实验材料都是独立准备的，包含两组相似的面孔图，随
+机用于被动和主动条件。首先完成被动观看任务，要求他们随意观看屏幕上呈现
+的面孔刺激，并告知需要把注意力放在频幕上。每个图片刺激呈现5s，并以1s 的
+注视十字(小汽车图片代替) 分隔，试次以随机顺序呈现。在主动观看任务中，每
+个面部刺激呈现5s 后消失，研究者要求被试判断刚才所呈现的面孔相似于“自己”、
+“熟悉人”，还是“陌生人”，主试和治疗师手动记录他们的言语反馈。由于低龄ASD
+儿童语言能力较弱，其治疗师能更好的理解该儿童的语言表达。回答时间没有明
+确限制，被试回答不出来的时候，鼓励被试去猜测(和实验3 不一样的是，实验4
+不需要准确率作为分析指标)。被试回答完后，研究者按任意键开始下一个试次。
+每个试次之间的间隔取决于被试完成口头反馈的时间长短。一般来讲，被试都能
+很快的完成问答。在实验开始之前，被试被要求识别六张原始图片，确保他们能
+够命名每个面孔身份。被试被告知，如果他们不想继续参与，可以随时离开。对
+于ASD 组，他们的治疗师坐在旁边观察其情绪的变化，出现不耐烦等情绪不稳定
+表现，则实验停止。在完成主动观看任务之前，主试进行了再次的口头解释，确
+保被试完全理解实验任务，并要求被试完成6 个练习试次后开始正式实验。
+4.2.2.5 实验分析
+过往研究表明，融合面孔识别的最大准确度在60%-100%范围内(Chakraborty
+& Chakrabarti, 2015)。我们将面孔类型作为组内变量，因此，大于或等于60%占比
+例的面孔刺激将被分组在其类别下，比如，60%，80%，100% 的自我面孔将标记
+为“自我” (Chakraborty & Chakrabarti, 2015; Uddin et al., 2005)。超过30%数据丢失
+的试次被认为是不可靠的，因而不纳入最终分析。
+我们采用混合设计方差分析，先考察主动和被动条件下，ASD 儿童对面孔(全
+脸) 的注视表现。组别(ASD, TD) 作为组间变量；任务条件(主动，被动), 面孔
+
+===== PAGE 65 =====
+4 研究二自闭症儿童身体自我认知及眼动加工模式
+53
+类别(自我，熟悉人，陌生人)，融合水平(60%, 80%, 100%) 作为组内变量。接下
+来的分析涉及我们的关键假设，考察ASD 儿童对面孔的眼动加工模式是否因观看
+任务的不同而存在差异。通过感兴趣区的总注视时长(TFD) /注视点数量(FC) 除
+以整个面部图像的TFD/FC 来计算每个AOI 的TFD/FC 占比，规避了因注视总时
+长不同而导致的统计学差异，这是一种较为常用的测量方法(Meia Chita-Tegmark,
+2016; Falck-Ytter et al., 2013)。另外，我们应用了线性混合模型考察融合水平对面
+孔加工模式是否存在影响。结果显示，该预测因子在模型中不显著(眼睛: β = 0.010,
+t = 0.533, p = 0.594; 鼻子: β = 0.014, t = 1.161, p = 0.246; 嘴巴: β = - 0.013, t = -1.281,
+p = 0.200)。由于融合技术仅用于加强识别过程中眼睛的重要性，因此，本实验分
+析不纳入该变量，采用2 (组别：ASD，TD ) × 2 (任务：被动，主动) × 3 (AOIs: 眼
+睛，鼻子，嘴巴) × 3 (面孔类别：自我，熟悉人，陌生人) 重复测量方差分析。事
+后检验使用Bonferroni 校正，统计分析使用SPSS 25 和R studio 展开。
+4.2.3 实验结果
+4.2.3.1 初步分析
+首先考察两组儿童在被动和主动任务中，对频幕和十字注视区域的TFD，以及
+频幕关注比是否存在差异(详情见表8)。结果显示，两组儿童在主动和被动条件下
+对频幕的总体观看时长和屏幕关注比没有显著差异(ps > 0.05)。为了确保参与者对
+试次的持续注意，我们将十字注视区域(替换为小汽车玩具以吸引儿童的注意力)
+截取为单独的AOI 进行分析，结果发现，在被动观看面孔时，组间在十字区的TFD
+没有显著差异(p = 0.17)。然而在主动观看任务时，ASD 组比TD 组显示出更长的
+注视点观看时长(p = 0.024)，反映增强的初始注意力。
+表8. ASD 和TD 儿童不同任务关注时间表
+任务
+组别
+十字区域
+（TFD）
+屏幕
+（TFD）
+频幕注视比
+（%）
+被动
+ASD
+TD
+6.20(2.58)
+5.41(1.51)
+3.84(0.74)
+4.00(0.63)
+97.83(0.81)
+98.25(1.19)
+主动
+ASD
+TD
+6.55(2.77)
+5.10(1.24)
+3.91(0.51)
+4.05(0.62)
+98.3(0.73)
+99.1(0.88)
+t-test
+被动
+主动
+P = 0.171
+P = 0.024
+P = 0.347
+P = 0.361
+P = 0.155
+P = 0.216
+注. 十字注视区域替换为小汽车图片在频幕中心出现(960, 540 px).
+
+===== PAGE 66 =====
+4 研究二自闭症儿童身体自我认知及眼动加工模式
+54
+4.2.3.2 总注视时长(TFD)
+虽然两组儿童在观看频幕的TFD 上差异不显著，但对全脸TFD 的分析结果指
+出，组别主效应显著，F (1, 48) = 60.946, p < 0.001, η
+2
+p = 0.559，表明与TD 儿童相
+比，ASD 儿童花更少的时间注视面孔。面孔类别，F (2, 96) = 1.130, p = 0.327, η
+2
+p =
+0.023，和任务，F (1, 48) = 0.512, p = 0.478, η
+2
+p = 0.011，主效应不显著，说明面孔
+总注视时长不受熟悉度的影响，且任务条件不影响其对面孔的TFD。结果还发现
+任务条件和融合水平，F (2, 96) = 10.060, p < 0.001, η
+2
+p = 0.173，交互作用显著。与
+被动观看比较，主动观看60%融合面孔时，对面孔的TFD 有显著增长。
+采用混合设计方差分析探究两组儿童在注视对象(眼口鼻)上TFD 占比差异。
+结果发现，面孔类别主效应不显著，F (2, 96) = 2.898, p = 0.06, η
+2
+p = 0.057；组别，
+F (1, 48) = 5.935, p < 0.05, η
+2
+p = 0.110, 和面部特征，F (2, 76) = 28.634, p < 0.001, η
+2
+p
+= 0.374, 的主效应显著，且两个变量之间的交互作用显著，F (2.96) = 3.261, p < 0.05,
+η
+2
+p = 0.064，指出组别之间的差异主要存在于对眼部区域的注视。重要的是，我们
+发现组别，面孔特征及任务条件三因素交互作用显著，F (2, 96) = 7.727, p < 0.01, η
+2
+p
+= 0. 139。应用Bonferroni 的事后检验结果发现，被动观看面孔时，无论面孔类型，
+ASD 儿童(24%) 较TD 儿童(39%) 比，对眼睛的注视更少(t (1, 48) = -3.316,
+p = 0.002, Cohen’s d = 0.936) (图10A)。然而，在主动观看面孔时，对眼睛的TFD
+占比组间差异不显著(t (1, 48) = -1.272, p = 0.209, Cohen’s d = 0.357)。此外，较被动
+观看条件(23.8%) 相比，ASD 儿童在主动条件下(35.7%) 对眼睛的TFD 占比显著
+增加(t (1, 46) = -2.120, p = 0.039, Cohen’s d = 0.612)，同时对鼻子区域的TFD 占比有
+所减少(图10B)。TD 组在不同任务条件下，其对眼睛的注视没有差异(t (1, 50) =
+-0.917, p = 0.365, Cohen’s d = 0.257) (详情见图11)。结果表明，即便是最为熟悉的
+图10. ASD 和TD 儿童不同任务条件下感兴趣区的TFD 占比
+
+===== PAGE 67 =====
+4 研究二自闭症儿童身体自我认知及眼动加工模式
+55
+自我面孔，ASD 儿童在被动观察时，其对自我面孔的加工模式依旧受损。该结果
+为ASD 儿童在主动条件下对眼睛的加工动机增强提供了直接的证据。
+4.2.3.3 注视点数量(fixation counts)
+对注视点数量(fixation counts, FC) 指标的分析结果和TFD 指标结果相似，这
+与过往研究发现一致，即TFD 与FC 的表现高度相关。面孔(全脸) 的分析结果表
+明，面孔类别，F (2, 96) = 1.474, p = 0.234, η
+2
+p = 0.030，任务条件，F (1,48) = 1.243,
+p = 0.270, η
+2
+p = 0.025，主效应不显著。而融合水平，F (2,96) = 11.577, p < 0.001, η
+2
+p
+= 0.194，和组别，F (1,48) = 5.919, p < 0.05, η
+2
+p = 0.110，主效应显著。同时，任务
+条件和融合水平，F (2,96) = 16.130, p < 0.001, η
+2
+p = 0.252，以及面孔类别和融合水
+平，F (4,192) = 10.002, p < 0.001, η
+2
+p = 0.172，交互作用显著。较被动观看相比，主
+动观看过程中对60%融合面孔投入更多的注视。对原始的自我和陌生面孔的注视
+次数显著多于60%，80%融合后的( ps < 0.01)，熟悉面孔间则不存在此差异。
+图11. ASD 和TD 儿童不同任务条件下面孔注视热点图示例
+
+===== PAGE 68 =====
+4 研究二自闭症儿童身体自我认知及眼动加工模式
+56
+采用混合测量方差分析，探究两组儿童在注视对象(眼口鼻)上FC 占比发现，
+面孔类别主效应不显著。组间主效应显著，F (1,48) = 10.826, p < 0.01, η
+2
+p = 0.184，
+TD 儿童对面孔主要特征的注视程度高于ASD 儿童。面部特征主效应显著，F (1, 69)
+= 36.645, p < 0.001, η
+2
+p = 0.433，相较于其他两个面部区域，被试更多的关注眼睛区
+域。我们发现组间，任务条件，面孔特征三因素交互效应显著，F (2, 96) = 6.758, p
+< 0.01, η
+2
+p = 0.123。应用Bonferroni 事后检验发现，在被动观看条件下，无论面孔
+类别，ASD 儿童较TD 儿童比，更少的关注眼睛区域(t (1, 48) = -3.281, p = 0.002,
+Cohen’s d = -0.957)。和被动条件相比，主动条件显著提高了ASD 儿童对眼部区域
+的注视程度(t (1, 46) = -2.034, p = 0.047, Cohen’s d = -0.456)，使得ASD 和TD 儿童对
+眼睛的注视差异不显著(t (1, 48) = -1.368, p = 0.178, Cohen’s d = -0.384)。同样地，TD
+组对眼睛的注视不受任务条件影响(详情见图12)。
+4.2.3.4 首次注视时长(first fixation duration)
+为了进一步理解主动观看增加ASD 儿童对眼睛注视的深层原因，我们对首次
+注视时长(FFD) 指标进行了分析。采用2 (ASD，TD ) × 2 (被动，主动) × 3 (眼鼻
+口) × 3 (自我，熟悉人，陌生人) 混合设计方差分析。结果发现，面孔类别主效应
+不显著，F (2,96) = 2.904, p = 0.060, η
+2
+p = 0.057。组别，F (1,48) = 10.826, p < 0.01, η
+2
+p
+= 0.184，和面部特征，F (1, 69) = 36.645, p < 0.001, η
+2
+p = 0.433, 主效应显著。相较
+于其它两个面部特征，对面孔上半部分（眼睛和鼻子）的FFD 显著长于下半部分
+（嘴巴）。我们还发现组别，任务条件，面孔特征三因素交互作用显著，F (2, 96) =
+3.523, p < 0.05, η
+2
+p = 0.068。应用Bonferroni 事后检验发现，被动观看条件下，两组
+儿童对眼睛的注视没有差异(t (1, 48) = 0.890, p = 0.378, Cohen’s d = 0.282)。然而，当
+被要求对面孔进行识别时，ASD 儿童对眼睛的FFD 更长，使得组间差异达到统计
+学显著(t (1, 48) = 3.120, p = 0.004, Cohen’s d = 0.897)。这些结果表明，ASD 儿童在主
+图12. ASD 和TD 儿童不同任务条件下感兴趣区的FC 占比
+
+===== PAGE 69 =====
+4 研究二自闭症儿童身体自我认知及眼动加工模式
+57
+动观看期间眼部区域的FFD 比被动观看时更长。TD 组在不同任务条件下，眼部区
+域的FFD 未发现显著差异(p = 0.556)。
+4.2.3.5 相关分析
+我们分别对ASD 症状严重程度，与识别准确率/眼睛的注视比例进行了单独
+的相关分析(使用Spearman 的rho 非参数检验)。和实验3 结果一致，我们发现
+ASD 儿童能够成功的识别融合面孔，并且在控制语言能力后组间差异仍不显著(p
+= 0.104)。结果表明，在主动识别面孔时，其准确率与眼睛注视占比之间没有显著
+的相关性(rs = - 0.172, p = 0.420)。但自闭症症状的严重程度(CARS) 与主动观看
+面孔时对眼睛的TFD/FC 占比显著相关(rs = - 0.500, p < 0.05), 表明自闭症症状越
+严重，在进行面孔识别时看眼睛的意图越低(见图13)。在被动观看面孔时，CARS
+与眼睛的注视比例之间没有显著相关(rs = -.308, p = 0.143)。ADI-R 各分量表与眼
+睛注视之间的相关均不显著(ps > 0.05)。
+4.2.4 讨论
+本实验采用眼动追踪设备，探究ASD 儿童在被动和主动观看条件下对自我面
+孔的眼动加工模式。我们发现ASD 儿童在被动和主动观看面孔时对眼部的注视有
+显著差异，并且这种模式不受面孔熟悉度影响。ASD 组在被动观看面孔时对眼睛
+的注视减少，而被要求区分面孔时，对眼部的注视分配显著增多。对比而言，TD
+组在任何情况下都优先注视眼睛。实验3 结果指出ASD 儿童对自我面孔的识别和
+眼动加工模式可能未受损。本实验对其结果进行了补充，对眼睛注视的正常化，
+需要有明确任务要求才能达到。ASD 儿童被动观看自我面孔时对眼睛的注视依然
+存在缺陷，表明对社会性刺激加工动机的缺乏。上述结果加强了我们对ASD 儿童
+非典型目光注视机制的理解，为主动参与任务影响ASD 儿童注视轨迹提供了证据。
+图13. 自闭症严重程度与主动任务对眼睛TFD/FC 占比间的相关分析
+
+===== PAGE 70 =====
+4 研究二自闭症儿童身体自我认知及眼动加工模式
+58
+考虑到被试间个体差异对结果产生的可能影响，我们使用R studio 中的lmer4
+运用线形混合效应拟合模型再次分析了眼部的数据，模型包含组(ASD、TD)、任
+务(被动观看、主动观看)、人脸(自我、熟悉、陌生人) 作为固定效应；参与者ID
+作为随机效应(以说明在观察时个体间的依赖性)。另外，部分参与者可能比其他
+人更受实验条件的影响，为了对这类可变性建模，我们在参与者中包含了任务的
+随机斜率。该分析结果和采用混合设计方差分析一致，即组别× 任务条件间的交
+互作用显著(β = 0.10, t = 2.45, p = 0.01)，与被动观看面孔相比，ASD 组在完成面
+孔识别任务中对眼睛的注视比例有显著的提升( β = 0.12, t = 5.99, p < 0.001)，且在
+主动观看时对眼睛的注视与TD 组没有显著差异(β = 0.03, t = 1.39, p = 0.16)。
+本实验结果指出，尽管ASD 儿童在不同任务条件下，对面孔的注视总时长和
+注视点数量相似，但他们的眼动加工模式存在显著差异。与被动观看条件相比，
+当ASD 儿童被要求对面孔进行识别时，其对眼睛的TFD 占比，FC 占比，以及FFD
+都显著增加。通过有意识的将注意力从鼻子(被动观看时注视比例最高的区域) 转
+移到眼睛区域，这意味着眼睛区域周围的信息对ASD 儿童面孔识别同样重要。本
+实验结果指出ASD 儿童对眼睛注视减少并非是能力上的缺失，他们可以在明确提
+示的情况下进行主动调整，如，当任务需要眼睛区域的信息才能完成。该结果可
+以用社会动机模型(如，Chevallier et al., 2012) 进行解释, 即ASD 儿童不认为眼睛
+是有意义的社会显著刺激，导致对眼睛加工的动机减少(Dubey, Ropar, & Hamilton,
+2015)。此外，我们的研究结果支持先前的证据，即ASD 群体对眼睛注视的厌恶感
+不太可能是导致眼睛注视受损的主要原因(Kwon, Moore, Barnes, Cha, & Pierce,
+2019; Moriuchi, Klin, & Jones, 2017)，而是由于缺乏自上而下的视觉注意力调节
+(Neumann, Spezio, Piven, & Adolphs, 2006)。值得注意的是，发现该群体对眼睛注视
+表现出焦虑和厌恶的研究通常是基于ASD 青少年和成人群体(Van Steensel,
+Bögels, & Perrin, 2011; White & Roberson-Nay, 2009)。由于ASD 个体对社交困难的
+意识增加，对眼睛注视产生厌恶感可能随年龄的增长而发展。
+与大多数过往研究相比，我们的实验范式能够使我们观察到同一组ASD 儿童
+在被动和主动观看面孔条件下眼动加工模式的差异，结果表明主动参与可以作为
+眼睛注视的提示，特别在一些任务中，对眼睛的注视起着促进任务执行的重要作
+用，如，性别和面部情绪识别(Hills, Cooper, & Pake, 2013; Itier et al., 2007; Laidlaw
+& Kingstone, 2017)。一些过往研究支持这一结果，即主动参与包含明确指令的任
+务时，ASD 组和TD 组在眼睛注视上表现相似(Drysdale, Moore, Furlonger, &
+Anderson, 2017)。此外，当前研究结果与知觉功能促进化理论(Enhanced perceptual
+functioning, EPF) 之间存在一定的对称性，该理论强调较社会或更高认知过程而言，
+ASD 优先处理感知层面的加工(Mottron, Dawson, Soulieres, Hubert, & Burack,
+
+===== PAGE 71 =====
+4 研究二自闭症儿童身体自我认知及眼动加工模式
+59
+2006)。ASD 个体虽然在局部加工上存有优势，但在整体加工上并没有缺陷。也就
+是说，在被要求进行全局加工时，其可以自主调整加工策略，表明ASD 个体对视
+觉信息处理具有一定的灵活性(Hayward et al., 2012; Koldewyn et al., 2013; Lahaie
+et al., 2006)。同样，ASD 存在的眼睛注视异常可能是对社会显著性刺激加工的优
+先级缺失，而不是由于能力的缺陷或主动回避。尽管在主动面孔识别任务条件下，
+对眼睛的TFD/FC 占比组间差异不显著，但我们发现ASD 组对全脸的TFD/FC 较
+少，反映了即使在积极参与面孔相关任务时，对社会刺激的定向注视也很有限。
+此外，我们还观察到，在进行主动而非被动任务时，ASD 症状的严重程度与
+眼睛的注视比例之间存在显著的相关，这表明在面孔识别中，对眼睛注视较少的
+ASD 儿童，具有更严重的自闭症症状。过往研究指出，眼睛注视时长能够预测ASD
+个体社交障碍的严重程度
+(Black et al., 2017; Jones, Carr, & Klin, 2008; Rice,
+Moriuchi, Jones, & Klin, 2012)。然而，关于眼睛注视时长和ASD 症状的严重程度
+的相关分析依然模凌两可。有研究发现，自闭症症状的严重程度与面孔注视呈负
+相关(Dijkhuis, Gurbuz, Ziermans, Staal, & Swaab, 2019; Macari et al., 2021)，但并不
+能通过对眼睛的注视来预测(Bird, Press, & Richardson, 2011; Kwon et al., 2019)。这
+可能是由于在被动观察面孔时，即便是具有较高眼部区域注视水平的ASD 个体，
+仍然可能表现出缺乏将注意力分配到眼睛的动机。然而在进行主动任务时，为了
+促进任务的完成，ASD 个体能将注意力移到完成任务所需的显著区域。在面孔识
+别的背景下，对眼睛区域注视的减少可能作为ASD 儿童早期的一个行为标志。
+该实验有一些局限性。首先，只有那些能够口头回答面孔识别任务的儿童才
+能参与实验。因此，我们的结果无法推广到自闭症谱系障碍群体的全部范围。另
+外，我们使用裁剪的静态人脸图像来确保被试使用面孔内部特征来进行面孔识别，
+但低龄儿童也可能依赖外部特征(如，发型) 进行识别(Wilson, Pascalis, & Blades,
+2007)。未来的研究可以在更自然的环境下，比如，简单的社交互动场景，测量主
+动观看面孔时的视觉注视。最后，考虑到不同实验任务之间存在差异，其他需要
+眼睛注视的任务，如，性别或表情识别等，也应该用于检验我们的结果是否可以
+在其他的任务情境中得到验证。
+本实验采用两种不同分析方法均表明，只有当ASD 儿童自由探索面孔时，眼
+部注视减少假说才符合临床所观察到的，即便是最为熟悉的自我面孔，被动观看
+时，其眼动加工模式依旧有损。与被动观看比，主动观看面孔显著提高了ASD 儿
+童对眼部的注视，这为开发早期改善眼神注视的干预方案提供了可行性线索。结
+果还表明，识别面孔时对眼睛的注视程度与自闭症严重程度呈负相关。因此，在
+面孔识别过程中对眼睛区域的注视情况可作为早期严重程度判断的一个潜在标记。
+
+===== PAGE 72 =====
+
+===== PAGE 73 =====
+5 研究三自闭症儿童心理自我的加工机制及自我相关效应
+61
+5 研究三自闭症儿童心理自我的加工机制及自我相关效应
+研究二结果表明，ASD 儿童在自我面孔的识别和眼动加工模式上，表现出偏
+向正常化的发展趋势。许多研究者指出，对自我认知的探索需要从多方面自我的
+加工入手(Sugiura, 2013)。除了被大量探究的自我面孔以外，自我名字是区分自我
+与他人的重要符号；作为自传体信息的重要组成部分，对其的加工属于一种高级
+认知加工，是表征心理自我加工的有效方式(Carmody & Lewis, 2006)。无论在什
+么年龄段(Mandel et al., 1995; Mandel-Emer et al., 2003; Nadig et al., 2007; Newman,
+2005) 和背景条件(嘈杂: Newman, 2005; 睡眠: Perrin, 1999)，自我名字具有高敏感
+性和唤醒度，相对于他人名字能更快的捕获个体的注意，并得到优先及更高层次
+的精细加工。听到自己名字时，更多注意力资源集中在自我名字出现后的任务上，
+有助于促进对任务的深入加工，从而提高任务表现；反之，在陌生名字条件下，
+更多的注意资源被分配到解读陌生的名字信息中，从而降低对任务刺激的关注
+(Kaida & Iwaki, 2018)。这可能是其他名字条件下任务表现相对较差的原因，如，
+延长的反应时。自我名字的加工优势在视觉和听觉通道上，行为和脑神经研究上
+得到了重复证实(Humphreys & Sui, 2016; 王芳., 杨红升., & 顾念君., 2014)。
+自我名字除了诱发早期注意的加工，同时在晚期阶段也会占用更多的注意资
+源(Holeckova et al., 2006; Tateuchi, Itoh, & Nakada, 2012)。大量研究表明，自我名
+字诱发的P3 波幅显著高于他人名字。P3 波幅与注意分配、记忆需求、和刺激所赋
+予的情绪价值密切相关(Dietrich et al., 2001; Polich, 2007)，说明人们对自我名字分
+配了跟多的注意资源和更强的情绪反应。有研究指出晚期LPP 成分与自我相关信
+息认知加工有关(Eichenlaub et al., 2012)；P2 和N250 早期成分，在使用视觉刺激
+呈现名字时表现出对自我名字的敏感性(Tacikowski, Cygan, & Nowicka, 2014;
+Tacikowski et al., 2011)；P1/N1 成分在听觉和视觉通道上，自我名字与他人名字可
+能没有差异(Holler et al., 2011; Perrin et al., 1999; Perrin et al., 2006; Tacikowski et
+al., 2014)。ASD 儿童对自我名字缺乏稳定的行为反应，也可能受动机、注意力等
+因素影响。利用ERP 技术可以在行为反应缺失的情况下，考察ASD 儿童对自我名
+字加工的认知神经机制。过往基于ASD 成人自我名字加工的ERP 研究(Cygan,
+Tacikowski, Ostaszewski, Chojnicka, & Nowicka, 2014; Nowicka et al., 2016；Nijhof et
+al., 2018)指出，该群体在自我名字加工上存在缺陷；仅一篇研究基于ASD 儿童群
+体，Thomas 等人(2019) 指出ASD 和TD 儿童均表现出自我名字的加工优势。本
+研究通过两个ERP实验，探索ASD 低龄儿童心理自我的加工机制及自我相关效应。
+实验5 采用唤名范式探究ASD 儿童对自我名字加工的神经机制。实验6 采用“唤
+名-注意” 范式探究其自我相关效应，即自我名字影响物品图片加工的时间进程。
+
+===== PAGE 74 =====
+5 研究三自闭症儿童心理自我的加工机制及自我相关效应
+62
+5.1 实验5 自闭症儿童听觉自我名字认知神经机制：基于ERP 的研究
+5.1.1 实验目的及假设
+ASD 儿童在早期就缺乏对自我名字稳定的行为反应，这一能力的受损严重影
+响社会交互能力的发展，被认为是导致其社交和语言异常的潜在原因之一。为了
+更好的理解ASD 低龄儿童心理自我的加工机制。本实验采用ERP 技术，将自我名
+字作为心理自我线索，探究ASD 低龄儿童对自我名字加工的动态时间进程特点。
+5.1.2 研究方法
+5.1.2.1 被试
+本实验共招募20 名ASD 男性儿童，和18 名年龄与性别匹配的TD 儿童（被
+试基本信息见表9）。其中，ASD 患者从本市残联指定自闭症康复机构招募，对照
+组通过广告宣传招募而来。实验开展前，每个ASD 儿童均由临床专科医师，依据
+《精神障碍诊断和统计手册》第五版(DSM-5) 进行过正式诊断，且除自闭症外不
+存在其他精神类疾病及发展障碍。由于国内大部分自闭症干预机构对《自闭症诊
+断和观察量表》以及《自闭症诊断访谈量表》尚未广泛使用，本实验采用自闭症
+行为量表(the Autism Behavior Checklist, ABC) (Volkmar et al., 1988)，自闭症儿童
+心理教育评核第三版(PEP-3)，以及皮博迪图片词汇测试(Peabody Picture
+Vocabulary Test, PPVT) (Dunn & Dunn, 2007) 作为辅助诊断和评估量表。对照组儿
+童经过家长和老师的报告，确认无智力、多动等行为异常和家族精神病史。在实
+验过程中，5 名儿童无法配合完成实验任务而被排除，其原因包括2 名ASD 儿童
+排斥佩戴脑电帽，2 名ASD 儿童突发哭闹终止实验，1 名TD 儿童失去耐心。此外，
+有5 名被试未达到足够的叠加平均数量而被排除，有效完成实验任务的共有28 人，
+分别为14 名ASD 和14 名TD 儿童，组间年龄差异不显著，t (1 26) = 0.151, p = 0.881。
+家长签署知情同意书，在不打扰被试的前提下，陪同参与整个实验过程。
+表9 被试的基本信息
+组别
+N
+生理年龄(月)
+PPVT
+ABC
+CARS
+ASD
+14
+57.36 (12.35)
+45.95 (9.71)
+64.5 (10.98)
+34.70 (1.89)
+TD
+14
+56.57 (14.10)
+-
+-
+-
+5.1.2.2 实验材料
+选用被试自己的名字和一名陌生人姓名为听觉刺激材料。每个被试的材料与
+个体信息相匹配。有证据表明，与自己姓氏相同的陌生人也同样可以引发自我相
+
+===== PAGE 75 =====
+5 研究三自闭症儿童心理自我的加工机制及自我相关效应
+63
+关信息的加工。因此，自我和他人姓名除了在性别信息和名字长度进行了匹配，
+同时也选取了发音完全不同的姓氏。随后，父母/照料者和老师给3 个陌生姓名进
+行打分，选其中最新颖的1 个名字作为陌生人名字材料。听觉刺激材料由同一女
+性声音录制，且被试不熟悉此声音。然后使用Goldwave 软件以采样频率为44.1kHZ，
+采样精度32bit, 单通道，录制音量70dB SPL，并对音高、响度、持续时间进行编
+辑。听觉刺激长度统一为1000ms，不同名字刺激的平均长度差异不显著(ASD：t
+(1, 26) = 0.913, p = 0.370；TD：t (1, 26) = -1.360, p = 0.185)。
+5.1.2.3 实验设计与程序
+本实验采用名字类别(自我名字，陌生人名字) × 组别(ASD，TD) 重复测量
+方差分析，因变量指标是不同条件下叠加所选电极点平均后的波幅。正式开始实
+验前，被试由家长/治疗师陪同，在安静隔音的房间里进行玩耍。主试将提前录制
+好的实验材料进行核对，待被试熟悉环境后展开实验。实验刺激使用E-prime 软件
+被动在被试双耳随机呈现，音量大小根据每个被试的舒适度进行调节。考虑到低
+龄儿童的专注时长有限，尤其是ASD 患者，因而整个任务分为4 block, 每个block
+包含30 个试次，总共120 个试次，其中自我和陌生人名字各60 试次。Block 间的
+休息时间根据儿童的状态约为2-3 分钟。每个声音刺激之后，频幕上随机呈现不同
+名字条件进行过匹配的图片刺激，包含风景、家具等，用以吸引被试的注意，使
+得其能够顺利完成实验。儿童被告知需要安静的坐在电脑桌前聆听不同的声音刺
+激，认真完成后才能得到小汽车作为奖励。实验流程图见图14。
+5.1.2.4 数据采集与分析
+采用Brain Products 公司脑电记录仪(64 导电极帽) 记录EEG 信号，采样率
+为500Hz，在线参考电极点为FCz，接地点在FPz 和Fz 电极点的中间。在被试右
+眼眼眶上约1cm 处安置电极记录垂直眼电(VEOG)。电极点头皮电阻均保持在10kΩ
+图14. 实验流程图及过程
+
+===== PAGE 76 =====
+5 研究三自闭症儿童心理自我的加工机制及自我相关效应
+64
+以下。本实验采用EEGLAB 对所采集的数据进行预处理，步骤包括重参考(以双
+侧乳突平均值为参考)、滤波(0.1～40Hz)、去伪迹、分段(刺激出现前200ms 到
+1000ms)、基线矫正、剔除坏段和叠加平均。在不同条件下，可用的试次范围在20-60
+间(ASD：自我名字平均试次(M)= 36.42；陌生人名字M = 33.40；t (1, 26) = 0. 442, p =
+0.662; TD：自我名字M = 36.43；陌生人名字M = 35.6；t (1, 26) = 0. 319, p = 0.752)。
+参照过往研究结果以及本实验拓扑图，我们选取的成分和时间窗为：N1 (50 -
+120cm), P2 (160 - 220ms), P3 (230 - 350ms), LPP (720 – 1000ms)。选取以下电极点进
+行分析：额叶区(左侧：F3, F7, AF3, AF7; 右侧：F4, F8, AF4, AF8)，以及前额中
+央区域(C3, C4, FC3, FC4, FCz, Cz) (图15)。所选取电极的平均值作为每个脑区的
+计算数值。本实验对名字类别(自我名字，陌生人名字) × 组别(ASD，TD) 进行
+重复测量方差分析。对于N1 成分，被试内因素脑半球(左侧vs. 右侧) 被包括在
+分析之内。事后检验应用Bonferroni 校正。统计结果采用Greenhouse- Geisser 矫
+正p 值，显著水平选用< 0.05，效应值使用η
+2
+p。统计分析在SPSS 25 上完成。
+5.1.3 ERP 结果
+N1: 结果发现，组别、名字类别和脑半球主效应均不显著；组别和名字类别
+的交互作用显著，F (1, 26) = 5.762, p < 0.05, η
+2
+p = 0.181. 应用Bonferroni 校正的事
+后检验结果发现，ASD 组对自我名字比陌生人名字在左侧额叶区诱发出更大的N1
+波幅(左侧: t (1, 26) = -2.796, p = 0.010, Cohen’s d = 1.055; 右侧: (t (1, 26) = -1.548,
+p = 0.134, Cohen’s d = 0.586)。TD 组没有发现此差异(ps > 0.05) (见图16)。更大的
+N1 可能反映了对自我名字具有一定的熟悉性。
+图15. ERP 电极点的选取
+
+===== PAGE 77 =====
+5 研究三自闭症儿童心理自我的加工机制及自我相关效应
+65
+P2: 根据已有研究和对ERP 平均波形的观察，我们发现TD 组在P2 成分上，
+自我和陌生人名字可能存在差异。然而结果发现，组别F (1, 26) = 0.368, p = 0.549,
+η
+2
+p = 0.014, 名字类别F (1, 26) = 0.901, p = 0.351, η
+2
+p = 0.033，的主效应均不显著；
+组别和名字类别交互作用不显著，F (1, 26) = 2.479, p = 0.127, η
+2
+p = 0.087。
+P3: 对前额中央区域230-350ms 时间区间内的平均波幅进行混合设计方差分
+析。结果发现，无论是组别还是名字类别，主效应均不显著，但这两个因素之间
+的交互作用显著，F (1, 26) = 4.668, p < 0.05, η
+2
+p = 0. 152。应用Bonferroni 校正的事
+后检验结果表明，与陌生人名字相比，TD 儿童对自我名字表现出更大的P3 波幅(t
+(1, 26) = 2.174, p = 0.030, Cohen’s d = 0.865)；而ASD 组则缺乏此差异(t (1, 26) =
+-0.515, p = 0.611, Cohen’s d = 0.221)。组间差异仅存在于自我名字的加工，表明ASD
+儿童自我名字诱发的P3 波幅显著小于对照组(详情见图17)。该结果为ASD 儿童
+听到自我名字的非典型性神经反应提供了证据。
+图16. ASD 和TD 组在N1 波幅的表现
+图17. ASD 和TD 组在P3 和LPP 波幅的表现
+
+===== PAGE 78 =====
+5 研究三自闭症儿童心理自我的加工机制及自我相关效应
+66
+LPP：组别、名字类别主效应不显著，但组别和名字类别交互作用显著，F (1,
+26) = 4.265, p < 0.05, η
+2
+p = 0. 141)。应用Bonferroni 校正的事后检验发现，TD 儿童
+在听到自我名字后诱发的LPP 波幅显著大于陌生人名字(t (1, 26) = 2.443, p = 0.022,
+Cohen’s d = 0.929)；而ASD儿童在自我名字和他人名字的加工上表现相似(t (1, 26)  =
+- 0.224, p = 0.824, Cohen’s d = 0.092)。
+综上，对于ASD 儿童，自我名字比他人名字仅在N1 成分上诱发出了较大波
+幅，这可能是ASD 儿童对自我名字具备熟悉性。在TD 组中，自我名字在P3 和
+LPP 波幅上均表现出较强的神经反应，表明对自我名字得到更多的注意力分配，
+较他人名字而言，对自我名字的加工具备优势。
+5.1.4 讨论
+本实验采用ERP 技术探究了ASD 儿童对自我名字加工的动态时间进程。我们
+未发现ASD 儿童在自我和陌生人名字的认知加工上存在显著差异，即加工自我和
+陌生名字时在P3 和LPP 成分上表现出相当的波幅；而TD 儿童，自我名字比陌生
+名字诱发了更大的P3 和LPP 波幅(Folmer & Yingling, 1997; Holeckova et al., 2006;
+Tacikowski et al., 2014; Tacikowski et al., 2011; Tateuchi et al., 2012)，反映了在加工
+自我名字时有更多的注意资源以及高级认知功能的参与，而ASD 组则缺乏此效应，
+其听觉自我名字加工的异常，主要表现在中/晚期阶段。本实验支持过往假设，即
+ASD 群体在心理自我的加工存在异常(Lind, 2010; Lombardo et al., 2007; Williams,
+2010)，在提取自我相关知识上存在缺陷，以及较少的认知资源参与到自我名字的
+加工(Nijhof et al., 2018)。
+尽管在中晚期加工阶段，ASD 儿童在自我和陌生人名字加工上相似。但在早
+期阶段，与陌生人名字相比，自我名字诱发出更大的N1 波幅，反映了早期的自动
+化加工，即自我名字获得了更多的注意。这与过往一些研究结果相一致(Bathelt,
+Dale, & de Haan, 2017; Nijhof et al., 2018)。由于N1 成分对听觉刺激的物理特质敏
+感，在一定程度上更多的说明了自我-他人名字声音刺激特征的区分，而不是自我
+识别的相关效应。也就是说，ASD 儿童对自我名字可能具有一定的熟悉性。此外，
+较大的N1 波幅仅在左半球观察到，这可以通过刺激的物理特性来解释。神经影像
+学研究也表明，左侧听觉皮层更多地参与编码语音材料和语音处理(Binder et al.,
+2000; Zatorre, Meyer, Gjedde, & & Evans, 1996)。对于TD 组，名字刺激之间在N1
+成分上不存在明显差异。可能的解释是，本实验只选取了一名陌生人名字，该名
+字的持续重复降低了声音刺激的新颖性(Tacikowski et al., 2011)。另一方面，实验
+采用被动倾听范式，被试不需要对名字做出任何反应。和日常唤名不同的是，其
+交流意图不太明确，因此，可能导致TD 儿童减少对自我名字的注意转向。
+
+===== PAGE 79 =====
+5 研究三自闭症儿童心理自我的加工机制及自我相关效应
+67
+我们的实验结果表明，ASD 和TD 低龄儿童在对比自我-他人名字加工时存在
+群组差异。据我所知，有三篇研究对ASD 成人群体在听觉和视觉自我名字加工的
+神经活动进行了探索，指出与TD 相比，ASD 对自我名字的加工处理存在异常(视
+觉通道: Cygan et al., 2014; Nowicka et al., 2016; 听觉通道: Nijhof et al., 2018)。然而，
+本实验结果与最近的一项研究(Thomas et al., 2019) 结果形成对比，该研究首次调
+查了ASD 儿童群体对听觉自我名字加工的认知神经机制，指出ASD 儿童对自我
+名字的加工和TD 组没有差异，比他人名字表现出更强的神经活动。结果的不一致
+部分原因可能是由实验范式和刺激的不同引起的，本实验使用的是真正的陌生人
+名字作为对比刺激，而Thomas 等人的研究运用的是无意义不存在的词作为对比刺
+激，具有更强的新颖性，可能增强了对自我名字的加工。由于缺乏其它可对比的
+研究，未来的工作有必要使用更多的实验范式，在不同的情境条件下对ASD 儿童
+自我-他人名字的加工展开进一步探索。
+5.2 实验6 自闭症儿童自我相关效应：基于ERP 的研究
+5.2.1 实验目的及假设
+实验5.1 指出，ASD 儿童自我名字的加工缺乏高级认知功能资源的参与。目
+前，唤名对ASD 儿童注意加工的影响尚不明确。自我名字是否能诱发ASD 个体
+对自我概念的认知，对接下来信息进行更深入加工？极少研究考察此问题。本实
+验采用“唤名-注意”范式(Parise et al., 2010)，探究ASD 低龄儿童的自我相关效应，
+即在自我名字启动后对物品图片加工的时间进程。
+5.2.2 研究方法
+5.2.2.1 被试
+同实验5.1。
+5.2.2.2 实验材料
+本实验含听觉和视觉刺激两部分。听觉刺激(自我/他人名字) 的录制与剪辑
+与实验5.1 一致。此外，从Snodgrass 和Vanderwart (1980) 提供的图片中选出20
+张图像作为视觉刺激，这些图像在熟悉度、视觉复杂性、和图像一致性上进行了
+匹配。根据日常观察，治疗师和照料者就图片对被试的吸引力进行评分，具有强
+烈吸引的图片物体，如，汽车，被移除。所有图像的像素为350 × 280，使用Photoshop
+软件匹配亮度和对比度。每张图片在电脑屏幕中央显示，以白色背景显出。
+
+===== PAGE 80 =====
+5 研究三自闭症儿童心理自我的加工机制及自我相关效应
+68
+5.2.2.3 实验设计与程序
+采用2 (名字启动条件：自我，他人) × 2 (组别：ASD，TD) 重复测量方差分
+析。因变量是不同条件下叠加所选电极点平均后的平均波幅。该实验参考了Parise
+等人(2010)的实验设计，每个试次包含听觉和视觉刺激。脑电记录的触发点设定在
+图片刺激的开始，用于分析名字启动后对图片信息的加工影响。两种听觉刺激(一
+个陌生人名字和自我名字)，在匹配数目的前提下，被动在被试双耳随机呈现。每
+个听觉刺激呈现后均会出现一个图片刺激，被试无需对此作出反应。
+正式实验前，被试被告知将听些声音和观看一系列图片，并告诉他们需要坐
+好保持安静，结束后会得到一个玩具车作为奖励。随后，每个被试先完成6 个试
+次的练习实验，询问听觉刺激的呈现音量是否适宜(因ASD 儿童对声音刺激较为
+敏感，因而依据个体进行调式)。观察1-2 分钟儿童对声音的反应，尤其是ASD 儿
+童，是否出现不适等异常行为，如，心烦意乱，扯耳机。排除这些可能的影响因
+素后，即开始正式测验。流程详情参考图18。采用E-prime 2.0 来呈现实验程序，
+首先在屏幕中央出现白色十字注视点，接着随机呈现听觉刺激1500ms，紧接着是
+800-1000ms 的空屏，最后呈现图片刺激1000ms 。试次与试次间随机出现
+800-1200ms 的空屏间隔。整个实验过程的总时长大约在30-45 分钟。
+5.2.2.4 数据采集与分析
+（1）EEG 数据采集：采用国际10/20 系统扩展的64 导电极帽，以及BP (Brain
+products, 2007) 脑电仪记录被试反应时的EEG 信号。其采样率为500Hz。FCz 为
+参考点，接地点为FPz 和Fz 电极点的中点位置。在被试右眼眼眶上约1cm 处安置
+电极记录垂直眼电(VEOG)。电极点头皮电阻均小于10kΩ。在不同条件下，可用的
+试次范围在20-60 之间(ASD：自我名字启动条件下物品图片的平均试次M =
+图18.实验流程图
+
+===== PAGE 81 =====
+5 研究三自闭症儿童心理自我的加工机制及自我相关效应
+69
+38.71；陌生人名字启动条件下物品图片M = 39.50；t (1, 26) = -0. 122, p = 0.903; TD：
+自我名字M = 40.70；陌生人名字M = 39.71；t (1, 26) = 0. 176, p = 0.862)。
+（2）EEG 数据预处理：数据分析采用MATLAB R2014a，EEGLAB14.1.1b 工
+具包进行离线分析。所有电极点以双侧乳突平均数作为重参考，随后对数据进行
+0.1Hz 的高通滤波以及40Hz 的低通滤波；借助独立成分分析进行伪迹矫正，手动
+删除明显伪迹，如肌电、头动等。数据分段选取图片刺激呈现前200ms 到呈现后
+1000ms，并对分段数据进行基线矫正。然后再剔除坏段(波幅超过±100μV)，最后
+对有效试次按实验条件进行叠加平均。
+（3）ERP 分析：根据过往研究的结果以及观测到本实验ERP 总平均波形图特
+征，我们选取的成分和时间窗口为：N2 (190-250ms), P3 (280-350ms)和LPP
+(800-1000ms)。研究纳入分析的电极点为前中部(F1, F2, Fz, FCz)，以及中央顶叶
+(左侧中央顶叶：P3, P5, CP3, CP5; 右侧中央顶叶: P4, P6, CP4, CP6)。每个脑区所
+选电极点波幅的平均值作为该脑区的计算数值。对于图片刺激的脑电数据采用2 ×
+2 × 2 混合设计方差分析，其中，启动条件(自我名字，他人名字) 和脑半球(左侧，
+右侧) 作为组内变量，组别(TD，ASD) 作为组间变量。进行统计显著性检验时，
+对不满足球形假设的数据采用Greenhouse-Geisser 矫正。事后检验采用Bonferroni
+校正。统计分析在SPSS 25 和R studio 软件完成。
+5.2.3 ERP 结果
+N2: 对190-250ms 时间区间的平均波幅进行混合设计方差分析发现，名字类
+别的主效应显著，F (1, 26) = 14.434, p < 0.01, η
+2
+p = 0.357，即他人名字比自我名字
+启动诱发出更大的N2 波幅。同时，脑半球与名字类别的交互作用显著，F (1, 26) =
+7.262, p < 0.05, η
+2
+p = 0.218。事后检验发现，在左侧中央顶叶，名字类别下N2 差异
+不显著(p = 0.102)；在右侧中央顶叶区，对他人名字启动后出现的物品图片的加
+工所诱发的N2 波幅显著大于自我名字启动后(p < 0.001)(图19)。更小得N2 波幅
+可能说明对自我相关信息较少认知负荷的投入。
+P3: 对280-350ms 时间区间的平均波幅进行混合设计方差分析。结果发现，
+名字类别主效应显著，F (1, 26) = 24.847, p < 0.001, η
+2
+p = 0.489。相较于陌生人名字
+而言，自我名字启动后，对于物品图片的加工在中央顶叶诱发了更大的P3 波幅(图
+19)。脑半球，F (1, 26) = 0.027, p = 0.872, η
+2
+p = 0.001，和组别，F (1, 26) = 0.567, p =
+0.455, η
+2
+p = 0.022，主效应均不显著。名字类别，组别，和脑半球三因素交互作用
+边缘显著，F (1, 26) = 4.145, p = 0.052, η
+2
+p = 0.138。更大的P3 波幅反映了更多高级
+认知资源来推断听到自我名字后出现的新的视觉信息的含义。
+
+===== PAGE 82 =====
+5 研究三自闭症儿童心理自我的加工机制及自我相关效应
+70
+LPP: 对800-1000ms 时间区间的平均波幅进行混合设计方差分析。前中部脑
+区结果表明，名字类别主效应显著，F (1, 26) = 6.206，p < 0.05, η
+2
+p = 0.193，在自
+我名字启动条件下，观看图片诱发的LPP 波幅大于在他人名字启动条件下(见图
+20)。但组别的主效应，F (1, 26) = 0.102, p = 0.752, η
+2
+p = 0.004，以及组别和名字类
+别的交互作用均不显著，F (1, 26) = 0.25, p = 0.875, η
+2
+p = 0.001。更大的LPP 可能反
+映了对自我相关信息持续稳定的注意力增强。
+图20. ASD 和TD 组在LPP 波幅的表现
+图19. ASD 和TD 组在N2 和P3 波幅的表现
+
+===== PAGE 83 =====
+5 研究三自闭症儿童心理自我的加工机制及自我相关效应
+71
+5.2.4 讨论
+本实验采用ERP首次对ASD 儿童听到自我名字后对注意的影响进行了探究。
+结果发现，与陌生名字条件相比，出现在自我名字后的图片诱发出更强的神经活
+动。出乎意料的是，两组被试的表现在所选取的分析成分上均无差异。尽管实验
+5.1 指出，ASD 儿童对自我和陌生人名字在认知加工阶段没有差异，说明其在心理
+方面自我的加工上存在缺陷。本实验结果发现，相较于他人名字条件，ASD 儿童
+在加工自我名字后出现的物品图片时，注入更多的认知资源。该结果为ASD 儿童
+存在自我偏好/自我熟悉度效应上提供了脑神经活动证据。
+该研究结果发现，自我和陌生人名字启动条件下的神经活动，其结果在组别
+间均高度相似。没有发现群体差异说明ASD 和TD 儿童一样，在自我和陌生人名
+字启动条件下，对图片加工的反应一致，并提供了N2，P3 以及LPP 指标的证据。
+与陌生名字启动相比，自我名字在中央顶叶部诱发出更小的N2 波幅和增强的P3
+波幅，以及在前额叶诱发出更大的LPP 波幅。该研究结果指出，ASD 儿童在一些
+特定条件下也能表现出自我加工优势。
+已有研究表明N2 成分可能与早期视觉注意力分配有关(Jolicoeur, Sessa,
+Dell'Acqua, & Robitaille, 2006)。在自我名字启动条件下出现更小的N2 波幅，反应
+了一种较少的自上而下资源的消耗需求。也就是说，自我相关信息更容易被检索
+和自动化加工。反之，听见陌生刺激后，则引发更大的N2 波幅，反应了对新信息
+更多的注意分配(Parmentier, Elsley, & Ljungberg, 2010)。该结果与部分过往研究一
+致，即自我相关条件比他人相关条件诱发更小的N2 波幅(Chen et al., 2011)。有研
+究报告了相反的结果，指出自我相关刺激诱发出更大的N2 波幅(Fan et al., 2013)
+(Perrin et al., 1999; Zhao, Wu, Zimmer, & Fu, 2011)。研究者们认为更大的N2 波幅反
+应了自我-他人的区分。有研究发现高度自我相关(自己的名字)与中度自我相关刺
+激(受试者所在省份)间的N2 波幅没有差异，这表明自我效应可能在N2 早期阶段
+没有得到完全的识别(Chen et al., 2011; Fan et al., 2013; Niu et al., 2020)。因此，较
+少的N2 波幅更多的反应了较少认知负荷的投入，而不是受自我相关信息的影响。
+从侧面揭示了心理自我加工可能更多发生在中后期阶段。
+与陌生人名字启动相比，加工自我名字启动后所出现的物品图片时，在中央
+顶叶观察到增强的P3 波幅，可以解释为听见自我名字后出现的期待效应(Zhong,
+Liu, Zhang, Luo, & Chen, 2013)。作为一种独特的沟通线索，听到自己的名字后可
+以提高唤醒水平，并对即将出现的事物存有更高的期待，从而增强对所出现信息
+的处理(Kaida & Iwaki, 2018)。与眼神注视线索类似，即使是婴儿也依赖于成人的
+视觉线索来学习周围的事物(Senju, Csibra, & Johnson, 2008)。有研究指出，直接注
+
+===== PAGE 84 =====
+5 研究三自闭症儿童心理自我的加工机制及自我相关效应
+72
+视比回避注视诱发出更大的P3 成分(Conty, N'Diaye, Tijus, & George, 2007)，被认
+为是反映了注意力的增强，以及对后续刺激的优先视觉处理(Schuller & Rossion,
+2004)。本实验中P3 波幅的增加也可能反映出自动评估的过程，参与者需要更多的
+神经资源来推断听到自我名字后出现的新的视觉信息的含义。这也可以解释在自
+我名字启动条件下，前额区出现更大的LPP (800-1000ms)这一结果。
+尽管没有可对比的行为指标，如，名字启动后的图片记忆表现。本实验利用
+ERP 技术指出ASD 儿童的自我偏见/熟悉效应在某些方面可能是无损的，这一结果
+和先前所提出的理论有所不同，即ASD 群体缺乏自我偏见效应(Nijhof & Bird,
+2019; Perrykkad & Hohwy, 2019; Uddin, 2011; Williams, 2010)。与其心理自我受损这
+一观点存在差异，过往推断主要基于自我参照(Henderson et al., 2009; Lombardo et
+al., 2007; Toichi et al., 2002)和所有权范式的研究结果(Grisdale, Lind, Eacott, &
+Williams, 2014; Hartley & & Fisher, 2018)，这些研究都围绕研究自我与记忆之间的
+关系，而ASD 个体在记忆以外的领域是否表现出自我偏见还有待考察。因此，本
+研究通过对比自我名字和陌生人名字启动后，对接下来物品图片的加工机制的差
+异，为ASD 儿童的自我偏见/熟悉性效应提供了认知神经依据。与Nijhof 等人(2021)
+的研究结果一致，揭示了ASD 在注意力领域的自我偏见效应未减弱。由于对ASD
+自我偏见效应的研究较为匮乏，且所存在的研究结果并不一致，未来研究需要在
+各个认知领域对ASD 自我相关效应进行更深入的探索。
+总而言之，无论在早期/中期注意力和更高阶的认知处理上，两组被试均将更
+多的注意力集中在自我名字出现后的视觉刺激上，强调ASD 儿童也同样存在自我
+偏见/熟悉性。但当前研究存有不足，缺乏对熟悉性的考察，观察到的不同启动条
+件引发的差异可能反映了自我相关性和熟悉性两者。有研究者提出，即便是熟悉
+人的名字，也依旧可能诱发自我相关效应，由于日常中的密切接触，使熟悉人名
+字被归纳为“我的” 家人等，具有相同的特殊性。未来研究应在此基础上，纳入熟
+悉的词语，例如，家人的名字或者每天日常能听到的词语，考察自我名字和熟悉
+名字启动条件下的加工机制是否存在差异。
+
+===== PAGE 85 =====
+6 研究总结与讨论
+73
+6 研究总结与讨论
+6.1 研究总结
+迄今为止，自闭症谱系障碍的病因尚未明确，在治疗上依然是未被攻克的医
+学难题。该病始于早期且贯穿整个生命周期，其干预需要长期的坚持和付出，为
+患者家庭和社会带来了巨大的经济压力和社会负担。由于在发病率上全球呈持续
+增长趋势，越来越多的科研者加入到对该病的探究，从基因-脑-行为多方面进行深
+入探讨。目前，大量的研究从基因层面试图探明自闭症的起因，部分致力于早期
+的诊断和干预。该病早期的干预大多围绕提升ASD 儿童社会交往障碍展开，而近
+十几年来，逐渐有研究者将研究领域从关注ASD 社交障碍的外在表象到其潜在的
+自我认知缺陷(Frith & Happé, 1999; Lombardo et al., 2007)。早期自我认知的发展是
+社会化的重要组成部分。有研究者指出，儿童通过反映自己内部状态来模拟他人
+的心理状态，是理解他人的基础(Goldman, 2006)。由于自我发展和社会关系发展
+相互交织，早期自我发展受损会导致儿童缺乏自我-他人关系认知经验，进而阻碍
+其社会交往能力的发展。这样的恶性循环，最终导致大脑对社会信息的加工异常。
+因此，深入理解该病早期出现的核心症状，有助于发展出有效的训练和干预，从
+而获得更好的愈后。心理学家们一致认为自我认知是一种多维度多层次的复杂心
+理建构，因此，本论文按自我发展的时间进程，从低水平生理自我的识别到更高
+水平的心理自我的认知加工，系统探讨ASD 低龄儿童自我认知发展特点及心理自
+我认知的认知神经机制：以最为常用的自我面孔的加工表征身体自我的加工，自
+我名字的加工来表征心理自我的加工(Gillihan & Farah, 2005)。采用行为观察，眼
+动技术和事件相关电位(Event-related potential, ERP)技术，分别完成三个系列研究。
+在研究一中，为了考察我国ASD 儿童镜像自我认知的发生发展特点，共开
+展两个实验。实验1 采用镜像自我认知(mirror self-recognition, MSR) 范式，横向
+考察90 名ASD 儿童(男生53 名，女生37 名) 即时镜像自我认知能力的发生。结
+果显示，ASD 儿童在生理年龄48-71 个月(平均心理年龄3.8 岁) 普遍发展出即时
+镜像自我认知能力(通过率高达80%以上)。在观察镜中自己时，表现出积极和中
+性情绪的ASD 儿童，其通过率显著高于表现出负性情绪的ASD 儿童。此外，以
+总样本量做分析，ASD 女孩的MSR 任务通过率(81%) 显著高于ASD 男孩(60%)。
+随后，实验2 采用延迟镜像自我认知(delayed self-recognition，DSR) 范式，选取
+了23 名平均心理年龄为4.7 岁ASD 儿童进一步探究其跨时间的镜像自我认知能力。
+结果发现，ASD 组在提示后未能表现出标记导向行为的人数(26%) 显著多于心理
+年龄匹配的TD 组(4%)，其自发的表现出标记导向行为的比例显著低于TD 儿童
+(ASD：8.7%；TD：34.8%)。通过提示后，ASD 儿童在DSR 任务整体表现上有所
+
+===== PAGE 86 =====
+6 研究总结与讨论
+74
+提升，趋于正常水平。以上结果表明ASD 儿童能够发展出初级自我认知能力，但
+和TD 儿童比发生年龄较晚；在延迟自我认知任务上，与心理年龄匹配的TD 儿童
+比，ASD 儿童需要更多地提示才能顺利通过DSR 任务。
+在研究二中，为探究ASD 儿童身体自我认知的发展，利用面孔融合技术
+(morphing technique) 将自我和他人面孔(自我-熟悉人；自我-陌生人) 按不同比例
+(0%, 20%,40%,60%,80%,100%)，制作一系列介于自我和熟悉面孔、自我和陌生面
+孔之间的融合图像。实验3 采用面孔识别范式和眼动追踪技术，考察了74 名儿童
+(ASD 组24 名；心理年龄匹配对照组25 名；生理年龄匹配对照组25 名) 在不同融
+合比例下对自我面孔的识别能力和眼动加工模式。通过拟合心理测量函数
+(psychometric function) 并算出面孔判断偏差(50%比例下被试的识别表现) 和心
+理曲线图斜率(steepness) 来判断被试对自我面孔的识别表现。结果发现：（1）
+识别自我面孔时，ASD 儿童在50% 反应率对应的融合比例(平均数± SD = 53 ±
+8.12%) 和两个对照组无显著差异(心理年龄匹配TD：55% ± 6.78%；生理年龄匹
+配TD：56 ± 7.54 %)；其心理曲线图斜率和两个对照组同样无显著差异；同时，三
+组被试对感兴趣区(眼、口、鼻) 的总注视时长占比(proportion total fixation
+duration, TFD) 差异均不显著；（2）识别陌生面孔时，ASD 组在50%反应率对应
+的融合比例显著高于两个对照组(ASD: 56.11 ± 8.94%; 心理年龄匹配TD: 48.37
+± 7.08%; 生理年龄匹配TD: 44.84 ± 7.82%)；其心理曲线图斜率显著低于两个对照
+组；此外，与两个对照组相比，ASD 组对模糊陌生面孔眼睛TFD 占比显著减少，
+表明3-7 岁ASD 儿童虽然对自我面孔的识别和眼动加工趋于正常，但在模糊陌生
+面孔的识别和眼动加工上存在缺陷。实验4 采用被动范式(无任何明确要求) 和主
+动范式(即要求儿童主动识别)，考察了24 名ASD 儿童对自我面孔的注视加工模
+式。所选取的眼动指标为TFD占比, 注视点数量占比(proportion fixation counts, FC)
+以及首次注视时长(first fixation duration, FFD)。结果显示：（1）在被动观察面孔
+时，即便是最为熟悉的自我面孔，ASD 儿童对眼睛的TFD 和FC 占比显著低于TD
+儿童；而主动观察面孔时，其眼睛的FFD，TFD 和FC 占比均有显著增长，且达
+到了与生理年龄匹配TD 组相当的水平；（2）更重要的是，ASD 儿童在面孔识别
+中眼部的TFD/FC 占比，与其症状的严重程度呈负相关，即眼部注视越少的儿童，
+则自闭症症状越严重。这些结果表明，通过融合技术操控自我面孔的知觉程度，
+ASD 儿童在自我面孔识别和识别中的眼动加工趋于正常，说明3-7 岁ASD 儿童具
+备较为典型的身体自我认知；值得注意的是，对自我面孔眼部的正常化加工，需
+要有明确的任务要求才能达到。
+在研究三中，为了探究ASD 儿童心理自我认知的发展，实验5 利用ERP 技
+术，采用“唤名” 范式考察ASD 儿童心理自我(自我名字) 的认知神经机制。结
+
+===== PAGE 87 =====
+6 研究总结与讨论
+75
+果发现：（1）在早期阶段，相对于陌生人的名字，ASD 儿童对自己的名字在左侧
+额叶表现出更大的N1 波幅，反映了对听觉自我名字物理特征存在一定的熟悉性；
+（2）与陌生人名字相比，TD 组在加工自己名字时，诱发出波幅更大的P3 和LPP；
+而ASD 组则缺乏此效应，即加工自我和陌生名字时在P3 和LPP 成分上诱发相当
+的波幅。实验6 进一步探究ASD 儿童自我相关效应，采用“唤名-注意” 范式，考
+察ASD 儿童唤名条件下影响物品图片加工的时间进程。结果显示：（1）与陌生
+人名字相比，ASD 组和TD 组对唤自己名后出现的物品图片的加工，在右侧中央
+顶叶诱发波幅更小的N2，说明自我相关信息更容易被检索和自动化加工；（2）
+两组儿童对唤自己名后出现的物品图片，比唤陌生人名字后出现的物品图片，在
+中央顶叶两半球诱发波幅更大的P3；（3）与陌生人名字条件相比，自我名字条件
+下的物品图片加工，在前中部诱发更大的LPP 波幅。更大的P3 和LPP 波幅反映
+了更多的注意资源投入，即儿童对唤名后出现的物品图片倾注更多注意资源。这
+些结果表明，ASD 儿童对自我名字的加工可能存在异常，但唤名对注意的影响与
+TD 儿童无显著差异，说明ASD 儿童心理自我的发展存在缺陷，但并非完全受损。
+总体而言，本论文的结果说明：（1）ASD 儿童具备初级自我认知能力，在生
+理年龄48-71 个月(平均心理年龄3.8 岁) 时普遍发展出视觉自我认知；ASD 儿童
+同样能够完成DSR 任务，但其延迟自我认知的水平显著低于TD 儿童，即较少的
+出现自发性的标记导向行为，需提示后才能顺利完成；（2）ASD 儿童身体自我的
+认知趋于正常化发展：在含有不同比例的自我面孔识别上，和对照组相比无显著
+差异，说明其具备对身体自我记忆的心理表征，同时在识别中表现出典型的眼动
+加工模式；需要说明的是，被动观看面孔时，ASD 儿童表现出眼部注视受损，需
+要有明确任务要求才能正常完成，说明即便是最为熟悉的自我面孔，同样缺乏对
+其眼部自发地加工动机；（3）ASD 儿童心理自我的加工存在障碍，但并非完全受
+损。与陌生人名字相比，其对自我名字的加工异常主要表现在中/晚期阶段(更小
+的P3 和LPP 波幅)；但ASD 儿童表现出自我相关效应，即与陌生名字条件相比，
+对唤自己名后出现的物品图片加工投入更多的注意和认知资源，说明对ASD 儿童
+而言，自我相关信息具有相对于他人信息的加工优势/熟悉性。
+6.2 研究总讨论
+6.2.1 自闭症儿童身体自我
+按自我发展的时间进程，研究一首先考察了我国ASD 儿童镜像自我认知能力
+的发生发展，即采用经典的MSR 任务而得出结论。由于镜像自我认知在TD 儿童
+的发展中受文化影响(Broesch et al., 2010; Keller et al., 2005)，我们采用横向设计较
+大样本量(90 名) 为我国ASD 儿童镜像自我认知的发生年龄提供可参考数据，即
+
+===== PAGE 88 =====
+6 研究总结与讨论
+76
+生理年龄在48-71 个月(平均心理年龄3.8 岁) 普遍具备初级自我认知能力，与心
+理年龄匹配的国外群体研究结果相似(Carmody & Lewis, 2012)。因ASD 男多女少
+(3 ~ 4: 1)，现有国内外研究大多存在显著性别不平衡现象(Carmody & Lewis, 2012;
+Reddy et al., 2010)。该实验探究了ASD 儿童即时自我认知能力的性别差异，发现
+女孩比男孩的视觉自我认知水平更高，强调了性别在ASD 儿童自我相关研究中的
+必要性。所发现的性别差异可能与镜子曝光度、我国文化有关。由于社会环境更
+强化女孩“漂亮”，“可爱” 等刻板印象，从而倾向引导女孩观察自己在镜子中的样
+子。另一种可能的解释是，ASD 男孩能够识别出镜中的自己，但缺乏擦去口红的
+内在动机，与女孩相比，男孩对外表的在意度更低。我们还发现，那些通过MSR
+任务的ASD 儿童，在观察镜子中的自己时表现出更多的积极和中性情绪。与周念
+丽等人(2004) 的研究结果相似，其调查了6 名48-60 个月ASD 自我认知者
+(recognizer)。结果发现，他们对录像自我中的自己表现出更多的关注和积极情绪。
+随后，我们采用DSR 范式探究了23 名平均心理年龄为4.7 岁ASD 儿童的跨时间
+镜像自我认知能力。过往研究指出，TD 儿童在3-5 岁之间发展出延迟镜像自我认
+知能力(Dunphy-Lelii & Wellman，2012)。我们发现，即便是平均心理年龄5 岁左
+右的ASD 儿童，也需要更多提示才能通过DSR 任务。也就是说，其在理解现在
+与过去自我之间关系上可能有不同程度的损伤。值得注意的是，DSR 任务需要一
+些其它认知能力的参与才能顺利完成，如，心理理论，而ASD 儿童在心理理论的
+发展上有损(Baron-Cohen, 1985)，因此，在未来研究中需要采用更符合ASD 群体
+的范式对该群体跨时间自我认知能力进行近一步考察。
+研究二探究了ASD 儿童身体自我(自我面孔) 认知发展。结果指出，ASD 儿
+童也能顺利区分自我-他人面孔，同时在识别时对面孔表现出典型的眼动加工模式。
+该实验结果为自闭症身体自我认知可能无损这一观点提供了证据(Gillespie-Smith
+et al., 2014; Sanefuji & Ohgami, 2011; Uddin et al., 2008)。虽然3-7 岁ASD 儿童对自
+我面孔的识别和眼动加工趋于正常，但对于模糊陌生面孔的识别，儿童则表现出
+识别困难，且伴随眼睛注视的减少。与过往研究结果一致，即ASD 个体在面孔识
+别和眼部注视上存在异常，该证据大多来自陌生面孔(Weigelt et al., 2012)。自我
+和陌生面孔在识别和眼动结果上的差异，揭示了早期面孔持续暴露的重要性。发
+展早期与面孔持续接触的经验，可能会影响其后续对面孔的加工，例如，日常接
+触的他人面孔，会因经验的增多而对该面孔具有更强的心理表征，使得在行为和
+脑层面对该面孔的加工趋于正常化。来自脑成像研究的证据同样证实了该结论。
+Uddin 等人(2008) 采用FMRI 探究了12 名平均年龄为13 岁的ASD 儿童在识别自
+我-他人面孔时的脑神经活动。结果显示，在识别更多比例的自我面孔时，ASD 组
+和对照组在脑区激活上相似；而在识别他人面孔时，ASD 组右侧额下回(inferior
+
+===== PAGE 89 =====
+6 研究总结与讨论
+77
+frontal gyrus, IFG) 激活水平更低，这种分离可能反映了自我和他人加工社会动机
+差异的神经基础。Kita 等人(2010) 采用近红外技术(fNIRS) 探究ASD 对自我面
+孔的加工，结果发现，在观看自我面孔时，右侧IFG 比左侧含氧血红蛋白水平更
+高，且IFG 的激活程度与自闭症症状严重程度呈负相关。由于ASD 儿童缺乏对社
+会性刺激(如，眼睛) 自发地加工动机(Katarzyna Chawarska, Macari, & Shic, 2012;
+Chita-Tegmark, 2016)，因此，我们采用被动和主动范式，进一步探究ASD 儿童对
+自我面孔的眼动加工模式。结果发现，在被动观察面孔时，ASD 儿童表现出眼部
+注视异常，且不受熟悉性的影响；而主动观察面孔时，其对眼部的注意显著增强。
+我们还发现，识别面孔时对眼部的注视时长，与自闭症症状严重程度呈负相关。
+也就是说，识别中更多的眼睛注视，其ASD 症状严重度程度越低。识别中对眼部
+注视的减少可能可以作为ASD 儿童早期的行为参考标志之一。本实验结果指出
+ASD 儿童对眼睛注视的减少并非是能力上的缺失，他们可以在有明确提示的情况
+下进行主动调整，如，当任务需要眼睛区域的信息才能完成。该结果可以用社会
+动机模型(如，Chevallier et al., 2012) 进行解释, 即ASD 儿童不认为眼睛是社会显
+著刺激，导致对眼睛进行加工的动机较少(Dubey, Ropar, & Hamilton, 2015)。此外，
+我们的研究结果支持先前的证据，即ASD 群体对眼睛注视的厌恶感不太可能是导
+致眼睛注视受损的主要原因(Kwon, Moore, Barnes, Cha, & Pierce, 2019; Moriuchi,
+Klin, & Jones, 2017)，而是由于缺乏自上而下的视觉注意力调节(Neumann, Spezio,
+Piven, & Adolphs, 2006)。
+综上所述，ASD 儿童身体自我的发展趋于正常：虽然在年龄上有所延迟，但
+其能够顺利发展出镜像自我认知能力；对自我面孔识别的敏感性和准确性，与两
+个对照组无显著差异，且识别中表现出典型的眼动加工模式。然而，与两个TD 对
+照组相比，ASD 组对模糊陌生面孔眼睛TFD 占比显著减少，表明3-7 岁ASD 儿
+童虽然对自我面孔的识别和眼动加工趋于正常，但在模糊陌生面孔的识别和眼动
+加工上存在缺陷。值得强调的是，对自我面孔眼部的正常化加工，需要有明确的
+任务要求才能达到；被动加工面孔图片，则表现出显著的加工缺陷。这说明该群
+体对面孔存在的眼动加工缺陷，可能是缺乏自发对社会性刺激加工的动机。
+6.2.2 自闭症儿童心理自我
+研究一和二结果显示ASD 低龄儿童身体自我认知的发展没有明显受损，研究
+三进一步探究其心理自我的加工以及自我相关效应。结果发现，TD 组在加工自我
+名字时，比陌生名字诱发更大的P3 和LPP 波幅；而ASD 组缺乏此效应，说明较
+少的高级认知资源参与到自我名字的加工；但自我名字较陌生名字在左侧额叶有
+增强的N1 波幅，说明其对自我名字的声音特征敏感，反映了一定的熟悉性(Nijhof
+
+===== PAGE 90 =====
+6 研究总结与讨论
+78
+et al., 2018)。神经影像学研究也表明，左侧听觉皮层更多地参与编码语音材料和语
+音处理(Binder et al., 2000; Zatorre, Meyer, Gjedde, & & Evans, 1996)。这些结果表
+明，虽然ASD 儿童对自我名字具有熟悉性，但可能并没有在儿童的记忆中建立起
+组织结构，使得他们缺乏将信息标记为自我相关的能力，从而在提取自我知识上
+存在缺陷，继而抑制自我概念的发展(Lind, 2010)。心理自我相关的脑影像研究往
+往从视觉通道出发，由于范式和被试的局限，过往研究对象大多基于ASD 成人
+(Chiu et al., 2008; Di Martino et al., 2009; Lombardo et al., 2010)。本研究从听觉通道
+探究ASD 儿童心理自我(自我名字) 的认知神经机制，结果与Nijhof 等人(2018)
+的研究结果相似，该研究首次采用ERP 探索ASD 成人群体听觉自我名字的加工，
+发现ASD 成人对听觉自我名字的加工机制存在异常。我们的研究结果与Thomas
+等人(2019) 基于ASD 儿童群体的结果相反，该研究指出ASD 儿童在加工自我名
+字时和对照组无显著差异。不一致的部分原因可能是由实验范式和实验刺激不同
+而引起的。本实验使用的是真正的陌生人名字作为对比刺激，且实验中重复出现
+可能增强其熟悉性；而Thomas 等人的研究为了排除名字可能具有的熟悉效应，运
+用的是无意义的词作为对比刺激，从而增强了对自我名字的加工。
+研究三继续探究了ASD 儿童的自我相关效应。虽然ASD 儿童缺乏对自我名
+字注入更多的高级认知加工，但唤名对接下来物品图片的加工有显著影响。较陌
+生人名字启动条件相比，ASD 和TD 儿童在自我名字出现后的视觉刺激加工上表
+现出更强的神经活动。在自我名字启动条件下，出现更小的N2 的波幅，反映了一
+种较少的自上而下资源的消耗需求；在中央顶叶区观察到增强的P3 成分，可以解
+释为听见自我名字后出现的期待效应。唤名作为一种独特的沟通线索，听到自己
+的名字可以提高唤醒水平，从而增强对所出现信息的注意力(Kaida & Iwaki, 2018)。
+更大的P3 波幅还可能反映自动评估的过程，个体需要更多的神经资源来推断听到
+自我名字后所出现的视觉信息含义。这也可以解释较陌生人名字条件比，在自我
+名字启动条件下，前额区LPP (800-1000ms) 波幅显著增强这一结果。与Nijhof 等
+人(2021)的研究结果相似，该研究采用ERP 首次探究了ASD 成人自我名字在注
+意瞬脱范式中的加工优势。结果发现，在自我名字条件下，ASD 和TD 成人的脑
+神经活动显著高于陌生人名字启动下。但在P3 波幅上未发现自我和熟悉名字间存
+在差异，熟悉和陌生人之间的差异也同样不显著，某种程度上反映了自我偏见和
+熟悉效应两者。研究者认为熟悉人名字同样也可能诱发自我相关效应，因为个人
+身份常常在由日常生活中亲密他人的交互中塑造(Gallagher, 2013)。本研究首次采
+用ERP 探究ASD 低龄儿童唤名对物品图片加工的影响，结果发现，ASD 和TD
+儿童的表现高度相似，即自我相关信息具有相对于他人信息的加工优势/熟悉性。
+
+===== PAGE 91 =====
+6 研究总结与讨论
+79
+针对ASD 自我优势效应的行为研究结果并不一致，这可能与范式是否适用于
+ASD 群体有关，例如，用人格形容词做为实验材料，他们可能较难理解抽象的人
+格形容词的意义，从而表现出自我参照加工的缺陷(Henderson et al., 2009;
+Lombardo et al., 2007; Toichi et al., 2002)。后来，有研究采用更符合低龄儿童的所
+有权范式(Cunningham, Turk, Macdonald, & Neil Macrae, 2008)，考察ASD 儿童的
+自我参照效应优势。这个范式没有过于要求个体对心理自我知识的评估，能有效
+考察即便是ASD 群体的自我参照加工优势。Gillespie-Smith 等人(2017) 采用此
+范式发现，ASD 组和心理年龄、生理年龄匹配组均表现出自我参照优势。而ASD
+儿童的自我优势效应与其症状严重程度和社会交互能力有关。Wuyun (2020) 等人
+同样采用所有权范式探究了ASD，TD 和智障儿童的所有权效应。结果发现，在自
+己动手取回属于“我的” 图片，或在虚拟动作执行条件下(带有自己/他人头像的
+卡通指向图片)，三组儿童对属于“我的” 图片表现出更好的记忆成绩。这些研究
+结论说明，ASD 儿童的自我加工优势与主观经验的获取以及症状的严重程度有关。
+总的来说，尽管ASD 儿童在心理自我的加工上存在障碍，但在唤名后对注意
+力的影响则显示出自我偏见效应，说明ASD 儿童在心理方面的自我加工上并非完
+全受损，部分自我相关信息产生的优势效应在该群体中也有所保留。由于ASD 儿
+童对抽象概念，以及对自我系统知识存储等能力方面存在缺陷，过往研究范式的
+局限性可能低估了其心理自我加工的能力。
+6.3 研究不足与展望
+本文从从低水平生理自我的识别到更高水平的心理自我的认知加工，深入地
+探讨了ASD 儿童自我认知的发展特点及心理自我的认知神经机制。研究结果表明，
+虽然和正常儿童比年龄有所延迟，ASD 儿童能够发展出镜像自我认知能力，但在
+延迟自我认知能力水平上存在不同程度的损伤；在身体自我(自我面孔) 的认知和
+识别中眼动加工模式上趋向正常化。值得说明的是，对面孔眼部的注视，随实验
+任务而变化，需有明确要求才能表现出典型的加工模式；ASD 儿童在心理自我(自
+我名字) 的加工上存在缺陷，但其表现出自我相关效应，说明在心理自我的加工上
+并非完全受损。为该群体心理自我的加工提供了脑神经活动的证据。然而，本文
+仍然存在一些不足之处，主要表现在以下三点：
+第一，本研究横向探讨了我国ASD 儿童镜像自我认知的发生发展特点。因
+ASD 具有高度的异质性，缺乏长期纵向研究探讨这一能力如何发生，以及如何从
+镜像自我认知发展出其他自我相关行为。因此，有必要对ASD 低龄儿童自我认知
+能力的发展进行长期追踪，进一步探究其潜在影响因素，尤其是跨时间的自我认
+知；或者采用单一被试研究，系统地分析其早期自我认知发展的影响因素。
+
+===== PAGE 92 =====
+6 研究总结与讨论
+80
+第二，虽然ASD 儿童自我面孔的识别和眼动加工趋于正常，但在模糊陌生面
+孔的识别上存在困难，且伴随显著的眼睛注视减少。本研究结果无法表明这种选
+择性损伤的潜在神经机制。目前尚不清楚是否是增强的情绪反应导致陌生面孔的
+处理异常(眼神注视减少)。深入探究导致自我/熟悉面孔识别正常化的因素，有助
+于帮助ASD 儿童更好的发展出面孔识别能力，从而加强其社会交互能力的发展。
+第三，ASD 儿童自我相关效应的探究缺乏熟悉刺激的对比，观察到不同启动
+条件引发的神经活动差异可能是对自我的熟悉性。研究者指出，熟悉的名字依然
+可以被纳入自我相关信息，个体的自我构建基于与亲密/熟悉他人的日常互动
+(Nijhof, Catmur, & Bird, 2021)。因此，未来研究可以在此基础上纳入熟悉的音频等。
+6.4 研究总结论
+本论文探讨了ASD 儿童身体和心理自我两方面的发展情况：以常用的自我面
+孔的加工来表征身体自我的加工，听觉自我名字的加工来表征心理自我的加工
+(Gillihan & Farah, 2005)。按自我发展的时间进程，通过三个系列研究，采用行为
+观察，眼动追踪和ERP 技术，从低水平生理自我的识别到更高水平心理自我的认
+知加工展开探讨。本论文的主要的结论有以下几点：
+（1）我国ASD 儿童在生理年龄49-71 个月时(平均心理年龄3.8 岁) 普遍发展
+出即时镜像自我认知，该能力与性别和观看镜中自我时的情绪反应有关。在延迟
+自我认知任务上，与心理年龄匹配TD 比，ASD 需要更多提示才能通过DSR 任务。
+（2）3-7 岁ASD 儿童对自我面孔的识别和识别中的眼动加工模式没有明显受
+损，说明其具备较为典型的身体自我认知；值得说明的是，在被动观看条件下，
+无论面孔类别，ASD 儿童均表现出眼部注视减少，需要在有明确的任务要求才能
+达到眼动加工正常化，这说明该群体对社会性刺激缺乏自发的加工动机。
+（3）ASD 儿童在心理自我的加工存在缺陷，但并非完全受损。与TD 儿童相
+比，ASD 组对自我名字的加工缺乏更多高级认知功能的参与(P3 和LPP 波幅减少)；
+但其表现出自我相关效应，即与陌生人名字条件相比，对唤自己名后出现的物品
+图片加工投入更多的注意和高级认知资源。这说明对ASD 低龄儿童而言，自我相
+关信息具有相对于他人信息的加工优势/熟悉性。
+
+===== PAGE 93 =====
+参考文献
+81
+参考文献
+[1] 陈顺森, 白学军, 沈德立, & 张灵聪. (2012). 背景性质对7-10 岁自闭症谱系障碍儿童面孔搜
+索与加工的作用. 心理科学, 35(4), 778-785.
+[2] 段蕾, & 莫书亮. (2010). 孤独症的认知障碍研究及其评述. 心理科学进展, 18(2), 288-296.
+[3] 黄希庭. (2004). 人格心理学. 浙江教育出版社.
+[4] 刘凌., & 杨丽珠. (2010). 婴儿自我认知发生再探. 心理学探新, 30(3), 29-33.
+[5] 刘凤英, 袁加锦, & 李红. (2011). 人名相关自我加工的时间过程——事件相关电位研究提供的
+电生理证据. 心理科学, 34(6), 1289-1294.
+[6] 黎文倩, 刘晓, 代英, & 程茜. (2018). 孤独症谱系障碍儿童的诊断年龄及其影响因素. 中国当代
+儿科杂志, 20(10), 5.
+[7] 石金红, & 侯海娇. (2014). 透过自我参照效应的研究来看自我的形成与发展.心理学进展, 4,
+759.
+[8] 王海旭, 刘明慧, 叶宇坤, & 隋洁. (2018). “我的”最重要:儿童自我源判断能力的发展早于他
+人. 心理发展与教育, 34(6), 8.
+[9] 王芳, 杨红升, & 顾念君. (2014). 自我信息对注意的影响. 心理学进展, 4(3), 375-383.
+[10] 王磊, 贺荟中, 毕小彬, 周丽, & 范晓壮. (2021). 社会动机理论视角下自闭症谱系障碍者的社
+交缺陷. 心理科学进展, 29(12), 2209.
+[11] 赵亚楠, 罗雅楠, 王翔宇, 范慧芸, 张嵘, & 郑晓瑛. (2021). 中国2~ 6 岁孤独症儿童家庭直
+接经济负研究. 中华疾病控制杂志, 25(9), 1085-1090.
+[12] 周念丽, & 方俊明. (2004). 自闭症幼儿的视觉性自我认知实验研究. 心理科学, 27(6).
+[13] American Psychiatric Association. (2013). Diagnostic and statistical manual of mental disorders (5th
+ed.). Washington, DC.
+[14] Alzueta, E. M., María, P. C., & Capilla, A. (2019). Is your own face more than a highly familiar face?
+Biological psychology, 142, 100-107.
+[15] Amsterdam, B. (1972). Mirror self‐image reactions before age two. Developmental Psychobiology:
+The Journal of the International Society for Developmental Psychobiology, 5(4), 297-305.
+[16] Anderson, J. R. (1984). The development of self‐recognition: A review. Developmental
+Psychobiology: The Journal of the International Society for Developmental Psychobiology,
+17(1), 35-49.
+[17] Andrews, G., Murphy, K., & Dunbar, M. (2020). Self-referent encoding facilitates memory binding
+in young children: New insights into the self-reference effect in memory development. Journal
+of Experimental Child Psychology, 198, 104919.
+
+===== PAGE 94 =====
+参考文献
+82
+[18] Arslan, M., Warreyn, P., Dewaele, N., Wiersema, J. R., Demurie, E., & Roeyers, H. (2020).
+Development of neural responses to hearing their own name in infants at low and high risk for
+autism spectrum disorder. Developmental Cognitive Neuroscience, 41, 100739.
+[19] Bacon, E. C., Moore, A., Lee, Q., Barnes, C. C., Eric, C., & Pierce, K. (2020). Identifying prognostic
+markers in autism spectrum disorder using eye tracking. Autism, 24(3), 658-669.
+[20] Bahrick, L. E., Moss, L., & Fadil, Christine. (1996). Development of visual self-recognition in
+infancy. Ecological Psychology, 8(3), 189-208.
+[21] Bai, D., Yip, B. H. K., Windham, G. C., Sourander, A., Francis, R., Yoffe, R., . . . Sandin, S. (2019).
+Association of Genetic and Environmental Factors With Autism in a 5-Country Cohort. JAMA
+Psychiatry, 76(10), 1035-1043.
+[22] Baird, G., Charman, T., Baron-Cohen, S., Cox, A., Swettenham, J., Wheelwright, S., & Drew, A.
+(2000). A screening instrument for autism at 18 months of age: a 6-year follow-up study.
+Journal of the American Academy of Child & Adolescent Psychiatry, 39(6), 694-702.
+[23] Baird, G., Simonoff, E., Pickles, A., Chandler, S., Loucas, T., Meldrum, D., & Charman, T. (2006).
+Prevalence of disorders of the autism spectrum in a population cohort of children in South
+Thames: the Special Needs and Autism Project (SNAP). The lancet, 368(9531), 210-215.
+[24] Baron-Cohen, S., Cox, A., Baird, G., Swettenham, J., Nightingale, N., Morgan, K., . . . Charman, T.
+(1996). Psychological markers in the detection of autism in infancy in a large population. The
+British Journal of Psychiatry, 168(2), 158-163.
+[25] Baron-Cohen, S., Leslie, A., & Frith, U. (1985). Does the autistic child have a “theory of mind”?
+Cognition, 21(1), 37-46.
+[26] Baron-Cohen, S., Wheelwright, S., Hill, J., Raste, Y., & Plumb, I. (2001). The “Reading the Mind in
+the Eyes” Test revised version: a study with normal adults, and adults with Asperger syndrome
+or high-functioning autism. The Journal of Child Psychology and Psychiatry and Allied
+Disciplines, 42(2), 241-251.
+[27] Baron‐Cohen, S. (1991). The theory of mind deficit in autism: How specific is it? British Journal
+of Developmental Psychology, 9(2), 301-314.
+[28] Bathelt, J., Dale, N., & de Haan, M. (2017). Event-related potential response to auditory social
+stimuli, parent-reported social communicative deficits and autism risk in school-aged children
+with congenital visual impairment. Developmental Cognitive Neuroscience, 27, 10-18.
+[29] Beaudoin, M., Barra, J., Dupraz, L., Mollier-Sabet, P., & Guerraz, M. (2020). The impact of
+embodying an “elderly” body avatar on motor imagery. Experimental brain research, 238,
+1467-1478.
+
+===== PAGE 95 =====
+参考文献
+83
+[30] Beggan, J. K. (1992). On the social nature of nonsocial perception: The mere ownership effect.
+Journal of personality and social psychology, 62(2), 229.
+[31] Bennett, M., & Sani, F. (2008). Social Identities in Childhood: When Does the Group Become a Part
+of the Self‐Concept? Social and Personality Psychology Compass, 2(3), 1281-1296.
+[32] Bentin, S, & Deouell, L. Y. (2000). Structural encoding and identification in face processing: ERP
+evidence for separate mechanisms. Cognitive neuropsychology, 17(1-3), 35-55.
+[33] Berlad, I., & Pratt, H. (1995). P300 in response to the subject's own name. Electroencephalography
+Clinical Neurophysiology, 96(5), 472-474.
+[34] Binder, J. R., Frost, J. A., Hammeke, T. A., Bellgowan, P. S., Springer, J. A., Kaufman, J. N., & &
+Possing, E. T. (2000). Human temporal lobe activation by speech and nonspeech sounds.
+Cerebral cortex, 10(5), 512-528.
+[35] Birch, S., & Bloom, P. (2003). Children are cursed: An asymmetric bias in mental-state attribution.
+Psychological Science, 14(3), 283-286.
+[36] Bird, G., Press, C., & Richardson, D. C. (2011). The role of alexithymia in reduced eye-fixation in
+autism spectrum conditions. Journal of Autism and Developmental Disorders, 41(11),
+1556-1564.
+[37] Bischof-Köhler, D. (1991). The development of empathy in infants. Infant development:
+Perspectives from German-speaking countries, 245-273.
+[38] Black, M. H., Chen, N. T. M., Iyer, K. K., Lipp, O. V., Bolte, S., Falkmer, M., . . . Girdler, S. (2017).
+Mechanisms of facial emotion recognition in autism spectrum disorders: Insights from eye
+tracking and electroencephalography. Neuroscience & Biobehavioural Reviews, 80, 488-515.
+[39] Bola, M., Paź, Marta., Doradzińska, L., & Nowicka, A. (2020). The self-face automatically captures
+attention without consciousness. Psychophysiology.
+[40] Bora, E., & Pantelis, C. (2016). Meta-analysis of social cognition in attention-deficit/hyperactivity
+disorder
+(ADHD):
+comparison
+with
+healthy
+controls
+and
+autistic
+spectrum
+disorder.
+Psychological medicine, 46(4), 699-716.
+[41] Bortolon, C., & Raffard, S. (2018). Self-face advantage over familiar and unfamiliar faces: a
+three-level meta-analytic approach. Psychonomic bulletin & review, 25(4), 1287-1300.
+[42] Broughton, J. (1978). The development of the concepts of self, mind, reality, and knowledge.
+In W. Damon (Ed.),Social cognition. San Francisco: Jossey-Bass.
+[43] Broesch, T., Callaghan, T., Henrich, J., Murphy, C., & Rochat, P. (2010). Cultural Variations in
+Children’s Mirror Self-Recognition. Journal of Cross-Cultural Psychology, 42(6), 1018-1029.
+
+===== PAGE 96 =====
+参考文献
+84
+[44] Brugha, T. S., McManus, S., Bankart, J., Scott, F., Purdon, S., Smith, J., . . . Meltzer, H. (2011).
+Epidemiology of autism spectrum disorders in adults in the community in England. Archives of
+general psychiatry, 68(5), 459-465.
+[45] Brüne, M. (2005). “Theory of mind” in schizophrenia: a review of the literature. Schizophrenia
+bulletin, 31(1), 21-42.
+[46] Burrows, C. A., Laird, A. R., & Uddin, L. Q. (2016). Functional connectivity of brain regions for
+self‐and other‐evaluation in children, adolescents and adults with autism. Developmental
+Science, 19(4), 564-580.
+[47] Burton, A. M., Jenkins, Rob, & Schweinberger, S. R. (2011). Mental representations of familiar
+faces. British Journal of Psychology, 102(4), 943-958.
+[48] Carmody, D. P., & Lewis, M. (2012). Self representation in children with and without autism
+spectrum disorders. Child Psychiatry & Human Development, 43(2), 227-237.
+[49] Chakraborty, A., & Chakrabarti, B. (2015). Is it me? Self-recognition bias across sensory modalities
+and its relationship to autistic traits. Molecular Autism, 6 (20).
+[50] Chauhan, V., Kotlewska, I., Tang, S., & Gobbini, M. I. (2020). How familiarity warps representation
+in the face space. Jounal of Visison, 20(7), 18.
+[51] Chawarska, K., & Shic, F. (2009). Looking but not seeing: atypical visual scanning and recognition
+of faces in 2 and 4-year-old children with autism spectrum disorder. Journal of Autism and
+Developmental Disorders, 39(12), 1663-1672.
+[52] Chawarska, Katarzyna, Macari, Suzanne, & Shic, Frederick. (2012). Context modulates attention to
+social scenes in toddlers with autism. Journal of Child Psychology and Psychiatry, 53(8),
+903-913.
+[53] Chen, J., Yuan, J., Feng, T., Chen, A., Gu, B., & Li, H. (2011). Temporal features of the degree
+effect in self-relevance: neural correlates. Biological Psychology, 87(2), 290-295.
+[54] Cheng, W., Rolls, E. T., Gu, H., Zhang, J., & Feng, J. (2015). Autism: reduced connectivity between
+cortical areas involved in face expression, theory of mind, and the sense of self. Brain, 138(5),
+1382-1393.
+[55] Chevallier, C., Kohls, G., Troiani, V., Brodkin, E. S., & Schultz, R. T. (2012). The social motivation
+theory of autism. Trends in Cognitive Science, 16(4), 231-239.
+[56] Chita-Tegmark, M. (2016). Social attention in ASD: A review and meta-analysis of eye-tracking
+studies. Research in Developmental Disabities, 48, 79-93.
+[57] Chita-Tegmark, Meia. (2016). Attention Allocation in ASD: a Review and Meta-analysis of
+Eye-Tracking Studies. Review Journal of Autism and Developmental Disorders, 3(3), 209-223.
+
+===== PAGE 97 =====
+参考文献
+85
+[58] Chiu, P. H., Kayali, M. A., Kishida, K. T., Tomlin, D., Klinger, L. G., Klinger, M. R., & Montague,
+P. R. (2008). Self responses along cingulate cortex reveal quantitative neural phenotype for
+high-functioning autism. Neuron, 57(3), 463-473.
+[59] Chu, J., Bian, F., Yan, R., Li, Y., Cui, Y., & Li, Y. (2020). A Comparison of the Autistic Behavior
+Checklist and the Childhood Autism Rating Scale for Suspected Autism in a Large Chinese
+Sample.
+[60] Clements, C. C., Zoltowski, A. R., Yankowitz, L. D., Yerys, B. E., Schultz, R. T., & Herrington, J. D.
+(2018). Evaluation of the Social Motivation Hypothesis of Autism: A Systematic Review and
+Meta-analysis. JAMA Psychiatry, 75(8), 797-808.
+[61] Conty, L., N'Diaye, K., Tijus, C., & George, N. (2007). When eye creates the contact! ERP evidence
+for early dissociation between direct and averted gaze motion processing. Neuropsychologia,
+45(13), 3024-3037.
+[62] Corden, B., Chilvers, R., & Skuse, D. (2008). Avoidance of emotionally arousing stimuli predicts
+social-perceptual impairment in Asperger's syndrome. Neuropsychologia, 46(1), 137-147.
+[63] Courage, M. L., Edison, S. C., & Howe, M. L. (2004). Variability in the early development of visual
+self-recognition. Infant Behavior and Development, 27(4), 509-532.
+[64] Cooley, C. H. (1902). Human nature and the social order. Chicago (Author-Date, 15th ed.)
+[65] Sullivan, H. S. (1953). The interpersonal theory of psychiatry. New York: Norton.
+[66] Craig, J., & Baron-Cohen, S. (1999). Creativity and imagination in autism and Asperger syndrome.
+Journal of autism and developmental disorders, 29(4), 319-326.
+[67] Crane, L., & Goddard, L. (2008). Episodic and semantic autobiographical memory in adults with
+autism spectrum disorders. Journal of autism and developmental disorders, 38(3), 498-506.
+[68] Crane, L., Goddard, L., & Pring, L. (2010). Brief Report: Self-defining and everyday
+autobiographical memories in adults with autism spectrum disorders. Journal of autism and
+developmental disorders, 40(3), 383-391.
+[69] Crawley, S. L., Newcombe, N. S., & Bingman, H. (2010). How focus at encoding affects children’s
+source monitoring. Journal of Experimental Child Psychology, 105(4), 273-285.
+[70] Cunningham, S. J., Brebner, J. L., Quinn, F., & Turk, D. J. (2014). The self-reference effect on
+memory in early childhood. Child Development, 85(2), 808-823.
+[71] Cunningham, S. J., Turk, D. J., Macdonald, L. M., & Neil Macrae, C. (2008). Yours or mine?
+Ownership and memory. Conscious Cognition, 17(1), 312-318.
+[72] Cunningham, S. J., Vergunst, F., & Macrae, C., Neil, T., David. J.,. (2013). Exploring early
+self‐referential
+memory effects
+through
+ownership. British
+Journal of Developmental
+Psychology, 31(3), 289-301.
+
+===== PAGE 98 =====
+参考文献
+86
+[73] Cygan, H. B., Tacikowski, P., Ostaszewski, P., Chojnicka, I., & Nowicka, A. (2014). Neural
+correlates of own name and own face detection in autism spectrum disorder. PLoS One, 9(1),
+e86020.
+[74] Damon, W., & Hart, D. (1991). Self-understanding in childhood and adolescence. CUP Archive.
+[75] Conway, A. R., Cowan, N., & Bunting, M. F. (2001). The cocktail party phenomenon revisited: the
+importance of working memory capacity. Psychonomic bulletin & review, 8(2), 331–335.
+[76] Dalton, K. M., Nacewicz, B. M., Johnstone, T., Schaefer, H. S., Gernsbacher, M. A., Goldsmith, H.
+H., . . . Davidson, R. J. (2005). Gaze fixation and the neural circuitry of face processing in
+autism. Nauret Neuroscience, 8(4), 519-526.
+[77] Demetriou, E. A., Lampit, A., Quintana, D. S., Naismith, S. L., Song, Y. J. C., Pye, J. E., . . .
+Guastella, A. J. (2018). Autism spectrum disorders: a meta-analysis of executive function.
+Molecular Psychiatry, 23(5), 1198-1204.
+[78] Devue, C., & Brédart, S. (2011). The neural correlates of visual self-recognition. Consciousness and
+cognition, 20(1), 40-51.
+[79] Di Martino, A., Ross, K., Uddin, L. Q., Sklar, A. B., Castellanos, F. X., & Milham, M. P. (2009).
+Functional brain correlates of social and nonsocial processes in autism spectrum disorders: an
+activation likelihood estimation meta-analysis. Biological Psychiatry, 65(1), 63-74.
+[80] Dietrich, D. E., Waller, C., Johannes, S., Wieringa, B. M., Emrich, HM., & Münte, TF. (2001).
+Differential effects of emotional content on event-related potentials in word recognition memory.
+Neuropsychobiology, 43(2).
+[81] Dijkhuis, R., Gurbuz, E., Ziermans, T., Staal, W., & Swaab, H. (2019). Social Attention and
+Emotional Responsiveness in Young Adults With Autism. Frontiers in Psychiatry, 10, 426.
+[82] Dissanayake, C., Shembrey, J., & Suddendorf, T. (2010). Delayed video self-recognition in children
+with high Vo functioning autism and Asperger’s disorder. Autism, 14(5), 495-508.
+[83] Dunphy-Lelii, S., & Wellman, H. M. (2012). Delayed self-recognition in autism: A unique difficulty?
+Research in autism spectrum disorders, 6(1), 212-223.
+[84] Doradzinska, L., Wojcik, M. J., Paz, M., Nowicka, M., Nowicka, A., & Bola, M. (2020).
+Unconscious perception of one's own name modulates amplitude of the P3B ERP component.
+Neuropsychologia, 147, 107564.
+[85] Drysdale, B. M., Moore, D. W., Furlonger, B. E, ., & Anderson, A. (2017). Gaze Patterns of
+Individuals with ASD During Active Task Engagement: a Systematic Literature Review. Review
+Journal of Autism and Developmental Disorders, 5(1), 1-14.
+[86] Dubey, I., Ropar, D., & Hamilton, A. F. (2015). Measuring the value of social engagement in adults
+with and without autism. Molecular Autism, 6, 35.
+
+===== PAGE 99 =====
+参考文献
+87
+[87] Eichenlaub, J. B., Ruby, P., & Morlet, D. (2012). What is the specificity of the response to the own
+first-name when presented as a novel in a passive oddball paradigm? An ERP study. Brain
+Research, 1447, 65-78.
+[88] El-Sheikh, M., Cummings, E. M., & Goetsch, V. L. (1989). Coping with adults' angry behavior:
+Behavioral, physiological, and verbal responses in preschoolers. Developmental Psychology,
+25(4), 490.
+[89] Engelkamp, Johannes, & Zimmer, Hubert D. (1989). Memory for action events: a new field of
+research. Psychological research.
+[90] Epley, Nicholas, Keysar, Boaz, Van Boven, Leaf, & Gilovich, Thomas. (2004). Perspective taking as
+egocentric anchoring and adjustment. Journal of personality and social psychology, 87(3), 327.
+[91] Falck-Ytter, T., Bolte, S., & Gredeback, G. (2013). Eye tracking in early autism research. Journal of
+Neurodevelopmental Disorders, 5(1), 28.
+[92] Falck-Ytter, T., & von Hofsten, C. (2011). How special is social looking in ASD: a review. Progress
+in Brain Research, 189, 209-222.
+[93] Fan, W., Chen, J., Wang, X. Y., Cai, R., Tan, Q., Chen, Y., . . . Zhong, Y. (2013).
+Electrophysiological correlation of the degree of self-reference effect. PLoS One, 8(12), e80289.
+[94] Farrant, A., Blades, M., & Boucher, J. (1998). Source monitoring by children with autism. Journal of
+autism and developmental disorders, 28(1), 43-50.
+[95] Fasig, L. G. (2000). Toddlers’ understanding of ownership: Implications for self‐concept
+development. Social Development, 9(3), 370-382.
+[96] Fedor, J., Lynn, A., Foran, W., DiCicco-Bloom, J., Luna, B., & O'Hearn, K. (2018). Patterns of
+fixation during face recognition: Differences in autism across age. Autism, 22(7), 866-880.
+[97] Ferrari, M., & Matthews, W. S. (1983). Self-recognition deficits in autism: Syndrome-specific or
+general developmental delay? Journal of autism and developmental disorders, 13(3), 317-324.
+[98] Filipek, P. A., Accardo, P. J., Ashwal, S., Baranek, G. T., Cook, E. H., Dawson, G., . . . Kallen, R. J.
+(2000). Practice parameter: screening and diagnosis of autism: report of the Quality Standards
+Subcommittee of the American Academy of Neurology and the Child Neurology Society.
+Neurology, 55(4), 468-479.
+[99] Filipek, Pauline A, Accardo, Pasquale J, Ashwal, S, Baranek, GT, Cook, EH, Dawson, G, . . . Kallen,
+RJ. (2000). Practice parameter: screening and diagnosis of autism: report of the Quality
+Standards Subcommittee of the American Academy of Neurology and the Child Neurology
+Society. Neurology, 55(4), 468-479.
+
+===== PAGE 100 =====
+参考文献
+88
+[100] Fivush, R., Habermas, T., Waters, T. EA., & Zaman, W. (2011). The making of autobiographical
+memory: Intersections of culture, narratives and identity. International Journal of Psychology,
+46(5), 321-345.
+[101] Folmer, R. L., & Yingling, C. D. (1997). Auditory P3 responses to name stimuli. Brain Lang, 56(2),
+306-311.
+[102] Friedman, O., Van de Vondervoort, J. W., Defeyter, M. A., & Neary, K. R. (2013). First possession,
+history, and young children's ownership judgments. Child development, 84(5), 1519-1525.
+[103] Frith, U., & Happé, F. (1994). Autism: Beyond “theory of mind”. Cognition, 50(1-3), 115-132.
+[104] Gallagher, S. (2013). A pattern theory of self. Front Hum Neuroscience, 7, 443.
+[105] Gallup, G. G. (1970). Chimpanzees: self-recognition. Science, 167(3914), 86-87.
+[106] Geng, Haiyan, Zhang, Shen, Li, Qi, Tao, Ran, & Xu, Shan. (2012). Dissociations of subliminal and
+supraliminal
+self-face
+from
+other-face
+processing:
+behavioral
+and
+ERP
+evidence.
+Neuropsychologia, 50(12), 2933-2942.
+[107] George, N., Driver, J., & Dolan, R. J. (2001). Seen gaze-direction modulates fusiform activity and
+its coupling with other brain areas during face processing. Neuroimage, 13(6 Pt 1), 1102-1112.
+[108] Gessaroli, E., Andreini, V., Pellegri, E., & Frassinetti, F. (2013). Self-face and self-body
+recognition in autism. Research in Autism Spectrum Disorders, 7(6), 793-800.
+[109] Geurts, H. M., Verté, S., Oosterlaan, J., Roeyers, H., & Sergeant, J. A. (2004). How specific are
+executive functioning deficits in attention deficit hyperactivity disorder and autism? Journal of
+Child Psychology and Psychiatry, 45(4), 836-854.
+[110] Gillespie-Smith, K., Doherty-Sneddon, G., Hancock, P. J., & Riby, D. M. (2014). That looks
+familiar: attention allocation to familiar and unfamiliar faces in children with autism spectrum
+disorder. Cognitive Neuropsychiatry, 19(6), 554-569.
+[111] Gillihan, S. J., & Farah, M. J. (2005). Is self special? A critical review of evidence from
+experimental psychology and cognitive neuroscience. Psychological Bulletin, 131(1), 76-97.
+[112] Goldman, A. I. (2006). Simulating minds: The philosophy, psychology, and neuroscience of
+mindreading: Oxford University Press on Demand.
+[113] Goldman, A. I., & Jordan, L. C. (2013). Mindreading by simulation: The roles of imagination and
+mirroring. Understanding other minds: Perspectives from developmental social neuroscience,
+448-466.
+[114] Grainger, C., Williams, D. M., & Lind, S. E. (2014a). Metacognition, metamemory, and
+mindreading in high-functioning adults with autism spectrum disorder. Journal of
+Abnormal
+Psychology, 123(3), 650-659.
+
+===== PAGE 101 =====
+参考文献
+89
+[115] Grainger, C., Williams, D. M., & Lind, S. E. (2014b). Online action monitoring and memory for
+self-performed actions in autism spectrum disorder. Journal of autism and developmental
+disorders, 44(5), 1193-1206.
+[116] Gray, H. M., Ambady, N., Lowenthal, W. T., & Deldin, P. (2004). P300 as an index of attention to
+self-relevant stimuli. Journal of Experimental Social Psychology, 40(2), 216-224.
+[117] Greene, R. K., Zheng, S., Kinard, J. L., Mosner, M. G., Wiesen, C. A., Kennedy, D. P., & Dichter,
+G. S. (2019). Social and nonsocial visual prediction errors in autism spectrum disorder. Autism
+research, 12(6), 878-883.
+[118] Greimel, E., Schulte-Ruther, M., Kamp-Becker, I., Remschmidt, H., Herpertz-Dahlmann, B., &
+Konrad, K. (2014). Impairment in face processing in autism spectrum disorder: a developmental
+perspective. J Neural Transm (Vienna), 121(9), 1171-1181.
+[119] Grisdale, E., Lind, S. E., Eacott, M. J., & Williams, D. M. (2014). Self-referential memory in
+autism spectrum disorder and typical development: Exploring the ownership effect. Conscious
+and Cognition, 30, 133-141.
+[120] Guan, Lili, Zhao, Yuwen, & Na, Yuting. (2021). The neural mechanism of self-face recognition:
+An ALE meta-analysis of fMRI studies. Advances in Psychological Science, 29(10).
+[121] Guardo, C.J., & Bohan, J. B. . (1971). Development of a sense of self-identity in children. Child
+development, 42(6).
+[122] Gunji, A., Inagaki, M., Inoue, Y., Takeshima, Y., & Kaga, M. (2009). Event-related potentials of
+self-face
+recognition
+in
+children
+with
+pervasive
+developmental
+disorders.
+Brain
+and
+Development, 31(2), 139-147.
+[123] Guo, C., Luo, M., Wang, X., Huang, S., Meng, Z., Shao, J., . . . Jing, J. (2019). Reliability and
+Validity of the Chinese Version of Modified Checklist for Autism in Toddlers, Revised, with
+Follow-Up (M-CHAT-R/F). Journal of
+Autism Developmental Disorders, 49(1), 185-196.
+[124] Hadders-Algra, M. (2021). Early Diagnostics and Early Intervention in Neurodevelopmental
+Disorders-Age-Dependent Challenges and Opportunities. Journal of Clinical Medicine, 10(4).
+[125] Hajcak, G., MacNamara, A., & Olvet, D. M. (2010). Event-related potentials, emotion, and emotion
+regulation: an integrative review. Developmental neuropsychology, 35(2), 129-155.
+[126] Hala, S., Rasmussen, C., & Henderson, A. ME. (2005). Three types of source monitoring by
+children with and without autism: The role of executive function. Journal of autism and
+developmental disorders, 35(1), 75-89.
+[127] Halpin, J. A., Puff, C. R., Mason, H. F., & Marston, S. P. (1984). Self-reference encoding and
+incidental recall by children. Bulletin of the Psychonomic Society, 22(2), 87-89.
+
+===== PAGE 102 =====
+参考文献
+90
+[128] Happé, Francesca GE. (1995). The role of age and verbal ability in the theory of mind task
+performance of subjects with autism. Child development, 66(3), 843-855.
+[129] Hare, D. J., Mellor, C., & Azmi, S. (2007). Episodic memory in adults with autistic spectrum
+disorders:
+Recall
+for
+self-versus
+other-experienced
+events.
+Research
+in
+Developmental
+Disabilities, 28(3), 317-329.
+[130] Harrop, C., Jones, D., Zheng, S., Nowell, S., Schultz, R., & Parish-Morris, J. (2019). Visual
+attention to faces in children with autism spectrum disorder: are there sex differences? Molecular
+Autism, 10, 28.
+[131] Harris, C. R., Pashler, H. E., & Coburn, P. (2004). Moray revisited: High-priority affective stimuli
+and visual search. The Quarterly Journal of Experimental Psychology Section A, 57(1), 1-31.
+[132] Hartley, C., & & Fisher, S. . (2018). Mine is better than yours: Investigating the ownership effect in
+children with autism spectrum disorder and typically developing children. Cognition, 172, 26-36.
+[133] Hayward, D. A., Shore, D. I., Ristic, J., Kovshoff, H., Iarocci, G., Mottron, L., & Burack, J. A.
+(2012). Flexible visual processing in young adults with autism: the effects of implicit learning on
+a global-local task. Journal of
+Autism Developmental Disorders, 42(11), 2383-2392.
+[134] Henderson, H. A., Zahka, N. E., Kojkowski, N. M., Inge, A. P., Schwartz, C. B., Hileman, C.
+M., . . . Mundy, P. C. (2009). Self‐referenced memory, social cognition, and symptom
+presentation in autism. Journal of Child Psychology and Psychiatry, 50(7), 853-861.
+[135] Hill, Elisabeth L., & Russell, James. (2002). Action memory and self-monitoring in children with
+autism: self versus other. Infant and Child Development, 11(2), 159-170.
+[136] Hills, P. J. (2018). Children process the self face using configural and featural encoding: Evidence
+from eye tracking. Cognitive Development, 48, 82-93.
+[137] Hills, P. J., Cooper, R. E., & Pake, J. M. (2013). First fixations in face processing: the more
+diagnostic they are the smaller the face-inversion effect. Acta Psychologica (Amst), 142(2),
+211-219.
+[138] Holeckova, I., Fischer, C., Giard, M. H., Delpuech, C., & Morlet, D. (2006). Brain responses to a
+subject's own name uttered by a familiar voice. Brain Res, 1082(1), 142-152.
+[139] Holler, Y., Kronbichler, M., Bergmann, J., Crone, J. S., Schmid, E. V., Golaszewski, S., &
+Ladurner, G. (2011). Inter-individual variability of oscillatory responses to subject's own name.
+A single-subject analysis. The International Journal of Psychophysioogyl, 80(3), 227-235.
+[140] Hu, C., Di, X., Eickhoff, S. B., Zhang, M., Peng, K., Guo, H., & Sui, J. (2016). Distinct and
+common aspects of physical and psychological self-representation in the brain: A meta-analysis
+of self-bias in facial and self-referential judgements. Neuroscience & Biobehavioral Reviews, 61,
+197-207.
+
+===== PAGE 103 =====
+参考文献
+91
+[141] Hudson, A., Wilson, M. JG., Green, E. S., Itier, R. J., & Henderson, H. A. (2020). Are you as
+important as me? Self-other discrimination within trait-adjective processing. Brain and cognition,
+142, 105569.
+[142] Humphreys, Glyn W, & Sui, Jie. (2016). Attentional control and the self: the Self-Attention
+Network (SAN). Cognitive neuroscience, 7(1-4), 5-17.
+[143] Hunter, M. A., & Ames, E. W. (1988). A multifactor model of infant preferences for novel and
+familiar stimuli. Advances in infancy research.
+[144] Hyman, S. L., Levy, S. E., Myers, S. M., Kuo, D. Z., Apkon, S., Davidson, L. F., . . . Leppert, M. O.
+(2020). Identification, evaluation, and management of children with autism spectrum disorder.
+Pediatrics, 145(1).
+[145] Itier, R. J., Alain, C., Sedore, K., & McIntosh, A. R. (2007). Early face processing specificity: it's in
+the eyes! Journal of Cognitive Neuroscience, 19(11), 1815-1826.
+[146] Jacques, C., & Rossion, B. (2006). The speed of individual face categorization. Psychological
+Science, 17(6), 485-492.
+[147] James, W. (1890). The consciousness of self. In W. James, The principles of psychology, 291–401.
+[148] Johnson, D.B. (1982). Altruistic behavior and the development of the self in infants. Merrill-Palmer
+Quarterly (1982-), 379-388.
+[149] Johnson, R. B., Onwuegbuzie, A. J., & Turner, L. A. (2007). Toward a definition of mixed methods
+research. Journal of mixed methods research, 1(2), 112-133.
+[150] Johnston, R. A., & Edmonds, A. J. (2009). Familiar and unfamiliar face recognition: A review.
+Memory, 17(5), 577-596.
+[151] Jolicoeur, P., Sessa, P., Dell'Acqua, R., & Robitaille, N. (2006). On the control of visual spatial
+attention: evidence from human electrophysiology. Psychology Research, 70(6), 414-424.
+[152] Jones, W., Carr, K., & Klin, A. (2008). Absence of preferential looking to the eyes of approaching
+adults predicts level of social disability in 2-year-old toddlers with autism spectrum disorder.
+Arch Gen Psychiatry, 65(8), 946-954. doi:10.1001/archpsyc.65.8.946
+[153] Jublie, A., & Kumar, D. (2021). Early Capture of Attention by Self-Face: Investigation Using a
+Temporal Order Judgment Task. i-Perception, 12(4), 20416695211032993.
+[154] Kaida, K., & Iwaki, S. (2018). Hearing own or other's name has different effects on monotonous
+task performance. PLoS One, 13(9), e0203966.
+[155] Kampis, D., Wiesmann, C. G., Koop, S., & Southgate, V. (2020). Understanding the self in relation
+to others: Infants spontaneously map others’ face to their own at 16 to 26 months.
+Developmental science, e13197.
+
+===== PAGE 104 =====
+参考文献
+92
+[156] Keenan, J. P., McCutcheon, B., Freund, S., Gallup Jr, G.G., Sanders, G., & Pascual-Leone, A.
+(1999). Left hand advantage in a self-face recognition task. Neuropsychologia, 37(12),
+1421-1425.
+[157] Keenan, J.P., Wheeler, M., Platek, S. M., Lardi, G., & Lassonde, M. (2003). Self-face processing in
+a callosotomy patient. European Journal of Neuroscience, 18(8), 2391-2395.
+[158] Keller, H., KÄrtner, J., Borke, J., Yovsi, R., & Kleis, A. (2005). Parenting styles and the
+development of the categorical self: A longitudinal study on mirror self-recognition in
+Cameroonian Nso and German families. International Journal of Behavioral Development,
+29(6), 496-504.
+[159] Kennedy, D. P., & Courchesne, E. (2008). Functional abnormalities of the default network during
+self-and other-reflection in autism. Social cognitive and affective neuroscience, 3(2), 177-190.
+[160] Key, A. P., Jones, D., & Peters, S. U. (2016). Response to own name in children: ERP study of
+auditory social information processing. Biological Psychology, 119, 210-215.
+[161] Keyes, H., & Brady, N. (2010). Self-face recognition is characterized by “bilateral gain” and by
+faster, more accurate performance which persists when faces are inverted. Quarterly Journal of
+Experimental Psychology, 63(5), 840-847.
+[162] Keenan, J. P., Wheeler, M. A., Gallup Jr, G. G., & Pascual-Leone, A. (2000). Self-recognition and
+the right prefrontal cortex. Trends in cognitive sciences, 4(9), 338-344.
+[163] Kircher, T. TJ., Senior, C., Phillips, M. L., Benson, P. J., Bullmore, E. T., Brammer, M., . . . David,
+A. S. (2000). Towards a functional neuroanatomy of self processing: effects of faces and words.
+Cognitive Brain Research, 10(1-2), 133-144.
+[164] Kliemann, D., Dziobek, I., Hatri, A., Baudewig, J., & Heekeren, H. R. (2012). The role of the
+amygdala in atypical gaze on emotional faces in autism spectrum disorders. Journal of
+Neuroscience, 32(28), 9469-9476.
+[165] Klin, A., Jones, W., Schultz, R., Volkmar, F., & Cohen, D. (2002). Visual fixation patterns during
+viewing of naturalistic social situations as predictors of social competence in individuals with
+autism. Archives of general psychiatry, 59(9), 809-816.
+[166] Kohls, G., Antezana, L., Mosner, M. G., Schultz, R. T., & Yerys, B. E. (2018). Altered reward
+system reactivity for personalized circumscribed interests in autism. Molecular autism, 9(1),
+1-12.
+[167] Koldewyn, K., Jiang, Y. V., Weigelt, S., & Kanwisher, N. (2013). Global/local processing in autism:
+not a disability, but a disinclination. Journal of Autism Developmental Disorders,43(10),
+2329-2340.
+
+===== PAGE 105 =====
+参考文献
+93
+[168] Kovacs, S. L., & Newcombe, N. S. (2006). Developments in source monitoring: The role of
+thinking of others. Journal of Experimental Child Psychology, 93(1), 25-44.
+[169] Kretch, K. S., Franchak, J. M., & Adolph, K. E. (2014). Crawling and walking infants see the world
+differently. Child development, 85(4), 1503-1518.
+[170] Krug, D. A., Arick, J., & Almond, P. (1980). Behavior checklist for identifying severely
+handicapped individuals with high levels of autistic behavior. Journal of Child Psychology and
+Psychiatry, 21(3), 221-229.
+[171] Kwon, M. K., Moore, A., Barnes, C. C., Cha, D., & Pierce, K. (2019). Typical Levels of
+Eye-Region Fixation in Toddlers With Autism Spectrum Disorder Across Multiple Contexts.
+Journal of the American Academy of Child & Adolescent Psychiatry, 58(10), 1004-1015.
+[172] Lahaie, A., Mottron, L., Arguin, M., Berthiaume, C., Jemel, B., & Saumier, D. (2006). Face
+perception in high-functioning autistic adults: evidence for superior processing of face parts, not
+for a configural face-processing deficit. Neuropsychology, 20(1), 30-41.
+[173] Laidlaw, K. E., & Kingstone, A. (2017). Fixations to the eyes aids in facial encoding; covertly
+attending to the eyes does not. Acta Psychology (Amst), 173, 55-65.
+[174] Legerstee, M., Anderson, D., & Schaffer, A. (1998). Five‐and eight‐month‐old infants
+recognize their faces and voices as familiar and social stimuli. Child development, 69(1), 37-50.
+[175] Lewis, M., Brooks-Gunn, J., & Jaskir, J. (1985). Individual differences in visual self-recognition as
+a function of mother–infant attachment relationship. Developmental Psychology, 21(6), 1181.
+[176] Lewis, M., & Brooks‐Gunn, J. (1979). Toward a theory of social cognition: The development of
+self. New directions for child and adolescent development, 1979(4), 1-20.
+[177] Lewis, M., & Ramsay, D. (2004). Development of self‐recognition, personal pronoun use, and
+pretend play during the 2nd year. Child development, 75(6), 1821-1831.
+[178] Lewis, M., Sullivan, M. W., Stanger, C., & Weiss, M. (1989). Self development and self-conscious
+emotions. Child development, 146-156.
+[179] Leslie, A. M., & Roth, D. (1993). What autism teaches us about metarepresentation. Understanding
+other minds: Perspectives from autism, 83-111.
+[180] Lind, S. E. (2010). Memory and the self in autism: A review and theoretical framework. Autism,
+14(5), 430-456.
+[181] Lind, S. E., & Bowler, D. M. (2009). Delayed self-recognition in children with autism spectrum
+disorder. Journal of autism and developmental disorders, 39(4), 643-650.
+[182] Liu, L., Li, W., Li, J., Lou, L., & Chen, J. (2019). Temporal Features of Psychological and Physical
+Self-Representation: An ERP Study. Frontiers in Psychology, 10, 785.
+
+===== PAGE 106 =====
+参考文献
+94
+[183] Lombardo, M. V., Barnes, J. J., & Baron-Cohen, S. (2007). Self-referential cognition and empathy
+in autism. PLoS One, 2(9), e883.
+[184] Lombardo, M. V., & Baron‐Cohen, S. (2010). Unraveling the paradox of the autistic self. Wiley
+Interdisciplinary Reviews: Cognitive Science, 1(3), 393-403.
+[185] Lombardo, M. V., Chakrabarti, B., Bullmore, E. T., Sadek, S. A., Pasco, G., Wheelwright, S. J., . . .
+Baron-Cohen, S. (2010). Atypical neural self-representation in autism. Brain, 133(Pt 2),
+611-624.
+[186] Loomes, R., Hull, L., & Mandy, W. (2017). What is the male-to-female ratio in autism spectrum
+disorder? A systematic review and meta-analysis. Journal of the American Academy of Child &
+Adolescent Psychiatry, 56(6), 466-474.
+[187] Lord, C., Risi, S., Lambrecht, L., Cook, E. H., Leventhal, B. L., DiLavore, P. C., ... & Rutter, M.
+(2000). The Autism Diagnostic Observation Schedule—Generic: A standard measure of social
+and communication deficits associated with the spectrum of autism. Journal of autism and
+developmental disorders, 30(3), 205-223.
+[188] Lu, Z., Li, Q., Gao, N., & Yang, J. (2020). The self-face paradigm improves the performance of the
+P300-speller system. Frontiers in computational neuroscience, 13, 93.
+[189] Ma, Jian-Ling, Chen, Xu, & Wang, Jing. (2013). The Characteristic, Influential Factors and ERP
+Study of Self-face Recognition. Advances in Psychological Science, 20(2), 240-247.
+[190] Ma, Y., & Han, S. (2012). Functional dissociation of the left and right fusiform gyrus in self‐face
+recognition. Human brain mapping, 33(10), 2255-2267.
+[191] Macari, S., Milgramm, A., Reed, J., Shic, F., Powell, K. K., Macris, D., & Chawarska, K. (2021).
+Context-Specific Dyadic Attention Vulnerabilities During the First Year in Infants Later
+Developing Autism Spectrum Disorder. Journal of the American Academy of Child &
+Adolescent Psychiatry, 60(1), 166-175.
+[192] Maenner, M. J., Shaw, K. A., Baio, J., EdS, Washington, A., Patrick, M., . . . Dietz, P. M. (2020).
+Prevalence of Autism Spectrum Disorder Among Children Aged 8 Years - Autism and
+Developmental Disabilities Monitoring Network, 11 Sites, United States, 2016. MMWR
+Surveillance Summary, 69(4)
+[193] Maenner, M. J., Shaw, K. A., Bakian, A. V., Bilder, D. A., Durkin, M. S., Esler, A., . . . Cogswell,
+M. E. (2021). Prevalence and Characteristics of Autism Spectrum Disorder Among Children
+Aged 8 Years - Autism and Developmental Disabilities Monitoring Network, 11 Sites, United
+States, 2018. MMWR Surveillance Summary, 70(11), 1-16.
+[194] Moray, N. (1959). Attention in Dichotic Listening: Affective Cues and the Influence of Instructions.
+Quarterly Journal of Experimental Psychology, 11(1), 56–60.
+
+===== PAGE 107 =====
+参考文献
+95
+[195] Imafuku, M., Hakuno, Y., Uchida-Ota, M., Yamamoto, J. I., & Minagawa, Y. (2014). "Mom called
+me!"
+Behavioral
+and
+prefrontal
+responses
+of
+infants
+to
+self-names
+spoken
+by
+their
+mothers. NeuroImage, 103, 476–484.
+[196] Mandel, D R., Jusczyk, P. W., & Pisoni, D. B. (1995). Infants' Recognition of the Sound Patterns of
+Their Own Names. Psychological Science, 6(5), 314-317.
+[197] Mandel-Emer, D., Jusczyk, P. W., Houston, D., Seidl, A., Hollich, G., Johnson, E., & Jusczyk, A.
+(2003). What’s in a Name?: How Infants Respond to Some Familiar Sound Patterns.
+[198] Maras, K.L., Memon, A., Lambrechts, A., & Bowler, D. M. (2013). Recall of a live and personally
+experienced eyewitness event by adults with autism spectrum disorder. Journal of autism and
+developmental disorders, 43(8), 1798-1810.
+[199] Micali, N., Chakrabarti, S., & Fombonne, E. (2004). The broad autism phenotype: findings from an
+epidemiological survey. Autism, 8(1), 21-37.
+[200] Millward, C., Powell, S., Messer, D., & Jordan, R. (2000). Recall for self and other in autism:
+Children's memory for events experienced by themselves and their peers. Journal of autism and
+developmental disorders, 30(1), 15-28.
+[201] Miyakoshi, M., Kanayama, N., Iidaka, T., & Ohira, H. (2010). EEG evidence of face-specific visual
+self-representation. Neuroimage, 50(4), 1666-1675.
+[202] Moore, D. J., Reidy, J., & Heavey, L. (2016). Attentional allocation of autism spectrum disorder
+individuals: Searching for a Face-in-the-Crowd. Autism, 20(2), 163-171.
+[203] Morin, A., & Michaud, J. (2007). Self-awareness and the left inferior frontal gyrus: inner speech
+use during self-related processing. Brain Research Bulletin, 74(6), 387-396.
+[204] Morita, T., Itakura, S., Saito, D. N., Nakashita, S., Harada, T., Kochiyama, T., & Sadato, N. (2008).
+The role of the right prefrontal cortex in self-evaluation of the face: a functional magnetic
+resonance imaging study. Journal of cognitive neuroscience, 20(2), 342-355.
+[205] Morita, T., Saito, D. N., Ban, M., Shimada, K., Okamoto, Y., Kosaka, H., . . . Naito, E. (2017).
+Self-face recognition shares brain regions active during proprioceptive illusion in the right
+inferior fronto-parietal superior longitudinal fasciculus III network. Neuroscience, 348, 288-301.
+[206] Morita, T., Tanabe, H. C., Sasaki, A. T., Shimada, K., Kakigi, R., & Sadato, N. (2014). The anterior
+insular and anterior cingulate cortices in emotional processing for self-face recognition. Social
+cognitive and affective neuroscience, 9(5), 570-579.
+[207] Moriuchi, J. M., Klin, A., & Jones, W. (2017). Mechanisms of Diminished Attention to Eyes in
+Autism. the American Journal of Psychiatry, 174(1), 26-35.
+
+===== PAGE 108 =====
+参考文献
+96
+[208] Mottron, L., Dawson, M., Soulieres, I., Hubert, B., & Burack, J. (2006). Enhanced perceptual
+functioning in autism: an update, and eight principles of autistic perception. Journal of Autism
+and Developmental Disorders, 36(1), 27-43.
+[209] Müller, H. M., & Kutas, M. (1996). What's in a name? Electrophysiological differences between
+spoken nouns, proper names and one's own name. Neuroreport, 8(1), 221-225.
+[210] Nadig, A. S., Ozonoff, S., Young, G. S., Rozga, A., Sigman, M., & Rogers, S. J. (2007). A
+prospective study of response to name in infants at risk for autism. Archives of Pediatrics
+Adolescent Medicine, 161(4), 378-383.
+[211] Neumann, D., Spezio, M. L., Piven, J., & Adolphs, R. (2006). Looking you in the mouth: abnormal
+gaze in autism resulting from impaired top-down modulation of visual attention. Socical
+Cognitive and Affective Neuroscience, 1(3), 194-202.
+[212] Newman, R. S. (2005). The cocktail party effect in infants revisited: listening to one's name in noise.
+Developmental Psychology, 41(2), 352-362.
+[213] Nielsen, M., Dissanayake, C., & Kashima, Y. (2003). A longitudinal investigation of self–other
+discrimination and the emergence of mirror self-recognition. Infant Behavior and Development,
+26(2), 213-226.
+[214] Nielsen, M., & Dissanayake, C. (2004). Imitation, pretend play and mirror self-recognition: A
+longitudinal investigation through the second year. Infant Behavior & Development, 27,
+342-365.
+[215] Nielsen, M., Suddendorf, T., & Slaughter, V. (2006). Mirror self-recognition beyond the face. Child
+development, 77, 176-185.
+[216] Nijhof, A. D., & Bird, G. (2019). Self-processing in individuals with autism spectrum disorder.
+Autism Research, 12(11), 1580-1584.
+[217] Nijhof, A. D., Dhar, M., Goris, J., Brass, M., & Wiersema, J. R. (2018). Atypical neural responding
+to hearing one's own name in adults with ASD. Journal of Abnormal Psychology,127(1),
+129-138.
+[218] Nijhof, A. D., Catmur, C., & Bird, G. (2021). Equivalent own name bias in autism: An EEG study
+of the Attentional Blink. Cognitive, Affective, Behavioral Neuroscience.
+[219] Nirit Bauminger, 1, 3 Cory Shulman,2 and Galit Agam. (2004). The link between perceptions of
+self and of social relationships in high-functioning children with autism. Journal of
+Developmental and Physical Disabilities, 16(2).
+[220] Nitta, H., & Hashiya, K. (2021). Self-face perception in 12-month-old infants: A study using the
+morphing technique. Infant Behavior and Development, 62, 101479.
+
+===== PAGE 109 =====
+参考文献
+97
+[221] Niu, G., Yao, L., Kong, F., Luo, Y., Duan, C., Sun, X., & Zhou, Z. (2020). Behavioural and ERP
+evidence of the self-advantage of online self-relevant information. Scientific Report, 10(1),
+20515.
+[222] Northoff, G., Heinzel, A., de Greck, M., Bermpohl, F., Dobrowolny, H., & Panksepp, J. (2006).
+Self-referential processing in our brain--a meta-analysis of imaging studies on the self.
+Neuroimage, 31(1), 440-457.
+[223] Nowicka, A., Cygan, H. B., Tacikowski, P., Ostaszewski, P., & Kus, R. (2016). Name recognition
+in autism: EEG evidence of altered patterns of brain activity and connectivity. Molecular Autism,
+7(1), 38.
+[224] Osterling, J., & Dawson, G. (1994). Early recognition of children with autism: A study of first
+birthday home videotapes. Journal of autism and developmental disorders, 24(3), 247-257.
+[225] Ozonoff, S., Pennington, B. F., & Rogers, S. J. (1991). Executive function deficits in
+high‐functioning autistic individuals: relationship to theory of mind. Journal of Child
+Psychology and Psychiatry, 32(7), 1081-1105.
+[226] Ozonoff, S., & McEvoy, R. E. (1994). A longitudinal study of executive function and theory of
+mind development in autism. Development and psychopathology, 6(3), 415-431.
+[227] Papagiannopoulou, E. A., Chitty, K. M., Hermens, D. F., Hickie, I. B., & Lagopoulos, J. (2014). A
+systematic review and meta-analysis of eye-tracking studies in children with autism spectrum
+disorders. Society for Neuroscence, 9(6), 610-632.
+[228] Parise, E., Friederici, A. D., & Striano, T. (2010). "Did you call me?" 5-month-old infants own
+name guides their attention. PLoS One, 5(12), e14208.
+[229] Parmentier, F. B., Elsley, J. V., & Ljungberg, J. K. (2010). Behavioral distraction by auditory
+novelty
+is
+not
+only
+about
+novelty:
+the
+role
+of
+distracter's
+informational
+value.Cognition,115(3),504-511.
+[230] Patterson, F. G., & Cohn, R. H. (1994). Self-recognition and self-awareness in lowland gorillas.
+[231] Pellicano, E., Jeffery, L., Burr, D., & Rhodes, G. (2007). Abnormal adaptive face-coding
+mechanisms in children with autism spectrum disorder. Current Biology, 17(17), 1508-1512.
+[232] Pereira, D. R., Sampaio, A., & Pinheiro, A. P. (2021). Interactions of Emotion and Self-reference in
+Source Memory: An ERP Study. Cognitive, Affective, Behavioral Neuroscience., 21(1), 172-190.
+[233] Perner, J. (1991). Understanding the representational mind: The MIT Press.
+[234] Perner, J., Frith, U., Leslie, A. M., & Leekam, S. R. (1989). Exploration of the autistic child's
+theory of mind: Knowledge, belief, and communication. Child development, 689-700.
+[235] Perner, J., Dienes, Z. (2003). Developmental aspects of consciousness: how much theory of mind
+do you need to be consciously aware? Consciousness and Cognition, 12: 63-82.
+
+===== PAGE 110 =====
+参考文献
+98
+[236] Perrin, F., GarcÕғa-Larrea, L., Mauguiqre, F., & Bastuji, H. (1999). A differential brain response to
+the subject's own name persists during sleep. Clinical neurophysiology, 12(110), 2153-2164.
+[237] Perrin, F., Schnakers, C., Schabus, M., Degueldre, C., Goldman, S., Bredart, S., . . . Laureys, S.
+(2006). Brain response to one's own name in vegetative state, minimally conscious state, and
+locked-in syndrome. Archives of Neurology, 63(4), 562-569.
+[238] Perrykkad, K., & Hohwy, J. (2019). Modelling Me, Modelling You: the Autistic Self. Review
+Journal of Autism and Developmental Disorders, 7(1), 1-31.
+[239] Pfeifer, J. H., Merchant, J. S., Colich, N. L., Hernandez, L. M., Rudie, J. D., & Dapretto, M. (2013).
+Neural and behavioral responses during self-evaluative processes differ in youth with and
+without autism. Journal of autism and developmental disorders, 43(2), 272-285.
+[240] Povinelli, D. J., Landau, K. R., & Perilloux, H. K. (1996). Self‐recognition in young children
+using delayed
+versus
+live
+feedback: Evidence of a developmental asynchrony.
+Child
+development, 67(4), 1540-1554.
+[241] Schyns, P. G., Bonnar, L., & Gosselin, F. (2002). Show me the features! Understanding recognition
+from the use of visual information. Psychological science, 13(5), 402–409.
+[242] Schopler, E., Lansing, M. D., Reichler, R. J., & Marcus, L. M. (2005). Psychoeducational
+profile-third edition (PEP-3). Los Angeles: Western Psychological Services.
+[243] Phillips, W., Baron‐Cohen, S., & Rutter, M. (1998). Understanding intention in normal
+development and in autism. British Journal of Developmental Psychology, 16(3), 337-348.
+[244] Pierce, K., Marinero, S., Hazin, R., McKenna, B., Barnes, C. C., & Malige, A. (2016). Eye tracking
+reveals abnormal visual preference for geometric images as an early biomarker of an autism
+spectrum disorder subtype associated with increased symptom severity. Biological psychiatry,
+79(8), 657-666.
+[245] Platek, S. M., & Gallup Jr, G. G. (2002). Self-face recognition is affected by schizotypal personality
+traits. Schizophrenia Research, 57(1), 81-85.
+[246] Platek, S. M., Wathne, K., Tierney, N. G., & Thomson, J. W. (2008). Neural correlates of self-face
+recognition: an effect-location meta-analysis. Brain Research, 1232, 173-184.
+[247] Polich, J. (2007). Updating P300: an integrative theory of P3a and P3b. Clinical Neurophysiology,
+118(10), 2128-2148.
+[248] Povinelli, D. J. (2001). The self: Elevated in consciousness and extended in time. In The self in time
+(pp. 83-104): Psychology Press.
+[249] Povinelli, D. J. (1995). The unduplicated self. In P. Rochat (Ed.), The self in infancy: Theory and
+research (pp. 161–192). North-Holland/Elsevier Science Publishers.
+
+===== PAGE 111 =====
+参考文献
+99
+[250] Povinelli, D. J., Landau, K. R., & Perilloux, H. K. (1996). Self‐recognition in young children
+using delayed
+versus
+live
+feedback: Evidence of a developmental asynchrony.
+Child
+development, 67(4), 1540-1554.
+[251] Povinelli, D. J., & Simon, B.B. (1998). Young children's understanding of briefly versus extremely
+delayed images of the self: Emergence of the autobiographical stance. Developmental
+Psychology, 34(1), 188.
+[252] Rajendran, G., & Mitchell, P. (2007). Cognitive theories of autism. Developmental review, 27(2),
+224-260.
+[253] Reddy, V., Williams, E., Costantini, C., & Lan, B. (2010). Engaging with the self: Mirror behaviour
+in autism, Down syndrome and typical development. Autism, 14(5), 531-546.
+[254] Rellini, E., Tortolani, D., Trillo, S., Carbone, S., & Montecchi, F. (2004). Childhood autism rating
+scale (CARS) and autism behavior checklist (ABC) correspondence and conflicts with DSM-IV
+criteria in ciagnosis of autism. Journal of autism and developmental disorders, 34(6).
+[255] Rhodes, G., Jeffery, L., Taylor, L., & Ewing, L. (2013). Autistic traits are linked to reduced
+adaptive coding of face identity and selectively poorer face recognition in men but not women.
+Neuropsychologia, 51(13), 2702-2708.
+[256] Rice, K., Moriuchi, J. M., Jones, W., & Klin, A. (2012). Parsing heterogeneity in autism spectrum
+disorders: visual scanning of dynamic social scenes in school-aged children. Journal of the
+American Academy of Child & Adolescent Psychiatry, 51(3), 238-248.
+[257] Robins, D. L., Fein, D., & Barton, M. (2009). Modified checklist for autism in toddlers, revised,
+with follow-up (M-CHAT-R/F) TM. LineageN.
+[258] Robins, D. L., Fein, D., Barton, M. L., & Green, J. A. (2001). The Modified Checklist for Autism in
+Toddlers:
+an
+initial
+study
+investigating
+the
+early
+detection
+of
+autism
+and
+pervasive
+developmental disorders. Journal of autism and developmental disorders, 31(2), 131-144.
+[259] Ross, J., Anderson, J. R., & Campbell, R. N. (2011). I remember me: Mnemonic self- reference
+effects in preschool children.
+[260] Rochat, P. (2003). Five levels of self-awareness as they unfold early in life. Consciousness and
+cognition, 12(4), 717-731.
+[261] Rochat, P., & Striano, T. (2002). Who’s in the mirror? Self–Other discrimination in specular images
+by four‐and nine‐month‐Old infants. Child development, 73(1), 35-46.
+[262] Rogers, T. B., Kuiper, N. A., & Kirker, W. S. 1977. Self-reference and the encoding of personal
+information. Journal of Personality and Social Psychology, 35 (9). 677-688
+[263] Rogers, S. J. (2009). What are infant siblings teaching us about autism in infancy? Autism research,
+2(3), 125-137.
+
+===== PAGE 112 =====
+参考文献
+100
+[264] Russell, J., & Jarrold, C. (1999). Memory for actions in children with autism: self versus other.
+Cogn Neuropsychiatry, 4(4), 303-331.
+[265] Rutter, M., LeCouteur, A., & Lord, C. (2003). Autism diagnostic interview-revised. Western
+Psychological Service.
+[266] Sandin, S., Lichtenstein, P., Kuja-Halkola, R., Hultman, C., Larsson, H., & Reichenberg, A. (2017).
+The heritability of autism spectrum disorder. Jama, 318(12), 1182-1184.
+[267] Sanefuji, W., & Ohgami, H. (2011). Children's responses to the image of self, peer, and adult:
+Autism and typical development. Research in Autism Spectrum Disorders, 5(3), 1194-1200.
+[268]
+Saylor,
+M.
+M.,
+Ganea,
+P.
+A.,
+&
+Vázquez,
+M.
+D.
+(2011).
+What’s
+mine
+is
+mine:
+Twelve‐month‐olds use possessive pronouns to identify referents. Developmental Science,
+14(4), 859-864.
+[269] Schauder, Kimberly B, Park, Woon Ju, Tsank, Yuliy, Eckstein, Miguel P, Tadin, Duje, & Bennetto,
+Loisa. (2019). Initial eye gaze to faces and its functional consequence on face identification
+abilities in autism spectrum disorder. Journal of neurodevelopmental disorders, 11(1), 1-20.
+[270] Schreibman, L., Dawson, G., Stahmer, A. C., Landa, R., Rogers, S. J., McGee, G. G., . . . Halladay,
+A.
+(2015).
+Naturalistic
+Developmental
+Behavioral
+Interventions:
+Empirically
+Validated
+Treatments for Autism Spectrum Disorder. Journal of Autism and Developmental Disorders,
+45(8), 2411-2428.
+[271] Schopler, E., Reichler, R. J., DeVellis, R. F., & Daly, K. (1980). Toward objective classification of
+childhood
+autism:
+Childhood
+Autism
+Rating
+Scale
+(CARS).
+Journal
+of
+autism
+and
+developmental disorders, 10(1), 91–103.
+[272] Schuller, A. M., & Rossion, B. (2004). Perception of static eye gaze direction facilitates subsequent
+early visual processing. Clinical Neurophysioogy, 115(5), 1161-1168.
+[273] Senju, A., Csibra, G., & Johnson, M. H. (2008). Understanding the referential nature of looking:
+infants' preference for object-directed gaze. Cognition, 108(2), 303-319.
+[274] Senju, A., & Johnson, M. H. (2009). Atypical eye contact in autism: models, mechanisms and
+development. Neuroscience & Biobehavioral Reviews, 33(8), 1204-1214.
+[275] Senju, A., Southgate, V., Miura, Y., Matsui, T., Hasegawa, T., Tojo, Y., . . . Csibra, G. (2010).
+Absence of spontaneous action anticipation by false belief attribution in children with autism
+spectrum disorder. Development and psychopathology, 22(2), 353-360.
+[276] Shestyuk, A. Y., & Deldin, P. J. (2010). Automatic and strategic representation of the self in major
+depression: trait and state abnormalities. American Journal of Psychiatry, 167(5), 536-544.
+
+===== PAGE 113 =====
+参考文献
+101
+[277] Shield, A., Pyers, J., Martin, A., & Tager-Flusberg, H. (2016). Relations between language and
+cognition in native-signing children with autism spectrum disorder. Autism Res, 9(12),
+1304-1315.
+[278] Sodian, B., & Frith, U. (1992). Deception and sabotage in autistic, retarded and normal children.
+Journal of Child Psychology and Psychiatry, 33(3), 591-605.
+[279] Spiker, D., & Ricks, M. (1984). Visual self-recognition in Austic children: developmental
+relationships. Child Development, 55, 214-225.
+[280] Stanzione, C., & Schick, B. (2014). Environmental language factors in theory of mind development:
+Evidence from children who are deaf/hard-of-hearing or who have specific language impairment.
+Topics in Language Disorders, 34(4), 296-312.
+[281] Sterling, L., Dawson, G., Webb, S., Murias, M., Munson, J., Panagiotides, H., & Aylward, E.
+(2008). The role of face familiarity in eye tracking of faces by individuals with autism spectrum
+disorders. Journal of Autism and Developmental Disorders, 38(9), 1666-1675.
+[282] Stipek, D. J., Gralinski, J. H., & Kopp, C. B. (1990). Self-concept development in the toddler years.
+Developmental Psychology, 26(6), 972.
+[283] Snodgrass, J. G., & Vanderwart, M. (1980). A standardized set of 260 pictures: norms for name
+agreement, image agreement, familiarity, and visual complexity. Journal of experimental
+psychology: Human learning and memory, 6(2), 174.
+[284] Stone, W. L., Coonrod, E. E., & Ousley, O. Y. (2000). Brief report: screening tool for autism in
+two-year-olds (STAT): development and preliminary data. Journal of autism and developmental
+disorders, 30(6), 607.
+[285] Su, Y., Chen, A., Yin, H., Qiu, J., Lv, J., Wei, D., . . . Wang, T. (2010). Spatiotemporal cortical
+activation underlying self-referencial processing evoked by self-hand. Biological psychology,
+85(2), 219-225.
+[286] Suddendorf, T., Simcock, G., & Nielsen, M. (2007). Visual self-recognition in mirrors and live
+videos: Evidence for a developmental asynchrony. Cognitive Development, 22(2), 185-196.
+[287] Sugiura, M. (2013). Associative account of self-cognition: extended forward model and multi-layer
+structure. Frontiers in Human Neuroscience, 7, 535.
+[288] Sui, J., & Gu, X. (2017). Self as object: Emerging trends in self research. Trends in Neurosciences,
+40(11), 643-653.
+[289] Sui, J., & Humphreys, G. W. (2013). The boundaries of self face perception: Response time
+distributions, perceptual categories, and decision weighting. Visual Cognition, 21(4), 415-445.
+[290] Sui, J., & Humphreys, G. W. (2015). The integrative self: How self-reference integrates perception
+and memory. Trends in cognitive sciences, 19(12), 719-728.
+
+===== PAGE 114 =====
+参考文献
+102
+[291] Sui, J., Zhu, Y., & Han, S. (2006). Self-face recognition in attended and unattended conditions: an
+event-related brain potential study. Neuroreport, 17(4), 423-427.
+[292] Sun, G., Zhang, G., Yang, Y., Bentin, S., & Zhao, L. (2014). Mapping the time course of other-race
+face classification advantage: a cross-race ERP study. Brain topography, 27(5), 663-671.
+[293] Symons, C. S., & Johnson, B. T. (1997). The self-reference effect in memory: a meta-analysis.
+Psychological bulletin, 121(3), 371.
+[294] Tacikowski, P., Cygan, H. B., & Nowicka, A. (2014). Neural correlates of own and close-other's
+name recognition: ERP evidence. Frontiers in Human Neuroscience, 8, 194.
+[295] Tacikowski, P., Jednorog, K., Marchewka, A., & Nowicka, A. (2011). How multiple repetitions
+influence the processing of self-, famous and unknown names and faces: an ERP study. Int J
+Psychophysiol, 79(2), 219-230.
+[296] Tacikowski, P., & Nowicka, A. (2010). Allocation of attention to self-name and self-face: An ERP
+study. Biological psychology, 84(2), 318-324.
+[297] Tager-Flusberg, Helen, & Sullivan, Kate. (1994). A second look at second-order belief attribution
+in autism. Journal of autism and developmental disorders, 24(5), 577-586.
+[298] Tamura, K., Mizuba, T., & Iramina, K. (2016). Hearing subject's own name induces the late
+positive component of event-related potential and beta power suppression. Brain Research, 1635,
+130-142.
+[299] Tanaka, J. W., & Pierce, L. J. (2009). The neural plasticity of other-race face recognition. Cognitive,
+Affective, & Behavioral Neuroscience, 9(1), 122-131.
+[300] Tang, J., Falkmer, M., Horlin, C., Tan, T., Vaz, S., & Falkmer, T. (2015). Face Recognition and
+Visual Search Strategies in Autism Spectrum Disorders: Amending and Extending a Recent
+Review by Weigelt et al. PLoS One, 10(8), e0134439.
+[301] Tacikowski, P., Jednorog, K., Marchewka, A., & Nowicka, A. (2011). How multiple repetitions
+influence the processing of self-, famours and unknown names and faces: An ERP study.
+International Journal of Psychophysiology, 79(2), 219-230.
+[302] Tateuchi, T., Itoh, K., & Nakada, T. (2012). Neural mechanisms underlying the orienting response
+to subject's own name: an event-related potential study. Psychophysiology, 49(6), 786-791.
+[303] Taylor, M., Esbensen, B. M., & Bennett, R. T. (1994). Children's understanding of knowledge
+acquisition: The tendency for children to report that they have always known what they have just
+learned. Child development, 65(6), 1581-1604.
+[304] Thomas, R. P., Wang, L. A. L., Guthrie, W., Cola, M., McCleery, J. P., Pandey, J., . . . Miller, J. S.
+(2019). What's in a name? A preliminary event-related potential study of response to name in
+preschool children with and without autism spectrum disorder. PLoS One, 14(5), e0216051.
+
+===== PAGE 115 =====
+参考文献
+103
+[305] Tick, B., Bolton, P., Happé, F., Rutter, M., & Rijsdijk, F. (2016). Heritability of autism spectrum
+disorders: a meta-analysis of twin studies. Journal of Child Psychology and Psychiatry, 57(5),
+585-595.
+[306] Toichi, M., Kamio, Y., Okada, T., Sakihama, M., Youngstrom, E. A., Findling, R. L., & Yamamoto,
+K.(2002).A
+lack
+of
+self-consciousness
+in
+autism.
+American
+Journal
+of
+Psychiatry,159(8),1422-1424.
+[307]] Tsakiris, M. (2010). My body in the brain: a neurocognitive model of body-ownership.
+Neuropsychologia, 48(3), 703-712.
+[308] Uddin, L. Q. (2011). The self in autism: an emerging view from neuroimaging. Neurocase, 17(3),
+201-208.
+[309] Uddin, L. Q., Davies, M. S., Scott, A. A., Zaidel, E., Bookheimer, S. Y., Iacoboni, M., & Dapretto,
+M. (2008). Neural basis of self and other representation in autism: an FMRI study of self-face
+recognition. PLoS One, 3(10), e3526.
+[310] Uddin, L. Q., Kaplan, J. T., Molnar-Szakacs, I., Zaidel, E., & Iacoboni, M. (2005). Self-face
+recognition activates a frontoparietal "mirror" network in the right hemisphere: an event-related
+fMRI study. Neuroimage, 25(3), 926-935.
+[311] Van Steensel, F. JA., Bögels, S. M., & Perrin, S. (2011). Anxiety disorders in children and
+adolescents with autistic spectrum disorders: a meta-analysis. Clinical child and family
+psychology review, 14(3), 302-317.
+[312] van’t Hof, M., Tisseur, C., van Berckelear-Onnes, I., van Nieuwenhuyzen, A., Daniels, A. M., Deen,
+M., . . . Ester, W. A. (2021). Age at autism spectrum disorder diagnosis: A systematic review
+and meta-analysis from 2012 to 2019. Autism, 25(4), 862-873.
+[313] Volkmar, F. R., Cicchetti, D. V., Dykens, E., Sparrow, S. S., Leckman, J. F., & Cohen, D. J. (1988).
+An evaluation of the autism behavior checklist. Journal of autism and developmental
+disorders, 18(1), 81-97.
+[314] Wang, Y., Peng, S., Shao, Z., & Feng, T. (2022). Active Viewing Facilitates Gaze to the Eye
+Region
+in
+Young
+Children
+with
+Autism
+Spectrum
+Disorder. Journal
+of autism
+and
+developmental disorders.
+[315] Warren, Z., Veenstra-VanderWeele, J., Stone, W., Bruzek, J. L., Nahmias, A. S., Foss-Feig, J. H.,
+Jerome, R. N., Krishnaswami, S., Sathe, N. A., Glasser, A. M., Surawicz, T., & McPheeters, M.
+L. (2011). Therapies for Children With Autism Spectrum Disorders. Agency for Healthcare
+Research and Quality (US).
+
+===== PAGE 116 =====
+参考文献
+104
+[316] Weigelt, S., Koldewyn, K., & Kanwisher, N. (2012). Face identity recognition in autism spectrum
+disorders: a review of behavioral studies. Neuroscience & Biobehavioral Reviews, 36(3),
+1060-1084.
+[317] Wellman, H. M., Cross, D., & Watson, J. (2001). Meta‐analysis of theory‐of‐mind
+development: The truth about false belief. Child development, 72(3), 655-684.
+[318] Wetherby, A. M., & Prizant, B. M. (2002). Communication and symbolic behavior scales:
+Developmental profile: Paul H Brookes Publishing Co.
+[319] White, S. W., & Roberson-Nay, R. (2009). Anxiety, social deficits, and loneliness in youth with
+autism spectrum disorders. Journal of autism and developmental disorders, 39(7), 1006-1013.
+[320] Williams, D. (2010). Theory of own mind in autism: Evidence of a specific deficit in self-awareness?
+Autism, 14(5), 474-494.
+[321] Williams, D. M., & Happé, F. (2009). What did I say? Versus what did I think? Attributing false
+beliefs to self amongst children with and without autism. Journal of autism and developmental
+disorders, 39(6), 865-873.
+[322] Wilson, C. E., Palermo, R., & Brock, J. (2012). Visual scan paths and recognition of facial identity
+in autism spectrum disorder and typical development. PLoS One, 7(5), e37681.
+[323] Wilson, R., Pascalis, O., & Blades, M. (2007). Familiar face recognition in children with autism;
+the differential use of inner and outer face parts. J Autism Dev Disord, 37(2), 314-320.
+[324] Wojcik, D. Z., Allen, R. J., Brown, C., & Souchay, C. (2011). Memory for actions in autism
+spectrum disorder. Memory, 19(6), 549-558.
+[325] Wyjcik, M. J., Nowicka, M. M., Kotlewska, I., & Nowicka, A. (2018). Self-face captures, holds,
+and biases attention. Frontiers in psychology, 8, 2371.
+[326] Wolff, J. J., Dimian, A. F., Botteron, K. N., Dager, S. R., Elison, J. T., Estes, A. M., . . . Piven, J.
+(2019). A longitudinal study of parent‐reported sensory responsiveness in toddlers at‐risk for
+autism. Journal of Child Psychology and Psychiatry, 60(3), 314-324.
+[328] Wuyun, G., Wang, J., Zhang, L., Wang, K., Yi, L., & Wu, Y. (2020). Actions Speak Louder Than
+Words: The role of action in self‐referential advantage in children with autism. Autism
+research, 13(5), 810-820.
+[329] Yang, H., Wang, F., Gu, N., Gao, X., & Zhao, G. (2013). The cognitive advantage for one's own
+name is not simply familiarity: an eye-tracking study. Psychonomic Bulletin & Review, 20(6),
+1176-1180.
+[330] Young, L., Cushman, F., Hauser, M., & Saxe, R. (2007). The neural basis of the interaction
+between theory of mind and moral judgment. Proceedings of the National Academy of
+Sciences, 104(20).
+
+===== PAGE 117 =====
+参考文献
+105
+[331] Yerys, B. E., Hepburn, S. L., Pennington, B. F., & Rogers, S. J. (2007). Executive function in
+preschoolers with autism: Evidence consistent with a secondary deficit. Journal of autism and
+developmental disorders, 37(6), 1068-1079.
+[332] Zalla, T., Daprati, E., Sav, A. M., Chaste, P., Nico, D., & Leboyer, M. (2010). Memory for
+self-performed actions in individuals with Asperger syndrome. PLoS One, 5(10), e13370.
+[333] Zatorre, R. J., Meyer, E., Gjedde, A., & & Evans, A. C. (1996). PET studies of phonetic processing
+of speech: review, replication, and reanalysis. Cerebral cortex,, 1(6), 21-30.
+[334] Zelazo, P. D., & Sommerville, J. A. (2001). Levels of consciousness of the self in time. In The self
+in time (pp. 237-260): Psychology Press.
+[335] Zhao, K., Wu, Q., Zimmer, H. D., & Fu, X. (2011). Electrophysiological correlates of visually
+processing subject's own name. Neuroscience Letter, 491(2), 143-147.
+[336] Zhong, J., Liu, Y., Zhang, E., Luo, J., & Chen, J. (2013). Individuals' attentional bias toward an
+envied target's name: an event-related potential study. Neuroscience Letter, 550, 109-114.
+[337] Zhou, A., Shi, Z., Zhang, P., Liu, P., Han, W., Wu, H., . . . Xia, R. (2010). An ERP study on the
+effect of self-relevant possessive pronoun. Neuroscience Letter, 480(2), 162-166.
+[338] Zwaigenbaum, L., Bryson, S., & Garon, N. (2013). Early identification of autism spectrum
+disorders. Behavioural brain research, 251, 133-146.
+[339] Zwaigenbaum, L., Bauman, M. L., Choueiri, R., Kasari, C., Carter, A., Granpeesheh, D., Mailloux,
+Z., Smith Roley, S., Wagner, S., Fein, D., Pierce, K., Buie, T., Davis, P. A., Newschaffer, C., …
+Natowicz, M. R. (2015). Early intervention for children with autism spectrum disorder under 3
+years of age: recommendations for practice and research. Pediatrics, 136 Suppl 1, S60–S81.
