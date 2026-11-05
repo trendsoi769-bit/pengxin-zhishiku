@@ -1,0 +1,70 @@
+# 彭昕知识库 · 世界设计史文献库
+
+> 自动化流水线：每日搜集世界设计史相关文献 → 结构化解析 → 重点与知识点分析 → 按文献建库
+> 第 1 批：2026-11-04（11 项文献）；第 2 批：2026-11-05（10 项文献）
+
+## 📚 第 2 批文献总览（2026-11-05）
+
+### 经典设计理论书籍（公有领域，按章节整理）
+
+| 文件夹 | 文献 | 作者/年代 | 说明 |
+|---|---|---|---|
+| `05_德雷瑟_装饰设计原理` | Principles of Decorative Design | 克里斯托弗·德雷瑟，1873 | 首位职业设计师的设计原理教科书，10 章 |
+| `06_克莱恩_设计的基础` | The Bases of Design | 沃尔特·克莱恩，1898 | 装饰风格生成论：十种"基础"，10 章 |
+| `07_克莱恩_线与形` | Line and Form | 沃尔特·克莱恩，1900 | 设计元素论（线/形），10 章 |
+| `08_罗斯金_两条道路` | The Two Paths | 约翰·罗斯金，1859 | 程式 vs. 自然观察；五讲 |
+| `09_冈仓天心_茶之书` | The Book of Tea | 冈仓天心，1906 | 东方生活美学的西方翻译，7 章 |
+| `10_莫里斯_艺术的希望与恐惧` | Hopes and Fears for Art | 威廉·莫里斯，1882 | 工艺美术运动社会纲领，4 讲 |
+| `11_海登_漫话古典家具` | Chats on Old Furniture | 阿瑟·海登，1906 | 文艺复兴至帝政家具风格史，12 章 |
+
+### 开放获取学术文献（现代研究）
+
+| 文件夹 | 文献 | 出处 |
+|---|---|---|
+| `设计史与材料生态_Fallan2025` | Designing is Mining: Historicizing Material Ecologies of Design | Kjetil Fallan, Design Issues 41(1), 2025 |
+| `设计主体历史演变_GeYanming2025` | The Historical Evolution of Design Subjects | Ge Yanming, ICLAHD-25 / Atlantis Press, 2025 |
+| `艺术史与设计史方法论_Goulao2025` | História da Arte, Estudos Visuais, História do Design | M. J. Goulão, Revista de História da Arte N.º 20, 2025 |
+
+## 📚 第 1 批文献总览（2026-11-04）
+
+### 经典设计理论书籍（公有领域，按章节整理）
+
+| 文件夹 | 文献 | 作者/年代 | 说明 |
+|---|---|---|---|
+| `01_维特鲁威_建筑十书` | 《建筑十书》De Architectura | 维特鲁威，约公元前 1 世纪（Morgan 英译 1914） | 西方最早的设计与建筑理论总纲，11 章 |
+| `02_罗斯金_建筑的七盏明灯` | The Seven Lamps of Architecture | 约翰·罗斯金，1849 | 拉斯金建筑与装饰伦理学，9 章 |
+| `03_沙利文_高层办公建筑的艺术考量` | The Tall Office Building Artistically Considered | 路易斯·沙利文，1896 | "形式追随功能"原始出处 |
+| `04_卢斯_装饰与罪恶` | Ornament und Verbrechen | 阿道夫·卢斯，1908 | 反装饰宣言，现代主义先声（德语原文） |
+| `装饰的语法_The_Grammar_of_Ornament` | The Grammar of Ornament | 欧文·琼斯，1856 | 世界装饰纹样体系总汇，21 章 |
+| `艺术与手工艺论文集_Arts_and_Crafts_Essays` | Arts & Crafts Essays | 莫里斯等，1893 | 工艺美术运动纲领文集，35 篇 |
+| `有闲阶级论_The_Theory_of_the_Leisure_Class` | The Theory of the Leisure Class | 凡勃伦，1899 | 消费社会与"炫耀性消费"理论，14 章 |
+
+### 开放获取学术文献（现代研究）
+
+| 文件夹 | 文献 | 出处 |
+|---|---|---|
+| `全球设计史方法论_DesigningWorlds` | Designing Worlds: National Design Histories in an Age of Globalization | Lees-Maffei & Fallan 编，Berghahn Books, 2017 |
+| `设计史教学_DesignHistorySurvey` | Teaching the Reluctant Room: Rethinking Usefulness in the Design History Survey | AIS/Design. Storia e Ricerche, 2026 |
+| `包豪斯与现代性_OpenArtsJournal` | Art, Design and Modernity: the Bauhaus and Beyond | Open Arts Journal, Issue 9, 2020–21 |
+| `中国近现代设计_陶瓷与国家形象` | National Image of Ceramic Product Design in China, 1949–1966 | Archives of Design Research, 2022 |
+
+## 📁 目录规范
+
+每个文献一个文件夹（以文献名命名）：
+- `README.md` — 中文分析报告：文献信息 / 内容结构 / 重点总结 / 知识点提炼 / 与世界设计史课程的关联
+- `chapters/` — 书籍按章节分类整理（`01_章节名.md`，每章含"本章要点"+ 原文）
+- `source.md` / `original.pdf` — 全文文本 / 原始 PDF（单篇文献）
+
+## 🗂 知识脉络
+
+```
+古代设计理论          设计改革原理层        工艺美术运动         现代主义先声           当代史学与方法论
+维特鲁威·建筑十书  →  德雷瑟·装饰设计原理 → 罗斯金·七盏明灯   →  沙利文·形式追随功能  →  包豪斯与现代性
+克莱恩·设计的基础     罗斯金·两条道路      莫里斯·论文集        卢斯·装饰与罪恶        全球设计史方法论
+克莱恩·线与形         装饰的语法           莫里斯·希望与恐惧    茶之书（东方影响）     Fallan·材料生态
+海登·古典家具         装饰设计原理         凡勃伦·有闲阶级论                           设计主体演变
+```
+
+## 来源说明
+
+所有文献均来自合法渠道：Project Gutenberg、Internet Archive（公有领域扫描/文本）、Wikisource、MIT OpenCourseWare、机构仓储与钻石级开放获取期刊。解析方式：全文文本提取 + 模型结构化分析（无扫描件需 OCR 的情况，文本源直接解析）。
