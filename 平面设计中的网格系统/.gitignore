@@ -1,0 +1,6 @@
+# 版权材料：原书扫描图、EPUB 与全文 OCR 文本不入库
+source/
+ocr_text/
+ocr_all.json
+全书OCR全文.txt
+*.epub
