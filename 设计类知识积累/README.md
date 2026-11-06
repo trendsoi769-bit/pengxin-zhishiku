@@ -12,11 +12,11 @@
 
 | 分类 | 序号 | 数量 |
 |---|---|---|
-| 设计经典著作（19 世纪—20 世纪初，公有领域） | 01—04、08—10、12—17、32—38、60—61 | 22 |
-| 设计史与设计研究论文（开放获取） | 05—07、11、18—31、39—59 | 39 |
-| **合计** | 01—61 | **61** |
+| 设计经典著作（19 世纪—20 世纪初，公有领域） | 01—04、08—10、12—17、32—38、60—61、81—84 | 26 |
+| 设计史与设计研究论文（开放获取） | 05—07、11、18—31、39—59、62—80 | 58 |
+| **合计** | 01—84 | **84** |
 
-- 已有 PDF 源文件的条目：**45 / 61**（05—07、11、12—31、33、42—61）；32—41 为分章正文＋全文文本（无 PDF）
+- 已有 PDF 源文件的条目：**68 / 84**（05—07、11、12—31、33、42—61、62—84）；32—41 为分章正文＋全文文本（无 PDF）
 
 ## 二、文献清单（按序号）
 
@@ -83,10 +83,34 @@
 | 59 | 自下而上城市营造的集体赋权 | Designing Collective Empowerment… City-Making | IJDesign 作者组 | IJDesign 开放获取 | ✅ | ✅ |
 | 60 | 现代绘画 | Modern Painting | 乔治·穆尔 George Moore | 1893/1898 / IA 公版 | ✅ | ✅ |
 | 61 | 历史装饰纹样手册 | A Manual of Historic Ornament | 理查德·格拉齐尔 | 1906 / IA 公版 | ✅ | ✅ |
+| 62 | 算法错误中的生活：残障赛博格视角看 AI | Living in an Algorithmic Error A Disabled Cyborg Perspective on AI | Forlano | Vol.20 No.1 | ✅ | ✅ |
+| 63 | 知识图谱化：多元公正共创的用户研究 | Knowledge Mapping User Research for Plural, Just, and Equitable Co-Creation Interface Design | Bhan、Tedjokusumo | Vol.19 No.3 | ✅ | ✅ |
+| 64 | 从技术支持到终身学习：市政数字支持服务重思 | From Technical Support to Lifelong Learning Reconsidering the Role of Municipal Digital Support Services for Older Adults | Eskola、Ylipulli | Vol.19 No.3 | ✅ | ✅ |
+| 65 | 以厌恶情绪引导健康饮食行为设计 | Enhancing Desirable Food Behaviors by Increasing or Decreasing Disgust Designing and Testing Infographics | Schifferstein、Lemke、Vegt | Vol.17 No.3 | ✅ | ✅ |
+| 66 | 服务蓝图助力以人为本的 AI 协作 | Service Blueprinting for Better Collaboration in Human-Centric AI The Design of a Digital Scribe for Orthopedic Consultations | Magyari、Secomandi | Vol.17 No.3 | ✅ | ✅ |
+| 67 | 照护内容的细致策展：科技辅助家庭照护 | Careful Curation of Care Content A Case Study of a Technology-Supported Atrial Fibrillation Outpatient Clinic | Noortman、Burghoorn、Lovei、Jansen、Deckers、Vermeer、Vinck-de Gre | Vol.17 No.3 | ✅ | ✅ |
+| 68 | JourneyBot：聊天机器人驱动的交互可视化 | JourneyBot Designing a Chatbot-driven Interactive Visualization Tool for Design Research | Hwang、Kim | Vol.17 No.3 | ✅ | ✅ |
+| 69 | 视觉 AI 设计教育中的体验式思辨 | Experiential Speculation in Vision-Based AI Design Education Designing Conventional and Progressive AI Futures | Huang、Wensveen、Funk | Vol.17 No.2 | ✅ | ✅ |
+| 70 | 数据驱动的设计方法：患者就医旅程研究 | Advancing Design Approaches through Data-Driven Techniques Patient Community Journey Mapping Using Online Stories and Machine Learning | Jung、Kim、Peters、Snelders、Kleinsmann | Vol.17 No.2 | ✅ | ✅ |
+| 71 | 豪华驾驶体验的目标设计考量 | Targeting a Luxury Driver Experience Design Considerations for Automotive HMI and Interiors | Yardım、Pedgley | Vol.17 No.2 | ✅ | ✅ |
+| 72 | 邀请式音乐播放器：主动性缺失情境设计 | The Inviting Music Player A Case Study on Design for Loss of Initiative in Dementia | Wesselink、Ludden、Hettinga、Eggen | Vol.17 No.2 | ✅ | ✅ |
+| 73 | 共情共创画布：多利益相关者支持工具 | The Empathic Co-Design Canvas A Tool for Supporting Multi-Stakeholder Co-Design Processes | Smeenk | Vol.17 No.2 | ✅ | ✅ |
+| 74 | 与老年人情境共创：减少不良饮酒案例 | Scenario-based Co-design with Older Adults A Design Case on Decreasing Loneliness | Tunc、Nijboer、Ludden、van Velsen、Tabak | Vol.17 No.2 | ✅ | ✅ |
+| 75 | 博的故事：生成式日记探索共享出行 | The Story of Beau Exploring the Potential of Generative Diaries in Shaping Social Perceptions of Robots | Cho、Nam | Vol.17 No.1 | ✅ | ✅ |
+| 76 | 政府设计能力图谱：雇员评估工具 | Mapping Design Capability of Governments A Tool for Government Employees’ Collective Reflection | Yeo、Lee、Yen | Vol.17 No.1 | ✅ | ✅ |
+| 77 | 技术卡片：畅想数字未来的设计游戏 | Technology Cards A Design Game for Navigating in a Future of Digital Technologies | Ernstsen、Thuesen、Mossing、Brinck、Maier | Vol.17 No.1 | ✅ | ✅ |
+| 78 | deformTable：创意变形桌面长期田野研究 | deformTable A Design Inquiry and Long-Term Field Study into Creative and Contingent Appropriations of a Shape-Changing Artifact | Zhong、Wakkary、Chen、Oogjes | Vol.17 No.1 | ✅ | ✅ |
+| 79 | 平凡无奇的增强：忙碌从业者的环境计算 | Unremarkable Augmentation in Busy Practitioners’ Surrounding Exploring Peripheral Interaction with Teachers and Nurses | An、Bakker、Cabral Guerra、van Bentum、Eggen | Vol.17 No.1 | ✅ | ✅ |
+| 80 | 重述过去：数字叙事赋能原住民青年 | Designing to Restory the Past Storytelling for Empowerment through a Digital Archive | Nordin、Almeida、Wiberg | Vol.17 No.1 | ✅ | ✅ |
+| 81 | 建筑、神秘主义与神话 | Architecture, Mysticism and Myth | W. R. Lethaby | 1892 / IA 公版 | ✅ | ✅ |
+| 82 | 对比：14—15 世纪宏伟建筑与 19 世纪建筑之平行比较 | Contrasts, or a Parallel between the Noble Edifices of the Fourteenth and Fifteenth Centuries | A. W. N. Pugin | 1836 / IA 公版 | ✅ | ✅ |
+| 83 | 自然与装饰 | Nature in Ornament | Lewis F. Day |  / IA 公版 | ✅ | ✅ |
+| 84 | 哥特复兴史 | A History of the Gothic Revival | Charles L. Eastlake |  / IA 公版 | ✅ | ✅ |
 
 ## 三、待补与后续
 
 - **待补 PDF**：01—04、08—10、32—41（Gutenberg 纯文本条目，如需 PDF 可后续从 Gutenberg/IA 补入 `original.pdf`，分析报告已完整）。
+- **第三批（2026-11-06）**：62—80 为 IJDesign Vol.17—20 各期开放获取论文，81—84 为 Internet Archive 公版典籍（莱瑟比 1892、戴 1892、伊斯特莱克 1872、普金 1836），均含分析报告＋解析全文＋PDF。
 - **主题聚类建议**：可持续与材料（18、23、26、29、57、58）、体验与情绪（20、22、24、25、44、54）、社会与公共（21、27、31、42、46、47、59）、智能与交互（19、28、43、48、55、56）、方法与过程（30、51、52）、感官与具身（50、53）、装饰与纹样谱系（10、32—34、61）。
 - **查重规则**：新增文献前，先在第二节表格按"原文题名 + 作者"检索；同题不同版本按"版本注记"追加，不新建目录。
 
@@ -98,3 +122,4 @@
 | 2026-11-05 | 20 项 | 6 部公有领域设计典籍（12—17）＋ 14 篇 International Journal of Design 开放获取论文（18—31）；同时把首批 11 项迁入本目录并统一编号 |
 | 2026-11-05 | 10 项 | 并行批次产出（德雷瑟、克莱恩、罗斯金、冈仓天心、莫里斯、海登 7 部典籍 ＋ 3 篇论文）并入主文库，编号 32—41，消除根目录散落 |
 | 2026-11-05 | 20 项 | 第二轮流水线（42—61）：18 篇 IJDesign 更早期号开放获取论文 ＋ 2 部公版典籍（乔治·穆尔《现代绘画》1893、格拉齐尔《历史装饰纹样手册》）。每条目含分析报告、解析全文与 PDF 源文件。注：60 号经版本考证为乔治·穆尔画评集（同名异书，非罗斯金《现代画家》） |
+| 2026-11-06 | 23 项 | 第三轮流水线（62—84）：19 篇 IJDesign Vol.17—20 各期开放获取论文 ＋ 4 部 IA 公版典籍（莱瑟比《建筑、神秘主义与神话》1892、戴《自然与装饰》1892、伊斯特莱克《哥特复兴史》1872、普金《对比》1836）。查重中识别并剔除了 13 篇与既有条目同题的重复下载 |
