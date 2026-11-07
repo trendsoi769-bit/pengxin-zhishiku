@@ -1,0 +1,7 @@
+{
+ "method": "text-layer + column-aware reading order",
+ "pages": 12,
+ "chars": 64500,
+ "vlm": false,
+ "ocr": "not-required(digital-pdf)"
+}
