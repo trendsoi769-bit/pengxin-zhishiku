@@ -12,11 +12,11 @@
 
 | 分类 | 序号 | 数量 |
 |---|---|---|
-| 设计经典著作（19 世纪—20 世纪初，公有领域） | 01—04、08—10、12—17、32—38、60—61、81—84、97—104、117—124 | 42 |
-| 设计史与设计研究论文（开放获取） | 05—07、11、18—31、39—59、62—80、85—96、105—116 | 82 |
-| **合计** | 01—124 | **124** |
+| 设计经典著作（19 世纪—20 世纪初，公有领域） | 01—04、08—10、12—17、32—38、60—61、81—84、97—104、117—124、141—144 | 46 |
+| 设计史与设计研究论文（开放获取） | 05—07、11、18—31、39—59、62—80、85—96、105—116、125—140 | 98 |
+| **合计** | 01—144 | **144** |
 
-- 已有 PDF 源文件的条目：**108 / 124**（05—07、11、12—31、33、42—104、105—124）；01—04、08—10、32、34—41 为分章正文＋全文文本（无 PDF）
+- 已有 PDF 源文件的条目：**128 / 144**（05—07、11、12—31、33、42—104、105—124、125—144）；01—04、08—10、32、34—41 为分章正文＋全文文本（无 PDF）
 
 ## 二、文献清单（按序号）
 
@@ -147,6 +147,26 @@
 | 122 | 织物设计中的色彩 | Colour in Woven Design | Roberts Beaumont | 1890 / IA 公版 | ✅ | ✅ |
 | 123 | 木刻史 | A History of Wood-Engraving | George E. Woodberry | 1883 / IA 公版 | ✅ | ✅ |
 | 124 | 早期插图本 | Early Illustrated Books | Alfred W. Pollard | 1893 / IA 公版 | ✅ | ✅ |
+| 125 | 公共部门设计的关系性转向 | Rethinking Design in the Public Sector: A Relational Turn | Suzan Boztepe 等 | IJDesign 18(3) 2024 | ✅ | ✅ |
+| 126 | 图标的政治化 | Politicizing the Pictogram: Participatory Design Approaches within Indigenous Community Communication | Nathaly Carolina Pinto 等 | IJDesign 18(1) 2024 | ✅ | ✅ |
+| 127 | 数据增强设计 | Data-Enhanced Design: Engaging Designers in Exploratory Sensemaking with Multimodal Data | Katerina Gorkovenko 等 | IJDesign 17(3) 2023 | ✅ | ✅ |
+| 128 | 我爱它，却永不用 | I Love It, I'll Never Use It: Exploring Factors of Product Attachment and Their Effects on Sustainable Product Usage Behaviors | Michael Christopher Kowalski 等 | IJDesign 16(3) 2022 | ✅ | ✅ |
+| 129 | 3D 打印机与创客的复合意向性 | Exploring the Composite Intentionality of 3D Printers and Makers in Digital Fabrication | Sowmya Somanath 等 | IJDesign 16(3) 2022 | ✅ | ✅ |
+| 130 | Grippy：压力管理中的人—穿戴伙伴关系 | Get a Grip on Stress with Grippy! A Field Study to Understand Human-Wearable Partnerships in Stress Management | Xueliang Sean Li 等 | IJDesign 16(3) 2022 | ✅ | ✅ |
+| 131 | 张力与释放 | Tension-and-Release: A Design Principle for Dynamic Materials | Amy Winters 等 | IJDesign 16(2) 2022 | ✅ | ✅ |
+| 132 | 可听警报设计框架 | Design Framework for Audible Alarms: A Multidisciplinary and Integrated Approach | Rosana Sanz-Segura 等 | IJDesign 16(2) 2022 | ✅ | ✅ |
+| 133 | 设计资本 | Design Capital: Unearthing the Design Capabilities of Community Groups | Katerina Alexiou 等 | IJDesign 16(2) 2022 | ✅ | ✅ |
+| 134 | 设计实践中的伦理参与与表达 | Engagements and Articulations of Ethics in Design Practice | Christian Dindler 等 | IJDesign 16(2) 2022 | ✅ | ✅ |
+| 135 | 活体人工物的可栖居性 | Habitabilities of Living Artefacts: A Taxonomy of Digital Tools for Biodesign | Jiwei Zhou 等 | IJDesign 16(2) 2022 | ✅ | ✅ |
+| 136 | 整合式共创 | Integrated Co-design: A Model for Co-designing with Multiple Stakeholder Groups from the 'Fuzzy' Front-end to Beyond Project Delivery | Jeremy Kerr 等 | IJDesign 16(2) 2022 | ✅ | ✅ |
+| 137 | 人道主义创客空间中的边缘人群设计 | Design with and by Marginalized People in Humanitarian Makerspaces | Lucia Corsini 等 | IJDesign 16(2) 2022 | ✅ | ✅ |
+| 138 | 与机器共居的艺术 | Arts of Living with Machines | Johan Redström | IJDesign 20(1) 2026 | ✅ | ✅ |
+| 139 | 设计进入城市 | Design Enters the City: Requisites and Points of Friction in Deepening Public Sector Design | Antti Pirinen 等 | IJDesign 16(3) 2022 | ✅ | ✅ |
+| 140 | 价值敏感设计生成 | Value-Sensitive Design Generation with Stakeholders for Perinatal Life Support Development | Juliette S. van Haren 等 | IJDesign 19(3) 2025 | ✅ | ✅ |
+| 141 | 威尼斯之石（卷一：地基） | The Stones of Venice, Volume I: The Foundations | John Ruskin（约翰·罗斯金） | 1851 / IA 公版 | ✅ | ✅ |
+| 142 | 图案剖析 | The Anatomy of Pattern | Lewis Foreman Day（刘易斯·福尔曼·戴） | 1887 / IA 公版 | ✅ | ✅ |
+| 143 | 书的艺术 | The Art of the Book: A Review of Some Modern European and American Work | Bernard H. Newdigate（伯纳德·H·纽迪盖特） | 1938 / IA 公版 | ✅ | ✅ |
+| 144 | 装饰分析 | An Analysis of Ornament: The Characteristics of Styles and an Introduction to the Study of the History of Ornament | Ralph Nicholson Wornum（拉尔夫·N·沃纳姆） | 1856 / IA 公版 | ✅ | ✅ |
 
 ## 三、待补与后续
 
@@ -166,3 +186,4 @@
 | 2026-11-06 | 23 项 | 第三轮流水线（62—84）：19 篇 IJDesign Vol.17—20 各期开放获取论文 ＋ 4 部 IA 公版典籍（莱瑟比《建筑、神秘主义与神话》1892、戴《自然与装饰》1892、伊斯特莱克《哥特复兴史》1872、普金《对比》1836）。查重中识别并剔除了 13 篇与既有条目同题的重复下载 |
 | 2026-11-07 | 20 项 | 第四轮流水线（85—104）：12 篇 IJDesign 开放获取论文（幸福设计、产品依恋、设计研究、时间形式、超人类中心、算法抗辩、设计认知、品味区隔、外观属性、中国设计层级、工艺协作、体验设计）＋ 8 部 IA 公版典籍（琼斯中国纹样 1867、卡特日本装饰语法 1880、德雷瑟《装饰设计的艺术》1862、《日本》1882、拉西内《多彩装饰》1873、斯佩尔茨《装饰风格图典》1906、谢弗勒尔《色彩和谐与对比原理》1839、奥兹利《日本装饰艺术》1882）。每条目含中文结构分析、解析全文、PDF 源文件与解析报告；全部经题名查重（剔除 6 部与既有 10/12/13/14/32/33/34 号重复的典籍） |
 | 2026-11-07 | 20 项 | 第五轮流水线（105—124）：12 篇 IJDesign 开放获取论文（公共部门设计专辑 8 篇：交付物、关系性适应、PSI 实验室、合法性稳定化、图书馆公私协作、常代村未来乡村、制度建构、异见设计；另 4 篇：数据饥饿的家、智障人士参与、安全鞋超个性化、参与式未来构建）＋ 8 部 IA 公版典籍（戴《新旧字母表》1910、《图案设计》1903、《窗》1909；约翰斯顿《书写、照明与字体》1906；雅克马尔《家具史》1878；博蒙特《织物设计中的色彩》1890；伍德伯里《木刻史》1883；波拉德《早期插图本》1893）。全部经题名归一化查重；剔除误抓的《Garden Design in Theory and Practice》并以戴《Pattern Design》替换 |
+| 2026-11-07 | 20 项 | 第六轮流水线（125—144）：16 篇 IJDesign 开放获取论文（公共部门设计关系性转向、原住民图标共创、数据增强设计、产品依恋与封存悖论、3D 打印复合意向性、压力管理穿戴伙伴、动态材料张力—释放、可听警报框架、设计资本、实践伦理、活体人工物可栖居性、整合式共创、人道主义创客空间、设计进入城市、价值敏感设计生成、与机器共居的艺术）＋ 4 部 IA 公版典籍（罗斯金《威尼斯之石》卷一、戴《图案剖析》1887、纽迪盖特《书的艺术》1938、沃纳姆《装饰分析》1856）。扫描本经本地 RapidOCR 抽样复核通过；剔除 IA 错标误标件并更换候选 |
