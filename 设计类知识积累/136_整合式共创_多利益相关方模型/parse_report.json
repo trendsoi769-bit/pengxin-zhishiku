@@ -1,0 +1,7 @@
+{
+ "method": "text-layer extraction with page anchors",
+ "pages": 16,
+ "chars": 75080,
+ "vlm": false,
+ "ocr": "not-required(digital-pdf)"
+}
