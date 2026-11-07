@@ -12,11 +12,11 @@
 
 | 分类 | 序号 | 数量 |
 |---|---|---|
-| 设计经典著作（19 世纪—20 世纪初，公有领域） | 01—04、08—10、12—17、32—38、60—61、81—84、97—104 | 34 |
-| 设计史与设计研究论文（开放获取） | 05—07、11、18—31、39—59、62—80、85—96 | 70 |
-| **合计** | 01—104 | **104** |
+| 设计经典著作（19 世纪—20 世纪初，公有领域） | 01—04、08—10、12—17、32—38、60—61、81—84、97—104、117—124 | 42 |
+| 设计史与设计研究论文（开放获取） | 05—07、11、18—31、39—59、62—80、85—96、105—116 | 82 |
+| **合计** | 01—124 | **124** |
 
-- 已有 PDF 源文件的条目：**88 / 104**（05—07、11、12—31、33、42—61、62—104）；32—41 为分章正文＋全文文本（无 PDF）
+- 已有 PDF 源文件的条目：**108 / 124**（05—07、11、12—31、33、42—104、105—124）；01—04、08—10、32、34—41 为分章正文＋全文文本（无 PDF）
 
 ## 二、文献清单（按序号）
 
@@ -127,6 +127,26 @@
 | 102 | 色彩和谐与对比原理 | The Principles of Harmony and Contrast of Colours | M. E. Chevreul | 1839 / IA 公版 | ✅ | ✅ |
 | 103 | 日本：建筑、艺术与工艺制造 | Japan: Its Architecture, Art, and Art Manufactures | Christopher Dresser | 1882 / IA 公版 | ✅ | ✅ |
 | 104 | 日本装饰艺术 | The Ornamental Arts of Japan | G. A. Audsley | 1882 / IA 公版 | ✅ | ✅ |
+| 105 | 与公共部门一起设计什么：解构服务设计交付物 | What do We Design with the Public Sector? Disentangling Service Design Deliverables in Education | Solsona Caba、Čaić、Mattelmäki | IJDesign 19(2) 2025 | ✅ | ✅ |
+| 106 | 促成关系性适应：翻转公共服务剧本 | Enabling Relational Adaptation: Flipping the Script in Public Service Design | Hay、Vink、Sangiorgi | IJDesign 18(3) 2024 | ✅ | ✅ |
+| 107 | 再协商与维护：公共部门创新实验室的互动 | Renegotiation and Maintenance: Conceptualizing Interactions of a Public Sector Innovation Lab | María Ferreira | IJDesign 18(3) 2024 | ✅ | ✅ |
+| 108 | 稳定地方政府中的设计实践 | Stabilizing Design Practices in Local Government | Kim、van der Bijl-Brouwer、Mulder、Lloyd | IJDesign 18(3) 2024 | ✅ | ✅ |
+| 109 | 公共图书馆与企业协作做数字服务的四策略 | Public Libraries and Digital Service Development | Ehrenberg、Hergatacorzian、Keinonen | IJDesign 18(3) 2024 | ✅ | ✅ |
+| 110 | 公共部门设计效能：中国常代村未来乡村 | Public Sector Design Efficacy in Rural Development | Su、Ji、Su、Chen | IJDesign 18(3) 2024 | ✅ | ✅ |
+| 111 | 制度建构作为行动：草根与政府之间 | Institutioning as Action: Mediating Grassroots Labor and Government Work | Huybrechts 等 | IJDesign 18(3) 2024 | ✅ | ✅ |
+| 112 | 对抗性布置：环境治理中的异见设计 | Agonistic Arrangements: Design for Dissensus in Environmental Governance | Akshita Sivakumar | IJDesign 18(3) 2024 | ✅ | ✅ |
+| 113 | 数据饥饿的家：后人类中心生成式框架 | The Data Hungry Home: A Post-Anthropocentric and Generative Design Framework | Lee-Smith、Ross、Wilson、Tso 等 | IJDesign 18(2) 2024 | ✅ | ✅ |
+| 114 | 一把尺子量不了所有人：智障人士参与数字设计 | One Size Does Not Fit All—Facilitating Participation of People with Intellectual Disability | Safari、Wass、Thygesen | IJDesign 18(1) 2024 | ✅ | ✅ |
+| 115 | 安全鞋的超个性化：机会与风险 | Ultra-Personalization of Safety Footwear | Mironcika、Frens、Wensveen | IJDesign 18(1) 2024 | ✅ | ✅ |
+| 116 | 与公民一起做未来：韩国国立美术馆转型 | Participatory Futuring with Citizens … National Art Museum in Korea | Lee、Han、Kwak、Park-Lee | IJDesign 18(1) 2024 | ✅ | ✅ |
+| 117 | 新旧字母表 | Alphabets Old and New | Lewis F. Day | 1910 / IA 公版 | ✅ | ✅ |
+| 118 | 图案设计：几何骨架与重复 | Pattern Design | Lewis F. Day | 1903 / IA 公版 | ✅ | ✅ |
+| 119 | 窗：彩绘与镶嵌玻璃 | Windows: A Book About Stained and Painted Glass | Lewis F. Day | 1909 / IA 公版 | ✅ | ✅ |
+| 120 | 书写、照明与字体 | Writing & Illuminating, & Lettering | Edward Johnston | 1906 / IA 公版 | ✅ | ✅ |
+| 121 | 家具史（含挂毯与织物） | A History of Furniture | Albert Jacquemart | 1878 / IA 公版 | ✅ | ✅ |
+| 122 | 织物设计中的色彩 | Colour in Woven Design | Roberts Beaumont | 1890 / IA 公版 | ✅ | ✅ |
+| 123 | 木刻史 | A History of Wood-Engraving | George E. Woodberry | 1883 / IA 公版 | ✅ | ✅ |
+| 124 | 早期插图本 | Early Illustrated Books | Alfred W. Pollard | 1893 / IA 公版 | ✅ | ✅ |
 
 ## 三、待补与后续
 
@@ -145,3 +165,4 @@
 | 2026-11-05 | 20 项 | 第二轮流水线（42—61）：18 篇 IJDesign 更早期号开放获取论文 ＋ 2 部公版典籍（乔治·穆尔《现代绘画》1893、格拉齐尔《历史装饰纹样手册》）。每条目含分析报告、解析全文与 PDF 源文件。注：60 号经版本考证为乔治·穆尔画评集（同名异书，非罗斯金《现代画家》） |
 | 2026-11-06 | 23 项 | 第三轮流水线（62—84）：19 篇 IJDesign Vol.17—20 各期开放获取论文 ＋ 4 部 IA 公版典籍（莱瑟比《建筑、神秘主义与神话》1892、戴《自然与装饰》1892、伊斯特莱克《哥特复兴史》1872、普金《对比》1836）。查重中识别并剔除了 13 篇与既有条目同题的重复下载 |
 | 2026-11-07 | 20 项 | 第四轮流水线（85—104）：12 篇 IJDesign 开放获取论文（幸福设计、产品依恋、设计研究、时间形式、超人类中心、算法抗辩、设计认知、品味区隔、外观属性、中国设计层级、工艺协作、体验设计）＋ 8 部 IA 公版典籍（琼斯中国纹样 1867、卡特日本装饰语法 1880、德雷瑟《装饰设计的艺术》1862、《日本》1882、拉西内《多彩装饰》1873、斯佩尔茨《装饰风格图典》1906、谢弗勒尔《色彩和谐与对比原理》1839、奥兹利《日本装饰艺术》1882）。每条目含中文结构分析、解析全文、PDF 源文件与解析报告；全部经题名查重（剔除 6 部与既有 10/12/13/14/32/33/34 号重复的典籍） |
+| 2026-11-07 | 20 项 | 第五轮流水线（105—124）：12 篇 IJDesign 开放获取论文（公共部门设计专辑 8 篇：交付物、关系性适应、PSI 实验室、合法性稳定化、图书馆公私协作、常代村未来乡村、制度建构、异见设计；另 4 篇：数据饥饿的家、智障人士参与、安全鞋超个性化、参与式未来构建）＋ 8 部 IA 公版典籍（戴《新旧字母表》1910、《图案设计》1903、《窗》1909；约翰斯顿《书写、照明与字体》1906；雅克马尔《家具史》1878；博蒙特《织物设计中的色彩》1890；伍德伯里《木刻史》1883；波拉德《早期插图本》1893）。全部经题名归一化查重；剔除误抓的《Garden Design in Theory and Practice》并以戴《Pattern Design》替换 |

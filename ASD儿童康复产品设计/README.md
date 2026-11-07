@@ -15,6 +15,7 @@
 | `ASD儿童康复产品设计_15篇文献分析与逻辑脉络.docx` | 分析报告（Word 版，A4，含 7 张表格） |
 | `texts/*.txt` | 15 篇文献全文抽取（约 58 万汉字，可全文检索） |
 | `converted_pdf/*.pdf` | CAJ/KDH 转换得到的可读 PDF（9 份） |
+| `markdown/*.md` | **上列 9 份 PDF 的 Markdown 版本**（YAML frontmatter + 自动识别章节结构 + 全文），2026-11-07 补建；`_manifest.json` 记录字数与章节数 |
 | `scripts/convert_caj.py` | 知网 CAJ/KDH → PDF 转换器（本项目实际使用的方案） |
 | `scripts/extract_asd.py` | 批量全文抽取与统计 |
 | `scripts/make_docx.py` | 由分析报告 Markdown 生成 Word 交付件 |
