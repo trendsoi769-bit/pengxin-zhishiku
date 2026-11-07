@@ -12,11 +12,11 @@
 
 | 分类 | 序号 | 数量 |
 |---|---|---|
-| 设计经典著作（19 世纪—20 世纪初，公有领域） | 01—04、08—10、12—17、32—38、60—61、81—84 | 26 |
-| 设计史与设计研究论文（开放获取） | 05—07、11、18—31、39—59、62—80 | 58 |
-| **合计** | 01—84 | **84** |
+| 设计经典著作（19 世纪—20 世纪初，公有领域） | 01—04、08—10、12—17、32—38、60—61、81—84、97—104 | 34 |
+| 设计史与设计研究论文（开放获取） | 05—07、11、18—31、39—59、62—80、85—96 | 70 |
+| **合计** | 01—104 | **104** |
 
-- 已有 PDF 源文件的条目：**68 / 84**（05—07、11、12—31、33、42—61、62—84）；32—41 为分章正文＋全文文本（无 PDF）
+- 已有 PDF 源文件的条目：**88 / 104**（05—07、11、12—31、33、42—61、62—104）；32—41 为分章正文＋全文文本（无 PDF）
 
 ## 二、文献清单（按序号）
 
@@ -103,9 +103,30 @@
 | 79 | 平凡无奇的增强：忙碌从业者的环境计算 | Unremarkable Augmentation in Busy Practitioners’ Surrounding Exploring Peripheral Interaction with Teachers and Nurses | An、Bakker、Cabral Guerra、van Bentum、Eggen | Vol.17 No.1 | ✅ | ✅ |
 | 80 | 重述过去：数字叙事赋能原住民青年 | Designing to Restory the Past Storytelling for Empowerment through a Digital Archive | Nordin、Almeida、Wiberg | Vol.17 No.1 | ✅ | ✅ |
 | 81 | 建筑、神秘主义与神话 | Architecture, Mysticism and Myth | W. R. Lethaby | 1892 / IA 公版 | ✅ | ✅ |
-| 82 | 对比：14—15 世纪宏伟建筑与 19 世纪建筑之平行比较 | Contrasts, or a Parallel between the Noble Edifices of the Fourteenth and Fifteenth Centuries | A. W. N. Pugin | 1836 / IA 公版 | ✅ | ✅ |
-| 83 | 自然与装饰 | Nature in Ornament | Lewis F. Day |  / IA 公版 | ✅ | ✅ |
-| 84 | 哥特复兴史 | A History of the Gothic Revival | Charles L. Eastlake |  / IA 公版 | ✅ | ✅ |
+| 82 | 自然与装饰 | Nature in Ornament | Lewis F. Day | 1892 / IA 公版 | ✅ | ✅ |
+| 83 | 哥特复兴史 | A History of the Gothic Revival | Charles L. Eastlake | 1872 / IA 公版 | ✅ | ✅ |
+| 84 | 对比 | Contrasts, or a Parallel between the Noble Edifices | A. W. N. Pugin | 1836 / IA 公版 | ✅ | ✅ |
+
+| 85 | 积极设计：主观幸福感的设计框架 | Positive Design: An Introduction to Design for Subjective Well-Being | Desmet、Pohlmeyer | IJDesign 7(3) 2013 | ✅ | ✅ |
+| 86 | 消费者—产品依恋：测量与设计启示 | Consumer-Product Attachment: Measurement and Design Implications | Schifferstein、Zwartkruis-Pelgrim | IJDesign 2(3) 2008 | ✅ | ✅ |
+| 87 | 设计为何需要博士研究 | Why Do We Need Doctoral Study in Design? | Meredith Davis | IJDesign 2(3) 2008 | ✅ | ✅ |
+| 88 | 交互设计中的时间形式 | Temporal Form in Interaction Design | Vallgårda、Winther、Mørch、Vizer | IJDesign 9(3) 2015 | ✅ | ✅ |
+| 89 | 超越人类中心的设计：向园艺学习 | Towards More-Than-Human-Centred Design: Learning from Gardening | Poikolainen Rosén、Normark、Wiberg | IJDesign 16(3) 2022 | ✅ | ✅ |
+| 90 | 抗辩权：修复与算法决策系统的交互 | The Right to Contestation: Towards Repairing Our Interactions with Algorithmic Decision Systems | Collins、Redström、Rozendaal | IJDesign 18(1) 2024 | ✅ | ✅ |
+| 91 | 新手与专家设计师的过程行为 | Behaviors of Novice and Expert Designers in the Design Process | Chen、Chen、Yang | IJDesign 16(3) 2022 | ✅ | ✅ |
+| 92 | 品味的社会区隔与跨品类设计风格 | Using Social Distinctions in Taste for Analysing Design Styles | Snelders、Mugge、Huinink | IJDesign 8(3) 2014 | ✅ | ✅ |
+| 93 | 消费者如何感知产品外观：三种属性 | How Consumers Perceive Product Appearance | Blijlevens、Creusen、Schoormans | IJDesign 3(3) 2009 | ✅ | ✅ |
+| 94 | 中国设计的应用层级：创新金字塔 | Understanding Design Utilizations in China | Cheng、de Bont | IJDesign 16(3) 2022 | ✅ | ✅ |
+| 95 | 灯心草编织：手工艺—设计协作 | Weaving with Rush: Craft-Design Collaborations | Fang-Wu Tung | IJDesign 6(3) 2012 | ✅ | ✅ |
+| 96 | 意义与愉悦的时刻：体验设计与幸福 | Designing Moments of Meaning and Pleasure | Hassenzahl 等 | IJDesign 7(3) 2013 | ✅ | ✅ |
+| 97 | 中国装饰纹样图例 | Examples of Chinese Ornament | Owen Jones | 1867 / IA 公版 | ✅ | ✅ |
+| 98 | 日本装饰与设计语法 | A Grammar of Japanese Ornament and Design | Thomas Cutler | 1880 / IA 公版 | ✅ | ✅ |
+| 99 | 装饰设计的艺术 | The Art of Decorative Design | Christopher Dresser | 1862 / IA 公版 | ✅ | ✅ |
+| 100 | 多彩装饰 | Polychromatic Ornament | Auguste Racinet | 1873 / IA 公版 | ✅ | ✅ |
+| 101 | 装饰风格图典 | Styles of Ornament | Alexander Speltz | 1906 / IA 公版 | ✅ | ✅ |
+| 102 | 色彩和谐与对比原理 | The Principles of Harmony and Contrast of Colours | M. E. Chevreul | 1839 / IA 公版 | ✅ | ✅ |
+| 103 | 日本：建筑、艺术与工艺制造 | Japan: Its Architecture, Art, and Art Manufactures | Christopher Dresser | 1882 / IA 公版 | ✅ | ✅ |
+| 104 | 日本装饰艺术 | The Ornamental Arts of Japan | G. A. Audsley | 1882 / IA 公版 | ✅ | ✅ |
 
 ## 三、待补与后续
 
@@ -123,3 +144,4 @@
 | 2026-11-05 | 10 项 | 并行批次产出（德雷瑟、克莱恩、罗斯金、冈仓天心、莫里斯、海登 7 部典籍 ＋ 3 篇论文）并入主文库，编号 32—41，消除根目录散落 |
 | 2026-11-05 | 20 项 | 第二轮流水线（42—61）：18 篇 IJDesign 更早期号开放获取论文 ＋ 2 部公版典籍（乔治·穆尔《现代绘画》1893、格拉齐尔《历史装饰纹样手册》）。每条目含分析报告、解析全文与 PDF 源文件。注：60 号经版本考证为乔治·穆尔画评集（同名异书，非罗斯金《现代画家》） |
 | 2026-11-06 | 23 项 | 第三轮流水线（62—84）：19 篇 IJDesign Vol.17—20 各期开放获取论文 ＋ 4 部 IA 公版典籍（莱瑟比《建筑、神秘主义与神话》1892、戴《自然与装饰》1892、伊斯特莱克《哥特复兴史》1872、普金《对比》1836）。查重中识别并剔除了 13 篇与既有条目同题的重复下载 |
+| 2026-11-07 | 20 项 | 第四轮流水线（85—104）：12 篇 IJDesign 开放获取论文（幸福设计、产品依恋、设计研究、时间形式、超人类中心、算法抗辩、设计认知、品味区隔、外观属性、中国设计层级、工艺协作、体验设计）＋ 8 部 IA 公版典籍（琼斯中国纹样 1867、卡特日本装饰语法 1880、德雷瑟《装饰设计的艺术》1862、《日本》1882、拉西内《多彩装饰》1873、斯佩尔茨《装饰风格图典》1906、谢弗勒尔《色彩和谐与对比原理》1839、奥兹利《日本装饰艺术》1882）。每条目含中文结构分析、解析全文、PDF 源文件与解析报告；全部经题名查重（剔除 6 部与既有 10/12/13/14/32/33/34 号重复的典籍） |

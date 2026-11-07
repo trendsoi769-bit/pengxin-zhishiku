@@ -1,0 +1,32 @@
+{
+ "text_pages": 14,
+ "ocr_pages": 3,
+ "empty_pages": 190,
+ "two_col_pages": 14,
+ "ocr_checks": [
+  {
+   "page": 5,
+   "sec": 1.7,
+   "chars": 0,
+   "head": ""
+  },
+  {
+   "page": 6,
+   "sec": 2.5,
+   "chars": 0,
+   "head": ""
+  },
+  {
+   "page": 7,
+   "sec": 1.0,
+   "chars": 0,
+   "head": ""
+  }
+ ],
+ "ia_ocr_chars": 41863,
+ "slug": "examples_chinese_ornament",
+ "method": "ia-ocr+local-ocr-check",
+ "pages": 204,
+ "chars": 35402,
+ "sec": 5.4
+}

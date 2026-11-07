@@ -1,0 +1,12 @@
+{
+ "text_pages": 436,
+ "ocr_pages": 0,
+ "empty_pages": 56,
+ "two_col_pages": 253,
+ "ia_ocr_chars": 1030256,
+ "slug": "japan_architecture_art",
+ "method": "ia-ocr+local-ocr-check",
+ "pages": 492,
+ "chars": 870551,
+ "sec": 0.4
+}

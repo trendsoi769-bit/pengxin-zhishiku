@@ -1,0 +1,32 @@
+{
+ "text_pages": 169,
+ "ocr_pages": 3,
+ "empty_pages": 313,
+ "two_col_pages": 56,
+ "ocr_checks": [
+  {
+   "page": 5,
+   "sec": 3.2,
+   "chars": 0,
+   "head": ""
+  },
+  {
+   "page": 6,
+   "sec": 2.1,
+   "chars": 0,
+   "head": ""
+  },
+  {
+   "page": 7,
+   "sec": 2.6,
+   "chars": 23,
+   "head": "POLYCHROMATIC\nORNAMENT."
+  }
+ ],
+ "ia_ocr_chars": 350818,
+ "slug": "polychromatic_ornament",
+ "method": "ia-ocr+local-ocr-check",
+ "pages": 482,
+ "chars": 317184,
+ "sec": 8.6
+}

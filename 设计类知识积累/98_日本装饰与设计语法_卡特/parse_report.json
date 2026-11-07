@@ -1,0 +1,32 @@
+{
+ "text_pages": 41,
+ "ocr_pages": 3,
+ "empty_pages": 143,
+ "two_col_pages": 7,
+ "ocr_checks": [
+  {
+   "page": 5,
+   "sec": 5.1,
+   "chars": 32,
+   "head": "OR\nThmaLnh-LwCEBaLBCastleSUlobca"
+  },
+  {
+   "page": 6,
+   "sec": 3.2,
+   "chars": 0,
+   "head": ""
+  },
+  {
+   "page": 8,
+   "sec": 3.8,
+   "chars": 0,
+   "head": ""
+  }
+ ],
+ "ia_ocr_chars": 123737,
+ "slug": "grammar_japanese_ornament",
+ "method": "ia-ocr+local-ocr-check",
+ "pages": 184,
+ "chars": 121207,
+ "sec": 12.3
+}

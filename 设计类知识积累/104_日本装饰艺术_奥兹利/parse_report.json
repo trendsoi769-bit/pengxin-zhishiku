@@ -1,0 +1,32 @@
+{
+ "text_pages": 200,
+ "ocr_pages": 3,
+ "empty_pages": 288,
+ "two_col_pages": 10,
+ "ocr_checks": [
+  {
+   "page": 5,
+   "sec": 3.3,
+   "chars": 30,
+   "head": "THE\nORNAMENTAL\nARTS\nS OF JAPAN"
+  },
+  {
+   "page": 6,
+   "sec": 0.9,
+   "chars": 0,
+   "head": ""
+  },
+  {
+   "page": 7,
+   "sec": 0.7,
+   "chars": 0,
+   "head": ""
+  }
+ ],
+ "ia_ocr_chars": 555797,
+ "slug": "ornamental_arts_of_japan",
+ "method": "ia-ocr+local-ocr-check",
+ "pages": 488,
+ "chars": 473835,
+ "sec": 5.1
+}

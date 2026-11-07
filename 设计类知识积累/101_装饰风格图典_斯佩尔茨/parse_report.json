@@ -1,0 +1,32 @@
+{
+ "text_pages": 304,
+ "ocr_pages": 3,
+ "empty_pages": 408,
+ "two_col_pages": 221,
+ "ocr_checks": [
+  {
+   "page": 6,
+   "sec": 2.3,
+   "chars": 54,
+   "head": "ARCHITECTURE\nPrinfed.\nCG,I\nRODER\nG. m. b. H., Leipzig."
+  },
+  {
+   "page": 8,
+   "sec": 2.1,
+   "chars": 48,
+   "head": "Anglo-Saxon helmet and shield (L'Art pour tous)."
+  },
+  {
+   "page": 15,
+   "sec": 2.1,
+   "chars": 76,
+   "head": "ANTIQUITY\nEgyptian wood columns (Prisse d'Avennes, hist. d. I'art egyptien)."
+  }
+ ],
+ "ia_ocr_chars": 704772,
+ "slug": "styles_of_ornament",
+ "method": "ia-ocr+local-ocr-check",
+ "pages": 712,
+ "chars": 576838,
+ "sec": 7.1
+}
