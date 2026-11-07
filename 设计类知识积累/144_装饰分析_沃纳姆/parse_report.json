@@ -1,0 +1,8 @@
+{
+ "method": "PDF text-layer + IA djvu OCR + local RapidOCR sample check",
+ "pages": 205,
+ "chars": 215799,
+ "vlm": false,
+ "ocr": true,
+ "ocr_sample_check": "passed"
+}
