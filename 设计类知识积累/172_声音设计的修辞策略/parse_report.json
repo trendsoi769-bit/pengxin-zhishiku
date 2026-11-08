@@ -1,0 +1,15 @@
+{
+ "seq": 172,
+ "title": "Rhetorical Strategies for Sound Design and Auditory Display: A Case Study",
+ "title_cn": "声音设计的修辞策略",
+ "authors": "Pietro Polotti（的里雅斯特音乐学院／威尼斯 IUAV 大学）、Guillaume Lemaitre（威尼斯 IUAV 大学／巴黎 IRCAM）",
+ "source": "International Journal of Design, Vol.7 No.2, 2013, pp.67-82｜开放获取",
+ "pages": 16,
+ "chars": 87990,
+ "chars_per_page": 5499,
+ "ocr_f1": 0.982,
+ "extract": "pymupdf-layout-blocks + reading order (2-col aware)",
+ "ocr_engine": "RapidOCR onnxruntime 150dpi sample pages",
+ "source_file": "Rhetorical Strategies for Sound Design and Auditory Display A Case Study.pdf",
+ "ingested": "2026-11-08"
+}

@@ -1,0 +1,15 @@
+{
+ "seq": 180,
+ "title": "Play Experiences for People with Alzheimer's Disease",
+ "title_cn": "阿尔茨海默病患者的游戏体验设计",
+ "authors": "Hester Anderiesen、Erik Scherder、Richard Goossens、Valentijn Visch、Laura Eggermont（代尔夫特理工大学；阿姆斯特丹自由大学；格罗宁根大学；伊拉斯谟医学中心）",
+ "source": "International Journal of Design, Vol.9 No.2, 2015, pp.155-165｜开放获取",
+ "pages": 11,
+ "chars": 62105,
+ "chars_per_page": 5646,
+ "ocr_f1": 0.98,
+ "extract": "pymupdf-layout-blocks + reading order (2-col aware)",
+ "ocr_engine": "RapidOCR onnxruntime 150dpi sample pages",
+ "source_file": "Play Experiences for People with Alzheimer’s Disease.pdf",
+ "ingested": "2026-11-08"
+}

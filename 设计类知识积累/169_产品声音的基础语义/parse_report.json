@@ -1,0 +1,15 @@
+{
+ "seq": 169,
+ "title": "Basic Semantics of Product Sounds",
+ "title_cn": "产品声音的基础语义",
+ "authors": "Elif Özcan、René van Egmond（代尔夫特理工大学工业设计工程学院）",
+ "source": "International Journal of Design, Vol.6 No.2, 2012, pp.41-54｜开放获取",
+ "pages": 14,
+ "chars": 61015,
+ "chars_per_page": 4358,
+ "ocr_f1": 0.974,
+ "extract": "pymupdf-layout-blocks + reading order (2-col aware)",
+ "ocr_engine": "RapidOCR onnxruntime 150dpi sample pages",
+ "source_file": "Basic Semantics of Product Sounds.pdf",
+ "ingested": "2026-11-08"
+}

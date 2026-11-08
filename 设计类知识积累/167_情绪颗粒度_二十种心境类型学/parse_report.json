@@ -1,0 +1,15 @@
+{
+ "seq": 167,
+ "title": "Mood Granularity for Design: Introducing a Holistic Typology of 20 Mood States",
+ "title_cn": "情绪颗粒度：二十种心境类型学",
+ "authors": "Haian Xue、Pieter M. A. Desmet、Steven F. Fokkinga（代尔夫特理工大学工业设计工程学院；Emotion Studio）",
+ "source": "International Journal of Design, Vol.14 No.1, 2020, pp.1-18｜开放获取",
+ "pages": 18,
+ "chars": 90068,
+ "chars_per_page": 5004,
+ "ocr_f1": 0.988,
+ "extract": "pymupdf-layout-blocks + reading order (2-col aware)",
+ "ocr_engine": "RapidOCR onnxruntime 150dpi sample pages",
+ "source_file": "Mood Granularity for Design Introducing a Holistic Typology of 20 Mood States.pdf",
+ "ingested": "2026-11-08"
+}

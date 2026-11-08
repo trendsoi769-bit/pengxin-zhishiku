@@ -1,0 +1,15 @@
+{
+ "seq": 182,
+ "title": "Package Design: Colour Harmony and Consumer Expectations",
+ "title_cn": "包装色彩和谐与消费者预期",
+ "authors": "Shuo-Ting Wei、Li-Chen Ou、M. Ronnier Luo、John B. Hutchings（环球科技大学视觉传达设计系、台湾科技大学、利兹大学）",
+ "source": "International Journal of Design, Vol.8 No.1, 2014, pp.109-126｜开放获取",
+ "pages": 18,
+ "chars": 64147,
+ "chars_per_page": 3564,
+ "ocr_f1": 0.976,
+ "extract": "pymupdf-layout-blocks + reading order (2-col aware)",
+ "ocr_engine": "RapidOCR onnxruntime 150dpi sample pages",
+ "source_file": "Package Design Colour Harmony and Consumer Expectations.pdf",
+ "ingested": "2026-11-08"
+}

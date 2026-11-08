@@ -1,0 +1,15 @@
+{
+ "seq": 184,
+ "title": "The Architecture of Creativity: Toward a Causal Theory of Creative Workspace Design",
+ "title_cn": "创造力的建筑学：创意工作空间",
+ "authors": "Katja Thoring、Milene Gonçalves、Roland M. Mueller、Pieter Desmet、Petra Badke-Schaub（安哈尔特应用科学大学、代尔夫特理工大学、柏林经济与法学院）",
+ "source": "International Journal of Design, Vol.15 No.2, 2021, pp.17-36｜开放获取",
+ "pages": 20,
+ "chars": 110430,
+ "chars_per_page": 5522,
+ "ocr_f1": 0.974,
+ "extract": "pymupdf-layout-blocks + reading order (2-col aware)",
+ "ocr_engine": "RapidOCR onnxruntime 150dpi sample pages",
+ "source_file": "The Architecture of Creativity Toward a Causal Theory of Creative Workspace Design.pdf",
+ "ingested": "2026-11-08"
+}

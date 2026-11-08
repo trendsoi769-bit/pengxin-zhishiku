@@ -1,0 +1,15 @@
+{
+ "seq": 171,
+ "title": "Designing Continuous Sonic Interaction",
+ "title_cn": "设计连续的声音交互",
+ "authors": "Davide Rocchesso（威尼斯 IUAV 大学）、Pietro Polotti（维罗纳大学／的里雅斯特音乐学院）、Stefano Delle Monache（威尼斯 IUAV 大学）",
+ "source": "International Journal of Design, Vol.3 No.3, 2009, pp.13-25｜开放获取",
+ "pages": 13,
+ "chars": 78233,
+ "chars_per_page": 6018,
+ "ocr_f1": 0.986,
+ "extract": "pymupdf-layout-blocks + reading order (2-col aware)",
+ "ocr_engine": "RapidOCR onnxruntime 150dpi sample pages",
+ "source_file": "Designing Continuous Sonic Interaction.pdf",
+ "ingested": "2026-11-08"
+}

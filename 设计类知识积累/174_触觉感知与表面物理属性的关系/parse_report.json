@@ -1,0 +1,15 @@
+{
+ "seq": 174,
+ "title": "Exploring Relationships between Touch Perception and Surface Physical Properties",
+ "title_cn": "触觉感知与表面物理属性的关系",
+ "authors": "Xiaojuan Chen、Fei Shao、Cathy Barnes、Tom Childs、Brian Henson（英国利兹大学机械工程学院）",
+ "source": "International Journal of Design, Vol.3 No.2, 2009, pp.67-76｜开放获取",
+ "pages": 10,
+ "chars": 51995,
+ "chars_per_page": 5200,
+ "ocr_f1": 0.972,
+ "extract": "pymupdf-layout-blocks + reading order (2-col aware)",
+ "ocr_engine": "RapidOCR onnxruntime 150dpi sample pages",
+ "source_file": "Exploring Relationships between Touch Perception and Surface Physical Properties.pdf",
+ "ingested": "2026-11-08"
+}

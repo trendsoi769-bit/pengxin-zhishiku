@@ -1,0 +1,15 @@
+{
+ "seq": 165,
+ "title": "Appraisal Patterns of Emotions in Human-Product Interaction",
+ "title_cn": "人—产品交互中的情绪评价模式",
+ "authors": "Erdem Demir、Pieter M. A. Desmet、Paul Hekkert（代尔夫特理工大学工业设计工程系）",
+ "source": "International Journal of Design, Vol.3 No.2, 2009, pp.41-51｜开放获取",
+ "pages": 11,
+ "chars": 62344,
+ "chars_per_page": 5668,
+ "ocr_f1": 0.984,
+ "extract": "pymupdf-layout-blocks + reading order (2-col aware)",
+ "ocr_engine": "RapidOCR onnxruntime 150dpi sample pages",
+ "source_file": "Appraisal Patterns of Emotions in Human-Product Interaction.pdf",
+ "ingested": "2026-11-08"
+}

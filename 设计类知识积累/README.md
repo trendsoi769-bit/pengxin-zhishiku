@@ -13,10 +13,10 @@
 | 分类 | 序号 | 数量 |
 |---|---|---|
 | 设计经典著作（19 世纪—20 世纪初，公有领域） | 01—04、08—10、12—17、32—38、60—61、81—84、97—104、117—124、141—144 | 46 |
-| 设计史与设计研究论文（开放获取） | 05—07、11、18—31、39—59、62—80、85—96、105—116、125—140、145—164 | 118 |
-| **合计** | 01—164 | **164** |
+| 设计史与设计研究论文（开放获取） | 05—07、11、18—31、39—59、62—80、85—96、105—116、125—140、145—184 | 138 |
+| **合计** | 01—184 | **184** |
 
-- 已有 PDF 源文件的条目：**159 / 164**（除 04、35、39—41 外全部齐备；04 卢斯《装饰与罪恶》因现代译本版权不收录 PDF，35《两条道路》本轮取得扫描件仅 21 页且缺正文、已剔除待换源，39—41 为 2025 年新刊论文）；01—04、08—10、32、34—41 为分章正文＋全文文本（无 PDF）
+- 已有 PDF 源文件的条目：**179 / 184**（除 04、35、39—41 外全部齐备；04 卢斯《装饰与罪恶》因现代译本版权不收录 PDF，35《两条道路》本轮取得扫描件仅 21 页且缺正文、已剔除待换源，39—41 为 2025 年新刊论文）；01—04、08—10、32、34—41 为分章正文＋全文文本（无 PDF）
 
 ## 二、文献清单（按序号）
 
@@ -186,10 +186,30 @@
 | 162 | 以设计创造经济价值 | Creating Economic Value by Design | John Heskett | IJDesign 3(1) 2009 | ✅ | ✅ |
 | 163 | 超越感性工学：感性设计的解放 | Beyond Kansei Engineering: The Emancipation of Kansei Design | Pierre Lévy | IJDesign 7(2) 2013 | ✅ | ✅ |
 | 164 | 交互—注意力连续体：交互设计中人的多种注意力水平 | The Interaction-Attention Continuum: Considering Various Levels of Human Attention in Interaction Design | Bakker、Niemantsverdriet | IJDesign 10(2) 2016 | ✅ | ✅ |
+| 165 | 人—产品交互中的情绪评价模式 | Appraisal Patterns of Emotions in Human-Product Interaction | Demir、Desmet、Hekkert | IJDesign 3(2) 2009 | ✅ | ✅ |
+| 166 | 为兴趣而设计 | Design for Interest: Exploratory Study on a Distinct Positive Emotion in Human-Product Interaction | Yoon、Desmet、Helm | IJDesign 6(2) 2012 | ✅ | ✅ |
+| 167 | 情绪颗粒度：二十种心境类型学 | Mood Granularity for Design: Introducing a Holistic Typology of 20 Mood States | Xue、Desmet、Fokkinga | IJDesign 14(1) 2020 | ✅ | ✅ |
+| 168 | 情绪颗粒度：七个设计机会 | When ‘Feeling Good’ is not Good Enough: Seven Key Opportunities for Emotional Granularity in Product Development | Yoon、Pohlmeyer、Desmet | IJDesign 10(3) 2016 | ✅ | ✅ |
+| 169 | 产品声音的基础语义 | Basic Semantics of Product Sounds | Özcan、Egmond | IJDesign 6(2) 2012 | ✅ | ✅ |
+| 170 | 产品声音的基本概念与类别 | Product Sounds: Basic Concepts and Categories | Özcan、Egmond、Jacobs | IJDesign 8(3) 2014 | ✅ | ✅ |
+| 171 | 设计连续的声音交互 | Designing Continuous Sonic Interaction | Rocchesso、Polotti、Monache | IJDesign 3(3) 2009 | ✅ | ✅ |
+| 172 | 声音设计的修辞策略 | Rhetorical Strategies for Sound Design and Auditory Display: A Case Study | Polotti、Lemaitre | IJDesign 7(2) 2013 | ✅ | ✅ |
+| 173 | 触觉体验：网络零售的触感设计 | A Touching Experience: Designing for Touch Sensations in Online Retail Environments | Overmars、Poels | IJDesign 9(3) 2015 | ✅ | ✅ |
+| 174 | 触觉感知与表面物理属性的关系 | Exploring Relationships between Touch Perception and Surface Physical Properties | Chen、Shao、Barnes、Childs、Henson | IJDesign 3(2) 2009 | ✅ | ✅ |
+| 175 | 言语化产品体验的触觉面向 | Investigating the Haptic Aspects of Verbalised Product Experiences | Dagman、Karlsson、Wikström | IJDesign 4(3) 2010 | ✅ | ✅ |
+| 176 | 远距接触中的情感价值 | It is so touching: Emotional Value in Distal Contact | Lenay | IJDesign 4(2) 2010 | ✅ | ✅ |
+| 177 | 晚年厨房生活中的人因问题与应对策略 | Kitchen Living in Later Life: Exploring Ergonomic Problems, Coping Strategies and Design Solutions | Maguire、Peace、Nicolle、Marshall、Sims、Percival、Lawton | IJDesign 8(1) 2014 | ✅ | ✅ |
+| 178 | 落后者即创新者：老年用户设计新服务 | Laggards as Innovators? Old Users as Designers of New Services & Service Systems | Essén、Östlund | IJDesign 5(3) 2011 | ✅ | ✅ |
+| 179 | 适老设计中的污名威胁与诱发因素 | Stigma Threat in Design for Older Adults: Exploring Design Factors that Induce Stigma Perception | Li、Lee、Xu | IJDesign 14(1) 2020 | ✅ | ✅ |
+| 180 | 阿尔茨海默病患者的游戏体验设计 | Play Experiences for People with Alzheimer's Disease | Anderiesen、Scherder、Goossens、Visch、Eggermont | IJDesign 9(2) 2015 | ✅ | ✅ |
+| 181 | 白色的情绪特征与产品色彩设计 | The Emotional Characteristics of White for Applications of Product Color Design | Na、Suk | IJDesign 8(2) 2014 | ✅ | ✅ |
+| 182 | 包装色彩和谐与消费者预期 | Package Design: Colour Harmony and Consumer Expectations | Wei、Ou、Luo、Hutchings | IJDesign 8(1) 2014 | ✅ | ✅ |
+| 183 | 设计解题中的隐喻与创造力 | Metaphors in Design Problem Solving: Implications for Creativity | Casakin | IJDesign 1(2) 2007 | ✅ | ✅ |
+| 184 | 创造力的建筑学：创意工作空间 | The Architecture of Creativity: Toward a Causal Theory of Creative Workspace Design | Thoring、Gonçalves、Mueller、Desmet、Badke-Schaub | IJDesign 15(2) 2021 | ✅ | ✅ |
 
 ## 三、待补与后续
 
-- **待补 PDF（5 项）**：04（版权原因不补）、35（换更完整扫描源）、39—41（2025 年论文，需作者/期刊开放版本）。其余 159 项均已备 `original.pdf`。
+- **待补 PDF（5 项）**：04（版权原因不补）、35（换更完整扫描源）、39—41（2025 年论文，需作者/期刊开放版本）。其余 179 项均已备 `original.pdf`。
 - **第三批（2026-11-06）**：62—80 为 IJDesign Vol.17—20 各期开放获取论文，81—84 为 Internet Archive 公版典籍（莱瑟比 1892、戴 1892、伊斯特莱克 1872、普金 1836），均含分析报告＋解析全文＋PDF。
 - **主题聚类建议**：可持续与材料（18、23、26、29、57、58）、体验与情绪（20、22、24、25、44、54）、社会与公共（21、27、31、42、46、47、59）、智能与交互（19、28、43、48、55、56）、方法与过程（30、51、52）、感官与具身（50、53）、装饰与纹样谱系（10、32—34、61）。
 - **查重规则**：新增文献前，先在第二节表格按"原文题名 + 作者"检索；同题不同版本按"版本注记"追加，不新建目录。
@@ -207,3 +227,4 @@
 | 2026-11-07 | 20 项 | 第五轮流水线（105—124）：12 篇 IJDesign 开放获取论文（公共部门设计专辑 8 篇：交付物、关系性适应、PSI 实验室、合法性稳定化、图书馆公私协作、常代村未来乡村、制度建构、异见设计；另 4 篇：数据饥饿的家、智障人士参与、安全鞋超个性化、参与式未来构建）＋ 8 部 IA 公版典籍（戴《新旧字母表》1910、《图案设计》1903、《窗》1909；约翰斯顿《书写、照明与字体》1906；雅克马尔《家具史》1878；博蒙特《织物设计中的色彩》1890；伍德伯里《木刻史》1883；波拉德《早期插图本》1893）。全部经题名归一化查重；剔除误抓的《Garden Design in Theory and Practice》并以戴《Pattern Design》替换 |
 | 2026-11-07 | 20 项 | 第六轮流水线（125—144）：16 篇 IJDesign 开放获取论文（公共部门设计关系性转向、原住民图标共创、数据增强设计、产品依恋与封存悖论、3D 打印复合意向性、压力管理穿戴伙伴、动态材料张力—释放、可听警报框架、设计资本、实践伦理、活体人工物可栖居性、整合式共创、人道主义创客空间、设计进入城市、价值敏感设计生成、与机器共居的艺术）＋ 4 部 IA 公版典籍（罗斯金《威尼斯之石》卷一、戴《图案剖析》1887、纽迪盖特《书的艺术》1938、沃纳姆《装饰分析》1856）。扫描本经本地 RapidOCR 抽样复核通过；剔除 IA 错标误标件并更换候选 |
 | 2026-11-08 | 20 项 | 第七轮流水线（145—164）：20 篇 International Journal of Design 开放获取论文，主题成组覆盖——体验与情绪 4 篇（产品体验框架、25 种正面情绪、负面情绪设计、情绪调节 20 策略）；材料与具身交互 3 篇（MDD 材料驱动设计、动作物质化、去物质世界的实体交互）；设计认识论与方法 3 篇（实用主义与设计思维、设计实践的本质、RtD 从原型到互联之物）；服务与社会创新 2 篇（转化性服务、参与式行动研究）；行为改变与可持续 2 篇（行为改变落地障碍、行为设计空间 BDS）；工艺与后人类 2 篇（手上智慧、游牧实践）；社会责任设计 1 篇（共情还是包容）；设计经济 1 篇（以设计创造经济价值）；感性工学 1 篇（感性设计的解放）；注意力与交互 1 篇（交互—注意力连续体）。每条目含十一章中文结构分析、解析全文（source.md）、PDF 源文件（original.pdf）与解析报告（parse_report.json）；解析采用版面感知双栏还原 + RapidOCR 全篇抽样复核（词集 F1 0.93—0.99）；同时修复主索引 84/85 行间的表格断行 |
+| 2026-11-08 | 20 项 | 第八轮流水线（165—184）：20 篇 International Journal of Design 开放获取论文，主题成组覆盖——情绪与评价 4 篇（情绪评价模式、为兴趣而设计、心境颗粒度 20 类型、情绪颗粒度七机会）；声音设计 4 篇（产品声音基础语义、产品声音概念与类别、连续声音交互、声音修辞策略）；触觉与多感官 4 篇（网络零售触感、触觉感知与表面属性、言语化触觉体验、远距接触情感价值）；老龄与包容设计 4 篇（晚年厨房人因、老年用户即创新者、适老设计污名威胁、阿尔茨海默游戏体验）；色彩与设计过程 4 篇（白色的情绪特征、包装色彩和谐、设计解题隐喻、创意工作空间建筑学）。每条目含十一章中文结构分析、source.md 解析全文、original.pdf 与 parse_report.json；版面感知双栏还原＋RapidOCR 抽样复核（词集 F1 0.90—0.99，181 号低分页为图表页、正文页复核 0.986—0.993） |
