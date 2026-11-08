@@ -69,3 +69,11 @@
 ## 十、解析与来源
 
 扫描本无文本层，采用 **IA 官方 OCR 全文 + 本地 RapidOCR 抽样复核**（3 页）。因图版与装饰性字体密集，OCR 在说明文字处噪声较大；**纹样与色彩必须查看 `original.pdf`**，文本仅用于检索与定位。
+
+## 九、MinerU 高精度解析（VLM + OCR）
+
+2026-11-08 已用 MinerU API 对原扫描 PDF 做高精度版面解析（`language_model=ch`、`enable_table=true`、`is_ocr=true`，即强制 VLM 版面理解并开启 OCR），全书按 200 页拆为 3 个分片提交，全部 `done` 后合并入库：
+
+- 全文：`mineru_full.md`（约 48 万字节，含图版说明与正文交错顺序）
+- 图版：`mineru_images/p1–p3/`（380 张，已按最长边 1200 px、JPEG q70 压缩）
+- 用途：`mineru_full.md` 为本书的结构与内容分析底本；`source.md` 保留早年 OCR 文本作为对照。

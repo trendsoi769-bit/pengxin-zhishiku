@@ -1,5 +1,4 @@
 # 13_伊斯特莱克_家居品味建言（PDF 扫描件）
 
-> 该 PDF 为历史图版/扫描件，无文本层。
-> 页数：380。本机未配置 MinerU API（密钥文件为空），无法执行高精度 VLM/OCR 解析；
-> 待 API 配置后重跑转换即可生成全文 MD。当前保留 original.pdf 供查阅。
+> ✅ 已通过 MinerU API 完成高精度解析（VLM 版面识别 + OCR 强制开启）。
+> 全文见 `mineru_full.md`（415,241 字节），图片见 `mineru_images/`。
