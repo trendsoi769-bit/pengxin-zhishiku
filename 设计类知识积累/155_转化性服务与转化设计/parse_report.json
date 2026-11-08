@@ -1,0 +1,15 @@
+{
+ "seq": 155,
+ "title": "Transformative Services and Transformation Design",
+ "title_cn": "转化性服务与转化设计",
+ "authors": "Daniela Sangiorgi（兰卡斯特大学 ImaginationLancaster）",
+ "source": "International Journal of Design, Vol.5 No.1, 2010, pp.29-40｜开放获取",
+ "pages": 12,
+ "chars": 66212,
+ "chars_per_page": 5518,
+ "ocr_f1": 0.982,
+ "extract": "pymupdf-layout-blocks + reading order (2-col aware)",
+ "ocr_engine": "RapidOCR onnxruntime 150dpi sample p2/p6",
+ "source_file": "Transformative Services and Transformation Design.pdf",
+ "ingested": "2026-11-08"
+}

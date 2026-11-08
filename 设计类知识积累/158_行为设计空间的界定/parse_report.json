@@ -1,0 +1,15 @@
+{
+ "seq": 158,
+ "title": "Defining the Behavioural Design Space",
+ "title_cn": "行为设计空间的界定",
+ "authors": "Camilla K. E. Bay Brix Nielsen、Jaap Daalhuizen、Philip J. Cash（丹麦技术大学管理学院）",
+ "source": "International Journal of Design, Vol.15 No.1, 2021, pp.1-16｜开放获取",
+ "pages": 16,
+ "chars": 83488,
+ "chars_per_page": 5218,
+ "ocr_f1": 0.989,
+ "extract": "pymupdf-layout-blocks + reading order (2-col aware)",
+ "ocr_engine": "RapidOCR onnxruntime 150dpi sample p2/p6",
+ "source_file": "Defining the Behavioural Design Space.pdf",
+ "ingested": "2026-11-08"
+}

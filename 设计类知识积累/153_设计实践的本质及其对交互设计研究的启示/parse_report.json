@@ -1,0 +1,15 @@
+{
+ "seq": 153,
+ "title": "The Nature of Design Practice and Implications for Interaction Design Research",
+ "title_cn": "设计实践的本质及其对交互设计研究的启示",
+ "authors": "Erik Stolterman（印第安纳大学信息学院）",
+ "source": "International Journal of Design, Vol.2 No.1, 2008, pp.55-65｜开放获取",
+ "pages": 11,
+ "chars": 65523,
+ "chars_per_page": 5957,
+ "ocr_f1": 0.986,
+ "extract": "pymupdf-layout-blocks + reading order (2-col aware)",
+ "ocr_engine": "RapidOCR onnxruntime 150dpi sample p2/p6",
+ "source_file": "The Nature of Design Practice and Implications for Interaction Design Research.pdf",
+ "ingested": "2026-11-08"
+}

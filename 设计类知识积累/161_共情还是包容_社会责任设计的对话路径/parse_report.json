@@ -1,0 +1,15 @@
+{
+ "seq": 161,
+ "title": "Empathy or Inclusion: A Dialogical Approach to Socially Responsible Design",
+ "title_cn": "共情还是包容：社会责任设计的对话路径",
+ "authors": "Carla Cipolla、Roberto Bartholo（里约热内卢联邦大学 COPPE）",
+ "source": "International Journal of Design, Vol.8 No.2, 2014, pp.37-50｜开放获取",
+ "pages": 14,
+ "chars": 78865,
+ "chars_per_page": 5633,
+ "ocr_f1": 0.98,
+ "extract": "pymupdf-layout-blocks + reading order (2-col aware)",
+ "ocr_engine": "RapidOCR onnxruntime 150dpi sample p2/p6",
+ "source_file": "Empathy or Inclusion A Dialogical Approach to Socially Responsible Design.pdf",
+ "ingested": "2026-11-08"
+}

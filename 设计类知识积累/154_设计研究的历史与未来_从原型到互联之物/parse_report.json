@@ -1,0 +1,15 @@
+{
+ "seq": 154,
+ "title": "Histories and Futures of Research through Design: From Prototypes to Connected Things",
+ "title_cn": "设计研究的历史与未来：从原型到互联之物",
+ "authors": "Elisa Giaccardi（代尔夫特理工大学 / 于默奥设计学院）",
+ "source": "International Journal of Design, Vol.13 No.3, 2019, pp.1-16｜开放获取",
+ "pages": 18,
+ "chars": 74657,
+ "chars_per_page": 4148,
+ "ocr_f1": 0.969,
+ "extract": "pymupdf-layout-blocks + reading order (2-col aware)",
+ "ocr_engine": "RapidOCR onnxruntime 150dpi sample p2/p6",
+ "source_file": "Histories and Futures of Research through Design From Prototypes to Connected Things.pdf",
+ "ingested": "2026-11-08"
+}

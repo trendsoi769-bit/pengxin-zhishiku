@@ -13,10 +13,10 @@
 | 分类 | 序号 | 数量 |
 |---|---|---|
 | 设计经典著作（19 世纪—20 世纪初，公有领域） | 01—04、08—10、12—17、32—38、60—61、81—84、97—104、117—124、141—144 | 46 |
-| 设计史与设计研究论文（开放获取） | 05—07、11、18—31、39—59、62—80、85—96、105—116、125—140 | 98 |
-| **合计** | 01—144 | **144** |
+| 设计史与设计研究论文（开放获取） | 05—07、11、18—31、39—59、62—80、85—96、105—116、125—140、145—164 | 118 |
+| **合计** | 01—164 | **164** |
 
-- 已有 PDF 源文件的条目：**128 / 144**（05—07、11、12—31、33、42—104、105—124、125—144）；01—04、08—10、32、34—41 为分章正文＋全文文本（无 PDF）
+- 已有 PDF 源文件的条目：**148 / 164**（05—07、11、12—31、33、42—104、105—124、125—164；01—04、08—10、32、34—41 仍为分章正文＋全文文本）；01—04、08—10、32、34—41 为分章正文＋全文文本（无 PDF）
 
 ## 二、文献清单（按序号）
 
@@ -106,7 +106,6 @@
 | 82 | 自然与装饰 | Nature in Ornament | Lewis F. Day | 1892 / IA 公版 | ✅ | ✅ |
 | 83 | 哥特复兴史 | A History of the Gothic Revival | Charles L. Eastlake | 1872 / IA 公版 | ✅ | ✅ |
 | 84 | 对比 | Contrasts, or a Parallel between the Noble Edifices | A. W. N. Pugin | 1836 / IA 公版 | ✅ | ✅ |
-
 | 85 | 积极设计：主观幸福感的设计框架 | Positive Design: An Introduction to Design for Subjective Well-Being | Desmet、Pohlmeyer | IJDesign 7(3) 2013 | ✅ | ✅ |
 | 86 | 消费者—产品依恋：测量与设计启示 | Consumer-Product Attachment: Measurement and Design Implications | Schifferstein、Zwartkruis-Pelgrim | IJDesign 2(3) 2008 | ✅ | ✅ |
 | 87 | 设计为何需要博士研究 | Why Do We Need Doctoral Study in Design? | Meredith Davis | IJDesign 2(3) 2008 | ✅ | ✅ |
@@ -167,10 +166,30 @@
 | 142 | 图案剖析 | The Anatomy of Pattern | Lewis Foreman Day（刘易斯·福尔曼·戴） | 1887 / IA 公版 | ✅ | ✅ |
 | 143 | 书的艺术 | The Art of the Book: A Review of Some Modern European and American Work | Bernard H. Newdigate（伯纳德·H·纽迪盖特） | 1938 / IA 公版 | ✅ | ✅ |
 | 144 | 装饰分析 | An Analysis of Ornament: The Characteristics of Styles and an Introduction to the Study of the History of Ornament | Ralph Nicholson Wornum（拉尔夫·N·沃纳姆） | 1856 / IA 公版 | ✅ | ✅ |
+| 145 | 产品体验框架 | Framework of Product Experience | Desmet、Hekkert | IJDesign 1(1) 2007 | ✅ | ✅ |
+| 146 | 产品愉悦的二十五张面孔 | Faces of Product Pleasure: 25 Positive Emotions in Human-Product Interactions | Pieter M. A. Desmet | IJDesign 6(2) 2012 | ✅ | ✅ |
+| 147 | 为厌恶、悲伤与其他愉悦而设计 | Ten Ways to Design for Disgust, Sadness, and Other Enjoyments | Fokkinga、Desmet | IJDesign 7(1) 2013 | ✅ | ✅ |
+| 148 | 为情绪而设计：二十种基于活动的情绪调节机会 | Design for Mood: Twenty Activity-Based Opportunities to Design for Mood Regulation | Pieter M. A. Desmet | IJDesign 9(2) 2015 | ✅ | ✅ |
+| 149 | 材料驱动设计（MDD） | Material Driven Design (MDD): A Method to Design for Material Experiences | Karana、Barati、Rognoli、Zeeuw van der Laan | IJDesign 9(2) 2015 | ✅ | ✅ |
+| 150 | 动作的物质化：面向动作的数字交互设计 | Materializing Movement—Designing for Movement-based Digital Interaction | Hansen、Morrison | IJDesign 8(1) 2014 | ✅ | ✅ |
+| 151 | 去物质世界中的实体交互 | Physical Interaction in a Dematerialized World | Van Campenhout、Frens、Overbeeke 等 | IJDesign 7(1) 2013 | ✅ | ✅ |
+| 152 | 实用主义与设计思维 | Pragmatism and Design Thinking | Peter Dalsgaard | IJDesign 8(1) 2014 | ✅ | ✅ |
+| 153 | 设计实践的本质及其对交互设计研究的启示 | The Nature of Design Practice and Implications for Interaction Design Research | Erik Stolterman | IJDesign 2(1) 2008 | ✅ | ✅ |
+| 154 | 设计研究的历史与未来：从原型到互联之物 | Histories and Futures of Research through Design: From Prototypes to Connected Things | Elisa Giaccardi | IJDesign 13(3) 2019 | ✅ | ✅ |
+| 155 | 转化性服务与转化设计 | Transformative Services and Transformation Design | Daniela Sangiorgi | IJDesign 5(1) 2010 | ✅ | ✅ |
+| 156 | 以参与式行动研究推动服务设计的社会创新 | Service Design for Social Innovation through Participatory Action Research | Yang、Sung | IJDesign 10(1) 2016 | ✅ | ✅ |
+| 157 | 行为改变设计作为可持续创新的驱动力 | Design for Behaviour Change as a Driver for Sustainable Innovation | Niedderer、Ludden、Clune 等 11 人 | IJDesign 10(2) 2016 | ✅ | ✅ |
+| 158 | 行为设计空间的界定 | Defining the Behavioural Design Space | Bay Brix Nielsen、Daalhuizen、Cash | IJDesign 15(1) 2021 | ✅ | ✅ |
+| 159 | 手上智慧：把工艺实践纳入设计研究 | Hands-on Intellect: Integrating Craft Practice into Design Research | Nithikul Nimkulrat | IJDesign 6(3) 2012 | ✅ | ✅ |
+| 160 | 游牧实践：认识设计的后人类理论 | Nomadic Practices: A Posthuman Theory for Knowing Design | Ron Wakkary | IJDesign 14(3) 2020 | ✅ | ✅ |
+| 161 | 共情还是包容：社会责任设计的对话路径 | Empathy or Inclusion: A Dialogical Approach to Socially Responsible Design | Cipolla、Bartholo | IJDesign 8(2) 2014 | ✅ | ✅ |
+| 162 | 以设计创造经济价值 | Creating Economic Value by Design | John Heskett | IJDesign 3(1) 2009 | ✅ | ✅ |
+| 163 | 超越感性工学：感性设计的解放 | Beyond Kansei Engineering: The Emancipation of Kansei Design | Pierre Lévy | IJDesign 7(2) 2013 | ✅ | ✅ |
+| 164 | 交互—注意力连续体：交互设计中人的多种注意力水平 | The Interaction-Attention Continuum: Considering Various Levels of Human Attention in Interaction Design | Bakker、Niemantsverdriet | IJDesign 10(2) 2016 | ✅ | ✅ |
 
 ## 三、待补与后续
 
-- **待补 PDF**：01—04、08—10、32—41（Gutenberg 纯文本条目，如需 PDF 可后续从 Gutenberg/IA 补入 `original.pdf`，分析报告已完整）。
+- **待补 PDF**：01—04、08—10、32、34—41（均为自由文本著作权/公版来源条目；分析报告与解析全文已完整，PDF 源文件按轮次逐步从 Internet Archive 补齐，见 `design_downloads/round9_backfill.json`）。
 - **第三批（2026-11-06）**：62—80 为 IJDesign Vol.17—20 各期开放获取论文，81—84 为 Internet Archive 公版典籍（莱瑟比 1892、戴 1892、伊斯特莱克 1872、普金 1836），均含分析报告＋解析全文＋PDF。
 - **主题聚类建议**：可持续与材料（18、23、26、29、57、58）、体验与情绪（20、22、24、25、44、54）、社会与公共（21、27、31、42、46、47、59）、智能与交互（19、28、43、48、55、56）、方法与过程（30、51、52）、感官与具身（50、53）、装饰与纹样谱系（10、32—34、61）。
 - **查重规则**：新增文献前，先在第二节表格按"原文题名 + 作者"检索；同题不同版本按"版本注记"追加，不新建目录。
@@ -187,3 +206,4 @@
 | 2026-11-07 | 20 项 | 第四轮流水线（85—104）：12 篇 IJDesign 开放获取论文（幸福设计、产品依恋、设计研究、时间形式、超人类中心、算法抗辩、设计认知、品味区隔、外观属性、中国设计层级、工艺协作、体验设计）＋ 8 部 IA 公版典籍（琼斯中国纹样 1867、卡特日本装饰语法 1880、德雷瑟《装饰设计的艺术》1862、《日本》1882、拉西内《多彩装饰》1873、斯佩尔茨《装饰风格图典》1906、谢弗勒尔《色彩和谐与对比原理》1839、奥兹利《日本装饰艺术》1882）。每条目含中文结构分析、解析全文、PDF 源文件与解析报告；全部经题名查重（剔除 6 部与既有 10/12/13/14/32/33/34 号重复的典籍） |
 | 2026-11-07 | 20 项 | 第五轮流水线（105—124）：12 篇 IJDesign 开放获取论文（公共部门设计专辑 8 篇：交付物、关系性适应、PSI 实验室、合法性稳定化、图书馆公私协作、常代村未来乡村、制度建构、异见设计；另 4 篇：数据饥饿的家、智障人士参与、安全鞋超个性化、参与式未来构建）＋ 8 部 IA 公版典籍（戴《新旧字母表》1910、《图案设计》1903、《窗》1909；约翰斯顿《书写、照明与字体》1906；雅克马尔《家具史》1878；博蒙特《织物设计中的色彩》1890；伍德伯里《木刻史》1883；波拉德《早期插图本》1893）。全部经题名归一化查重；剔除误抓的《Garden Design in Theory and Practice》并以戴《Pattern Design》替换 |
 | 2026-11-07 | 20 项 | 第六轮流水线（125—144）：16 篇 IJDesign 开放获取论文（公共部门设计关系性转向、原住民图标共创、数据增强设计、产品依恋与封存悖论、3D 打印复合意向性、压力管理穿戴伙伴、动态材料张力—释放、可听警报框架、设计资本、实践伦理、活体人工物可栖居性、整合式共创、人道主义创客空间、设计进入城市、价值敏感设计生成、与机器共居的艺术）＋ 4 部 IA 公版典籍（罗斯金《威尼斯之石》卷一、戴《图案剖析》1887、纽迪盖特《书的艺术》1938、沃纳姆《装饰分析》1856）。扫描本经本地 RapidOCR 抽样复核通过；剔除 IA 错标误标件并更换候选 |
+| 2026-11-08 | 20 项 | 第七轮流水线（145—164）：20 篇 International Journal of Design 开放获取论文，主题成组覆盖——体验与情绪 4 篇（产品体验框架、25 种正面情绪、负面情绪设计、情绪调节 20 策略）；材料与具身交互 3 篇（MDD 材料驱动设计、动作物质化、去物质世界的实体交互）；设计认识论与方法 3 篇（实用主义与设计思维、设计实践的本质、RtD 从原型到互联之物）；服务与社会创新 2 篇（转化性服务、参与式行动研究）；行为改变与可持续 2 篇（行为改变落地障碍、行为设计空间 BDS）；工艺与后人类 2 篇（手上智慧、游牧实践）；社会责任设计 1 篇（共情还是包容）；设计经济 1 篇（以设计创造经济价值）；感性工学 1 篇（感性设计的解放）；注意力与交互 1 篇（交互—注意力连续体）。每条目含十一章中文结构分析、解析全文（source.md）、PDF 源文件（original.pdf）与解析报告（parse_report.json）；解析采用版面感知双栏还原 + RapidOCR 全篇抽样复核（词集 F1 0.93—0.99）；同时修复主索引 84/85 行间的表格断行 |

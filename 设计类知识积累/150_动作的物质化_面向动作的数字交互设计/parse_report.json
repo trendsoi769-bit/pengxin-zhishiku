@@ -1,0 +1,15 @@
+{
+ "seq": 150,
+ "title": "Materializing Movement—Designing for Movement-based Digital Interaction",
+ "title_cn": "动作的物质化：面向动作的数字交互设计",
+ "authors": "Lise Amy Hansen、Andrew Morrison（奥斯陆建筑与设计学院设计研究所）",
+ "source": "International Journal of Design, Vol.8 No.1, 2014, pp.29-42｜开放获取",
+ "pages": 14,
+ "chars": 76324,
+ "chars_per_page": 5452,
+ "ocr_f1": 0.966,
+ "extract": "pymupdf-layout-blocks + reading order (2-col aware)",
+ "ocr_engine": "RapidOCR onnxruntime 150dpi sample p2/p6",
+ "source_file": "Materializing Movement—Designing for Movement-based Digital Interaction.pdf",
+ "ingested": "2026-11-08"
+}

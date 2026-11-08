@@ -1,0 +1,15 @@
+{
+ "seq": 149,
+ "title": "Material Driven Design (MDD): A Method to Design for Material Experiences",
+ "title_cn": "材料驱动设计（MDD）",
+ "authors": "Elvin Karana、Bahareh Barati、Anouk Zeeuw van der Laan（代尔夫特理工大学）、Valentina Rognoli（米兰理工）",
+ "source": "International Journal of Design, Vol.9 No.2, 2015, pp.33-46｜开放获取",
+ "pages": 20,
+ "chars": 96303,
+ "chars_per_page": 4815,
+ "ocr_f1": 0.98,
+ "extract": "pymupdf-layout-blocks + reading order (2-col aware)",
+ "ocr_engine": "RapidOCR onnxruntime 150dpi sample p2/p6",
+ "source_file": "Material Driven Design (MDD) A Method to Design for Material Experiences.pdf",
+ "ingested": "2026-11-08"
+}

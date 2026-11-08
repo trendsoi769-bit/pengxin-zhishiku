@@ -1,0 +1,15 @@
+{
+ "seq": 162,
+ "title": "Creating Economic Value by Design",
+ "title_cn": "以设计创造经济价值",
+ "authors": "John Heskett（香港理工大学设计学院）",
+ "source": "International Journal of Design, Vol.3 No.1, 2009, pp.71-84｜开放获取",
+ "pages": 14,
+ "chars": 79208,
+ "chars_per_page": 5658,
+ "ocr_f1": 0.976,
+ "extract": "pymupdf-layout-blocks + reading order (2-col aware)",
+ "ocr_engine": "RapidOCR onnxruntime 150dpi sample p2/p6",
+ "source_file": "Creating Economic Value by Design.pdf",
+ "ingested": "2026-11-08"
+}

@@ -1,0 +1,15 @@
+{
+ "seq": 152,
+ "title": "Pragmatism and Design Thinking",
+ "title_cn": "实用主义与设计思维",
+ "authors": "Peter Dalsgaard（奥胡斯大学 CAVI / PIT 中心）",
+ "source": "International Journal of Design, Vol.8 No.1, 2014, pp.113-125｜开放获取",
+ "pages": 13,
+ "chars": 82040,
+ "chars_per_page": 6311,
+ "ocr_f1": 0.983,
+ "extract": "pymupdf-layout-blocks + reading order (2-col aware)",
+ "ocr_engine": "RapidOCR onnxruntime 150dpi sample p2/p6",
+ "source_file": "Pragmatism and Design Thinking.pdf",
+ "ingested": "2026-11-08"
+}

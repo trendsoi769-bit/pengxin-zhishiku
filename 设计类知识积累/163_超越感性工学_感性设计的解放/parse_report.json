@@ -1,0 +1,15 @@
+{
+ "seq": 163,
+ "title": "Beyond Kansei Engineering: The Emancipation of Kansei Design",
+ "title_cn": "超越感性工学：感性设计的解放",
+ "authors": "Pierre Lévy（埃因霍温理工大学工业设计系）",
+ "source": "International Journal of Design, Vol.7 No.2, 2013, pp.1-12｜开放获取",
+ "pages": 12,
+ "chars": 63222,
+ "chars_per_page": 5268,
+ "ocr_f1": 0.973,
+ "extract": "pymupdf-layout-blocks + reading order (2-col aware)",
+ "ocr_engine": "RapidOCR onnxruntime 150dpi sample p2/p6",
+ "source_file": "Beyond Kansei Engineering The Emancipation of Kansei Design.pdf",
+ "ingested": "2026-11-08"
+}

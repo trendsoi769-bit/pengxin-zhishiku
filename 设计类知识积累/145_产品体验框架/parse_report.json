@@ -1,0 +1,15 @@
+{
+ "seq": 145,
+ "title": "Framework of Product Experience",
+ "title_cn": "产品体验框架",
+ "authors": "Pieter Desmet、Paul Hekkert（代尔夫特理工大学工业设计系）",
+ "source": "International Journal of Design, Vol.1 No.1, 2007, pp.57-66｜开放获取",
+ "pages": 10,
+ "chars": 55294,
+ "chars_per_page": 5529,
+ "ocr_f1": 0.976,
+ "extract": "pymupdf-layout-blocks + reading order (2-col aware)",
+ "ocr_engine": "RapidOCR onnxruntime 150dpi sample p2/p6",
+ "source_file": "Framework of Product Experience.pdf",
+ "ingested": "2026-11-08"
+}

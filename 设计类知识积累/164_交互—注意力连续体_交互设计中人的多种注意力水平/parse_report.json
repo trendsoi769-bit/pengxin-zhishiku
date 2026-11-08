@@ -1,0 +1,15 @@
+{
+ "seq": 164,
+ "title": "The Interaction-Attention Continuum: Considering Various Levels of Human Attention in Interaction Design",
+ "title_cn": "交互—注意力连续体：交互设计中人的多种注意力水平",
+ "authors": "Saskia Bakker、Karin Niemantsverdriet（埃因霍温理工大学工业设计系）",
+ "source": "International Journal of Design, Vol.10 No.2, 2016, pp.1-16｜开放获取",
+ "pages": 14,
+ "chars": 77999,
+ "chars_per_page": 5571,
+ "ocr_f1": 0.966,
+ "extract": "pymupdf-layout-blocks + reading order (2-col aware)",
+ "ocr_engine": "RapidOCR onnxruntime 150dpi sample p2/p6",
+ "source_file": "The Interaction-Attention Continuum Considering Various Levels of Human Attention in Interaction Design.pdf",
+ "ingested": "2026-11-08"
+}
