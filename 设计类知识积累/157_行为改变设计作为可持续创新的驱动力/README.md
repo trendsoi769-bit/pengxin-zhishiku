@@ -9,7 +9,7 @@
 - **作者**：K. Niedderer、G. Ludden、S. J. Clune、D. Lockton、J. Mackrill、A. Morris、R. Cain、E. Gardiner、M. Evans、R. Gutteridge、P. Hekkert（十一人跨国团队）
 - **出处**：International Journal of Design, Vol.10 No.2, 2016, pp.67-85｜开放获取
 - **关键词**：行为改变设计、可持续创新、公私部门、实施障碍、能力建设
-- **篇幅**：19 页；解析正文 96336 字符（约 53 千词）
+- **篇幅**：19 页；解析正文 96336 字符（约 15.5 千词）
 - **解析方式**：版面感知文本抽取（双栏判定 + 阅读顺序还原）＋ 本地 OCR 抽样复核（RapidOCR 150dpi，词集 F1 = 0.934）
 
 ## 二、一句话定位

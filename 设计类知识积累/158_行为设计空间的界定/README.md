@@ -9,7 +9,7 @@
 - **作者**：Camilla K. E. Bay Brix Nielsen、Jaap Daalhuizen、Philip J. Cash（丹麦技术大学管理学院）
 - **出处**：International Journal of Design, Vol.15 No.1, 2021, pp.1-16｜开放获取
 - **关键词**：行为设计、行为改变、设计参数、社会情境、框架构建
-- **篇幅**：16 页；解析正文 83488 字符（约 46 千词）
+- **篇幅**：16 页；解析正文 83488 字符（约 13.5 千词）
 - **解析方式**：版面感知文本抽取（双栏判定 + 阅读顺序还原）＋ 本地 OCR 抽样复核（RapidOCR 150dpi，词集 F1 = 0.989）
 
 ## 二、一句话定位

@@ -9,7 +9,7 @@
 - **作者**：Elvin Karana、Bahareh Barati、Anouk Zeeuw van der Laan（代尔夫特理工大学）、Valentina Rognoli（米兰理工）
 - **出处**：International Journal of Design, Vol.9 No.2, 2015, pp.33-46｜开放获取
 - **关键词**：材料驱动设计、材料体验、材料特性化、设计方法、可持续材料
-- **篇幅**：20 页；解析正文 96303 字符（约 53 千词）
+- **篇幅**：20 页；解析正文 96303 字符（约 15.5 千词）
 - **解析方式**：版面感知文本抽取（双栏判定 + 阅读顺序还原）＋ 本地 OCR 抽样复核（RapidOCR 150dpi，词集 F1 = 0.98）
 
 ## 二、一句话定位

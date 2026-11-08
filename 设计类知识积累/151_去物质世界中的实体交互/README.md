@@ -9,7 +9,7 @@
 - **作者**：Lukas Van Campenhout、Achiel Standaert（安特卫普大学）、Joep Frens、Kees Overbeeke（埃因霍温理工）、Herbert Peremans（安特卫普大学）
 - **出处**：International Journal of Design, Vol.7 No.1, 2013, pp.19-36｜开放获取
 - **关键词**：去物质化、实体交互、容器与令牌、载体、产品设计
-- **篇幅**：18 页；解析正文 68684 字符（约 38 千词）
+- **篇幅**：18 页；解析正文 68684 字符（约 11.1 千词）
 - **解析方式**：版面感知文本抽取（双栏判定 + 阅读顺序还原）＋ 本地 OCR 抽样复核（RapidOCR 150dpi，词集 F1 = 0.97）
 
 ## 二、一句话定位
