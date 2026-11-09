@@ -1,0 +1,15 @@
+{
+ "seq": 192,
+ "title": "When the Material Grows: A Case Study on Designing (with) Mycelium-based Materials",
+ "title_cn": "当材料会生长：菌丝体材料的设计个案",
+ "authors": "埃尔文·卡拉纳、达维娜·布劳霍夫、埃里克-扬·胡尔廷克、塞雷娜·卡梅雷（代尔夫特理工大学工业设计工程系）",
+ "source": "International Journal of Design, Vol.12 No.2, 2018｜开放获取",
+ "pages": 18,
+ "chars": 81593,
+ "chars_per_page": 4533,
+ "ocr_f1": 0.975,
+ "extract": "pymupdf-layout-blocks + reading order (2-col aware)",
+ "ocr_engine": "RapidOCR onnxruntime 150dpi (2 pages sampled, word-set F1)",
+ "source_file": "When the Material Grows A Case Study on Designing (with) Mycelium-based Materials.pdf",
+ "ingested": "2026-11-09"
+}

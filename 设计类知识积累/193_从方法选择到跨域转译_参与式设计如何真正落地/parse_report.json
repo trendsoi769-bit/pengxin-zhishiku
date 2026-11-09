@@ -1,0 +1,15 @@
+{
+ "seq": 193,
+ "title": "Getting Participatory Design Done: From Methods and Choices to Translation Work across Constituent Domains",
+ "title_cn": "从方法选择到跨域转译：参与式设计如何真正落地",
+ "authors": "安德烈亚·博特罗、桑普萨·许萨洛、辛迪·科塔拉、杰克·惠伦（芬兰阿尔托大学艺术设计与建筑学院设计系）",
+ "source": "International Journal of Design, Vol.14 No.2, 2020｜开放获取",
+ "pages": 18,
+ "chars": 85170,
+ "chars_per_page": 4732,
+ "ocr_f1": 0.932,
+ "extract": "pymupdf-layout-blocks + reading order (2-col aware)",
+ "ocr_engine": "RapidOCR onnxruntime 150dpi (2 pages sampled, word-set F1)",
+ "source_file": "Getting Participatory Design Done From Methods and Choices to Translation Work across Constituent Domains.pdf",
+ "ingested": "2026-11-09"
+}
