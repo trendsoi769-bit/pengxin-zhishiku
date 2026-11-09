@@ -1,0 +1,15 @@
+{
+ "seq": 189,
+ "title": "Prototyping Materials Experience: Towards a Shared Understanding of Underdeveloped Smart Material Composites",
+ "title_cn": "未定型智能复合材料的体验原型与共享理解",
+ "authors": "巴哈雷·巴拉蒂、埃尔文·卡拉纳（代尔夫特理工大学工业设计工程系／应用科学研究艺术设计中心）、保罗·海克特（代尔夫特理工大学工业设计系）",
+ "source": "International Journal of Design, Vol.13 No.2, 2019｜开放获取",
+ "pages": 18,
+ "chars": 97273,
+ "chars_per_page": 5404,
+ "ocr_f1": 0.976,
+ "extract": "pymupdf-layout-blocks + reading order (2-col aware)",
+ "ocr_engine": "RapidOCR onnxruntime 150dpi (2 pages sampled, word-set F1)",
+ "source_file": "Prototyping Materials Experience Towards a Shared Understanding of Underdeveloped Smart Material Composites.pdf",
+ "ingested": "2026-11-09"
+}

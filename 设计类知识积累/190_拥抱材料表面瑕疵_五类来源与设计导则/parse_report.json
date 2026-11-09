@@ -1,0 +1,15 @@
+{
+ "seq": 190,
+ "title": "Embracing Material Surface Imperfections in Product Design",
+ "title_cn": "拥抱材料表面瑕疵：五类来源与设计导则",
+ "authors": "欧文·佩德格利、巴哈尔·谢内尔（中东技术大学工业设计系）、黛布拉·莉莉（拉夫堡大学设计学院）、本·布里金斯（纽卡斯尔大学建筑规划与景观学院）",
+ "source": "International Journal of Design, Vol.12 No.3, 2018｜开放获取",
+ "pages": 13,
+ "chars": 66093,
+ "chars_per_page": 5084,
+ "ocr_f1": 0.988,
+ "extract": "pymupdf-layout-blocks + reading order (2-col aware)",
+ "ocr_engine": "RapidOCR onnxruntime 150dpi (2 pages sampled, word-set F1)",
+ "source_file": "Embracing Material Surface Imperfections in Product Design.pdf",
+ "ingested": "2026-11-09"
+}

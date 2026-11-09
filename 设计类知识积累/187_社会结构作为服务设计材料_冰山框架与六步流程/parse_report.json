@@ -1,0 +1,15 @@
+{
+ "seq": 187,
+ "title": "Social Structures as Service Design Materials",
+ "title_cn": "社会结构作为服务设计材料：冰山框架与六步流程",
+ "authors": "Josina Vink（挪威奥斯陆建筑与设计学院）、Kaisa Koskela-Huotari（斯德哥尔摩经济学院）",
+ "source": "International Journal of Design, Vol.15 No.3, 2021｜开放获取",
+ "pages": 15,
+ "chars": 77778,
+ "chars_per_page": 5185,
+ "ocr_f1": 0.982,
+ "extract": "pymupdf-layout-blocks + reading order (2-col aware)",
+ "ocr_engine": "RapidOCR onnxruntime 150dpi (2 pages sampled, word-set F1)",
+ "source_file": "Social Structures as Service Design Materials.pdf",
+ "ingested": "2026-11-09"
+}

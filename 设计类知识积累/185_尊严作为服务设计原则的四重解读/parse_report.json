@@ -1,0 +1,15 @@
+{
+ "seq": 185,
+ "title": "A Study of Dignity as a Principle of Service Design",
+ "title_cn": "尊严作为服务设计原则的四重解读",
+ "authors": "Miso Kim（美国东北大学艺术与设计系）",
+ "source": "International Journal of Design, Vol.15 No.3, 2021｜开放获取",
+ "pages": 14,
+ "chars": 86126,
+ "chars_per_page": 6152,
+ "ocr_f1": 0.989,
+ "extract": "pymupdf-layout-blocks + reading order (2-col aware)",
+ "ocr_engine": "RapidOCR onnxruntime 150dpi (2 pages sampled, word-set F1)",
+ "source_file": "A Study of Dignity as a Principle of Service Design.pdf",
+ "ingested": "2026-11-09"
+}

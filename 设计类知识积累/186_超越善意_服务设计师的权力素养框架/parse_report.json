@@ -1,0 +1,15 @@
+{
+ "seq": 186,
+ "title": "Beyond Good Intentions: Towards a Power Literacy Framework for Service Designers",
+ "title_cn": "超越善意：服务设计师的权力素养框架",
+ "authors": "Maya Goodwill（Power Literacy，多伦多）、Roy Bendor、Mieke van der Bijl-Brouwer（代尔夫特理工大学）",
+ "source": "International Journal of Design, Vol.15 No.3, 2021｜开放获取",
+ "pages": 15,
+ "chars": 86663,
+ "chars_per_page": 5778,
+ "ocr_f1": 0.974,
+ "extract": "pymupdf-layout-blocks + reading order (2-col aware)",
+ "ocr_engine": "RapidOCR onnxruntime 150dpi (2 pages sampled, word-set F1)",
+ "source_file": "Beyond Good Intentions Towards a Power Literacy Framework for Service Designers.pdf",
+ "ingested": "2026-11-09"
+}
