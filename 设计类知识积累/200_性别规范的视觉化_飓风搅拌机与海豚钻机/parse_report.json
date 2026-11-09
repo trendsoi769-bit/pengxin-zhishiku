@@ -1,0 +1,15 @@
+{
+ "seq": 200,
+ "title": "Visualising Gender Norms in Design: Meet the Mega Hurricane Mixer and the Drill Dolphia",
+ "title_cn": "性别规范的视觉化：飓风搅拌机与海豚钻机",
+ "authors": "Karin Ehrnberger、Minna Räsänen、Sara Ilstedt（瑞典皇家理工学院／南泰利耶大学学院）",
+ "source": "International Journal of Design, Vol.6 No.3, 2012｜开放获取",
+ "pages": 14,
+ "chars": 74241,
+ "chars_per_page": 5303,
+ "ocr_f1": 0.986,
+ "extract": "pymupdf-layout-blocks + reading order (2-col aware)",
+ "ocr_engine": "RapidOCR onnxruntime 150dpi (2 pages sampled, word-set F1)",
+ "source_file": "Visualising Gender Norms in Design Meet the Mega Hurricane Mixer and the Drill Dolphia.pdf",
+ "ingested": "2026-11-09"
+}

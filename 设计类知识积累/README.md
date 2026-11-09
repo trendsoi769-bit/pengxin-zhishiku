@@ -13,10 +13,10 @@
 | 分类 | 序号 | 数量 |
 |---|---|---|
 | 设计经典著作（19 世纪—20 世纪初，公有领域） | 01—04、08—10、12—17、32—38、60—61、81—84、97—104、117—124、141—144 | 46 |
-| 设计史与设计研究论文（开放获取） | 05—07、11、18—31、39—59、62—80、85—96、105—116、125—140、145—184 | 138 |
-| **合计** | 01—184 | **184** |
+| 设计史与设计研究论文（开放获取） | 05—07、11、18—31、39—59、62—80、85—96、105—116、125—140、145—204 | 158 |
+| **合计** | 01—204 | **204** |
 
-- 已有 PDF 源文件的条目：**179 / 184**（除 04、35、39—41 外全部齐备；04 卢斯《装饰与罪恶》因现代译本版权不收录 PDF，35《两条道路》本轮取得扫描件仅 21 页且缺正文、已剔除待换源，39—41 为 2025 年新刊论文）；01—04、08—10、32、34—41 为分章正文＋全文文本（无 PDF）
+- 已有 PDF 源文件的条目：**199 / 204**（除 04、35、39—41 外全部齐备；04 卢斯《装饰与罪恶》因现代译本版权不收录 PDF，35《两条道路》取得扫描件仅 21 页且缺正文、待换源，39—41 为 2025 年新刊论文）；01—04、08—10、32、34—41 为分章正文＋全文文本（无 PDF，其中 01、02、08—10 已把分章正文合并为 source.md）
 
 ## 二、文献清单（按序号）
 
@@ -206,10 +206,31 @@
 | 182 | 包装色彩和谐与消费者预期 | Package Design: Colour Harmony and Consumer Expectations | Wei、Ou、Luo、Hutchings | IJDesign 8(1) 2014 | ✅ | ✅ |
 | 183 | 设计解题中的隐喻与创造力 | Metaphors in Design Problem Solving: Implications for Creativity | Casakin | IJDesign 1(2) 2007 | ✅ | ✅ |
 | 184 | 创造力的建筑学：创意工作空间 | The Architecture of Creativity: Toward a Causal Theory of Creative Workspace Design | Thoring、Gonçalves、Mueller、Desmet、Badke-Schaub | IJDesign 15(2) 2021 | ✅ | ✅ |
+| 185 | 尊严作为服务设计原则的四重解读 | A Study of Dignity as a Principle of Service Design | Miso Kim | IJDesign Vol.15 No.3, 2021 | ✅ | ✅ |
+| 186 | 超越善意：服务设计师的权力素养框架 | Beyond Good Intentions: Towards a Power Literacy Framework for Service Designers | Maya Goodwill、Roy Bendor、Mieke van der Bijl-Brouwer | IJDesign Vol.15 No.3, 2021 | ✅ | ✅ |
+| 187 | 社会结构作为服务设计材料：冰山框架 | Social Structures as Service Design Materials | Josina Vink、Kaisa Koskela-Huotari | IJDesign Vol.15 No.3, 2021 | ✅ | ✅ |
+| 188 | 服务设计与系统变革：以人为中心的落地 | Service Design and Change of Systems | Mike C. Lin、Bobby L. Hughes、Mary K. Katica、Christi Dining-Zuber、Paul E. Plsek | IJDesign Vol.5 No.2, 2011 | ✅ | ✅ |
+| 189 | 未定型智能复合材料的体验原型 | Prototyping Materials Experience | 巴哈雷·巴拉蒂、埃尔文·卡拉纳、保罗·海克特 | IJDesign Vol.13 No.2, 2019 | ✅ | ✅ |
+| 190 | 拥抱材料表面瑕疵：五类来源与导则 | Embracing Material Surface Imperfections in Product Design | 欧文·佩德格利、巴哈尔·谢内尔、黛布拉·莉莉、本·布里金斯 | IJDesign Vol.12 No.3, 2018 | ✅ | ✅ |
+| 191 | 毡制工作室里手作者与材料的协商 | Negotiation between the Maker and Material | 比尔格·梅尔韦·阿克塔什、玛丽特·梅凯莱 | IJDesign Vol.13 No.2, 2019 | ✅ | ✅ |
+| 192 | 当材料会生长：菌丝体材料设计个案 | When the Material Grows | 埃尔文·卡拉纳、达维娜·布劳霍夫、埃里克-扬·胡尔廷克、塞雷娜·卡梅雷 | IJDesign Vol.12 No.2, 2018 | ✅ | ✅ |
+| 193 | 从方法选择到跨域转译：参与式设计落地 | Getting Participatory Design Done | 安德烈亚·博特罗、桑普萨·许萨洛、辛迪·科塔拉、杰克·惠伦 | IJDesign Vol.14 No.2, 2020 | ✅ | ✅ |
+| 194 | 柬埔寨边缘儿童参与式设计的障碍 | Participatory Design with Marginalized People in Developing Countries | 索菲亚·侯赛因、伊丽莎白·B-N·桑德斯、马丁·施泰纳特 | IJDesign Vol.6 No.2, 2012 | ✅ | ✅ |
+| 195 | 公众、参与与于默奥食品储藏室 | Publics, Participation and the Making of Umeå Pantry | 阿迪蒂亚·帕瓦尔、约翰·雷德斯特伦 | IJDesign Vol.10 No.1, 2016 | ✅ | ✅ |
+| 196 | 参与的质量：主体间性三重类型 | The Quality of Design Participation | 何国良、李欣琪 | IJDesign Vol.6 No.1, 2012 | ✅ | ✅ |
+| 197 | 设计师在产品服务开发中嵌入社会价值 | The Role of Designers in Integrating Societal Value | Yoori Koo | IJDesign Vol.10 No.2, 2016 | ✅ | ✅ |
+| 198 | 责任设计为何难在商业咨询业普及 | The Challenges Affecting the Uptake of Responsible Design | Vicky Lofthouse、Norman Stevenson | IJDesign Vol.15 No.2, 2021 | ✅ | ✅ |
+| 199 | 技术、福祉与自由：乌托邦设计遗产 | Technology, Wellbeing, and Freedom: The Legacy of Utopian Design | Steven Dorrestijn、Peter-Paul Verbeek | IJDesign Vol.7 No.3, 2013 | ✅ | ✅ |
+| 200 | 性别规范的视觉化：飓风搅拌机与海豚钻机 | Visualising Gender Norms in Design | Karin Ehrnberger、Minna Räsänen、Sara Ilstedt | IJDesign Vol.6 No.3, 2012 | ✅ | ✅ |
+| 201 | 设计实践的建筑：组织学习框架 | An Architecture of Design Doing | Jaap Daalhuizen／Remco Timmer、Martijn van der Welie／Paul Gardien | IJDesign Vol.13 No.1, 2019 | ✅ | ✅ |
+| 202 | 设计问责：研究如何纠缠理论与实践 | Design Accountability | Ilpo Koskinen／Peter Gall Krogh | IJDesign Vol.9 No.1, 2015 | ✅ | ✅ |
+| 203 | 日常设计作为设计资源 | Everyday Design as a Design Resource | Hyangah Kim／Woohun Lee | IJDesign Vol.8 No.1, 2014 | ✅ | ✅ |
+| 204 | 探究的工具：设计工具的性质与作用 | Instruments of Inquiry | Peter Dalsgaard | IJDesign Vol.11 No.1, 2017 | ✅ | ✅ |
 
 ## 三、待补与后续
 
-- **待补 PDF（5 项）**：04（版权原因不补）、35（换更完整扫描源）、39—41（2025 年论文，需作者/期刊开放版本）。其余 179 项均已备 `original.pdf`。
+- **待补 PDF（5 项）**：04（版权原因不补）、35（换更完整扫描源）、39—41（2025 年论文，需作者/期刊开放版本）。其余 199 项均已备 `original.pdf`。
+- **解析全文覆盖率**：204 项**全部**具备 `source.md`（2026-11-09 已把 01、02、08—10 五个早期条目的分章正文合并为单文件，不再依赖 `chapters/` 逐章查阅）。
 - **第三批（2026-11-06）**：62—80 为 IJDesign Vol.17—20 各期开放获取论文，81—84 为 Internet Archive 公版典籍（莱瑟比 1892、戴 1892、伊斯特莱克 1872、普金 1836），均含分析报告＋解析全文＋PDF。
 - **主题聚类建议**：可持续与材料（18、23、26、29、57、58）、体验与情绪（20、22、24、25、44、54）、社会与公共（21、27、31、42、46、47、59）、智能与交互（19、28、43、48、55、56）、方法与过程（30、51、52）、感官与具身（50、53）、装饰与纹样谱系（10、32—34、61）。
 - **查重规则**：新增文献前，先在第二节表格按"原文题名 + 作者"检索；同题不同版本按"版本注记"追加，不新建目录。
@@ -228,3 +249,4 @@
 | 2026-11-07 | 20 项 | 第六轮流水线（125—144）：16 篇 IJDesign 开放获取论文（公共部门设计关系性转向、原住民图标共创、数据增强设计、产品依恋与封存悖论、3D 打印复合意向性、压力管理穿戴伙伴、动态材料张力—释放、可听警报框架、设计资本、实践伦理、活体人工物可栖居性、整合式共创、人道主义创客空间、设计进入城市、价值敏感设计生成、与机器共居的艺术）＋ 4 部 IA 公版典籍（罗斯金《威尼斯之石》卷一、戴《图案剖析》1887、纽迪盖特《书的艺术》1938、沃纳姆《装饰分析》1856）。扫描本经本地 RapidOCR 抽样复核通过；剔除 IA 错标误标件并更换候选 |
 | 2026-11-08 | 20 项 | 第七轮流水线（145—164）：20 篇 International Journal of Design 开放获取论文，主题成组覆盖——体验与情绪 4 篇（产品体验框架、25 种正面情绪、负面情绪设计、情绪调节 20 策略）；材料与具身交互 3 篇（MDD 材料驱动设计、动作物质化、去物质世界的实体交互）；设计认识论与方法 3 篇（实用主义与设计思维、设计实践的本质、RtD 从原型到互联之物）；服务与社会创新 2 篇（转化性服务、参与式行动研究）；行为改变与可持续 2 篇（行为改变落地障碍、行为设计空间 BDS）；工艺与后人类 2 篇（手上智慧、游牧实践）；社会责任设计 1 篇（共情还是包容）；设计经济 1 篇（以设计创造经济价值）；感性工学 1 篇（感性设计的解放）；注意力与交互 1 篇（交互—注意力连续体）。每条目含十一章中文结构分析、解析全文（source.md）、PDF 源文件（original.pdf）与解析报告（parse_report.json）；解析采用版面感知双栏还原 + RapidOCR 全篇抽样复核（词集 F1 0.93—0.99）；同时修复主索引 84/85 行间的表格断行 |
 | 2026-11-08 | 20 项 | 第八轮流水线（165—184）：20 篇 International Journal of Design 开放获取论文，主题成组覆盖——情绪与评价 4 篇（情绪评价模式、为兴趣而设计、心境颗粒度 20 类型、情绪颗粒度七机会）；声音设计 4 篇（产品声音基础语义、产品声音概念与类别、连续声音交互、声音修辞策略）；触觉与多感官 4 篇（网络零售触感、触觉感知与表面属性、言语化触觉体验、远距接触情感价值）；老龄与包容设计 4 篇（晚年厨房人因、老年用户即创新者、适老设计污名威胁、阿尔茨海默游戏体验）；色彩与设计过程 4 篇（白色的情绪特征、包装色彩和谐、设计解题隐喻、创意工作空间建筑学）。每条目含十一章中文结构分析、source.md 解析全文、original.pdf 与 parse_report.json；版面感知双栏还原＋RapidOCR 抽样复核（词集 F1 0.90—0.99，181 号低分页为图表页、正文页复核 0.986—0.993） |
+| 2026-11-09 | 20 项 | 第九轮流水线（185—204）：20 篇 International Journal of Design 开放获取论文，主题成组——服务设计与社会系统 4 篇（尊严原则、权力素养、社会结构作为材料、系统变革落地）；材料与材料驱动设计 4 篇（未定型智能复合材料体验原型、表面瑕疵、毡制协商、菌丝体活体材料）；参与式设计与公众参与 4 篇（跨域转译、柬埔寨边缘群体、于默奥食品储藏室、参与的主体间性）；设计伦理与政治 4 篇（社会价值整合、责任设计普及障碍、乌托邦设计遗产、性别规范视觉化）；设计认识论与方法 4 篇（设计实践的建筑、设计问责、日常设计、探究的工具）。每条目含十一章中文结构分析、source.md 解析全文、original.pdf 与 parse_report.json；版面感知双栏还原＋RapidOCR 抽样复核（词集 F1 0.932—0.990，均值 0.977）；入库前脚本自检通过（四件齐备、11 章节完整、引文逐字可回查、卷期年份与 PDF 页脚一致）。同一轮把 01、02、08—10 的 `chapters/` 合并为 `source.md`，全库解析全文覆盖率达 204/204 |

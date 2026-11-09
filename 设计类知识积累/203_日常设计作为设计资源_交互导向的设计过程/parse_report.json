@@ -1,0 +1,15 @@
+{
+ "seq": 203,
+ "title": "Everyday Design as a Design Resource",
+ "title_cn": "日常设计作为设计资源：交互导向的设计过程",
+ "authors": "Hyangah Kim（白石大学／韩国科学技术院）／Woohun Lee（韩国科学技术院工业设计系）",
+ "source": "International Journal of Design, Vol.8 No.1, 2014｜开放获取",
+ "pages": 13,
+ "chars": 65131,
+ "chars_per_page": 5010,
+ "ocr_f1": 0.99,
+ "extract": "pymupdf-layout-blocks + reading order (2-col aware)",
+ "ocr_engine": "RapidOCR onnxruntime 150dpi (2 pages sampled, word-set F1)",
+ "source_file": "Everyday Design as a Design Resource.pdf",
+ "ingested": "2026-11-09"
+}

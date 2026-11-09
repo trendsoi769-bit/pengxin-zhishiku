@@ -1,0 +1,15 @@
+{
+ "seq": 204,
+ "title": "Instruments of Inquiry: Understanding the Nature and Role of Tools in Design",
+ "title_cn": "探究的工具：设计工具的性质与作用",
+ "authors": "Peter Dalsgaard（丹麦奥胡斯大学高级可视化与交互中心）",
+ "source": "International Journal of Design, Vol.11 No.1, 2017｜开放获取",
+ "pages": 13,
+ "chars": 71417,
+ "chars_per_page": 5494,
+ "ocr_f1": 0.988,
+ "extract": "pymupdf-layout-blocks + reading order (2-col aware)",
+ "ocr_engine": "RapidOCR onnxruntime 150dpi (2 pages sampled, word-set F1)",
+ "source_file": "Instruments of Inquiry Understanding the Nature and Role of Tools in Design.pdf",
+ "ingested": "2026-11-09"
+}

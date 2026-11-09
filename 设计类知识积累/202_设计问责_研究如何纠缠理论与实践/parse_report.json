@@ -1,0 +1,15 @@
+{
+ "seq": 202,
+ "title": "Design Accountability: When Design Research Entangles Theory and Practice",
+ "title_cn": "设计问责：研究如何纠缠理论与实践",
+ "authors": "Ilpo Koskinen（香港理工大学设计学院）／Peter Gall Krogh（丹麦奥胡斯建筑学院）",
+ "source": "International Journal of Design, Vol.9 No.1, 2015｜开放获取",
+ "pages": 7,
+ "chars": 42342,
+ "chars_per_page": 6049,
+ "ocr_f1": 0.975,
+ "extract": "pymupdf-layout-blocks + reading order (2-col aware)",
+ "ocr_engine": "RapidOCR onnxruntime 150dpi (2 pages sampled, word-set F1)",
+ "source_file": "Design Accountability When Design Research Entangles Theory and Practice.pdf",
+ "ingested": "2026-11-09"
+}

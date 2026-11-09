@@ -1,0 +1,15 @@
+{
+ "seq": 199,
+ "title": "Technology, Wellbeing, and Freedom: The Legacy of Utopian Design",
+ "title_cn": "技术、福祉与自由：乌托邦设计的遗产",
+ "authors": "Steven Dorrestijn、Peter-Paul Verbeek（荷兰特温特大学）",
+ "source": "International Journal of Design, Vol.7 No.3, 2013｜开放获取",
+ "pages": 12,
+ "chars": 65436,
+ "chars_per_page": 5453,
+ "ocr_f1": 0.986,
+ "extract": "pymupdf-layout-blocks + reading order (2-col aware)",
+ "ocr_engine": "RapidOCR onnxruntime 150dpi (2 pages sampled, word-set F1)",
+ "source_file": "Technology, Wellbeing, and Freedom The Legacy of Utopian Design.pdf",
+ "ingested": "2026-11-09"
+}

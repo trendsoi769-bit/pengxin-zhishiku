@@ -1,0 +1,15 @@
+{
+ "seq": 201,
+ "title": "An Architecture of Design Doing: A Framework for Capturing the Ever-evolving Practice of Design to Drive Organizational Learning",
+ "title_cn": "设计实践的建筑：方法论的持续演化框架",
+ "authors": "Jaap Daalhuizen（丹麦技术大学）／Remco Timmer、Martijn van der Welie（飞利浦）／Paul Gardien（飞利浦设计）",
+ "source": "International Journal of Design, Vol.13 No.1, 2019｜开放获取",
+ "pages": 16,
+ "chars": 86239,
+ "chars_per_page": 5390,
+ "ocr_f1": 0.986,
+ "extract": "pymupdf-layout-blocks + reading order (2-col aware)",
+ "ocr_engine": "RapidOCR onnxruntime 150dpi (2 pages sampled, word-set F1)",
+ "source_file": "An Architecture of Design Doing A Framework for Capturing the Ever-evolving Practice of Design to Drive Organizational Learning.pdf",
+ "ingested": "2026-11-09"
+}
