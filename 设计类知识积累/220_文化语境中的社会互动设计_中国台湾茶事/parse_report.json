@@ -1,0 +1,15 @@
+{
+ "seq": 220,
+ "title": "Social Interaction Design in Cultural Context: A Case Study of a Traditional Social Activity",
+ "title_cn": "文化语境中的社会互动设计：中国台湾茶事",
+ "authors": "黄可欣、邓怡莘（中国台湾交通大学）",
+ "source": "International Journal of Design, Vol.2 No.2, 2008｜开放获取",
+ "pages": 16,
+ "chars": 82283,
+ "chars_per_page": 5143,
+ "ocr_f1": 0.977,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "Social Interaction Design in Cultural Context A Case Study of a Traditional Social Activity.pdf",
+ "ingested": "2026-11-10"
+}

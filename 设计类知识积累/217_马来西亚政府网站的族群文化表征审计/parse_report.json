@@ -1,0 +1,15 @@
+{
+ "seq": 217,
+ "title": "Political and Cultural Representation in Malaysian Websites",
+ "title_cn": "马来西亚政府网站的族群文化表征审计",
+ "authors": "董敏才（Min Choy Adrian Tong）、基思·罗伯逊（Keith Robertson）（澳大利亚斯威本科技大学）",
+ "source": "International Journal of Design, Vol.2 No.2, 2008｜开放获取",
+ "pages": 14,
+ "chars": 65049,
+ "chars_per_page": 4646,
+ "ocr_f1": 0.988,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "Political and Cultural Representation in Malaysian Websites.pdf",
+ "ingested": "2026-11-10"
+}

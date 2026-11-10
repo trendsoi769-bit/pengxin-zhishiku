@@ -1,0 +1,15 @@
+{
+ "seq": 224,
+ "title": "Trust Inducing Factors of Generation Y Blog-Users",
+ "title_cn": "Y 世代博客用户的信任诱发因素",
+ "authors": "Cara Colucci、Erin Cho（帕森斯设计学院 战略设计管理系）",
+ "source": "International Journal of Design, Vol.8 No.3, 2014, pp.113-122｜开放获取",
+ "pages": 10,
+ "chars": 58350,
+ "chars_per_page": 5835,
+ "ocr_f1": 0.987,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "Trust Inducing Factors of Generation Y Blog-Users.pdf",
+ "ingested": "2026-11-10"
+}

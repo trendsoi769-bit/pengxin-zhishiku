@@ -1,0 +1,15 @@
+{
+ "seq": 216,
+ "title": "The Boundaries of Public Space: A Case Study of Hong Kong's Mass Transit Railway",
+ "title_cn": "公共空间的边界：香港地铁的个案研究",
+ "authors": "Tianjiao Zhao、Kin Wai Michael Siu（香港理工大学设计学院）",
+ "source": "International Journal of Design, Vol.8 No.2, 2014｜开放获取",
+ "pages": 18,
+ "chars": 60840,
+ "chars_per_page": 3380,
+ "ocr_f1": 0.97,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "The Boundaries of Public Space A Case Study of Hong Kong’s Mass Transit Railway.pdf",
+ "ingested": "2026-11-10"
+}

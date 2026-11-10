@@ -1,0 +1,15 @@
+{
+ "seq": 223,
+ "title": "Rationalizing Dark Patterns: Examining the Process of Designing Privacy UX Through Speculative Enactments",
+ "title_cn": "合理化暗黑模式：思辨扮演中的隐私 UX 设计过程",
+ "authors": "Lei Nelissen、Mathias Funk（埃因霍温理工大学工业设计系）",
+ "source": "International Journal of Design, Vol.16 No.1, 2022, pp.75-92｜开放获取",
+ "pages": 18,
+ "chars": 100182,
+ "chars_per_page": 5566,
+ "ocr_f1": 0.979,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "Rationalizing Dark Patterns Examining the Process of Designing Privacy UX Through Speculative Enactments.pdf",
+ "ingested": "2026-11-10"
+}
