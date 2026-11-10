@@ -1,0 +1,15 @@
+{
+ "seq": 205,
+ "title": "Source Selection in Product Metaphor Generation: The Effects of Salience and Relatedness",
+ "title_cn": "产品隐喻生成中的源选择：显著性与相关性",
+ "authors": "娜兹莉·奇拉、保罗·海克特、瓦伦丁·维施（代尔夫特理工大学工业设计工程学院）",
+ "source": "International Journal of Design, Vol.8 No.1, 2014｜开放获取",
+ "pages": 14,
+ "chars": 70997,
+ "chars_per_page": 5071,
+ "ocr_f1": 0.975,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "Source Selection in Product Metaphor Generation The Effects of Salience and Relatedness.pdf",
+ "ingested": "2026-11-10"
+}

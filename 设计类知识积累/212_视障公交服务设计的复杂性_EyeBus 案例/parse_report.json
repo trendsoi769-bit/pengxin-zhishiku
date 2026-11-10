@@ -1,0 +1,15 @@
+{
+ "seq": 212,
+ "title": "The Complexities of Transport Service Design for Visually Impaired People: Lessons from a Bus Commuting Service",
+ "title_cn": "视障公交服务设计的复杂性：EyeBus 案例",
+ "authors": "王丹阳、谢伟安、陈淑仪（中国台湾科技大学）、唐玄辉（中国台湾科技大学设计系）",
+ "source": "International Journal of Design, Vol.16 No.1, 2022, pp.55-73｜开放获取",
+ "pages": 19,
+ "chars": 98282,
+ "chars_per_page": 5173,
+ "ocr_f1": 0.973,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "The Complexities of Transport Service Design for Visually Impaired People Lessons from a Bus Commuting Service.pdf",
+ "ingested": "2026-11-10"
+}

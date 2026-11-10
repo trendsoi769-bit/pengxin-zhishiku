@@ -1,0 +1,15 @@
+{
+ "seq": 207,
+ "title": "Representing Artefacts as Media: Modelling the Relationship Between Designer Intent and Consumer Experience",
+ "title_cn": "把人工物表征为媒介：设计意图与消费体验的建模",
+ "authors": "内森·克里利、安雅·迈尔、P·约翰·克拉克斯顿（剑桥大学工程设计中心）",
+ "source": "International Journal of Design, Vol.2 No.3, 2008｜开放获取",
+ "pages": 13,
+ "chars": 67866,
+ "chars_per_page": 5220,
+ "ocr_f1": 0.965,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "Representing Artefacts as Media Modelling the Relationship Between Designer Intent and Consumer Experience.pdf",
+ "ingested": "2026-11-10"
+}

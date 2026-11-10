@@ -1,0 +1,15 @@
+{
+ "seq": 214,
+ "title": "Utopian, Molecular and Sociological Social Design",
+ "title_cn": "乌托邦、分子式与社会学式社会设计",
+ "authors": "Ilpo Koskinen（香港理工大学设计学院）、Gordon Hush（格拉斯哥艺术学院设计创新研究所）",
+ "source": "International Journal of Design, Vol.10 No.1, 2016｜开放获取",
+ "pages": 7,
+ "chars": 41776,
+ "chars_per_page": 5968,
+ "ocr_f1": 0.981,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "Utopian, Molecular and Sociological Social Design.pdf",
+ "ingested": "2026-11-10"
+}

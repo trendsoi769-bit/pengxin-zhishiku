@@ -3,7 +3,7 @@
 > 彭昕设计知识库的**主文库**。每个条目一个文件夹，统一命名 `<序号>_<中文短题>`，内含：
 > - `README.md` —— 文献分析报告（文献信息 / 文章结构 / 内容概要 / 核心重点 / 知识点清单）
 > - `original.pdf` —— PDF 源文件（公有领域或开放获取，可在本库内合规留存）
-> - `source.md` —— 解析全文（PDF 文本层直读；扫描本用 Internet Archive 官方 OCR 全文还原）
+> - `source.md` —— 解析全文（2026-11-10 起为 MinerU VLM 高精度解析稿；此前为 PDF 文本层直读 / IA 官方 OCR）
 > - `source_ocr.txt` / `chapters/` —— 仅部分条目有（原始 OCR 文本 / 分章正文）
 >
 > 入库原则：**先查重、再入库、一文献一目录**；PDF 与解析全文、分析报告三者同目录，便于对照复核。
@@ -13,10 +13,10 @@
 | 分类 | 序号 | 数量 |
 |---|---|---|
 | 设计经典著作（19 世纪—20 世纪初，公有领域） | 01—04、08—10、12—17、32—38、60—61、81—84、97—104、117—124、141—144 | 46 |
-| 设计史与设计研究论文（开放获取） | 05—07、11、18—31、39—59、62—80、85—96、105—116、125—140、145—204 | 158 |
-| **合计** | 01—204 | **204** |
+| 设计史与设计研究论文（开放获取） | 05—07、11、18—31、39—59、62—80、85—96、105—116、125—140、145—204、205—224 | 178 |
+| **合计** | 01—224 | **224** |
 
-- 已有 PDF 源文件的条目：**199 / 204**（除 04、35、39—41 外全部齐备；04 卢斯《装饰与罪恶》因现代译本版权不收录 PDF，35《两条道路》取得扫描件仅 21 页且缺正文、待换源，39—41 为 2025 年新刊论文）；01—04、08—10、32、34—41 为分章正文＋全文文本（无 PDF，其中 01、02、08—10 已把分章正文合并为 source.md）
+- 已有 PDF 源文件的条目：**219 / 224**（除 04、35、39—41 外全部齐备；04 卢斯《装饰与罪恶》因现代译本版权不收录 PDF，35《两条道路》取得扫描件仅 21 页且缺正文、待换源，39—41 为 2025 年新刊论文）；01—04、08—10、32、34—41 为分章正文＋全文文本（无 PDF，其中 01、02、08—10 已把分章正文合并为 source.md）
 
 ## 二、文献清单（按序号）
 
@@ -226,11 +226,31 @@
 | 202 | 设计问责：研究如何纠缠理论与实践 | Design Accountability | Ilpo Koskinen／Peter Gall Krogh | IJDesign Vol.9 No.1, 2015 | ✅ | ✅ |
 | 203 | 日常设计作为设计资源 | Everyday Design as a Design Resource | Hyangah Kim／Woohun Lee | IJDesign Vol.8 No.1, 2014 | ✅ | ✅ |
 | 204 | 探究的工具：设计工具的性质与作用 | Instruments of Inquiry | Peter Dalsgaard | IJDesign Vol.11 No.1, 2017 | ✅ | ✅ |
+| 205 | 产品隐喻生成中的源选择：显著性与相关性 | Source Selection in Product Metaphor Generation: The Effects of Salience and Relatedness | 娜兹莉·奇拉、保罗·海克特、瓦伦丁·维施 | IJDesign Vol.8 No.1, 2014 | ✅ | ✅ |
+| 206 | 设计中的符号意义整合与消费者评价 | Symbolic Meaning Integration in Design and its Influence on Product and Brand Evaluation | 托马斯·范龙佩、阿德·普鲁因、彼得·蒂克 | IJDesign Vol.3 No.2, 2009 | ✅ | ✅ |
+| 207 | 把人工物表征为媒介：设计意图与消费体验的建模 | Representing Artefacts as Media: Modelling the Relationship Between Designer Intent and Consumer Experience | 内森·克里利、安雅·迈尔、P·约翰·克拉克斯顿 | IJDesign Vol.2 No.3, 2008 | ✅ | ✅ |
+| 208 | 智能家居系统像母亲：产品隐喻的风险与潜力 | Smart Home System is Like a Mother: The Potential and Risks of Using Product Metaphors to Influence Consumers' Comprehension of Really New Products | 程佩瑶、露丝·穆赫、塞斯·德邦特／代尔夫特理工大学／拉夫堡大学） | IJDesign Vol.13 No.3, 2019 | ✅ | ✅ |
+| 209 | 假肢的审美吸引力与恐怖谷：个人特征的作用 | The Aesthetic Appeal of Prosthetic Limbs and the Uncanny Valley: The Role of Personal Characteristics in Attraction | 斯特凡尼娅·桑索尼、安德鲁·伍德豪斯、安格斯·麦克法迪恩、阿尔扬·布伊斯 | IJDesign Vol.9 No.1, 2015 | ✅ | ✅ |
+| 210 | 情境如何左右产品判断：辅具作为消费品呈现 | The Influence of Context on Product Judgement – Presenting Assistive Products as Consumer Goods | 安娜·科雷亚·德·巴罗斯、卡洛斯·杜阿尔特、若泽·布拉斯·克鲁兹 | IJDesign Vol.5 No.3, 2011 | ✅ | ✅ |
+| 211 | 智能手杖的可用性评估与设计导则 | Usability and Design Guidelines of Smart Canes for Users with Visual Impairments | 金成延、赵光洙 | IJDesign Vol.7 No.1, 2013 | ✅ | ✅ |
+| 212 | 视障公交服务设计的复杂性：EyeBus 案例 | The Complexities of Transport Service Design for Visually Impaired People: Lessons from a Bus Commuting Service | 王丹阳、谢伟安、陈淑仪、唐玄辉 | IJDesign Vol.16 No.1, 2022 | ✅ | ✅ |
+| 213 | 社会设计导论：界定、边界与三种变革理论 | Social Design: An Introduction | Dung-Sheng Chen 陈东升、Lu-Lin Cheng 郑陆霖、Caroline Hummels、Ilpo Koskinen | IJDesign Vol.10 No.1, 2016 | ✅ | ✅ |
+| 214 | 乌托邦、分子式与社会学式社会设计 | Utopian, Molecular and Sociological Social Design | Ilpo Koskinen、Gordon Hush | IJDesign Vol.10 No.1, 2016 | ✅ | ✅ |
+| 215 | 社会设计作为发展中国家创意装置：柬埔寨陶艺社区 | Social Design as a Creative Device in Developing Countries: The Case of a Handcraft Pottery Community in Cambodia | Lina Kang | IJDesign Vol.10 No.3, 2016 | ✅ | ✅ |
+| 216 | 公共空间的边界：香港地铁的个案研究 | The Boundaries of Public Space: A Case Study of Hong Kong's Mass Transit Railway | Tianjiao Zhao、Kin Wai Michael Siu | IJDesign Vol.8 No.2, 2014 | ✅ | ✅ |
+| 217 | 马来西亚政府网站的族群文化表征审计 | Political and Cultural Representation in Malaysian Websites | 董敏才、基思·罗伯逊 | IJDesign Vol.2 No.2, 2008 | ✅ | ✅ |
+| 218 | 博茨瓦纳后殖民视角下的产品文化解码 | Product Analysis Based on Botswana's Postcolonial Socio-cultural Perspective | 里奇·莫阿洛西、韦斯娜·波波维奇、安妮·希克林-哈德森 | IJDesign Vol.1 No.2, 2007 | ✅ | ✅ |
+| 219 | 中国台湾原住民文化特征的现代产品转译 | Transforming Taiwan Aboriginal Cultural Features into Modern Product Design: A Case Study of a Cross-cultural Product Design Model | 林荣泰 | IJDesign Vol.1 No.2, 2007 | ✅ | ✅ |
+| 220 | 文化语境中的社会互动设计：中国台湾茶事 | Social Interaction Design in Cultural Context: A Case Study of a Traditional Social Activity | 黄可欣、邓怡莘 | IJDesign Vol.2 No.2, 2008 | ✅ | ✅ |
+| 221 | 社交属性：校园场景中的儿童—机器人互动观察 | Social Attributes of Robotic Products: Observations of Child-Robot Interactions in a School Environment | Kwangmyung Oh、Myungsuk Kim | IJDesign Vol.4 No.1, 2010 | ✅ | ✅ |
+| 222 | 美国语境中的隐私：对设计的若干启示 | Privacy in the United States: Some Implications for Design | Christena Nippert-Eng | IJDesign Vol.1 No.2, 2007 | ✅ | ✅ |
+| 223 | 合理化暗黑模式：思辨扮演中的隐私 UX 设计过程 | Rationalizing Dark Patterns: Examining the Process of Designing Privacy UX Through Speculative Enactments | Lei Nelissen、Mathias Funk | IJDesign Vol.16 No.1, 2022 | ✅ | ✅ |
+| 224 | Y 世代博客用户的信任诱发因素 | Trust Inducing Factors of Generation Y Blog-Users | Cara Colucci、Erin Cho | IJDesign Vol.8 No.3, 2014 | ✅ | ✅ |
 
 ## 三、待补与后续
 
-- **待补 PDF（5 项）**：04（版权原因不补）、35（换更完整扫描源）、39—41（2025 年论文，需作者/期刊开放版本）。其余 199 项均已备 `original.pdf`。
-- **解析全文覆盖率**：204 项**全部**具备 `source.md`（2026-11-09 已把 01、02、08—10 五个早期条目的分章正文合并为单文件，不再依赖 `chapters/` 逐章查阅）。
+- **待补 PDF（5 项）**：04（版权原因不补）、35（换更完整扫描源）、39—41（2025 年论文，需作者/期刊开放版本）。其余 219 项均已备 `original.pdf`。
+- **解析全文覆盖率**：224 项**全部**具备 `source.md`（2026-11-09 已把 01、02、08—10 五个早期条目的分章正文合并为单文件，不再依赖 `chapters/` 逐章查阅）。
 - **第三批（2026-11-06）**：62—80 为 IJDesign Vol.17—20 各期开放获取论文，81—84 为 Internet Archive 公版典籍（莱瑟比 1892、戴 1892、伊斯特莱克 1872、普金 1836），均含分析报告＋解析全文＋PDF。
 - **主题聚类建议**：可持续与材料（18、23、26、29、57、58）、体验与情绪（20、22、24、25、44、54）、社会与公共（21、27、31、42、46、47、59）、智能与交互（19、28、43、48、55、56）、方法与过程（30、51、52）、感官与具身（50、53）、装饰与纹样谱系（10、32—34、61）。
 - **查重规则**：新增文献前，先在第二节表格按"原文题名 + 作者"检索；同题不同版本按"版本注记"追加，不新建目录。
@@ -250,3 +270,4 @@
 | 2026-11-08 | 20 项 | 第七轮流水线（145—164）：20 篇 International Journal of Design 开放获取论文，主题成组覆盖——体验与情绪 4 篇（产品体验框架、25 种正面情绪、负面情绪设计、情绪调节 20 策略）；材料与具身交互 3 篇（MDD 材料驱动设计、动作物质化、去物质世界的实体交互）；设计认识论与方法 3 篇（实用主义与设计思维、设计实践的本质、RtD 从原型到互联之物）；服务与社会创新 2 篇（转化性服务、参与式行动研究）；行为改变与可持续 2 篇（行为改变落地障碍、行为设计空间 BDS）；工艺与后人类 2 篇（手上智慧、游牧实践）；社会责任设计 1 篇（共情还是包容）；设计经济 1 篇（以设计创造经济价值）；感性工学 1 篇（感性设计的解放）；注意力与交互 1 篇（交互—注意力连续体）。每条目含十一章中文结构分析、解析全文（source.md）、PDF 源文件（original.pdf）与解析报告（parse_report.json）；解析采用版面感知双栏还原 + RapidOCR 全篇抽样复核（词集 F1 0.93—0.99）；同时修复主索引 84/85 行间的表格断行 |
 | 2026-11-08 | 20 项 | 第八轮流水线（165—184）：20 篇 International Journal of Design 开放获取论文，主题成组覆盖——情绪与评价 4 篇（情绪评价模式、为兴趣而设计、心境颗粒度 20 类型、情绪颗粒度七机会）；声音设计 4 篇（产品声音基础语义、产品声音概念与类别、连续声音交互、声音修辞策略）；触觉与多感官 4 篇（网络零售触感、触觉感知与表面属性、言语化触觉体验、远距接触情感价值）；老龄与包容设计 4 篇（晚年厨房人因、老年用户即创新者、适老设计污名威胁、阿尔茨海默游戏体验）；色彩与设计过程 4 篇（白色的情绪特征、包装色彩和谐、设计解题隐喻、创意工作空间建筑学）。每条目含十一章中文结构分析、source.md 解析全文、original.pdf 与 parse_report.json；版面感知双栏还原＋RapidOCR 抽样复核（词集 F1 0.90—0.99，181 号低分页为图表页、正文页复核 0.986—0.993） |
 | 2026-11-09 | 20 项 | 第九轮流水线（185—204）：20 篇 International Journal of Design 开放获取论文，主题成组——服务设计与社会系统 4 篇（尊严原则、权力素养、社会结构作为材料、系统变革落地）；材料与材料驱动设计 4 篇（未定型智能复合材料体验原型、表面瑕疵、毡制协商、菌丝体活体材料）；参与式设计与公众参与 4 篇（跨域转译、柬埔寨边缘群体、于默奥食品储藏室、参与的主体间性）；设计伦理与政治 4 篇（社会价值整合、责任设计普及障碍、乌托邦设计遗产、性别规范视觉化）；设计认识论与方法 4 篇（设计实践的建筑、设计问责、日常设计、探究的工具）。每条目含十一章中文结构分析、source.md 解析全文、original.pdf 与 parse_report.json；版面感知双栏还原＋RapidOCR 双重复核（2 页抽检 F1 0.932—0.990、4 页分段整页 OCR F1 0.918—0.991，20 篇均值 0.967；低分页集中在图表密集页）；入库前脚本自检通过（四件齐备、11 章节完整、引文逐字可回查、卷期年份与 PDF 页脚一致）。同一轮把 01、02、08—10 的 `chapters/` 合并为 `source.md`，全库解析全文覆盖率达 204/204 |
+| 2026-11-10 | 20 项 | 第十轮流水线（205—224）：20 篇 International Journal of Design 开放获取论文，主题成组——意义、隐喻与符号 4 篇（产品隐喻源选择的显著性与相关性、符号意义整合、人工物作为媒介、「智能家居像母亲」的产品隐喻风险）；无障碍与辅助产品 4 篇（假肢审美与恐怖谷、辅具作为消费品呈现的情境效应、智能手杖可用性与设计导则、视障公交服务设计复杂性）；社会设计与公共空间 4 篇（社会设计导论、乌托邦/分子式/社会学式社会设计、柬埔寨陶艺社区创意装置、香港地铁公共空间边界）；文化语境与在地设计 4 篇（马来西亚网站族群表征、博茨瓦纳后殖民产品解码、中国台湾原住民文化转译、中国台湾茶事社会互动设计）；智能产品、隐私与信任 4 篇（儿童—机器人互动社交属性、美国隐私设计启示、暗黑模式的思辨扮演、Y 世代博客信任因素）。**解析方式升级**：首次恢复并全程使用 MinerU API v4 云端 VLM 高精度解析（model_version=vlm、is_ocr=true，强制 OCR 并保留版面/表格/公式结构），20 篇全部成功；与 PDF 文本层做词集互校，F1 = 0.958—0.996（均值 0.978）；source.md 直接采用 VLM 还原稿，图片以 VLM 输出的图注保留。每条目含十一章中文结构分析、source.md、original.pdf 与 parse_report.json；97 条引文经脚本逐字回查全部可检索；查重同时用中文题名与英文原题两套基线，额外拦下 20 篇同文异名重复 |

@@ -1,0 +1,15 @@
+{
+ "seq": 213,
+ "title": "Social Design: An Introduction",
+ "title_cn": "社会设计导论：界定、边界与三种变革理论",
+ "authors": "Dung-Sheng Chen 陈东升（中国台湾大学社会学系）、Lu-Lin Cheng 郑陆霖（实践大学工业设计系）、Caroline Hummels（埃因霍温理工大学）、Ilpo Koskinen（香港理工大学设计学院）",
+ "source": "International Journal of Design, Vol.10 No.1, 2016｜开放获取",
+ "pages": 5,
+ "chars": 27347,
+ "chars_per_page": 5469,
+ "ocr_f1": 0.99,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "Social Design An Introduction.pdf",
+ "ingested": "2026-11-10"
+}

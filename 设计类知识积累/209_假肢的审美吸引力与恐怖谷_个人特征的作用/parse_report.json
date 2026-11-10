@@ -1,0 +1,15 @@
+{
+ "seq": 209,
+ "title": "The Aesthetic Appeal of Prosthetic Limbs and the Uncanny Valley: The Role of Personal Characteristics in Attraction",
+ "title_cn": "假肢的审美吸引力与恐怖谷：个人特征的作用",
+ "authors": "斯特凡尼娅·桑索尼、安德鲁·伍德豪斯、安格斯·麦克法迪恩、阿尔扬·布伊斯（斯特拉思克莱德大学设计制造与工程管理学院／生物医学工程系）",
+ "source": "International Journal of Design, Vol.9 No.1, 2015, pp.67-81｜开放获取",
+ "pages": 15,
+ "chars": 74973,
+ "chars_per_page": 4998,
+ "ocr_f1": 0.976,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "The Aesthetic Appeal of Prosthetic Limbs and the Uncanny Valley The Role of Personal Characteristics in Attraction.pdf",
+ "ingested": "2026-11-10"
+}
