@@ -1,0 +1,13 @@
+{
+ "seq": 2,
+ "title": "The Seven Lamps of Architecture",
+ "title_cn": "建筑的七盏明灯",
+ "authors": "约翰·罗斯金（John Ruskin, 1819–1900），英国维多利亚时代最重要的艺术批评家与社会思想家",
+ "source": "",
+ "pages": 520,
+ "chars_from_source": 460383,
+ "extract": "legacy-round (见条目 README「解析方式」)",
+ "source_file": "original.pdf",
+ "backfilled": "2026-11-10",
+ "note": "历史条目（第 1—4 轮入库），本轮按实际文件回填元数据；解析方式与 OCR 复核记录见 README 第一节。"
+}

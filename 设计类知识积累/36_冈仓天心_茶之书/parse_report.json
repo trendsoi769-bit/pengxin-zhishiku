@@ -1,0 +1,13 @@
+{
+ "seq": 36,
+ "title": "",
+ "title_cn": "冈仓天心_茶之书",
+ "authors": "Okakura Kakuzo（冈仓天心，1862–1913），日本美术思想家，波士顿美术馆东方部主任",
+ "source": "",
+ "pages": 188,
+ "chars_from_source": 105293,
+ "extract": "legacy-round (见条目 README「解析方式」)",
+ "source_file": "original.pdf",
+ "backfilled": "2026-11-10",
+ "note": "历史条目（第 1—4 轮入库），本轮按实际文件回填元数据；解析方式与 OCR 复核记录见 README 第一节。"
+}
