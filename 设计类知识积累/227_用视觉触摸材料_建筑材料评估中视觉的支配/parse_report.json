@@ -1,0 +1,15 @@
+{
+ "seq": 227,
+ "title": "Touching Materials Visually: About the Dominance of Vision in Building Material Assessment",
+ "title_cn": "用视觉触摸材料：建筑材料评估中视觉的支配",
+ "authors": "莉莎·瓦斯蒂尔斯、亨德里克·N·J·希弗斯坦、伊内·沃特斯、安·海利根（比利时建筑研究院／代尔夫特理工大学／布鲁塞尔自由大学／鲁汶大学）",
+ "source": "International Journal of Design, Vol.7 No.2, 2013｜开放获取",
+ "pages": 11,
+ "chars": 59296,
+ "chars_per_page": 5391,
+ "ocr_f1": 0.967,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "03.pdf",
+ "ingested": "2026-11-11"
+}

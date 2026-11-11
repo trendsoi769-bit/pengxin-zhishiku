@@ -1,0 +1,15 @@
+{
+ "seq": 228,
+ "title": "Exploring 'Immaterials': Mediating Design's Invisible Materials",
+ "title_cn": "探索「非材料」：中介设计的不可见材料",
+ "authors": "蒂莫·阿纳尔（奥斯陆建筑与设计学院）",
+ "source": "International Journal of Design, Vol.8 No.2, 2014｜开放获取",
+ "pages": 17,
+ "chars": 86625,
+ "chars_per_page": 5096,
+ "ocr_f1": 0.992,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "04.pdf",
+ "ingested": "2026-11-11"
+}

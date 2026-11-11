@@ -1,0 +1,15 @@
+{
+ "seq": 229,
+ "title": "Effects of Novelty and Its Dimensions on Aesthetic Preference in Product Design",
+ "title_cn": "新颖性及其维度对产品审美偏好的影响",
+ "authors": "Wei-Ken Hung（明志科技大学）／Lin-Lin Chen（台湾科技大学）",
+ "source": "International Journal of Design, Vol.6 No.2, 2012｜开放获取",
+ "pages": 10,
+ "chars": 50333,
+ "chars_per_page": 5033,
+ "ocr_f1": 0.972,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "05.pdf",
+ "ingested": "2026-11-11"
+}

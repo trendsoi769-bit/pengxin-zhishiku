@@ -1,0 +1,15 @@
+{
+ "seq": 226,
+ "title": "A Material Strategy: Exploring Material Properties of Computers",
+ "title_cn": "材料策略：探究计算机的材料属性",
+ "authors": "安娜·瓦尔高、托马斯·索科勒（布罗斯大学瑞典纺织学院／哥本哈根信息技术大学）",
+ "source": "International Journal of Design, Vol.4 No.3, 2010｜开放获取",
+ "pages": 14,
+ "chars": 74989,
+ "chars_per_page": 5356,
+ "ocr_f1": 0.976,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "02.pdf",
+ "ingested": "2026-11-11"
+}

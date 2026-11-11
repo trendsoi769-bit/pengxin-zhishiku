@@ -1,0 +1,15 @@
+{
+ "seq": 236,
+ "title": "Using Community Engagement to Drive Co-Creation in Rural China",
+ "title_cn": "以社区参与驱动中国乡村的共创",
+ "authors": "Wei Wang、Tie Ji（湖南大学）／Nick Bryan-Kinns（伦敦玛丽女王大学）",
+ "source": "International Journal of Design, Vol.10 No.1, 2016｜开放获取",
+ "pages": 16,
+ "chars": 68489,
+ "chars_per_page": 4281,
+ "ocr_f1": 0.979,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "12.pdf",
+ "ingested": "2026-11-11"
+}

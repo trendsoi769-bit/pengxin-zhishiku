@@ -1,0 +1,15 @@
+{
+ "seq": 237,
+ "title": "(Service) Design and Organisational Change: Balancing with Translation Objects",
+ "title_cn": "服务设计与组织变革：以转译物达成平衡",
+ "authors": "安娜·塞拉瓦利（Anna Seravalli）、霍普·维特默（Hope Witmer）（瑞典马尔默大学）",
+ "source": "International Journal of Design, Vol.15 No.3, 2021｜开放获取",
+ "pages": 14,
+ "chars": 74135,
+ "chars_per_page": 5295,
+ "ocr_f1": 0.99,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "13.pdf",
+ "ingested": "2026-11-11"
+}

@@ -1,0 +1,15 @@
+{
+ "seq": 230,
+ "title": "Isn't It Cute: An Evolutionary Perspective of Baby-Schema Effects in Visual Product Designs",
+ "title_cn": "可爱吗：婴儿图式在视觉产品设计中的效应",
+ "authors": "Linda Miesler（圣加仑大学／维也纳大学）／Helmut Leder（维也纳大学）／Andreas Herrmann（圣加仑大学）",
+ "source": "International Journal of Design, Vol.5 No.3, 2011｜开放获取",
+ "pages": 14,
+ "chars": 75944,
+ "chars_per_page": 5425,
+ "ocr_f1": 0.969,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "06.pdf",
+ "ingested": "2026-11-11"
+}

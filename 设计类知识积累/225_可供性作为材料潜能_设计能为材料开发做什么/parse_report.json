@@ -1,0 +1,15 @@
+{
+ "seq": 225,
+ "title": "Affordances as Materials Potential: What Design Can Do for Materials Development",
+ "title_cn": "可供性作为材料潜能：设计能为材料开发做什么",
+ "authors": "巴哈雷·巴拉蒂、埃尔文·卡拉纳（代尔夫特理工大学设计工程系／阿文斯应用科学大学）",
+ "source": "International Journal of Design, Vol.13 No.3, 2019｜开放获取",
+ "pages": 19,
+ "chars": 106184,
+ "chars_per_page": 5589,
+ "ocr_f1": 0.983,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "01.pdf",
+ "ingested": "2026-11-11"
+}

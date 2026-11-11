@@ -1,0 +1,15 @@
+{
+ "seq": 232,
+ "title": "Types of Embodiment in Design: The Embodied Foundations of Meaning and Affect in Product Design",
+ "title_cn": "设计中的具身类型：产品意义与情感的具身基础",
+ "authors": "Thomas J. L. Van Rompay／Geke D. S. Ludden（特文特大学）",
+ "source": "International Journal of Design, Vol.9 No.1, 2015｜开放获取",
+ "pages": 11,
+ "chars": 65729,
+ "chars_per_page": 5975,
+ "ocr_f1": 0.98,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "08.pdf",
+ "ingested": "2026-11-11"
+}

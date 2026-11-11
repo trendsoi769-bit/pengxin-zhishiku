@@ -1,0 +1,15 @@
+{
+ "seq": 234,
+ "title": "Design Choices Framework for Co-creation Projects",
+ "title_cn": "共创项目的十项设计选择框架",
+ "authors": "Jung-Joo Lee（新加坡国立大学）／Miia Jaatinen、Anna Salmi、Tuuli Mattelmäki、Riitta Smeds、Mari Holopainen（阿尔托大学）",
+ "source": "International Journal of Design, Vol.12 No.2, 2018｜开放获取",
+ "pages": 17,
+ "chars": 91423,
+ "chars_per_page": 5378,
+ "ocr_f1": 0.972,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "10.pdf",
+ "ingested": "2026-11-11"
+}
