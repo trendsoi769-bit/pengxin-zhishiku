@@ -13,10 +13,10 @@
 | 分类 | 序号 | 数量 |
 |---|---|---|
 | 设计经典著作（19 世纪—20 世纪初，公有领域） | 01—04、08—10、12—17、32—38、60—61、81—84、97—104、117—124、141—144 | 46 |
-| 设计史与设计研究论文（开放获取） | 05—07、11、18—31、39—59、62—80、85—96、105—116、125—140、145—204、205—224 | 178 |
-| **合计** | 01—224 | **224** |
+| 设计史与设计研究论文（开放获取） | 05—07、11、18—31、39—59、62—80、85—96、105—116、125—140、145—204、205—224、225—244 | 198 |
+| **合计** | 01—244 | **244** |
 
-- 已有 PDF 源文件的条目：**219 / 224**（除 04、35、39—41 外全部齐备；04 卢斯《装饰与罪恶》因现代译本版权不收录 PDF，35《两条道路》取得扫描件仅 21 页且缺正文、待换源，39—41 为 2025 年新刊论文）；01—04、08—10、32、34—41 为分章正文＋全文文本（无 PDF，其中 01、02、08—10 已把分章正文合并为 source.md）
+- 已有 PDF 源文件的条目：**239 / 244**（除 04、35、39—41 外全部齐备；04 卢斯《装饰与罪恶》因现代译本版权不收录 PDF，35《两条道路》取得扫描件仅 21 页且缺正文、待换源，39—41 为 2025 年新刊论文）；01—04、08—10、32、34—41 为分章正文＋全文文本（无 PDF，其中 01、02、08—10 已把分章正文合并为 source.md）
 
 ## 二、文献清单（按序号）
 
@@ -246,11 +246,31 @@
 | 222 | 美国语境中的隐私：对设计的若干启示 | Privacy in the United States: Some Implications for Design | Christena Nippert-Eng | IJDesign Vol.1 No.2, 2007 | ✅ | ✅ |
 | 223 | 合理化暗黑模式：思辨扮演中的隐私 UX 设计过程 | Rationalizing Dark Patterns: Examining the Process of Designing Privacy UX Through Speculative Enactments | Lei Nelissen、Mathias Funk | IJDesign Vol.16 No.1, 2022 | ✅ | ✅ |
 | 224 | Y 世代博客用户的信任诱发因素 | Trust Inducing Factors of Generation Y Blog-Users | Cara Colucci、Erin Cho | IJDesign Vol.8 No.3, 2014 | ✅ | ✅ |
+| 225 | 可供性作为材料潜能：设计能为材料开发做什么 | Affordances as Materials Potential: What Design Can Do for Materials Development | 巴哈雷·巴拉蒂、埃尔文·卡拉纳 | IJDesign Vol.13 No.3, 2019 | ✅ | ✅ |
+| 226 | 材料策略：探究计算机的材料属性 | A Material Strategy: Exploring Material Properties of Computers | 安娜·瓦尔高、托马斯·索科勒 | IJDesign Vol.4 No.3, 2010 | ✅ | ✅ |
+| 227 | 用视觉触摸材料：建筑材料评估中视觉的支配 | Touching Materials Visually: About the Dominance of Vision in Building Material Assessment | 莉莎·瓦斯蒂尔斯、亨德里克·N·J·希弗斯坦、伊内·沃特斯、安·海利根 | IJDesign Vol.7 No.2, 2013 | ✅ | ✅ |
+| 228 | 探索「非材料」：中介设计的不可见材料 | Exploring 'Immaterials': Mediating Design's Invisible Materials | 蒂莫·阿纳尔 | IJDesign Vol.8 No.2, 2014 | ✅ | ✅ |
+| 229 | 新颖性及其维度对产品审美偏好的影响 | Effects of Novelty and Its Dimensions on Aesthetic Preference in Product Design | Wei-Ken Hung／Lin-Lin Chen | IJDesign Vol.6 No.2, 2012 | ✅ | ✅ |
+| 230 | 可爱吗：婴儿图式在视觉产品设计中的效应 | Isn't It Cute: An Evolutionary Perspective of Baby-Schema Effects in Visual Product Designs | Linda Miesler／Helmut Leder／Andreas Herrmann | IJDesign Vol.5 No.3, 2011 | ✅ | ✅ |
+| 231 | 交互设计美学的基础：重访形式与表达 | On the Foundations of Interaction Design Aesthetics: Revisiting the Notions of Form and Expression | Lars Hallnäs | IJDesign Vol.5 No.1, 2011 | ✅ | ✅ |
+| 232 | 设计中的具身类型：产品意义与情感的具身基础 | Types of Embodiment in Design: The Embodied Foundations of Meaning and Affect in Product Design | Thomas J. L. Van Rompay／Geke D. S. Ludden | IJDesign Vol.9 No.1, 2015 | ✅ | ✅ |
+| 233 | 服务设计项目中协同设计的收益类型 | Benefits of Co-design in Service Design Projects | Marc Steen／Menno Manschot／Nicole De Koning | IJDesign Vol.5 No.2, 2011 | ✅ | ✅ |
+| 234 | 共创项目的十项设计选择框架 | Design Choices Framework for Co-creation Projects | Jung-Joo Lee／Miia Jaatinen、Anna Salmi、Tuuli Mattelmäki、Riitta Smeds、Mari Holopainen | IJDesign Vol.12 No.2, 2018 | ✅ | ✅ |
+| 235 | 参与式设计中与本地伙伴共享设计能动性 | Sharing Design Agency with Local Partners in Participatory Design | Chiara Del Gaudio、Carlo Franzato／Alfredo J. de Oliveira | IJDesign Vol.10 No.1, 2016 | ✅ | ✅ |
+| 236 | 以社区参与驱动中国乡村的共创 | Using Community Engagement to Drive Co-Creation in Rural China | Wei Wang、Tie Ji／Nick Bryan-Kinns | IJDesign Vol.10 No.1, 2016 | ✅ | ✅ |
+| 237 | 服务设计与组织变革：以转译物达成平衡 | (Service) Design and Organisational Change: Balancing with Translation Objects | 安娜·塞拉瓦利、霍普·维特默 | IJDesign Vol.15 No.3, 2021 | ✅ | ✅ |
+| 238 | 服务中断的设计师式探究：系统视角 | A Designerly Approach to Exploring Disruptions in Service: Insights from Employing a Systems Perspective | 瓦妮莎·罗德里格斯、斯特凡·霍尔姆利德、约翰·布隆克维斯特 | IJDesign Vol.15 No.3, 2021 | ✅ | ✅ |
+| 239 | 复杂情境中的服务设计：多元与张力 | Service Design in the Context of Complexity: Moving between Plurality and Tension towards a Future Research Agenda | 英戈·O·卡彭、斯特凡·霍尔姆利德、尤恩·柳 | IJDesign Vol.15 No.3, 2021 | ✅ | ✅ |
+| 240 | 创业中的设计管理能力：小米个案 | Design Management Capability in Entrepreneurship: A Case Study of Xiaomi | 刘希慧、艾莉森·里普尔 | IJDesign Vol.13 No.3, 2019 | ✅ | ✅ |
+| 241 | 导航创新矩阵：设计主导创新的路径选择 | Navigating the Innovation Matrix: An Approach to Design-led Innovation | 史蒂文·凯芬、保罗·加迪恩 | IJDesign Vol.3 No.1, 2009 | ✅ | ✅ |
+| 242 | 创新金字塔：产品设计领域创新现象的分类 | The Innovation Pyramid: A Categorization of the Innovation Phenomenon in the Product-design Field | 露西娅·兰皮诺 | IJDesign Vol.5 No.1, 2011 | ✅ | ✅ |
+| 243 | 行为设计中的方法使用：用什么、怎么用与为什么 | Method Use in Behavioural Design: What, How, and Why? | 菲利普·卡什、谢妮娅·瓦莱斯·加蒙迪、伊达·埃克斯特伦、亚普·达尔赫伊森 | IJDesign Vol.16 No.1, 2022 | ✅ | ✅ |
+| 244 | 产品干预的属性：促进亲环境行为的框架与即时反应 | Understanding the Attributes of Product Intervention for the Promotion of Pro-Environmental Behavior: A Framework and Its Effect on Immediate User Reactions | Minjung Sohn、Tek-Jin Nam | IJDesign Vol.9 No.2, 2015 | ✅ | ✅ |
 
 ## 三、待补与后续
 
-- **待补 PDF（5 项）**：04（版权原因不补）、35（换更完整扫描源）、39—41（2025 年论文，需作者/期刊开放版本）。其余 219 项均已备 `original.pdf`。
-- **解析全文覆盖率**：224 项**全部**具备 `source.md`（2026-11-09 已把 01、02、08—10 五个早期条目的分章正文合并为单文件，不再依赖 `chapters/` 逐章查阅）。
+- **待补 PDF（5 项）**：04（版权原因不补）、35（换更完整扫描源）、39—41（2025 年论文，需作者/期刊开放版本）。其余 239 项均已备 `original.pdf`。
+- **解析全文覆盖率**：244 项**全部**具备 `source.md`（2026-11-09 已把 01、02、08—10 五个早期条目的分章正文合并为单文件，不再依赖 `chapters/` 逐章查阅）。
 - **第三批（2026-11-06）**：62—80 为 IJDesign Vol.17—20 各期开放获取论文，81—84 为 Internet Archive 公版典籍（莱瑟比 1892、戴 1892、伊斯特莱克 1872、普金 1836），均含分析报告＋解析全文＋PDF。
 - **主题聚类建议**：可持续与材料（18、23、26、29、57、58）、体验与情绪（20、22、24、25、44、54）、社会与公共（21、27、31、42、46、47、59）、智能与交互（19、28、43、48、55、56）、方法与过程（30、51、52）、感官与具身（50、53）、装饰与纹样谱系（10、32—34、61）。
 - **查重规则**：新增文献前，先在第二节表格按"原文题名 + 作者"检索；同题不同版本按"版本注记"追加，不新建目录。
@@ -271,3 +291,4 @@
 | 2026-11-08 | 20 项 | 第八轮流水线（165—184）：20 篇 International Journal of Design 开放获取论文，主题成组覆盖——情绪与评价 4 篇（情绪评价模式、为兴趣而设计、心境颗粒度 20 类型、情绪颗粒度七机会）；声音设计 4 篇（产品声音基础语义、产品声音概念与类别、连续声音交互、声音修辞策略）；触觉与多感官 4 篇（网络零售触感、触觉感知与表面属性、言语化触觉体验、远距接触情感价值）；老龄与包容设计 4 篇（晚年厨房人因、老年用户即创新者、适老设计污名威胁、阿尔茨海默游戏体验）；色彩与设计过程 4 篇（白色的情绪特征、包装色彩和谐、设计解题隐喻、创意工作空间建筑学）。每条目含十一章中文结构分析、source.md 解析全文、original.pdf 与 parse_report.json；版面感知双栏还原＋RapidOCR 抽样复核（词集 F1 0.90—0.99，181 号低分页为图表页、正文页复核 0.986—0.993） |
 | 2026-11-09 | 20 项 | 第九轮流水线（185—204）：20 篇 International Journal of Design 开放获取论文，主题成组——服务设计与社会系统 4 篇（尊严原则、权力素养、社会结构作为材料、系统变革落地）；材料与材料驱动设计 4 篇（未定型智能复合材料体验原型、表面瑕疵、毡制协商、菌丝体活体材料）；参与式设计与公众参与 4 篇（跨域转译、柬埔寨边缘群体、于默奥食品储藏室、参与的主体间性）；设计伦理与政治 4 篇（社会价值整合、责任设计普及障碍、乌托邦设计遗产、性别规范视觉化）；设计认识论与方法 4 篇（设计实践的建筑、设计问责、日常设计、探究的工具）。每条目含十一章中文结构分析、source.md 解析全文、original.pdf 与 parse_report.json；版面感知双栏还原＋RapidOCR 双重复核（2 页抽检 F1 0.932—0.990、4 页分段整页 OCR F1 0.918—0.991，20 篇均值 0.967；低分页集中在图表密集页）；入库前脚本自检通过（四件齐备、11 章节完整、引文逐字可回查、卷期年份与 PDF 页脚一致）。同一轮把 01、02、08—10 的 `chapters/` 合并为 `source.md`，全库解析全文覆盖率达 204/204 |
 | 2026-11-10 | 20 项 | 第十轮流水线（205—224）：20 篇 International Journal of Design 开放获取论文，主题成组——意义、隐喻与符号 4 篇（产品隐喻源选择的显著性与相关性、符号意义整合、人工物作为媒介、「智能家居像母亲」的产品隐喻风险）；无障碍与辅助产品 4 篇（假肢审美与恐怖谷、辅具作为消费品呈现的情境效应、智能手杖可用性与设计导则、视障公交服务设计复杂性）；社会设计与公共空间 4 篇（社会设计导论、乌托邦/分子式/社会学式社会设计、柬埔寨陶艺社区创意装置、香港地铁公共空间边界）；文化语境与在地设计 4 篇（马来西亚网站族群表征、博茨瓦纳后殖民产品解码、中国台湾原住民文化转译、中国台湾茶事社会互动设计）；智能产品、隐私与信任 4 篇（儿童—机器人互动社交属性、美国隐私设计启示、暗黑模式的思辨扮演、Y 世代博客信任因素）。**解析方式升级**：首次恢复并全程使用 MinerU API v4 云端 VLM 高精度解析（model_version=vlm、is_ocr=true，强制 OCR 并保留版面/表格/公式结构），20 篇全部成功；与 PDF 文本层做词集互校，F1 = 0.958—0.996（均值 0.978）；source.md 直接采用 VLM 还原稿，图片以 VLM 输出的图注保留。每条目含十一章中文结构分析、source.md、original.pdf 与 parse_report.json；97 条引文经脚本逐字回查全部可检索；查重同时用中文题名与英文原题两套基线，额外拦下 20 篇同文异名重复 |
+| 2026-11-11 | 20 项 | 第十一轮流水线（225—244）：20 篇 International Journal of Design 开放获取论文，主题成组——材料与物质性 4 篇（可供性作为材料潜能、计算机的材料属性策略、建筑材料评估中视觉的支配、非物质/不可见材料的中介）；体验、情绪与审美 4 篇（新颖性维度与审美偏好、婴儿图式可爱效应、交互设计美学的形式与表达、设计中的具身类型）；共创与参与式设计 4 篇（服务设计项目协同设计收益类型、共创项目十项设计选择框架、与本地伙伴共享设计能动性、中国乡村社区参与驱动共创）；服务设计与组织变革 3 篇（转译物达成组织变革平衡、服务中断的设计师式系统探究、复杂情境中的服务设计）＋设计管理 1 篇（小米创业设计管理能力）；设计管理与创新 2 篇（导航创新矩阵、创新金字塔分类）；行为改变与可持续 2 篇（行为设计中的方法使用、产品干预促进亲环境行为）。全程使用 MinerU API v4 云端 VLM 高精度解析（model_version=vlm、is_ocr=true，强制 OCR），20 篇全部成功；与 PDF 文本层词集互校 F1 = 0.946—0.995（均值 0.978）；引文逐字回查全部通过；入库前自检通过（244 目录无缺号、四件齐备、11 章节完整） |
