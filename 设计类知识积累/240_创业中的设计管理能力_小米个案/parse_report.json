@@ -1,0 +1,15 @@
+{
+ "seq": 240,
+ "title": "Design Management Capability in Entrepreneurship: A Case Study of Xiaomi",
+ "title_cn": "创业中的设计管理能力：小米个案",
+ "authors": "刘希慧（Xihui Sylvia Liu）（香港理工大学）、艾莉森·里普尔（Alison Rieple）（英国威斯敏斯特大学）",
+ "source": "International Journal of Design, Vol.13 No.3, 2019｜开放获取",
+ "pages": 14,
+ "chars": 76221,
+ "chars_per_page": 5444,
+ "ocr_f1": 0.974,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "16.pdf",
+ "ingested": "2026-11-11"
+}

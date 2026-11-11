@@ -1,0 +1,15 @@
+{
+ "seq": 242,
+ "title": "The Innovation Pyramid: A Categorization of the Innovation Phenomenon in the Product-design Field",
+ "title_cn": "创新金字塔：产品设计领域创新现象的分类",
+ "authors": "露西娅·兰皮诺（米兰理工大学）",
+ "source": "International Journal of Design, Vol.5 No.1, 2011｜开放获取",
+ "pages": 14,
+ "chars": 71133,
+ "chars_per_page": 5081,
+ "ocr_f1": 0.979,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "18.pdf",
+ "ingested": "2026-11-11"
+}

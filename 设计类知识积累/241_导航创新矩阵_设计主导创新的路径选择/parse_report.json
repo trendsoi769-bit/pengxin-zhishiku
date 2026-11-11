@@ -1,0 +1,15 @@
+{
+ "seq": 241,
+ "title": "Navigating the Innovation Matrix: An Approach to Design-led Innovation",
+ "title_cn": "导航创新矩阵：设计主导创新的路径选择",
+ "authors": "史蒂文·凯芬、保罗·加迪恩（飞利浦设计，荷兰埃因霍温）",
+ "source": "International Journal of Design, Vol.3 No.1, 2009｜开放获取",
+ "pages": 13,
+ "chars": 59044,
+ "chars_per_page": 4542,
+ "ocr_f1": 0.98,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "17.pdf",
+ "ingested": "2026-11-11"
+}

@@ -1,0 +1,15 @@
+{
+ "seq": 243,
+ "title": "Method Use in Behavioural Design: What, How, and Why?",
+ "title_cn": "行为设计中的方法使用：用什么、怎么用与为什么",
+ "authors": "菲利普·卡什、谢妮娅·瓦莱斯·加蒙迪、伊达·埃克斯特伦、亚普·达尔赫伊森（丹麦技术大学管理学院）",
+ "source": "International Journal of Design, Vol.16 No.1, 2022｜开放获取",
+ "pages": 21,
+ "chars": 119988,
+ "chars_per_page": 5714,
+ "ocr_f1": 0.995,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "19.pdf",
+ "ingested": "2026-11-11"
+}
