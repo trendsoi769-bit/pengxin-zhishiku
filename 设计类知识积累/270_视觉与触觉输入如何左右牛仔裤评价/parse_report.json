@@ -1,0 +1,15 @@
+{
+ "seq": 270,
+ "title": "The Influence of Visual and Tactile Inputs on Denim Jeans Evaluation",
+ "title_cn": "视觉与触觉输入如何左右牛仔裤评价",
+ "authors": "奥斯穆德·拉赫曼（瑞尔森大学时装学院）",
+ "source": "International Journal of Design, Vol.6 No.1, 2012｜开放获取",
+ "pages": 15,
+ "chars": 75297,
+ "chars_per_page": 5020,
+ "ocr_f1": 0.978,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "06.pdf",
+ "ingested": "2026-11-12"
+}

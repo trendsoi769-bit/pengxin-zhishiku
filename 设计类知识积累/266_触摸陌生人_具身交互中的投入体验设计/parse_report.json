@@ -1,0 +1,15 @@
+{
+ "seq": 266,
+ "title": "Touching a Stranger: Designing for Engaging Experience in Embodied Interaction",
+ "title_cn": "触摸陌生人：具身交互中的投入体验设计",
+ "authors": "马兹·霍比耶、约纳斯·勒夫格伦（马尔默大学 MEDEA 协作媒体计划）",
+ "source": "International Journal of Design, Vol.5 No.3, 2011｜开放获取",
+ "pages": 18,
+ "chars": 84857,
+ "chars_per_page": 4714,
+ "ocr_f1": 0.979,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "02.pdf",
+ "ingested": "2026-11-12"
+}

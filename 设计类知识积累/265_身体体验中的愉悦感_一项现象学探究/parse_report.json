@@ -1,0 +1,15 @@
+{
+ "seq": 265,
+ "title": "Pleasantness in Bodily Experience: A Phenomenological Inquiry",
+ "title_cn": "身体体验中的愉悦感：一项现象学探究",
+ "authors": "马尔科·C·罗森达尔（埃因霍温理工大学／代尔夫特理工大学）、亨德里克·N·J·希弗斯坦（代尔夫特理工大学）",
+ "source": "International Journal of Design, Vol.4 No.2, 2010｜开放获取",
+ "pages": 9,
+ "chars": 50949,
+ "chars_per_page": 5661,
+ "ocr_f1": 0.987,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "01.pdf",
+ "ingested": "2026-11-12"
+}

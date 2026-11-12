@@ -1,0 +1,15 @@
+{
+ "seq": 271,
+ "title": "Should Mary Smell Like Biscuit? Investigating Scents in Product Design",
+ "title_cn": "饼干盒该有饼干味吗：产品设计中的气味实验",
+ "authors": "赫克·D·S·吕登（代尔夫特理工大学／Novay）、亨德里克·N·J·希弗斯坦（代尔夫特理工大学）",
+ "source": "International Journal of Design, Vol.3 No.3, 2009｜开放获取",
+ "pages": 12,
+ "chars": 61270,
+ "chars_per_page": 5106,
+ "ocr_f1": 0.968,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "07.pdf",
+ "ingested": "2026-11-12"
+}

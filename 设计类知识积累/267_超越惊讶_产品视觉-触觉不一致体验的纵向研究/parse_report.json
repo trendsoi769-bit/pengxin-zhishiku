@@ -1,0 +1,15 @@
+{
+ "seq": 267,
+ "title": "Beyond Surprise: A Longitudinal Study on the Experience of Visual-Tactual Incongruities in Products",
+ "title_cn": "超越惊讶：产品视觉—触觉不一致体验的纵向研究",
+ "authors": "赫克·D·S·吕登（特文特大学）、亨德里克·N·J·希弗斯坦（代尔夫特理工大学）、保罗·海克特（代尔夫特理工大学）",
+ "source": "International Journal of Design, Vol.6 No.1, 2012｜开放获取",
+ "pages": 10,
+ "chars": 51433,
+ "chars_per_page": 5143,
+ "ocr_f1": 0.971,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "03.pdf",
+ "ingested": "2026-11-12"
+}

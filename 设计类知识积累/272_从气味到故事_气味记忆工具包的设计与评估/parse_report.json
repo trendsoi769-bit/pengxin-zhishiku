@@ -1,0 +1,15 @@
+{
+ "seq": 272,
+ "title": "From Smells to Stories: The Design and Evaluation of The Smell Memory Kit",
+ "title_cn": "从气味到故事：气味记忆工具包的设计与评估",
+ "authors": "苏珊娜·卡马拉·莱雷特（Thought Collider）、瓦伦丁·维施（代尔夫特理工大学工业设计学院）",
+ "source": "International Journal of Design, Vol.11 No.1, 2017｜开放获取",
+ "pages": 13,
+ "chars": 62749,
+ "chars_per_page": 4827,
+ "ocr_f1": 0.96,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "08.pdf",
+ "ingested": "2026-11-12"
+}

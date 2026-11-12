@@ -1,0 +1,15 @@
+{
+ "seq": 269,
+ "title": "Effects of Visual Expectation on Perceived Tactile Perception: An Evaluation Method of Surface Texture with Expectation Effect",
+ "title_cn": "视觉预期如何改写触感：表面纹理的预期效应评估法",
+ "authors": "柳泽英义（东京大学）、高辻健二（奥林巴斯医疗系统）",
+ "source": "International Journal of Design, Vol.9 No.1, 2015｜开放获取",
+ "pages": 13,
+ "chars": 58349,
+ "chars_per_page": 4488,
+ "ocr_f1": 0.975,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "05.pdf",
+ "ingested": "2026-11-12"
+}

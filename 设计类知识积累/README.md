@@ -13,10 +13,10 @@
 | 分类 | 序号 | 数量 |
 |---|---|---|
 | 设计经典著作（19 世纪—20 世纪初，公有领域） | 01—04、08—10、12—17、32—38、60—61、81—84、97—104、117—124、141—144 | 46 |
-| 设计史与设计研究论文（开放获取） | 05—07、11、18—31、39—59、62—80、85—96、105—116、125—140、145—204、205—224、225—244、245—264 | 218 |
-| **合计** | 01—264 | **264** |
+| 设计史与设计研究论文（开放获取） | 05—07、11、18—31、39—59、62—80、85—96、105—116、125—140、145—204、205—224、225—244、245—264、265—284 | 238 |
+| **合计** | 01—284 | **284** |
 
-- 已有 PDF 源文件的条目：**259 / 264**（除 04、35、39—41 外全部齐备；04 卢斯《装饰与罪恶》因现代译本版权不收录 PDF，35《两条道路》取得扫描件仅 21 页且缺正文、待换源，39—41 为 2025 年新刊论文）；01—04、08—10、32、34—41 为分章正文＋全文文本（无 PDF，其中 01、02、08—10 已把分章正文合并为 source.md）
+- 已有 PDF 源文件的条目：**279 / 284**（除 04、35、39—41 外全部齐备；04 卢斯《装饰与罪恶》因现代译本版权不收录 PDF，35《两条道路》取得扫描件仅 21 页且缺正文、待换源，39—41 为 2025 年新刊论文）；01—04、08—10、32、34—41 为分章正文＋全文文本（无 PDF，其中 01、02、08—10 已把分章正文合并为 source.md）
 
 ## 二、文献清单（按序号）
 
@@ -286,11 +286,31 @@
 | 262 | 超越治愈：癌症照护中的人本设计主张 | Thinking beyond the Cure: A Case for Human-Centered Design in Cancer Care | 塔拉·穆拉尼、海伦娜·佩特松、图夫韦·尼霍尔姆、埃里克·斯托尔特曼/Tara Mullaney, Helena Pettersson, Tufve Nyholm, Erik Stolterman | IJDesign Vol.6 No.3, 2012 | ✅ | ✅ |
 | 263 | 想象东方：布罗德赫斯特壁纸集的文化挪用 | Imagining the Orient: Cultural Appropriation in the Florence Broadhurst Collection | 维姬·卡拉米纳斯/Vicki Karaminas | IJDesign Vol.1 No.2, 2007 | ✅ | ✅ |
 | 264 | 以融合理论绘制交互设计中的文化框架转换 | Mapping Cultural Frame Shifting in Interaction Design with Blending Theory | 托马斯·马克森、彼得·加尔·克罗/Thomas Markussen, Peter Gall Krogh | IJDesign Vol.2 No.2, 2008 | ✅ | ✅ |
+| 265 | 身体体验中的愉悦感：一项现象学探究 | Pleasantness in Bodily Experience: A Phenomenological Inquiry | 马尔科·C·罗森达尔、亨德里克·N·J·希弗斯坦 | IJDesign Vol.4 No.2, 2010 | ✅ | ✅ |
+| 266 | 触摸陌生人：具身交互中的投入体验设计 | Touching a Stranger: Designing for Engaging Experience in Embodied Interaction | 马兹·霍比耶、约纳斯·勒夫格伦 | IJDesign Vol.5 No.3, 2011 | ✅ | ✅ |
+| 267 | 超越惊讶：产品视觉—触觉不一致体验的纵向研究 | Beyond Surprise: A Longitudinal Study on the Experience of Visual-Tactual Incongruities in Products | 赫克·D·S·吕登、亨德里克·N·J·希弗斯坦、保罗·海克特 | IJDesign Vol.6 No.1, 2012 | ✅ | ✅ |
+| 268 | 包装设计中的具身隐喻：遮蔽之下与近在手边 | Under Cover and Close at Hand: Embodied Metaphor in Packaging Design | 马农·C·特·瓦尔维克、托马斯·J·L·范龙佩、瓦妮莎·S·奥肯 | IJDesign Vol.9 No.1, 2015 | ✅ | ✅ |
+| 269 | 视觉预期如何改写触感：表面纹理的预期效应评估法 | Effects of Visual Expectation on Perceived Tactile Perception: An Evaluation Method of Surface Texture with Expectation Effect | 柳泽英义、高辻健二 | IJDesign Vol.9 No.1, 2015 | ✅ | ✅ |
+| 270 | 视觉与触觉输入如何左右牛仔裤评价 | The Influence of Visual and Tactile Inputs on Denim Jeans Evaluation | 奥斯穆德·拉赫曼 | IJDesign Vol.6 No.1, 2012 | ✅ | ✅ |
+| 271 | 饼干盒该有饼干味吗：产品设计中的气味实验 | Should Mary Smell Like Biscuit? Investigating Scents in Product Design | 赫克·D·S·吕登、亨德里克·N·J·希弗斯坦 | IJDesign Vol.3 No.3, 2009 | ✅ | ✅ |
+| 272 | 从气味到故事：气味记忆工具包的设计与评估 | From Smells to Stories: The Design and Evaluation of The Smell Memory Kit | 苏珊娜·卡马拉·莱雷特、瓦伦丁·维施 | IJDesign Vol.11 No.1, 2017 | ✅ | ✅ |
+| 273 | 旅游社交性与场所：设计的三个挑战 | Tourism Sociabilities and Place: Challenges and Opportunities for Design | Mads Bødker、David Browning | IJDesign Vol.7 No.2, 2013 | ✅ | ✅ |
+| 274 | 面向复杂情境的设计：驾驭关切之事 | Design for Complex Situations: Navigating ‘Matters of Concern’ | Nicholas Spencer、Mark Bailey | IJDesign Vol.14 No.3, 2020 | ✅ | ✅ |
+| 275 | 日常公共空间中的游击战：设计师的反思与启发 | Guerrilla Wars in Everyday Public Spaces: Reflections and Inspirations for Designers | Kin Wai Michael Siu | IJDesign Vol.1 No.1, 2007 | ✅ | ✅ |
+| 276 | 以设计协调社区合作：时间银行与志愿服务的整合 | Coordinating Community Cooperation: Integrating Timebanks and Nonprofit Volunteering by Design | John M. Carroll、Patrick C. Shih、Kyungsik Han、Jessica Kropczynski | IJDesign Vol.11 No.1, 2017 | ✅ | ✅ |
+| 277 | 设计管理者胜任力模型：韩国中层管理者案例 | A Competence Model for Design Managers: A Case Study of Middle Managers in Korea | Hyo-Jin Kang、Kyung-won Chung、Ki-Young Nam | IJDesign Vol.9 No.2, 2015 | ✅ | ✅ |
+| 278 | 环境不确定性下的时间基础战略与设计公司绩效 | Time-Based Strategy and Business Performance under Environmental Uncertainty: An Empirical Study of Design Firms in Taiwan | Tung-Jung Sung、Yi-Ta Lu、Shu-Shiuan Ho | IJDesign Vol.4 No.3, 2010 | ✅ | ✅ |
+| 279 | 工业设计与企业绩效关系的研究议程 | An Agenda for Research on the Relationships between Industrial Design and Performance | Marina Candi、Gerda Gemser | IJDesign Vol.4 No.3, 2010 | ✅ | ✅ |
+| 280 | 在不同创新实践中捕捉设计思维的价值 | Capturing the Value of Design Thinking in Different Innovation Practices | Maaike Kleinsmann、Rianne Valkenburg、Janneke Sluijs | IJDesign Vol.11 No.2, 2017 | ✅ | ✅ |
+| 281 | 让服装更耐久：从弃置理由到设计策略 | Making Clothing Last: A Design Approach for Reducing the Environmental Impacts | 基尔西·莱塔拉 Kirsi Laitala、卡斯珀·博克斯 Casper Boks、英贡·格里姆斯塔德·克莱普 Ingun Grimstad Klepp | IJDesign Vol.9 No.2, 2015 | ✅ | ✅ |
+| 282 | 以设计传递环保利他：绿色线索显著性 | Signaling Environmental Altruism through Design: The Role of Green Cue Prominence in Hybrid Cars | Jeongmin Lee、Bohee Jung、Wujin Chu | IJDesign Vol.9 No.2, 2015 | ✅ | ✅ |
+| 283 | Switch!：日常生活中的能源生态 | Switch! Energy Ecologies in Everyday Life | Ramia Mazé、Johan Redström | IJDesign Vol.2 No.3, 2008 | ✅ | ✅ |
+| 284 | 设计行为改变：行为问题—方案矩阵 | Designing Behaviour Change: A Behavioural Problem/Solution (BPS) Matrix | 菲利普·卡什 Philip Cash、普拉莫德·卡迪尔卡尔 Pramod Khadilkar、乔安娜·延森 Joanna Jensen、卡米拉·杜斯特迪希 Camilla Dusterdich、露丝·穆格 Ruth Mugge | IJDesign Vol.14 No.2, 2020 | ✅ | ✅ |
 
 ## 三、待补与后续
 
 - **待补 PDF（5 项）**：04（版权原因不补）、35（换更完整扫描源）、39—41（2025 年论文，需作者/期刊开放版本）。其余 259 项均已备 `original.pdf`。
-- **解析全文覆盖率**：264 项**全部**具备 `source.md`（2026-11-09 已把 01、02、08—10 五个早期条目的分章正文合并为单文件，不再依赖 `chapters/` 逐章查阅）。
+- **解析全文覆盖率**：284 项**全部**具备 `source.md`（2026-11-09 已把 01、02、08—10 五个早期条目的分章正文合并为单文件，不再依赖 `chapters/` 逐章查阅）。
 - **第三批（2026-11-06）**：62—80 为 IJDesign Vol.17—20 各期开放获取论文，81—84 为 Internet Archive 公版典籍（莱瑟比 1892、戴 1892、伊斯特莱克 1872、普金 1836），均含分析报告＋解析全文＋PDF。
 - **主题聚类建议**：可持续与材料（18、23、26、29、57、58）、体验与情绪（20、22、24、25、44、54）、社会与公共（21、27、31、42、46、47、59）、智能与交互（19、28、43、48、55、56）、方法与过程（30、51、52）、感官与具身（50、53）、装饰与纹样谱系（10、32—34、61）。
 - **查重规则**：新增文献前，先在第二节表格按"原文题名 + 作者"检索；同题不同版本按"版本注记"追加，不新建目录。
@@ -313,3 +333,4 @@
 | 2026-11-10 | 20 项 | 第十轮流水线（205—224）：20 篇 International Journal of Design 开放获取论文，主题成组——意义、隐喻与符号 4 篇（产品隐喻源选择的显著性与相关性、符号意义整合、人工物作为媒介、「智能家居像母亲」的产品隐喻风险）；无障碍与辅助产品 4 篇（假肢审美与恐怖谷、辅具作为消费品呈现的情境效应、智能手杖可用性与设计导则、视障公交服务设计复杂性）；社会设计与公共空间 4 篇（社会设计导论、乌托邦/分子式/社会学式社会设计、柬埔寨陶艺社区创意装置、香港地铁公共空间边界）；文化语境与在地设计 4 篇（马来西亚网站族群表征、博茨瓦纳后殖民产品解码、中国台湾原住民文化转译、中国台湾茶事社会互动设计）；智能产品、隐私与信任 4 篇（儿童—机器人互动社交属性、美国隐私设计启示、暗黑模式的思辨扮演、Y 世代博客信任因素）。**解析方式升级**：首次恢复并全程使用 MinerU API v4 云端 VLM 高精度解析（model_version=vlm、is_ocr=true，强制 OCR 并保留版面/表格/公式结构），20 篇全部成功；与 PDF 文本层做词集互校，F1 = 0.958—0.996（均值 0.978）；source.md 直接采用 VLM 还原稿，图片以 VLM 输出的图注保留。每条目含十一章中文结构分析、source.md、original.pdf 与 parse_report.json；97 条引文经脚本逐字回查全部可检索；查重同时用中文题名与英文原题两套基线，额外拦下 20 篇同文异名重复 |
 | 2026-11-11 | 20 项 | 第十一轮流水线（225—244）：20 篇 International Journal of Design 开放获取论文，主题成组——材料与物质性 4 篇（可供性作为材料潜能、计算机的材料属性策略、建筑材料评估中视觉的支配、非物质/不可见材料的中介）；体验、情绪与审美 4 篇（新颖性维度与审美偏好、婴儿图式可爱效应、交互设计美学的形式与表达、设计中的具身类型）；共创与参与式设计 4 篇（服务设计项目协同设计收益类型、共创项目十项设计选择框架、与本地伙伴共享设计能动性、中国乡村社区参与驱动共创）；服务设计与组织变革 3 篇（转译物达成组织变革平衡、服务中断的设计师式系统探究、复杂情境中的服务设计）＋设计管理 1 篇（小米创业设计管理能力）；设计管理与创新 2 篇（导航创新矩阵、创新金字塔分类）；行为改变与可持续 2 篇（行为设计中的方法使用、产品干预促进亲环境行为）。全程使用 MinerU API v4 云端 VLM 高精度解析（model_version=vlm、is_ocr=true，强制 OCR），20 篇全部成功；与 PDF 文本层词集互校 F1 = 0.946—0.995（均值 0.978）；引文逐字回查全部通过；入库前自检通过（244 目录无缺号、四件齐备、11 章节完整） |
 | 2026-11-12 | 20 项 | 第十二轮流水线（245—264）：20 篇 International Journal of Design 开放获取论文，主题成组——共情设计与用户理解 4 篇（共情形成罗盘、共情设计多视角系统分析、业界共情设计实践挑战、建构性设计研究中的多重可理解性）；智能产品与物联网 4 篇（支持反思性思维的物联网系统、智能物件系统设计、智能家居是必需还是幻想、智能产品服务系统设计特征）；服务设计方法与实施 4 篇（作为服务设计方式之一的Designing for Service、医疗场景可服务性评估、触点服务创新工具包、服务共创的障碍与使能因素）；材料与用户-材料关系 4 篇（RFID 作为设计材料、计算材料作为时尚材料、材料选择中的用户交互工具、用户-材料-产品关系与意义赋予）；健康与照护设计 2 篇（数字糖尿病实践设计概念、癌症照护的人本设计案例）；文化与跨文化设计 2 篇（Florence Broadhurst 收藏的文化挪用、混合理论映射文化框架转换）。全程使用 MinerU API v4 云端 VLM 高精度解析（model_version=vlm、is_ocr=true，强制 OCR），20 篇全部成功；与 PDF 文本层词集互校全部通过；引文逐字回查通过；入库前自检通过 |
+| 2026-11-12 | 20 项 | 第十三轮流水线（265—284）：20 篇 International Journal of Design 开放获取论文，主题成组——具身体验与现象学 4 篇（身体体验愉悦的现象学探究、具身交互中触摸陌生人的投入体验、产品视觉-触觉不一致体验的纵向研究、包装设计中的具身隐喻）；多感官材料与感知 4 篇（视觉预期对触觉感知的影响与表面纹理评估、视觉触觉输入对牛仔裤评价、产品设计中的气味研究、气味记忆工具包）；社会设计与公共空间 4 篇（旅游社交性与场所、面向复杂情境驾驭关切之事、日常公共空间游击战、时间银行与志愿服务的社区合作设计）；设计管理与创新战略 4 篇（韩国设计管理者胜任力模型、环境不确定性下的时间基础战略、工业设计与企业绩效关系研究议程、不同创新实践中设计思维价值）；可持续与行为改变 4 篇（服装耐久设计、混合动力车绿色线索环保利他信号、Switch 日常能源生态、行为问题-方案 BPS 矩阵）。全程使用 MinerU API v4 云端 VLM 高精度解析（model_version=vlm、is_ocr=true，强制 OCR），20 篇全部成功；与 PDF 文本层词集互校 F1 = 0.921—0.992（均值 0.973）；引文逐字回查全部通过；入库前自检通过（284 目录无缺号、四件齐备、11 章节完整） |
