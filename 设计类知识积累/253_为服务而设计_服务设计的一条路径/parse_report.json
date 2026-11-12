@@ -1,0 +1,15 @@
+{
+ "seq": 253,
+ "title": "Designing for Service as One Way of Designing Services",
+ "title_cn": "为服务而设计：服务设计的一条路径",
+ "authors": "露西·金贝尔（牛津大学赛德商学院）",
+ "source": "International Journal of Design, Vol.5 No.2, 2011｜开放获取",
+ "pages": 12,
+ "chars": 77469,
+ "chars_per_page": 6456,
+ "ocr_f1": 0.986,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "09.pdf",
+ "ingested": "2026-11-12"
+}

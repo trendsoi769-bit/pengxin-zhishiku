@@ -1,0 +1,15 @@
+{
+ "seq": 251,
+ "title": "Is Smart Home a Necessity or a Fantasy for the Mainstream User? A Study on Users' Expectations of Smart Household Appliances",
+ "title_cn": "智能家居是必需品还是幻想：主流用户的智能家电期待",
+ "authors": "阿伊库特·科什昆、居尔·卡内尔、伊迪尔·博斯坦（科奇大学—阿尔切利克创意产业研究中心）",
+ "source": "International Journal of Design, Vol.12 No.1, 2018, pp.7-20｜开放获取",
+ "pages": 14,
+ "chars": 72369,
+ "chars_per_page": 5169,
+ "ocr_f1": 0.956,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "07.pdf",
+ "ingested": "2026-11-12"
+}

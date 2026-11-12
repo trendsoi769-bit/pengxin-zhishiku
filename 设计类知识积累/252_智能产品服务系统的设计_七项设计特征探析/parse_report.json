@@ -1,0 +1,15 @@
+{
+ "seq": 252,
+ "title": "The Design of Smart Product-Service Systems (PSSs): An Exploration of Design Characteristics",
+ "title_cn": "智能产品服务系统的设计：七项设计特征探析",
+ "authors": "安娜·瓦伦西亚、露丝·穆赫、扬·P·L·斯霍尔曼斯、亨德里克·N·J·希弗斯坦（代尔夫特理工大学）",
+ "source": "International Journal of Design, Vol.9 No.1, 2015, pp.13-28｜开放获取",
+ "pages": 16,
+ "chars": 92580,
+ "chars_per_page": 5786,
+ "ocr_f1": 0.98,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "08.pdf",
+ "ingested": "2026-11-12"
+}

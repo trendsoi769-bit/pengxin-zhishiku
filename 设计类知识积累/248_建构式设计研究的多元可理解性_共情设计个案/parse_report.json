@@ -1,0 +1,15 @@
+{
+ "seq": 248,
+ "title": "Multiple Intelligibility in Constructive Design Research: The Case of Empathic Design",
+ "title_cn": "建构式设计研究的多元可理解性：共情设计个案",
+ "authors": "李贞珠（新加坡国立大学）、伊尔波·科斯基宁（新南威尔士大学）、杰克·惠伦（阿尔托大学）",
+ "source": "International Journal of Design, Vol.14 No.3, 2020｜开放获取",
+ "pages": 13,
+ "chars": 75193,
+ "chars_per_page": 5784,
+ "ocr_f1": 0.979,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "04.pdf",
+ "ingested": "2026-11-12"
+}

@@ -1,0 +1,15 @@
+{
+ "seq": 250,
+ "title": "Designing for Systems of Smart Things",
+ "title_cn": "为智能物体系而设计：物联网系统专辑导论",
+ "authors": "马蒂亚斯·芬克、贝里·埃根（埃因霍温理工大学）、许瑞君（台湾大学 IoX 中心）",
+ "source": "International Journal of Design, Vol.12 No.1, 2018, pp.1-5｜开放获取",
+ "pages": 5,
+ "chars": 29203,
+ "chars_per_page": 5841,
+ "ocr_f1": 0.988,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "06.pdf",
+ "ingested": "2026-11-12"
+}

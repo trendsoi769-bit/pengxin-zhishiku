@@ -1,0 +1,15 @@
+{
+ "seq": 246,
+ "title": "A Systematic Analysis of Mixed Perspectives in Empathic Design: Not One Perspective Encompasses All",
+ "title_cn": "混合视角：共情设计中的视角转换与视角簇",
+ "authors": "维娜·斯敏克、奥斯卡·托米科（埃因霍温理工大学）、科恩·范·图恩豪特（HAN 应用科学大学）",
+ "source": "International Journal of Design, Vol.10 No.2, 2016｜开放获取",
+ "pages": 18,
+ "chars": 96368,
+ "chars_per_page": 5354,
+ "ocr_f1": 0.957,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "02.pdf",
+ "ingested": "2026-11-12"
+}

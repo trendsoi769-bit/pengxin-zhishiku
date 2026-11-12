@@ -1,0 +1,15 @@
+{
+ "seq": 249,
+ "title": "Designing IoT Systems that Support Reflective Thinking: A Relational Approach",
+ "title_cn": "支持反思思维的物联网系统：一种关系性建模路径",
+ "authors": "马利赫·加贾尔加尔（都灵理工大学）、米凯尔·维贝里（于默奥大学）、埃里克·斯托尔特曼（印第安纳大学）",
+ "source": "International Journal of Design, Vol.12 No.1, 2018, pp.21-35｜开放获取",
+ "pages": 15,
+ "chars": 84383,
+ "chars_per_page": 5626,
+ "ocr_f1": 0.976,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "05.pdf",
+ "ingested": "2026-11-12"
+}

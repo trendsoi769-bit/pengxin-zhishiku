@@ -1,0 +1,15 @@
+{
+ "seq": 245,
+ "title": "A Comparison of Existing Frameworks Leading to an Empathic Formation Compass for Co-design",
+ "title_cn": "共情形成罗盘：既有框架比较与共创设计导航",
+ "authors": "维娜·斯敏克（WiEN's ontwerperschap／埃因霍温理工大学）、雅尼恩克·斯图尔姆（方提斯应用科学大学）、贝里·埃根（埃因霍温理工大学）",
+ "source": "International Journal of Design, Vol.13 No.3, 2019｜开放获取",
+ "pages": 16,
+ "chars": 86482,
+ "chars_per_page": 5405,
+ "ocr_f1": 0.951,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "01.pdf",
+ "ingested": "2026-11-12"
+}

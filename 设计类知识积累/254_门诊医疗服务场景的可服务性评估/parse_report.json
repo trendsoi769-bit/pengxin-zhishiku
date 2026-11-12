@@ -1,0 +1,15 @@
+{
+ "seq": 254,
+ "title": "Evaluating Serviceability of Healthcare Servicescapes: Service Design Perspective",
+ "title_cn": "门诊医疗服务场景的可服务性评估",
+ "authors": "李承海（普渡大学）",
+ "source": "International Journal of Design, Vol.5 No.2, 2011｜开放获取",
+ "pages": 11,
+ "chars": 60551,
+ "chars_per_page": 5505,
+ "ocr_f1": 0.986,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "10.pdf",
+ "ingested": "2026-11-12"
+}

@@ -1,0 +1,15 @@
+{
+ "seq": 247,
+ "title": "Challenges of Doing Empathic Design: Experiences from Industry",
+ "title_cn": "共情设计的落地困境：来自产业界的八项挑战",
+ "authors": "卡罗琳·E·波斯特玛（代尔夫特理工大学）、埃莉·兹瓦特克赖斯—佩尔格林、埃尔克·达门、杜佳（飞利浦研究院）",
+ "source": "International Journal of Design, Vol.6 No.1, 2012｜开放获取",
+ "pages": 12,
+ "chars": 63990,
+ "chars_per_page": 5332,
+ "ocr_f1": 0.976,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "03.pdf",
+ "ingested": "2026-11-12"
+}
