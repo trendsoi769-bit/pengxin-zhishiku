@@ -1,0 +1,15 @@
+{
+ "seq": 281,
+ "title": "Making Clothing Last: A Design Approach for Reducing the Environmental Impacts",
+ "title_cn": "让服装更耐久：从弃置理由到设计策略",
+ "authors": "基尔西·莱塔拉 Kirsi Laitala（挪威国家消费者研究所 SIFO／挪威科技大学 NTNU）、卡斯珀·博克斯 Casper Boks（挪威科技大学）、英贡·格里姆斯塔德·克莱普 Ingun Grimstad Klepp（挪威国家消费者研究所 SIFO）",
+ "source": "International Journal of Design, Vol.9 No.2, 2015｜开放获取",
+ "pages": 15,
+ "chars": 80785,
+ "chars_per_page": 5386,
+ "ocr_f1": 0.987,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "17.pdf",
+ "ingested": "2026-11-12"
+}

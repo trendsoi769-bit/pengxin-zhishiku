@@ -1,0 +1,15 @@
+{
+ "seq": 277,
+ "title": "A Competence Model for Design Managers: A Case Study of Middle Managers in Korea",
+ "title_cn": "设计管理者胜任力模型：韩国中层管理者案例",
+ "authors": "Hyo-Jin Kang、Kyung-won Chung、Ki-Young Nam（韩国科学技术院工业设计系）",
+ "source": "International Journal of Design, Vol.9 No.2, 2015｜开放获取",
+ "pages": 19,
+ "chars": 86272,
+ "chars_per_page": 4541,
+ "ocr_f1": 0.921,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "13.pdf",
+ "ingested": "2026-11-12"
+}

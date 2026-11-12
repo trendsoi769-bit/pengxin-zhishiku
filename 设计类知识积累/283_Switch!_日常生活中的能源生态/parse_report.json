@@ -1,0 +1,15 @@
+{
+ "seq": 283,
+ "title": "Switch! Energy Ecologies in Everyday Life",
+ "title_cn": "Switch!：日常生活中的能源生态",
+ "authors": "Ramia Mazé、Johan Redström（瑞典交互研究所 Interactive Institute）",
+ "source": "International Journal of Design, Vol.2 No.3, 2008｜开放获取",
+ "pages": 16,
+ "chars": 83310,
+ "chars_per_page": 5207,
+ "ocr_f1": 0.978,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "19.pdf",
+ "ingested": "2026-11-12"
+}

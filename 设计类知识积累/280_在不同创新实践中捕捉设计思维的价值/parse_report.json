@@ -1,0 +1,15 @@
+{
+ "seq": 280,
+ "title": "Capturing the Value of Design Thinking in Different Innovation Practices",
+ "title_cn": "在不同创新实践中捕捉设计思维的价值",
+ "authors": "Maaike Kleinsmann（代尔夫特理工大学工业设计工程学院）、Rianne Valkenburg（埃因霍温理工大学创新实验室）、Janneke Sluijs（海牙应用科学大学设计师式创新研究组）",
+ "source": "International Journal of Design, Vol.11 No.2, 2017｜开放获取",
+ "pages": 16,
+ "chars": 84414,
+ "chars_per_page": 5276,
+ "ocr_f1": 0.954,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "16.pdf",
+ "ingested": "2026-11-12"
+}

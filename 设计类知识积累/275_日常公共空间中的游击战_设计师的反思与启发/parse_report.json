@@ -1,0 +1,15 @@
+{
+ "seq": 275,
+ "title": "Guerrilla Wars in Everyday Public Spaces: Reflections and Inspirations for Designers",
+ "title_cn": "日常公共空间中的游击战：设计师的反思与启发",
+ "authors": "Kin Wai Michael Siu（香港理工大学）",
+ "source": "International Journal of Design, Vol.1 No.1, 2007｜开放获取",
+ "pages": 20,
+ "chars": 77699,
+ "chars_per_page": 3885,
+ "ocr_f1": 0.961,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "11.pdf",
+ "ingested": "2026-11-12"
+}
