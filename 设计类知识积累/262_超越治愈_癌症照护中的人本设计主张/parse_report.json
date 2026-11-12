@@ -1,0 +1,15 @@
+{
+ "seq": 262,
+ "title": "Thinking beyond the Cure: A Case for Human-Centered Design in Cancer Care",
+ "title_cn": "超越治愈：癌症照护中的人本设计主张",
+ "authors": "塔拉·穆拉尼、海伦娜·佩特松、图夫韦·尼霍尔姆、埃里克·斯托尔特曼/Tara Mullaney, Helena Pettersson, Tufve Nyholm, Erik Stolterman（于默奥大学、北兰大学医院、印第安纳大学）",
+ "source": "International Journal of Design, Vol.6 No.3, 2012, pp.27-39｜开放获取",
+ "pages": 13,
+ "chars": 76491,
+ "chars_per_page": 5884,
+ "ocr_f1": 0.974,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "18.pdf",
+ "ingested": "2026-11-12"
+}

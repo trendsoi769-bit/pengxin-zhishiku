@@ -1,0 +1,15 @@
+{
+ "seq": 255,
+ "title": "Service Innovation Through Touch-points: Development of an Innovation Toolkit for the First Stages of New Service Development",
+ "title_cn": "以触点驱动的服务创新：新服务开发前端的创新工具包",
+ "authors": "西蒙·克拉特沃西（挪威奥斯陆建筑与设计学院）",
+ "source": "International Journal of Design, Vol.5 No.2, 2011｜开放获取",
+ "pages": 14,
+ "chars": 75963,
+ "chars_per_page": 5426,
+ "ocr_f1": 0.984,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "11.pdf",
+ "ingested": "2026-11-12"
+}

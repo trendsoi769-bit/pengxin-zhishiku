@@ -1,0 +1,15 @@
+{
+ "seq": 257,
+ "title": "Conceptual Designing and Technology: Short-Range RFID as Design Material",
+ "title_cn": "概念设计与技术：短距 RFID 作为设计材料",
+ "authors": "谢蒂尔·诺德比（Kjetil Nordby，奥斯陆建筑与设计学院）",
+ "source": "International Journal of Design, Vol.4 No.1, 2010｜开放获取",
+ "pages": 16,
+ "chars": 75252,
+ "chars_per_page": 4703,
+ "ocr_f1": 0.982,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "13.pdf",
+ "ingested": "2026-11-12"
+}

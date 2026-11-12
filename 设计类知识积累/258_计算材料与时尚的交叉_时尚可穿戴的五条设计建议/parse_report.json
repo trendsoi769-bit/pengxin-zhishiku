@@ -1,0 +1,15 @@
+{
+ "seq": 258,
+ "title": "Exploring Computational Materials for Fashion: Recommendations for Designing Fashionable Wearables",
+ "title_cn": "计算材料与时尚的交叉：时尚可穿戴的五条设计建议",
+ "authors": "恰拉尔·根奇、奥乌兹·图兰·布鲁克、塞伊达·伊纳尔·耶尔马兹、凯末尔·詹、奥乌兹汉·厄兹詹（科奇大学—阿塞利克创意产业研究中心等）",
+ "source": "International Journal of Design, Vol.12 No.3, 2018｜开放获取",
+ "pages": 19,
+ "chars": 101270,
+ "chars_per_page": 5330,
+ "ocr_f1": 0.966,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "14.pdf",
+ "ingested": "2026-11-12"
+}

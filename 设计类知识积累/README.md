@@ -13,10 +13,10 @@
 | 分类 | 序号 | 数量 |
 |---|---|---|
 | 设计经典著作（19 世纪—20 世纪初，公有领域） | 01—04、08—10、12—17、32—38、60—61、81—84、97—104、117—124、141—144 | 46 |
-| 设计史与设计研究论文（开放获取） | 05—07、11、18—31、39—59、62—80、85—96、105—116、125—140、145—204、205—224、225—244 | 198 |
-| **合计** | 01—244 | **244** |
+| 设计史与设计研究论文（开放获取） | 05—07、11、18—31、39—59、62—80、85—96、105—116、125—140、145—204、205—224、225—244、245—264 | 218 |
+| **合计** | 01—264 | **264** |
 
-- 已有 PDF 源文件的条目：**239 / 244**（除 04、35、39—41 外全部齐备；04 卢斯《装饰与罪恶》因现代译本版权不收录 PDF，35《两条道路》取得扫描件仅 21 页且缺正文、待换源，39—41 为 2025 年新刊论文）；01—04、08—10、32、34—41 为分章正文＋全文文本（无 PDF，其中 01、02、08—10 已把分章正文合并为 source.md）
+- 已有 PDF 源文件的条目：**259 / 264**（除 04、35、39—41 外全部齐备；04 卢斯《装饰与罪恶》因现代译本版权不收录 PDF，35《两条道路》取得扫描件仅 21 页且缺正文、待换源，39—41 为 2025 年新刊论文）；01—04、08—10、32、34—41 为分章正文＋全文文本（无 PDF，其中 01、02、08—10 已把分章正文合并为 source.md）
 
 ## 二、文献清单（按序号）
 
@@ -266,11 +266,31 @@
 | 242 | 创新金字塔：产品设计领域创新现象的分类 | The Innovation Pyramid: A Categorization of the Innovation Phenomenon in the Product-design Field | 露西娅·兰皮诺 | IJDesign Vol.5 No.1, 2011 | ✅ | ✅ |
 | 243 | 行为设计中的方法使用：用什么、怎么用与为什么 | Method Use in Behavioural Design: What, How, and Why? | 菲利普·卡什、谢妮娅·瓦莱斯·加蒙迪、伊达·埃克斯特伦、亚普·达尔赫伊森 | IJDesign Vol.16 No.1, 2022 | ✅ | ✅ |
 | 244 | 产品干预的属性：促进亲环境行为的框架与即时反应 | Understanding the Attributes of Product Intervention for the Promotion of Pro-Environmental Behavior: A Framework and Its Effect on Immediate User Reactions | Minjung Sohn、Tek-Jin Nam | IJDesign Vol.9 No.2, 2015 | ✅ | ✅ |
+| 245 | 共情形成罗盘：既有框架比较与共创设计导航 | A Comparison of Existing Frameworks Leading to an Empathic Formation Compass for Co-design | 维娜·斯敏克、雅尼恩克·斯图尔姆、贝里·埃根 | IJDesign Vol.13 No.3, 2019 | ✅ | ✅ |
+| 246 | 混合视角：共情设计中的视角转换与视角簇 | A Systematic Analysis of Mixed Perspectives in Empathic Design: Not One Perspective Encompasses All | 维娜·斯敏克、奥斯卡·托米科、科恩·范·图恩豪特 | IJDesign Vol.10 No.2, 2016 | ✅ | ✅ |
+| 247 | 共情设计的落地困境：来自产业界的八项挑战 | Challenges of Doing Empathic Design: Experiences from Industry | 卡罗琳·E·波斯特玛、埃莉·兹瓦特克赖斯—佩尔格林、埃尔克·达门、杜佳 | IJDesign Vol.6 No.1, 2012 | ✅ | ✅ |
+| 248 | 建构式设计研究的多元可理解性：共情设计个案 | Multiple Intelligibility in Constructive Design Research: The Case of Empathic Design | 李贞珠、伊尔波·科斯基宁、杰克·惠伦 | IJDesign Vol.14 No.3, 2020 | ✅ | ✅ |
+| 249 | 支持反思思维的物联网系统：一种关系性建模路径 | Designing IoT Systems that Support Reflective Thinking: A Relational Approach | 马利赫·加贾尔加尔、米凯尔·维贝里、埃里克·斯托尔特曼 | IJDesign Vol.12 No.1, 2018 | ✅ | ✅ |
+| 250 | 为智能物体系而设计：物联网系统专辑导论 | Designing for Systems of Smart Things | 马蒂亚斯·芬克、贝里·埃根、许瑞君 | IJDesign Vol.12 No.1, 2018 | ✅ | ✅ |
+| 251 | 智能家居是必需品还是幻想：主流用户的智能家电期待 | Is Smart Home a Necessity or a Fantasy for the Mainstream User? A Study on Users' Expectations of Smart Household Appliances | 阿伊库特·科什昆、居尔·卡内尔、伊迪尔·博斯坦 | IJDesign Vol.12 No.1, 2018 | ✅ | ✅ |
+| 252 | 智能产品服务系统的设计：七项设计特征探析 | The Design of Smart Product-Service Systems (PSSs): An Exploration of Design Characteristics | 安娜·瓦伦西亚、露丝·穆赫、扬·P·L·斯霍尔曼斯、亨德里克·N·J·希弗斯坦 | IJDesign Vol.9 No.1, 2015 | ✅ | ✅ |
+| 253 | 为服务而设计：服务设计的一条路径 | Designing for Service as One Way of Designing Services | 露西·金贝尔 | IJDesign Vol.5 No.2, 2011 | ✅ | ✅ |
+| 254 | 门诊医疗服务场景的可服务性评估 | Evaluating Serviceability of Healthcare Servicescapes: Service Design Perspective | 李承海 | IJDesign Vol.5 No.2, 2011 | ✅ | ✅ |
+| 255 | 以触点驱动的服务创新：新服务开发前端的创新工具包 | Service Innovation Through Touch-points: Development of an Innovation Toolkit for the First Stages of New Service Development | 西蒙·克拉特沃西 | IJDesign Vol.5 No.2, 2011 | ✅ | ✅ |
+| 256 | 服务共创的障碍与使能因素 | The Barriers and Enablers of Co-design for Services | 安蒂·皮里宁 | IJDesign Vol.10 No.3, 2016 | ✅ | ✅ |
+| 257 | 概念设计与技术：短距 RFID 作为设计材料 | Conceptual Designing and Technology: Short-Range RFID as Design Material | 谢蒂尔·诺德比 | IJDesign Vol.4 No.1, 2010 | ✅ | ✅ |
+| 258 | 计算材料与时尚的交叉：时尚可穿戴的五条设计建议 | Exploring Computational Materials for Fashion: Recommendations for Designing Fashionable Wearables | 恰拉尔·根奇、奥乌兹·图兰·布鲁克、塞伊达·伊纳尔·耶尔马兹、凯末尔·詹、奥乌兹汉·厄兹詹 | IJDesign Vol.12 No.3, 2018 | ✅ | ✅ |
+| 259 | 产品选材中的用户交互：MiPS 三件套工具 | Materials in Products Selection: Tools for Including User-Interaction in Materials Selection | 伊尔瑟·范凯斯特伦、彼得·扬·斯塔珀斯、斯赫夫·德布鲁因 | IJDesign Vol.1 No.3, 2007 | ✅ | ✅ |
+| 260 | 用户—材料—产品关系中的意义归因 | User-Material-Product Interrelationships in Attributing Meanings | 埃尔文·卡拉纳、保罗·海克特 | IJDesign Vol.4 No.3, 2010 | ✅ | ✅ |
+| 261 | 数字糖尿病实践的设计概念：探索、分享与伪装 | Design Concepts for Digital Diabetes Practice: Design to Explore, Share, and Camouflage Chronic Illness | 安妮·玛丽·坎斯特鲁普/Anne Marie Kanstrup | IJDesign Vol.8 No.3, 2014 | ✅ | ✅ |
+| 262 | 超越治愈：癌症照护中的人本设计主张 | Thinking beyond the Cure: A Case for Human-Centered Design in Cancer Care | 塔拉·穆拉尼、海伦娜·佩特松、图夫韦·尼霍尔姆、埃里克·斯托尔特曼/Tara Mullaney, Helena Pettersson, Tufve Nyholm, Erik Stolterman | IJDesign Vol.6 No.3, 2012 | ✅ | ✅ |
+| 263 | 想象东方：布罗德赫斯特壁纸集的文化挪用 | Imagining the Orient: Cultural Appropriation in the Florence Broadhurst Collection | 维姬·卡拉米纳斯/Vicki Karaminas | IJDesign Vol.1 No.2, 2007 | ✅ | ✅ |
+| 264 | 以融合理论绘制交互设计中的文化框架转换 | Mapping Cultural Frame Shifting in Interaction Design with Blending Theory | 托马斯·马克森、彼得·加尔·克罗/Thomas Markussen, Peter Gall Krogh | IJDesign Vol.2 No.2, 2008 | ✅ | ✅ |
 
 ## 三、待补与后续
 
-- **待补 PDF（5 项）**：04（版权原因不补）、35（换更完整扫描源）、39—41（2025 年论文，需作者/期刊开放版本）。其余 239 项均已备 `original.pdf`。
-- **解析全文覆盖率**：244 项**全部**具备 `source.md`（2026-11-09 已把 01、02、08—10 五个早期条目的分章正文合并为单文件，不再依赖 `chapters/` 逐章查阅）。
+- **待补 PDF（5 项）**：04（版权原因不补）、35（换更完整扫描源）、39—41（2025 年论文，需作者/期刊开放版本）。其余 259 项均已备 `original.pdf`。
+- **解析全文覆盖率**：264 项**全部**具备 `source.md`（2026-11-09 已把 01、02、08—10 五个早期条目的分章正文合并为单文件，不再依赖 `chapters/` 逐章查阅）。
 - **第三批（2026-11-06）**：62—80 为 IJDesign Vol.17—20 各期开放获取论文，81—84 为 Internet Archive 公版典籍（莱瑟比 1892、戴 1892、伊斯特莱克 1872、普金 1836），均含分析报告＋解析全文＋PDF。
 - **主题聚类建议**：可持续与材料（18、23、26、29、57、58）、体验与情绪（20、22、24、25、44、54）、社会与公共（21、27、31、42、46、47、59）、智能与交互（19、28、43、48、55、56）、方法与过程（30、51、52）、感官与具身（50、53）、装饰与纹样谱系（10、32—34、61）。
 - **查重规则**：新增文献前，先在第二节表格按"原文题名 + 作者"检索；同题不同版本按"版本注记"追加，不新建目录。
@@ -292,3 +312,4 @@
 | 2026-11-09 | 20 项 | 第九轮流水线（185—204）：20 篇 International Journal of Design 开放获取论文，主题成组——服务设计与社会系统 4 篇（尊严原则、权力素养、社会结构作为材料、系统变革落地）；材料与材料驱动设计 4 篇（未定型智能复合材料体验原型、表面瑕疵、毡制协商、菌丝体活体材料）；参与式设计与公众参与 4 篇（跨域转译、柬埔寨边缘群体、于默奥食品储藏室、参与的主体间性）；设计伦理与政治 4 篇（社会价值整合、责任设计普及障碍、乌托邦设计遗产、性别规范视觉化）；设计认识论与方法 4 篇（设计实践的建筑、设计问责、日常设计、探究的工具）。每条目含十一章中文结构分析、source.md 解析全文、original.pdf 与 parse_report.json；版面感知双栏还原＋RapidOCR 双重复核（2 页抽检 F1 0.932—0.990、4 页分段整页 OCR F1 0.918—0.991，20 篇均值 0.967；低分页集中在图表密集页）；入库前脚本自检通过（四件齐备、11 章节完整、引文逐字可回查、卷期年份与 PDF 页脚一致）。同一轮把 01、02、08—10 的 `chapters/` 合并为 `source.md`，全库解析全文覆盖率达 204/204 |
 | 2026-11-10 | 20 项 | 第十轮流水线（205—224）：20 篇 International Journal of Design 开放获取论文，主题成组——意义、隐喻与符号 4 篇（产品隐喻源选择的显著性与相关性、符号意义整合、人工物作为媒介、「智能家居像母亲」的产品隐喻风险）；无障碍与辅助产品 4 篇（假肢审美与恐怖谷、辅具作为消费品呈现的情境效应、智能手杖可用性与设计导则、视障公交服务设计复杂性）；社会设计与公共空间 4 篇（社会设计导论、乌托邦/分子式/社会学式社会设计、柬埔寨陶艺社区创意装置、香港地铁公共空间边界）；文化语境与在地设计 4 篇（马来西亚网站族群表征、博茨瓦纳后殖民产品解码、中国台湾原住民文化转译、中国台湾茶事社会互动设计）；智能产品、隐私与信任 4 篇（儿童—机器人互动社交属性、美国隐私设计启示、暗黑模式的思辨扮演、Y 世代博客信任因素）。**解析方式升级**：首次恢复并全程使用 MinerU API v4 云端 VLM 高精度解析（model_version=vlm、is_ocr=true，强制 OCR 并保留版面/表格/公式结构），20 篇全部成功；与 PDF 文本层做词集互校，F1 = 0.958—0.996（均值 0.978）；source.md 直接采用 VLM 还原稿，图片以 VLM 输出的图注保留。每条目含十一章中文结构分析、source.md、original.pdf 与 parse_report.json；97 条引文经脚本逐字回查全部可检索；查重同时用中文题名与英文原题两套基线，额外拦下 20 篇同文异名重复 |
 | 2026-11-11 | 20 项 | 第十一轮流水线（225—244）：20 篇 International Journal of Design 开放获取论文，主题成组——材料与物质性 4 篇（可供性作为材料潜能、计算机的材料属性策略、建筑材料评估中视觉的支配、非物质/不可见材料的中介）；体验、情绪与审美 4 篇（新颖性维度与审美偏好、婴儿图式可爱效应、交互设计美学的形式与表达、设计中的具身类型）；共创与参与式设计 4 篇（服务设计项目协同设计收益类型、共创项目十项设计选择框架、与本地伙伴共享设计能动性、中国乡村社区参与驱动共创）；服务设计与组织变革 3 篇（转译物达成组织变革平衡、服务中断的设计师式系统探究、复杂情境中的服务设计）＋设计管理 1 篇（小米创业设计管理能力）；设计管理与创新 2 篇（导航创新矩阵、创新金字塔分类）；行为改变与可持续 2 篇（行为设计中的方法使用、产品干预促进亲环境行为）。全程使用 MinerU API v4 云端 VLM 高精度解析（model_version=vlm、is_ocr=true，强制 OCR），20 篇全部成功；与 PDF 文本层词集互校 F1 = 0.946—0.995（均值 0.978）；引文逐字回查全部通过；入库前自检通过（244 目录无缺号、四件齐备、11 章节完整） |
+| 2026-11-12 | 20 项 | 第十二轮流水线（245—264）：20 篇 International Journal of Design 开放获取论文，主题成组——共情设计与用户理解 4 篇（共情形成罗盘、共情设计多视角系统分析、业界共情设计实践挑战、建构性设计研究中的多重可理解性）；智能产品与物联网 4 篇（支持反思性思维的物联网系统、智能物件系统设计、智能家居是必需还是幻想、智能产品服务系统设计特征）；服务设计方法与实施 4 篇（作为服务设计方式之一的Designing for Service、医疗场景可服务性评估、触点服务创新工具包、服务共创的障碍与使能因素）；材料与用户-材料关系 4 篇（RFID 作为设计材料、计算材料作为时尚材料、材料选择中的用户交互工具、用户-材料-产品关系与意义赋予）；健康与照护设计 2 篇（数字糖尿病实践设计概念、癌症照护的人本设计案例）；文化与跨文化设计 2 篇（Florence Broadhurst 收藏的文化挪用、混合理论映射文化框架转换）。全程使用 MinerU API v4 云端 VLM 高精度解析（model_version=vlm、is_ocr=true，强制 OCR），20 篇全部成功；与 PDF 文本层词集互校全部通过；引文逐字回查通过；入库前自检通过 |
