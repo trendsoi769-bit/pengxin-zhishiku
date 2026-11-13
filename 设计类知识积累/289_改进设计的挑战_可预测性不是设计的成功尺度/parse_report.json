@@ -1,0 +1,15 @@
+{
+ "seq": 289,
+ "title": "The Challenge of Improving Designing",
+ "title_cn": "改进设计的挑战：可预测性不是设计的成功尺度",
+ "authors": "Erik Stolterman（印第安纳大学伯明顿分校）",
+ "source": "International Journal of Design, Vol.15 No.1, 2021｜开放获取",
+ "pages": 10,
+ "chars": 67395,
+ "chars_per_page": 6740,
+ "ocr_f1": 0.981,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "05.pdf",
+ "ingested": "2026-11-13"
+}

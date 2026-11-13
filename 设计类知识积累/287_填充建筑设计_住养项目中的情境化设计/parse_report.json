@@ -1,0 +1,15 @@
+{
+ "seq": 287,
+ "title": "Populating Architectural Design: Introducing Scenario-Based Design in Residential Care Projects",
+ "title_cn": "填充建筑设计：住养项目中的情境化设计",
+ "authors": "Valerie van der Linden、Ann Heylighen（鲁汶大学）、Hua Dong（拉夫堡大学／同济大学）",
+ "source": "International Journal of Design, Vol.13 No.1, 2019｜开放获取",
+ "pages": 16,
+ "chars": 80836,
+ "chars_per_page": 5052,
+ "ocr_f1": 0.962,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "03.pdf",
+ "ingested": "2026-11-13"
+}

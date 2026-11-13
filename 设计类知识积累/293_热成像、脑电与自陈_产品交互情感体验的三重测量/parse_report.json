@@ -1,0 +1,15 @@
+{
+ "seq": 293,
+ "title": "Comparing Thermographic, EEG, and Subjective Measures of Affective Experience During Simulated Product Interactions",
+ "title_cn": "热成像、脑电与自陈：产品交互情感体验的三重测量",
+ "authors": "肖恩·詹金斯（斯旺西城市大学）、雷蒙德·布朗（斯旺西城市大学）、尼尔·拉特福德（安格利亚鲁斯金大学）",
+ "source": "International Journal of Design, Vol.3 No.2, 2009｜开放获取",
+ "pages": 13,
+ "chars": 56854,
+ "chars_per_page": 4373,
+ "ocr_f1": 0.959,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "09.pdf",
+ "ingested": "2026-11-13"
+}

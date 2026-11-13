@@ -1,0 +1,15 @@
+{
+ "seq": 285,
+ "title": "Designing Tactful Objects for Sensitive Settings: A Case Study on Families Dealing with Childhood Cancer",
+ "title_cn": "有分寸的物：儿童癌症家庭的敏感情境设计",
+ "authors": "Patrizia D'Olivo（代尔夫特理工大学）、Kelly L. A. van Bindsbergen（玛克西玛公主儿童肿瘤中心）、Marco C. Rozendaal（代尔夫特理工大学）等",
+ "source": "International Journal of Design, Vol.14 No.2, 2020｜开放获取",
+ "pages": 22,
+ "chars": 97411,
+ "chars_per_page": 4428,
+ "ocr_f1": 0.976,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "01.pdf",
+ "ingested": "2026-11-13"
+}

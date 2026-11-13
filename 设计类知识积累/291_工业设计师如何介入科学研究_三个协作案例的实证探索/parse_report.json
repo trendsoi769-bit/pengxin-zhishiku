@@ -1,0 +1,15 @@
+{
+ "seq": 291,
+ "title": "Exploring How Industrial Designers Can Contribute to Scientific Research",
+ "title_cn": "工业设计师如何介入科学研究：三个协作案例的实证探索",
+ "authors": "Alex Driver、Carlos Peralta、James Moultrie（剑桥大学制造研究所）",
+ "source": "International Journal of Design, Vol.5 No.1, 2011｜开放获取",
+ "pages": 12,
+ "chars": 61129,
+ "chars_per_page": 5094,
+ "ocr_f1": 0.979,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "07.pdf",
+ "ingested": "2026-11-13"
+}

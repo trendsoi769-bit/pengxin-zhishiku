@@ -1,0 +1,15 @@
+{
+ "seq": 288,
+ "title": "Using Phenomenological Hermeneutics to Gain Understanding of Stakeholders in Healthcare Contexts",
+ "title_cn": "以现象学解释学理解医疗情境中的利益相关者",
+ "authors": "Marikken Høiseth、Martina M. Keitsch（挪威科技大学产品设计系）",
+ "source": "International Journal of Design, Vol.9 No.3, 2015｜开放获取",
+ "pages": 13,
+ "chars": 78422,
+ "chars_per_page": 6032,
+ "ocr_f1": 0.983,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "04.pdf",
+ "ingested": "2026-11-13"
+}

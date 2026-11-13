@@ -1,0 +1,15 @@
+{
+ "seq": 292,
+ "title": "How to Rate 100 Visual Stimuli Efficiently",
+ "title_cn": "如何高效评定 100 个视觉刺激：两种计算机化评分法",
+ "authors": "Yaliang Chuang、Lin-Lin Chen（台湾科技大学）",
+ "source": "International Journal of Design, Vol.2 No.1, 2008｜开放获取",
+ "pages": 13,
+ "chars": 61095,
+ "chars_per_page": 4700,
+ "ocr_f1": 0.97,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "08.pdf",
+ "ingested": "2026-11-13"
+}

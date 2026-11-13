@@ -1,0 +1,15 @@
+{
+ "seq": 286,
+ "title": "Designing for Cervical Cancer Screening in Rural Nicaragua: A Case Study in the Informal Emergence of Complex Human-Centered Service Design",
+ "title_cn": "为乡村宫颈癌筛查而设计：HCD 的自发涌现",
+ "authors": "Julia Kramer（密歇根大学）、Vivek Rao、Alice M. Agogino（加州大学伯克利分校）",
+ "source": "International Journal of Design, Vol.16 No.2, 2022｜开放获取",
+ "pages": 17,
+ "chars": 86062,
+ "chars_per_page": 5062,
+ "ocr_f1": 0.986,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "02.pdf",
+ "ingested": "2026-11-13"
+}

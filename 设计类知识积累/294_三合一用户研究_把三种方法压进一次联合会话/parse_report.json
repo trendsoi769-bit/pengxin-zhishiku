@@ -1,0 +1,15 @@
+{
+ "seq": 294,
+ "title": "Three-in-One User Study for Focused Collaboration",
+ "title_cn": "三合一用户研究：把三种方法压进一次联合会话",
+ "authors": "特尔卡·凯诺宁（新加坡国立大学）、韦萨·耶斯科（Vesavisio）、图利·马特尔麦基（赫尔辛基艺术与设计大学）",
+ "source": "International Journal of Design, Vol.2 No.1, 2008｜开放获取",
+ "pages": 10,
+ "chars": 48308,
+ "chars_per_page": 4831,
+ "ocr_f1": 0.967,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "10.pdf",
+ "ingested": "2026-11-13"
+}
