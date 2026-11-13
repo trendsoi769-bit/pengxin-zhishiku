@@ -13,10 +13,10 @@
 | 分类 | 序号 | 数量 |
 |---|---|---|
 | 设计经典著作（19 世纪—20 世纪初，公有领域） | 01—04、08—10、12—17、32—38、60—61、81—84、97—104、117—124、141—144 | 46 |
-| 设计史与设计研究论文（开放获取） | 05—07、11、18—31、39—59、62—80、85—96、105—116、125—140、145—204、205—224、225—244、245—264、265—284 | 238 |
-| **合计** | 01—284 | **284** |
+| 设计史与设计研究论文（开放获取） | 05—07、11、18—31、39—59、62—80、85—96、105—116、125—140、145—204、205—224、225—244、245—264、265—284、285—304 | 258 |
+| **合计** | 01—304 | **304** |
 
-- 已有 PDF 源文件的条目：**279 / 284**（除 04、35、39—41 外全部齐备；04 卢斯《装饰与罪恶》因现代译本版权不收录 PDF，35《两条道路》取得扫描件仅 21 页且缺正文、待换源，39—41 为 2025 年新刊论文）；01—04、08—10、32、34—41 为分章正文＋全文文本（无 PDF，其中 01、02、08—10 已把分章正文合并为 source.md）
+- 已有 PDF 源文件的条目：**299 / 304**（除 04、35、39—41 外全部齐备；04 卢斯《装饰与罪恶》因现代译本版权不收录 PDF，35《两条道路》取得扫描件仅 21 页且缺正文、待换源，39—41 为 2025 年新刊论文）；01—04、08—10、32、34—41 为分章正文＋全文文本（无 PDF，其中 01、02、08—10 已把分章正文合并为 source.md）
 
 ## 二、文献清单（按序号）
 
@@ -306,11 +306,31 @@
 | 282 | 以设计传递环保利他：绿色线索显著性 | Signaling Environmental Altruism through Design: The Role of Green Cue Prominence in Hybrid Cars | Jeongmin Lee、Bohee Jung、Wujin Chu | IJDesign Vol.9 No.2, 2015 | ✅ | ✅ |
 | 283 | Switch!：日常生活中的能源生态 | Switch! Energy Ecologies in Everyday Life | Ramia Mazé、Johan Redström | IJDesign Vol.2 No.3, 2008 | ✅ | ✅ |
 | 284 | 设计行为改变：行为问题—方案矩阵 | Designing Behaviour Change: A Behavioural Problem/Solution (BPS) Matrix | 菲利普·卡什 Philip Cash、普拉莫德·卡迪尔卡尔 Pramod Khadilkar、乔安娜·延森 Joanna Jensen、卡米拉·杜斯特迪希 Camilla Dusterdich、露丝·穆格 Ruth Mugge | IJDesign Vol.14 No.2, 2020 | ✅ | ✅ |
+| 285 | 有分寸的物：儿童癌症家庭的敏感情境设计 | Designing Tactful Objects for Sensitive Settings: A Case Study on Families Dealing with Childhood Cancer | Patrizia D'Olivo、Kelly L. A. van Bindsbergen、Marco C. Rozendaal等 | IJDesign Vol.14 No.2, 2020 | ✅ | ✅ |
+| 286 | 为乡村宫颈癌筛查而设计：HCD 的自发涌现 | Designing for Cervical Cancer Screening in Rural Nicaragua: A Case Study in the Informal Emergence of Complex Human-Centered Service Design | Julia Kramer、Vivek Rao、Alice M. Agogino | IJDesign Vol.16 No.2, 2022 | ✅ | ✅ |
+| 287 | 填充建筑设计：住养项目中的情境化设计 | Populating Architectural Design: Introducing Scenario-Based Design in Residential Care Projects | Valerie van der Linden、Ann Heylighen、Hua Dong | IJDesign Vol.13 No.1, 2019 | ✅ | ✅ |
+| 288 | 以现象学解释学理解医疗情境中的利益相关者 | Using Phenomenological Hermeneutics to Gain Understanding of Stakeholders in Healthcare Contexts | Marikken Høiseth、Martina M. Keitsch | IJDesign Vol.9 No.3, 2015 | ✅ | ✅ |
+| 289 | 改进设计的挑战：可预测性不是设计的成功尺度 | The Challenge of Improving Designing | Erik Stolterman | IJDesign Vol.15 No.1, 2021 | ✅ | ✅ |
+| 290 | 未言明的贡献：艺术探究如何滋养跨学科研究 | Unstated Contributions: How Artistic Inquiry Can Inform Interdisciplinary Research | Chris Rust | IJDesign Vol.1 No.3, 2007 | ✅ | ✅ |
+| 291 | 工业设计师如何介入科学研究：三个协作案例的实证探索 | Exploring How Industrial Designers Can Contribute to Scientific Research | Alex Driver、Carlos Peralta、James Moultrie | IJDesign Vol.5 No.1, 2011 | ✅ | ✅ |
+| 292 | 如何高效评定 100 个视觉刺激：两种计算机化评分法 | How to Rate 100 Visual Stimuli Efficiently | Yaliang Chuang、Lin-Lin Chen | IJDesign Vol.2 No.1, 2008 | ✅ | ✅ |
+| 293 | 热成像、脑电与自陈：产品交互情感体验的三重测量 | Comparing Thermographic, EEG, and Subjective Measures of Affective Experience During Simulated Product Interactions | 肖恩·詹金斯、雷蒙德·布朗、尼尔·拉特福德 | IJDesign Vol.3 No.2, 2009 | ✅ | ✅ |
+| 294 | 三合一用户研究：把三种方法压进一次联合会话 | Three-in-One User Study for Focused Collaboration | 特尔卡·凯诺宁、韦萨·耶斯科、图利·马特尔麦基 | IJDesign Vol.2 No.1, 2008 | ✅ | ✅ |
+| 295 | 记忆探针：以珍爱之物的使用痕迹追问回溯体验 | Memory Probes: Exploring Retrospective User Experience Through Traces of Use on Cherished Objects | Wenn-Chieh Tsai、Elise van den Hoven | IJDesign Vol.12 No.3, 2018 | ✅ | ✅ |
+| 296 | 建构格栅法：以个人构念测量设计中的文化差异 | The Repertory Grid Technique as a Method for the Study of Cultural Differences | 奥斯卡·托米科、埃万耶洛斯·卡拉帕诺斯、皮埃尔·莱维、水谷七海、山中敏正 | IJDesign Vol.3 No.3, 2009 | ✅ | ✅ |
+| 297 | 网页地图缩放与平移操作的可用性评测 | A Usability Evaluation of Web Map Zoom and Pan Functions | Manlai You、Chun-wen Chen、Hantsai Liu、Hsuan Lin | IJDesign Vol.1 No.1, 2007 | ✅ | ✅ |
+| 298 | 导航动画：屏幕界面中的时间、空间与运动 | Navimation: Exploring Time, Space & Motion in the Design of Screen-based Interfaces | 约恩·奥拉夫·H·艾克内斯、安德鲁·莫里森 | IJDesign Vol.4 No.1, 2010 | ✅ | ✅ |
+| 299 | 小屏幕双任务中 RSVP 显示设计的视觉绩效 | Effects of RSVP Display Design on Visual Performance in Accomplishing Dual Tasks with Small Screens | Chien-Hsiung Chen、Yu-Hung Chien | IJDesign Vol.1 No.1, 2007 | ✅ | ✅ |
+| 300 | 当心那道缝：增强现实数据可视化的混合演示 | Watch that Seam! Designing Hybrid Presentations with Data Visualisation in Augmented Reality | 安德烈亚·布拉沃、安雅·M·迈尔、菲利普·J·卡什 | IJDesign Vol.15 No.2, 2021 | ✅ | ✅ |
+| 301 | 儿童身体活动促进的设计策略：游戏景观视角 | Design Strategies for Promoting Young Children's Physical Activity: A Playscapes Perspective | 布德韦因·布恩、马尔科·C·罗森达尔、玛丽·M·范登赫费尔-艾布林克、扬亚普·范德内特、马丁·范格罗特尔、彼得·扬·斯塔珀斯 | IJDesign Vol.14 No.3, 2020 | ✅ | ✅ |
+| 302 | 空间可供性、适应反应与自闭症儿童的感知统合 | Space Affordances, Adaptive Responses and Sensory Integration by Autistic Children | 帕拉米塔·阿特莫迪维乔 | IJDesign Vol.8 No.3, 2014 | ✅ | ✅ |
+| 303 | 老年人身体活动的动机画像与行为改变策略 | Identifying a Motivational Profile for Older Adults Towards Increased Physical Activity | 卡莱因·A·法尔克、彼得·洛维、于贝尔·科内利斯、庄雅量、托马斯·维瑟、Pearl Pu、卢元 | IJDesign Vol.15 No.1, 2021 | ✅ | ✅ |
+| 304 | 老年人使用产品说明书的动机、模式与即兴策略 | Older Adults' Motivations, Patterns, and Improvised Strategies of Using Product Manuals | Wang-Chin Tsai、Wendy A. Rogers、Chang-Franw Lee | IJDesign Vol.6 No.2, 2012 | ✅ | ✅ |
 
 ## 三、待补与后续
 
-- **待补 PDF（5 项）**：04（版权原因不补）、35（换更完整扫描源）、39—41（2025 年论文，需作者/期刊开放版本）。其余 259 项均已备 `original.pdf`。
-- **解析全文覆盖率**：284 项**全部**具备 `source.md`（2026-11-09 已把 01、02、08—10 五个早期条目的分章正文合并为单文件，不再依赖 `chapters/` 逐章查阅）。
+- **待补 PDF（5 项）**：04（版权原因不补）、35（换更完整扫描源）、39—41（2025 年论文，需作者/期刊开放版本）。其余 279 项均已备 `original.pdf`。
+- **解析全文覆盖率**：304 项**全部**具备 `source.md`（2026-11-09 已把 01、02、08—10 五个早期条目的分章正文合并为单文件，不再依赖 `chapters/` 逐章查阅）。
 - **第三批（2026-11-06）**：62—80 为 IJDesign Vol.17—20 各期开放获取论文，81—84 为 Internet Archive 公版典籍（莱瑟比 1892、戴 1892、伊斯特莱克 1872、普金 1836），均含分析报告＋解析全文＋PDF。
 - **主题聚类建议**：可持续与材料（18、23、26、29、57、58）、体验与情绪（20、22、24、25、44、54）、社会与公共（21、27、31、42、46、47、59）、智能与交互（19、28、43、48、55、56）、方法与过程（30、51、52）、感官与具身（50、53）、装饰与纹样谱系（10、32—34、61）。
 - **查重规则**：新增文献前，先在第二节表格按"原文题名 + 作者"检索；同题不同版本按"版本注记"追加，不新建目录。
@@ -334,3 +354,4 @@
 | 2026-11-11 | 20 项 | 第十一轮流水线（225—244）：20 篇 International Journal of Design 开放获取论文，主题成组——材料与物质性 4 篇（可供性作为材料潜能、计算机的材料属性策略、建筑材料评估中视觉的支配、非物质/不可见材料的中介）；体验、情绪与审美 4 篇（新颖性维度与审美偏好、婴儿图式可爱效应、交互设计美学的形式与表达、设计中的具身类型）；共创与参与式设计 4 篇（服务设计项目协同设计收益类型、共创项目十项设计选择框架、与本地伙伴共享设计能动性、中国乡村社区参与驱动共创）；服务设计与组织变革 3 篇（转译物达成组织变革平衡、服务中断的设计师式系统探究、复杂情境中的服务设计）＋设计管理 1 篇（小米创业设计管理能力）；设计管理与创新 2 篇（导航创新矩阵、创新金字塔分类）；行为改变与可持续 2 篇（行为设计中的方法使用、产品干预促进亲环境行为）。全程使用 MinerU API v4 云端 VLM 高精度解析（model_version=vlm、is_ocr=true，强制 OCR），20 篇全部成功；与 PDF 文本层词集互校 F1 = 0.946—0.995（均值 0.978）；引文逐字回查全部通过；入库前自检通过（244 目录无缺号、四件齐备、11 章节完整） |
 | 2026-11-12 | 20 项 | 第十二轮流水线（245—264）：20 篇 International Journal of Design 开放获取论文，主题成组——共情设计与用户理解 4 篇（共情形成罗盘、共情设计多视角系统分析、业界共情设计实践挑战、建构性设计研究中的多重可理解性）；智能产品与物联网 4 篇（支持反思性思维的物联网系统、智能物件系统设计、智能家居是必需还是幻想、智能产品服务系统设计特征）；服务设计方法与实施 4 篇（作为服务设计方式之一的Designing for Service、医疗场景可服务性评估、触点服务创新工具包、服务共创的障碍与使能因素）；材料与用户-材料关系 4 篇（RFID 作为设计材料、计算材料作为时尚材料、材料选择中的用户交互工具、用户-材料-产品关系与意义赋予）；健康与照护设计 2 篇（数字糖尿病实践设计概念、癌症照护的人本设计案例）；文化与跨文化设计 2 篇（Florence Broadhurst 收藏的文化挪用、混合理论映射文化框架转换）。全程使用 MinerU API v4 云端 VLM 高精度解析（model_version=vlm、is_ocr=true，强制 OCR），20 篇全部成功；与 PDF 文本层词集互校全部通过；引文逐字回查通过；入库前自检通过 |
 | 2026-11-12 | 20 项 | 第十三轮流水线（265—284）：20 篇 International Journal of Design 开放获取论文，主题成组——具身体验与现象学 4 篇（身体体验愉悦的现象学探究、具身交互中触摸陌生人的投入体验、产品视觉-触觉不一致体验的纵向研究、包装设计中的具身隐喻）；多感官材料与感知 4 篇（视觉预期对触觉感知的影响与表面纹理评估、视觉触觉输入对牛仔裤评价、产品设计中的气味研究、气味记忆工具包）；社会设计与公共空间 4 篇（旅游社交性与场所、面向复杂情境驾驭关切之事、日常公共空间游击战、时间银行与志愿服务的社区合作设计）；设计管理与创新战略 4 篇（韩国设计管理者胜任力模型、环境不确定性下的时间基础战略、工业设计与企业绩效关系研究议程、不同创新实践中设计思维价值）；可持续与行为改变 4 篇（服装耐久设计、混合动力车绿色线索环保利他信号、Switch 日常能源生态、行为问题-方案 BPS 矩阵）。全程使用 MinerU API v4 云端 VLM 高精度解析（model_version=vlm、is_ocr=true，强制 OCR），20 篇全部成功；与 PDF 文本层词集互校 F1 = 0.921—0.992（均值 0.973）；引文逐字回查全部通过；入库前自检通过（284 目录无缺号、四件齐备、11 章节完整） |
+| 2026-11-13 | 20 项 | 第十四轮流水线（285—304）：20 篇 International Journal of Design 开放获取论文，主题成组——医疗与照护场景的设计 4 篇（儿童癌症家庭的「得体物」设计、尼加拉瓜乡村宫颈癌筛查中 HCD 的自发涌现、住养项目中的情境化建筑设计、以现象学解释学理解医疗利益相关者）；设计研究方法与学科反思 4 篇（改进设计的挑战与可预测性批判、艺术探究对跨学科研究的未言明贡献、工业设计师介入科学研究的三个协作案例、100 个视觉刺激的高效评定法）；用户体验的测量与评价 4 篇（热成像/脑电/自陈三重情感测量、三合一联合会话式用户研究、以珍爱之物使用痕迹为线索的记忆探针、建构格栅法测文化差异）；屏幕界面与交互设计 4 篇（网页地图缩放平移可用性、导航动画的时间空间与运动、小屏幕双任务下的 RSVP 显示、增强现实数据可视化的混合演示）；儿童·老龄与身体多样性 4 篇（游戏景观视角下幼儿身体活动促进、自闭症儿童的空间可供性与感知统合、老年人身体活动动机画像、老年人使用产品说明书的即兴策略）。全程使用 MinerU API v4 云端 VLM 高精度解析（model_version=vlm、is_ocr=true，强制 OCR），20 篇全部成功；与 PDF 文本层词集互校 F1 = 0.954—0.986（均值 0.973）；引文逐字回查全部通过；入库前自检通过（304 目录无缺号、四件齐备、11 章节完整） |

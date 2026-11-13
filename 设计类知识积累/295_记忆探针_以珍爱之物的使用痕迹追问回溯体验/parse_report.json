@@ -1,0 +1,15 @@
+{
+ "seq": 295,
+ "title": "Memory Probes: Exploring Retrospective User Experience Through Traces of Use on Cherished Objects",
+ "title_cn": "记忆探针：以珍爱之物的使用痕迹追问回溯体验",
+ "authors": "Wenn-Chieh Tsai（悉尼科技大学／台湾大学）、Elise van den Hoven（悉尼科技大学／埃因霍温理工大学）",
+ "source": "International Journal of Design, Vol.12 No.3, 2018｜开放获取",
+ "pages": 16,
+ "chars": 84097,
+ "chars_per_page": 5256,
+ "ocr_f1": 0.985,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "11.pdf",
+ "ingested": "2026-11-13"
+}

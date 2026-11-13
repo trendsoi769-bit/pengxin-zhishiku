@@ -1,0 +1,15 @@
+{
+ "seq": 297,
+ "title": "A Usability Evaluation of Web Map Zoom and Pan Functions",
+ "title_cn": "网页地图缩放与平移操作的可用性评测",
+ "authors": "Manlai You、Chun-wen Chen、Hantsai Liu、Hsuan Lin（云林科技大学）",
+ "source": "International Journal of Design, Vol.1 No.1, 2007｜开放获取",
+ "pages": 11,
+ "chars": 54095,
+ "chars_per_page": 4918,
+ "ocr_f1": 0.976,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "13.pdf",
+ "ingested": "2026-11-13"
+}

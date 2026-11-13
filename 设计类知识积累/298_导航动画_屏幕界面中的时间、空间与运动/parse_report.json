@@ -1,0 +1,15 @@
+{
+ "seq": 298,
+ "title": "Navimation: Exploring Time, Space & Motion in the Design of Screen-based Interfaces",
+ "title_cn": "导航动画：屏幕界面中的时间、空间与运动",
+ "authors": "约恩·奥拉夫·H·艾克内斯、安德鲁·莫里森（奥斯陆建筑与设计学院设计研究所）",
+ "source": "International Journal of Design, Vol.4 No.1, 2010｜开放获取",
+ "pages": 16,
+ "chars": 72584,
+ "chars_per_page": 4536,
+ "ocr_f1": 0.982,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "14.pdf",
+ "ingested": "2026-11-13"
+}
