@@ -1,0 +1,15 @@
+{
+ "seq": 301,
+ "title": "Design Strategies for Promoting Young Children's Physical Activity: A Playscapes Perspective",
+ "title_cn": "儿童身体活动促进的设计策略：游戏景观视角",
+ "authors": "布德韦因·布恩、马尔科·C·罗森达尔、玛丽·M·范登赫费尔-艾布林克、扬亚普·范德内特、马丁·范格罗特尔、彼得·扬·斯塔珀斯（代尔夫特理工大学、玛克西玛公主儿童肿瘤中心、乌得勒支大学医学中心）",
+ "source": "International Journal of Design, Vol.14 No.3, 2020｜开放获取",
+ "pages": 18,
+ "chars": 89477,
+ "chars_per_page": 4971,
+ "ocr_f1": 0.976,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "17.pdf",
+ "ingested": "2026-11-13"
+}

@@ -1,0 +1,15 @@
+{
+ "seq": 303,
+ "title": "Identifying a Motivational Profile for Older Adults Towards Increased Physical Activity",
+ "title_cn": "老年人身体活动的动机画像与行为改变策略",
+ "authors": "卡莱因·A·法尔克、彼得·洛维、于贝尔·科内利斯、庄雅量、托马斯·维瑟、Pearl Pu、卢元（埃因霍温理工大学、飞利浦设计、Ontmoet & Groet 基金会、洛桑联邦理工学院）",
+ "source": "International Journal of Design, Vol.15 No.1, 2021｜开放获取",
+ "pages": 16,
+ "chars": 79681,
+ "chars_per_page": 4980,
+ "ocr_f1": 0.978,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "19.pdf",
+ "ingested": "2026-11-13"
+}

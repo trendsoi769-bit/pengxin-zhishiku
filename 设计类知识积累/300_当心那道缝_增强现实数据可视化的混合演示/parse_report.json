@@ -1,0 +1,15 @@
+{
+ "seq": 300,
+ "title": "Watch that Seam! Designing Hybrid Presentations with Data Visualisation in Augmented Reality",
+ "title_cn": "当心那道缝：增强现实数据可视化的混合演示",
+ "authors": "安德烈亚·布拉沃、安雅·M·迈尔、菲利普·J·卡什（丹麦技术大学管理系）",
+ "source": "International Journal of Design, Vol.15 No.2, 2021｜开放获取",
+ "pages": 15,
+ "chars": 79944,
+ "chars_per_page": 5330,
+ "ocr_f1": 0.976,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "16.pdf",
+ "ingested": "2026-11-13"
+}

@@ -1,0 +1,15 @@
+{
+ "seq": 302,
+ "title": "Space Affordances, Adaptive Responses and Sensory Integration by Autistic Children",
+ "title_cn": "空间可供性、适应反应与自闭症儿童的感知统合",
+ "authors": "帕拉米塔·阿特莫迪维乔（印度尼西亚大学工程学院建筑系）",
+ "source": "International Journal of Design, Vol.8 No.3, 2014｜开放获取",
+ "pages": 14,
+ "chars": 65816,
+ "chars_per_page": 4701,
+ "ocr_f1": 0.964,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "18.pdf",
+ "ingested": "2026-11-13"
+}
