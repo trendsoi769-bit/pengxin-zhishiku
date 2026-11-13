@@ -58,11 +58,36 @@
 - 想升级，需要把设计前置到产品定义阶段，用"意义"而非"造型"来组织开发。
 - 毕业设计若研究本土设计产业，这篇的框架与语料方法可直接借用。
 
-## 九、延伸与关联
+## 九、原文摘录
+
+> In the past decade, among the various design utilization levels, usage innovation appeared to be dominant, followed by aesthetic innovation.
+>
+> —— 在过去十年中，各类设计运用层级里，使用创新似乎占主导，其次是美学创新。
+
+> Results showed that in Chinese markets, consumers evaluated products from Chinese brands more positively than the international ones on all four dimensions (i.e., aesthetics, usage, meaning, and typological).
+>
+> —— 结果显示，在中国市场，消费者在全部四个维度（美学、使用、意义、类型）上对来自中国品牌的产品评价都比国际品牌更正面。
+
+> In terms of the meaning and typological dimensions and overall evaluation, however, leading Chinese brands fall behind leading international brands.
+>
+> —— 然而在意义与类型两个维度以及总体评价上，领先的中国品牌落后于领先的国际品牌。
+
+> Although award-winning products suggest companies’ effective usage of design, it does not reflect the general design utilization performance of the majority of Chinese firms.
+>
+> —— 尽管获奖产品表明企业有效运用了设计，但它并不反映中国大多数企业总体的设计运用表现。
+
+## 十、与库内文献的关系
 
 - 与 Verganti《Design-Driven Innovation》、Rampino 的金字塔原文构成一条线。
 - 与 de Bont 关于"中国是战略设计师的天堂还是坟墓"的讨论可对读。
 
-## 十、解析与来源
+## 十一、局限与延伸
+
+- 研究一以 iF 与 Reddot 2010—2020 年 4484 件中国获奖产品的评委评语为语料，作者明确承认获奖只代表"the highest design performance"，不能代表中国大多数中小企业；同时 iF、Reddot 的获奖率约 30%，评语本身经过奖项话语过滤。
+- 研究二样本为中国一、二线城市 114 名消费者与荷兰 103 名消费者，仅四类产品（手机、扫地机器人、电视、洗衣机），且产品信息中明示国别，测到的是设计评价与国家来源（COO）效应的混合。
+- 中国样本的全面偏正面结果，作者自己归因于消费者民族中心主义与既有品牌使用经验（华为、小米、OPPO、vivo 占中国智能机市场 80% 以上），故不能据此判定设计本身更具竞争力；荷兰样本亦只代表西欧一个市场。
+- 作者列出的未决问题包括：改用含商业价值的奖项（如 IDEA）、隐藏国别信息做盲评、扩展到享乐型与高技术型品类、以及从有形产品转向服务设计（如 TikTok、Trainpal），说明现有结论尚未覆盖这些边界。
+
+## 附：解析与来源
 
 PDF 文本层抽取，14/16 页双栏按阅读顺序重排；参考文献完整保留。全文见 `source.md`。

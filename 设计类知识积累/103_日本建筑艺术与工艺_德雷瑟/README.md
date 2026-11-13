@@ -58,12 +58,37 @@
 - 传统工艺的现代化，不要先改纹样，先改**工序组织**与**品质标准**。
 - 本书是 19 世纪日本工艺的一手图像与工序记录，可作研究资料。
 
-## 九、延伸与关联
+## 九、原文摘录
+
+> An architect and ornamentist by profession, and having knowledge of many manufacturing processes, I went to Japan to observe what an ordinary visitor would naturally pass unnoticed.
+>
+> —— 我以建筑师与装饰家的职业身份、并具备多种制造工艺的知识前往日本，专门观察普通访客自然会忽略的东西。
+
+> Many will be surprised when I say that as yet the English public know almost nothing, and even our architects very little, of Japanese architecture.
+>
+> —— 我若说英国公众至今对日本建筑几乎一无所知、连我们的建筑师也所知甚少，许多人会感到惊讶。
+
+> Both the railing and the gate are of massive stone ; but they are mere copies in the harder material of a simple wood construction.
+>
+> —— 栏杆与大门都用厚重的石材，但它们不过是用更硬的材料照抄一种简单的木构做法。
+
+> Happily for Japan the personal pride of a workman is as great as that of any of our artists or our sculptors.
+>
+> —— 对日本而言幸运的是，一名工匠的个人自尊，与我们任何一位艺术家或雕塑家相比都不逊色。
+
+## 十、与库内文献的关系
 
 - 与 99 号德雷瑟《装饰设计的艺术》同作者对读：一本立理论，一本给现场证据。
 - 与 16 号《日本陶瓷艺术》（Audsley & Bowes）、104 号《日本装饰艺术》构成"19 世纪英国看日本工艺"三部曲。
 - 与 95 号《灯心草编织》：两者都在讨论工艺如何在现代市场中存活。
 
-## 十、解析与来源
+## 十一、局限与延伸
+
+- 考察为 1876–77 年、由日本政府接待并给予特权（进入平时不许欧洲人踏入的殿堂），行程集中于横滨、东京、京都、大阪、奈良，地方村落作坊与新兴工厂覆盖很少，样本带有明显的官方引导性。
+- 全书把日本装饰的"精细"归因于宗教教义与气候影响，属作者本人的目的论解释，对家元制度、师徒传承、行会与订货结构缺乏实证，因而"宗教—工艺"的因果链无法验证。
+- 作者自陈无彩色插图，而佛寺与漆器之美主要靠色彩与光泽呈现，图像证据先天不足；工艺章的木刻插图说明也有大量 OCR 残损，须对照 original.pdf。
+- 关于分工的记述在不同作坊间彼此矛盾（窑场中一人从拉坯到装饰一手包办，另一些行业则工序细分），说明观察样本不均，据此得出的"分工保证品质"结论只适用于部分门类；游记部分的家常见闻（旅馆失火、能剧、市集）可读性强但不可作工艺数据。
+
+## 附：解析与来源
 
 扫描本无文本层，采用 **IA 官方 OCR 全文 + 本地 RapidOCR 抽样复核**（3 页）。游记部分可读性好，工艺章的插图说明需对照 `original.pdf`。

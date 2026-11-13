@@ -57,11 +57,36 @@
 - 复购率不等于依恋；依恋的指标是"坏了想修、旧了不换"。
 - 可持续设计提案里，"情感耐久性（emotional durability）"可以作为一条独立的设计要求写进 brief。
 
-## 九、延伸与关联
+## 九、原文摘录
+
+> We define the degree of consumer-product attachment as the strength of the emotional bond a consumer experiences with a durable product.
+>
+> —— 我们把消费者—产品依恋程度定义为消费者对某件耐用品所体验到的情感联结强度。
+
+> In the present study, we develop a scale to measure consumer-product attachment, and we identify and measure seven possible determinants of attachment: enjoyment, memories to persons, places, and events, support of self-identity, life vision, utility, reliability, and market value.
+>
+> —— 本研究开发了一份测量消费者—产品依恋的量表，并识别与测量了七个可能的依恋前因：愉悦、对人物与地点事件的记忆、自我认同支持、生活愿景、实用性、可靠性与市场价值。
+
+> Hence, the degree of attachment is most closely linked to the extent to which a product is irreplaceable.
+>
+> —— 因此，依恋程度与“这件产品在多大程度上不可替代”关联最为紧密。
+
+> The present outcomes suggest that a strategy based on the accumulation of memories is the most promising for increasing attachment in the long term.
+>
+> —— 本研究结果表明，以记忆累积为基础的设计策略，是长期提升依恋最有希望的一条路径。
+
+## 十、与库内文献的关系
 
 - 与 Mugge 等人的"产品依恋与产品个性化"研究、以及" emotionally durable design"（Chapman）构成一条线。
 - 本库 91 号（新手/专家设计师行为）提供过程侧证据，可与本文的"结果侧"测量互补。
 
-## 十、解析与来源
+## 十一、局限与延伸
+
+- 样本为荷兰某地住户样本框中新招募的 200 人，回收 161 份（回应率 80.5%，男性占 64%，平均 51 岁），且限定灯、钟、车、饰物四类耐用品，每类仅 38—44 人，分品类结论的统计功效有限。
+- 被试须从“当前仍拥有”的物件中挑选，被珍视的产品因留存更久、更易入样而被过度抽中，作者自承可能高估了普通耐用品的依恋水平。
+- 横断面设计把“拥有时长”当作自变量，样本中新钟表与旧车缺席，20 年以上组与 1 年以内组的差异只是相关；依恋随年限的 U 形曲线很可能混入幸存者偏差而非真实的时间效应。
+- 自我延展量表经 CFA 净化后仅存 3 题（α=0.71），life vision 因地板效应（89% 均值≤2）被判无效，四面向自我的理论模型只得到部分支持；依恋与不可替代性的 φ 高达 0.86，二者的区分效度本身也值得追问。
+
+## 附：解析与来源
 
 PDF 文本层抽取，11/13 页判为双栏并按阅读顺序重排；附录量表完整保留。全文见 `source.md`。

@@ -57,11 +57,37 @@
 - 图案设计可用"三灰度检验"：若压成黑白仍成立，色彩才不会救场失败。
 - 本书图版可作为包装、织物、陶瓷贴花的直接素材（公有领域）。
 
-## 九、延伸与关联
+## 九、原文摘录
+
+> The subjects are all faithfully copied from the originals, and produced by the process most calculated to retain their spirit, all reductions having been made by photography.
+>
+> —— 所有题材均据原作忠实复制，并采用最能保留其精神的方法制作，全部缩制均通过摄影完成。
+
+> The very essence of decorative art is the power of conventionalizing nature, while retaining all the spirit and feeling of the object represented, and this is where the Japanese especially excel.
+>
+> —— 装饰艺术的真正本质，是把自然程式化的能力，同时保留所表现对象的精神与感受——而这正是日本人尤为擅长之处。
+
+> A Japanese house exhibited in its simple apartments, a refinement and simplicity in marked contrast to that discordant style which is so offensive to the eye in most of our European rooms.
+>
+> —— 日本住宅在其简素的房间里呈现出一种精致与单纯，与欧洲大多数房间那种刺目的不协调风格形成鲜明对照。
+
+> It is in this manner that the Japanese bear the palm from the Chinese, supplying, by natural taste, the elegance and imagination which their prosaic masters lack.
+>
+> —— 日本人正是以这种方式胜过中国人：以天生的品味，补足了他们那些平庸的师长所缺乏的优雅与想象。
+
+## 十、与库内文献的关系
 
 - 与 97 号《中国装饰纹样图例》对读，可清晰看出 19 世纪英国对中、日装饰的差异化接受。
 - 与 101 号雷德格雷夫《设计手册》并读，可见"设计教育改革"与"异域素材引入"是同一场运动的两面。
 
-## 十、解析与来源
+## 十一、局限与延伸
+
+- 导论依据的是二手文献与居日友人的通信（Bousquet、Adams、Anderson、Franks 等），作者自陈“making no claim to literary ability”、成书于“the spare hours taken from professional work”，日本艺术史脉络（如早期全然承袭中国）多沿袭当时欧洲通说。
+- 评价尺度是双重的：他以“judged by a European standard”判定日本作品在形、比例、结构上“incorrect”，随即又以“装饰艺术不容绝对写实”为其辩护，两套标准并存，使褒贬难以一致。
+- 图版经摄影缩制，作者相信此法能“retain their spirit”，但缩尺与单色复制恰好抹掉了他反复强调的材质差异——金箔的层次、漆面的地色、织物的丝光，在这些复制品里都不可见。
+- 分类导论按工艺门类（建筑、雕刻、绘画、漆、瓷、织物、金属、珐琅）展开，各门类篇幅悬殊，漆与陶瓷得到细读，织物与金属多止于描述，所谓“语法随材料而变”并未在每一门类上兑现。
+- 写作时日本已开始“follow European teachings”，作者对此仅表惋惜，未把明治初年的制度变迁纳入分析，全书因而是对“开国前日本”的静态切片。
+
+## 附：解析与来源
 
 扫描本无文本层，采用 **IA 官方 OCR 全文 + 本地 RapidOCR 抽样复核**（3 页抽样，识别正常）。因图版密集，OCR 在版式说明处有错行，正文导论部分可读性良好。引用图版请以 `original.pdf` 为准。

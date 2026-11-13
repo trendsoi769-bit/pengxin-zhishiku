@@ -56,12 +56,37 @@
 - 教学／自学：把本书当"临摹题库"，按时期做系列抄绘，是训练形式敏感度的有效路径。
 - 注意局限：只有形式没有语境，必须配合社会史与工艺史阅读。
 
-## 九、延伸与关联
+## 九、原文摘录
+
+> The Gothic Ornament never overgrows or conceals the tectonic superstructure, but, on the contrary, is specially employed to supplement and complete the impression of the Form in a harmonic manner.
+>
+> —— 哥特装饰从不蔓生、也不遮掩其构造性上部结构，恰恰相反，它被专门用来以和谐的方式补足并完成对形式的印象。
+
+> Each country sought the models for its own ornamentation in its own Fauna and Flora, and each style had certain plants and animals which it preferred to all others.
+>
+> —— 每个国家都从自身的动植物志中寻找装饰的母题，每一种风格都有它格外偏爱的某些植物与动物。
+
+> The Prehistoric and the Primitive Ornaments may be said to be purely geometric ones, the artists of the time rising very seldom to such heights as to try and imitate in their work the figures of men, animals, or plants.
+>
+> —— 史前与原始装饰可以说是纯几何的，当时的匠人极少达到敢于在作品中模仿人、动物或植物形象的高度。
+
+> The locality, therefore, where a certain article has been discovered cannot by any means be accepted as the country of its origin.
+>
+> —— 因此，某件物品的出土地点绝不能径直当作它的原产国。
+
+## 十、与库内文献的关系
 
 - 与 102 号拉西内《多彩装饰》：一为形制编年，一为色彩图典，合起来接近完整的 19 世纪装饰知识库。
 - 与 101 号雷德格雷夫《设计手册》配合：原则 + 图库，正是南肯辛顿体系的两件套。
 - 与 10 号琼斯《装饰的语法》比较：琼斯要立"法则"，斯佩尔茨只做"编目"。
 
-## 十、解析与来源
+## 十一、局限与延伸
+
+- 全书是图版陈列而非论证：作者自陈插图只收"确属该时期生产"的实物，却未逐图交代断代依据，读者无法核验某件标本为何被归入某一风格。
+- "风格是一个时代的产物，而非一个民族的产物"这一核心假设，把风格归因于时代精神，难以解释同一时期的地方差异、宫廷与民间差异，以及刻意复古的现象。
+- 分期止于 19 世纪帝国风格，现代主义之后的装饰不在框架内；1906 年英文版为照顾英语读者增补英美殖民时期实例，选样因而偏重建筑装饰、家具与锻铁，织物、陶瓷、金工比例偏低。
+- 图版为线描重绘，原件的材料质感与色彩全部丢失，故本书能支持"形制与母题"研究，不能支持色彩史或工艺技术研究；书名页与目录的 OCR 误识（如 300 误作 ;<>,,）也影响版本核对。
+
+## 附：解析与来源
 
 扫描本无文本层，采用 **IA 官方 OCR 全文 + 本地 RapidOCR 抽样复核**（3 页）。712 页中图版占多数，OCR 主要覆盖目录与说明；图版编号可检索，纹样内容须查 `original.pdf`。

@@ -57,11 +57,36 @@
 - 别把"高级感"当作普适目标：同一个形式在不同群体里可能意味着"疏离"或"廉价"。
 - 系列化产品应共享可识别的风格维度，而不是共享装饰元素。
 
-## 九、延伸与关联
+## 九、原文摘录
+
+> In a quantitative study with over 400 people and 200 products in 10 product categories, we have demonstrated how design preferences across product categories are related to people’s education level and age bracket.
+>
+> —— 在一项涵盖 10 个产品品类、200 件产品、400 多人的定量研究中，我们展示了跨品类的设计偏好如何与人们的教育水平和年龄段相关。
+
+> Taste can thus be seen as a way for people to signal and enforce social distinctions that cannot be accounted for by evolutionary factors.
+>
+> —— 因此，品味可以被看作人们标示并强化社会区隔的一种方式，而这些区隔无法用进化因素解释。
+
+> In this article, we have argued that such a disinterested view of style is problematic, and we have taken the position that cross-category design styles should be identified on the basis of social distinctions in people’s design preferences.
+>
+> —— 本文主张这种"无涉利害"的风格观是有问题的，并采取这样的立场：跨品类设计风格应当依据人们设计偏好中的社会区隔来识别。
+
+> It follows that an analysis of cross-category design styles is likely to lead to different conclusions in other countries and/or other periods.
+>
+> —— 由此推论，跨品类设计风格的分析在其他国家和／或其他时期很可能得出不同结论。
+
+## 十、与库内文献的关系
 
 - 与 Bourdieu《区分》、以及"产品语义学（product semantics）"研究互补：前者讲社会，后者讲认知。
 - 本库 93 号（外观属性识别）提供"个体感知"侧的证据，本文提供"群体区隔"侧的解释。
 
-## 十、解析与来源
+## 十一、局限与延伸
+
+- 样本为荷兰消费者 458 人（在 375 人面板基础上补抽高学历年长者与低学历年轻人），刺激是白底网页上的孤立产品图，品牌线索被抹除、使用情境被剥离，作者自承这种呈现方式"cannot show how cross-category design styles are related to the broader lifestyles of people"。
+- 只纳入年龄与教育两个区隔变量，性别因荷兰是性别差异最小的国家之一而影响微弱；作者提示在性别差异更显著的国家，该变量可能更强，故结论的社会结构解释力有明确的文化边界。
+- 七个风格由 14 名设计专家在四场工作坊中解读四张海报归纳而成，属专家编码而非消费者直接命名；作者承认风格归属"is a matter of degree"，同一产品可同时是多个风格的例子，并非互斥分类。
+- 定量部分只检验了 200 件产品中 129 件的组间差异，风格归纳又依赖"每组最高 16—17 件"的人为截取，样本产品清单与截取规则共同决定了能发现哪些风格。
+
+## 附：解析与来源
 
 PDF 文本层抽取，10/12 页双栏按阅读顺序重排。全文见 `source.md`。

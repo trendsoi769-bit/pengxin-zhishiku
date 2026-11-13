@@ -56,11 +56,37 @@
 - 评估 AI 产品可用"四问"：能否看见？能否理解？能否反驳？能否得到人工复核？
 - 毕业设计若做算法伦理，这篇提供了可直接落地的设计框架。
 
-## 九、延伸与关联
+## 九、原文摘录
+
+> Many of these systems have been designed with the belief that they would be an effective automated solution for an existing problem and, as such, contestability has often been more of an afterthought.
+>
+> —— 许多此类系统在设计时都相信自己是既有问题的有效自动化解决方案，因此可抗辩性往往只是事后补上的考虑。
+
+> The act of repair has often been a way for users to contest with bad design, substandard products, and disappointing outcomes—not to mention often being a necessary aspect of ensuring effective use over time.
+>
+> —— 维修行为常常是用户对糟糕设计、劣质产品和令人失望的结果提出异议的方式——更不用说它往往是保证长期有效使用的必要环节。
+
+> An Agonistic Design approach sees solutions as something to strive towards, but never to reach.
+>
+> —— 抗争性设计（Agonistic Design）把解决方案视为值得追求却永不可抵达之物。
+
+> Looking through the lens of repair as a way to anticipate ways and points of contestation is not an absolute solution to this rapidly growing realm of problems, but it can be one way of treading a path.
+>
+> —— 透过维修的透镜去预想抗辩的路径与节点，并不是应对这片迅速膨胀的问题域的绝对解法，但它可以是一条可走的路。
+
+## 十、与库内文献的关系
 
 - 与"Design for Repair"（Wiltse/Redström）、"Algorithmic Rights" 法学讨论互补。
 - 本库 66 号（服务蓝图助力以人为本的 AI 协作）偏协作侧，本文偏权力侧，可对读。
 
-## 十、解析与来源
+## 十一、局限与延伸
+
+- 全文属 Perspective 体裁，论证依赖 Robodebt、荷兰托儿补贴、John Deere 拖拉机、Subaru 车机四个二手案例的类比，没有用户研究或设计原型的实测，"可抗辩性可被设计"仍是主张而非被验证的结论。
+- 类比链条有关键错位：维修针对的是可私有的物，算法决策多由公共机构或平台单方面提供，用户并无所有权，维修权的"所有权—介入权"推导无法平移到不占有对象的服务上。
+- Contestation Café 与 Fixer 角色只停留在概念与宣言（作者自引 2022 年 NordiCHI 短文），未报告参与人数、运行周期与效果评估，可复制性未知。
+- 作者自陈集体诉讼等法律路径"beyond the scope of this paper"，把制度化救济整体让渡给法学，设计侧实际只能提供界面与社区层面的局部补丁。
+- 对"可解释性不足"的判断建立在 XAI、GDPR 通知的文献转述上，未检验现实中已有的申诉、人工复核机制是否真的失效，因此批评的对象偏理想类型。
+
+## 附：解析与来源
 
 PDF 文本层抽取，10/12 页双栏并按阅读顺序重排。全文见 `source.md`。

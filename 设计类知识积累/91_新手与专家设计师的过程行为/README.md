@@ -58,11 +58,36 @@
 - 团队评审时关注"定义是否被修改过"，一次都没改往往意味着没真正进入设计。
 - 教学／带新人：给"信息不完整"的题目，逼出往返。
 
-## 九、延伸与关联
+## 九、原文摘录
+
+> No significant differences were found between the experts and the novices in terms of the general sequence and the total time spent on each phase during the design process.
+>
+> —— 就设计过程的总体顺序与各阶段所花的总时间而言，专家与新手之间没有显著差异。
+
+> However, we did find differences in the early stage of the process which made an impact on the subsequent design behavior and performance.
+>
+> —— 不过我们确实在过程的早期阶段发现了差异，而这些差异影响了后续的设计行为与表现。
+
+> The experts transferred between phases early to establish a good frame and setting, and to prepare for the upcoming design steps; whereas the late iteration by the novices seemed only motivated to compensate for the incompleteness in the previous phases.
+>
+> —— 专家较早地在阶段之间转换，以建立良好的框架与设定、为接下来的设计步骤作准备；而新手的后期迭代似乎只是为了弥补前几个阶段的未完成。
+
+> we believe that to understand the design behavior of experts and novices, it is insufficient to consider only the occurrences and time span of the design phases and activities.
+>
+> —— 我们认为，要理解专家与新手的设计行为，只看设计阶段与活动的发生次数和时间跨度是不够的。
+
+## 十、与库内文献的关系
 
 - 与 Cross 的"专家设计师研究"、Dorst & Cross 的"设计问题重构"经典研究同源。
 - 本库 87 号（设计为何需要博士研究）讨论知识生产，本文提供"专家知识如何体现"的微观证据。
 
-## 十、解析与来源
+## 十一、局限与延伸
+
+- 样本仅 4 名专家（10—15 年经验）与 5 名三年级本科生，作者自陈样本极小，Mann-Whitney U 检验只作定性结果的补充，多数指标并不显著（阶段时长 p = 0.73、出现次数 p = 0.91），仅"恒定设计活动时长"（976 秒 vs 446 秒，p = 0.03）与两处回溯转换频率（p = 0.06）接近或达到显著。
+- 实验被压缩为一次 40—100 分钟的实验室任务（听障人士闹钟），5D 模型中的 Develop 与 Deliver 两阶段被整体排除，无法观察真实项目中跨周的迭代、制造约束与商业博弈。
+- 出声思维只能捕捉可言语化的认知，作者承认该方法"does not completely allow observation or recording of all the participants' design behaviors"，仅以回溯访谈部分弥补，证据仍是间接的。
+- 作者自己指出组内个体差异很大（N3、N5 的行为接近专家，E3 因晋升为产品经理而偏离），因此"专家／新手"二分本身可疑，建议改说"更像专家／不太像专家"，并把样本扩大以获得行为类型的更高精度。
+
+## 附：解析与来源
 
 PDF 文本层抽取，12/18 页双栏按阅读顺序重排；统计表以文本形式保留（未转为图片），可直接检索数值。全文见 `source.md`。

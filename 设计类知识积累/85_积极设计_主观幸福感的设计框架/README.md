@@ -57,11 +57,36 @@
 - 评估方案可用"三配料检查表"：愉悦（感官与情绪）、意义（目标与身份）、德性（对他人与世界的影响）各打一分，三项皆低即为"空转设计"。
 - 适合作为毕业设计选题、福祉类／健康类／公共类项目的理论框架引文。
 
-## 九、延伸与关联
+## 九、原文摘录
+
+> We therefore propose that the field is in need of a language of subjective well-being that is both understandable and relevant to the domain of design.
+>
+> —— 因此我们提出，这个领域需要一套既可为设计所理解、又与设计相关的“主观幸福感语言”。
+
+> Each ingredient independently stimulates subjective well-being; positive design sits in the “sweet spot” where all three ingredients intersect. This intersection is where people flourish.
+>
+> —— 每一种配料都能独立地提升主观幸福感；积极设计位于三者交汇的“甜点区”，这个交集正是人得以蓬勃发展的位置。
+
+> Our point here is that positive design may not always differ from other design approaches in terms of outcome, but it does differ in terms of intentionality and process.
+>
+> —— 我们要指出的是：积极设计在结果上未必总与其他设计取向不同，真正的差别在于意图与过程。
+
+> Put differently, lasting happiness and a full life cannot be passively consumed by drinking a particular soda, or driving a luxury car, or wearing a sexy dress.
+>
+> —— 换言之，持久的幸福与充实的人生无法靠喝某种汽水、开豪车或穿一条性感的裙子被被动消费掉。
+
+## 十、与库内文献的关系
 
 - 同刊 Vol.7 No.3 专题（Design for Subjective Well-Being）中的 Hassenzahl 等《Designing Moments of Meaning and Pleasure》，可与之对读（本库 96 号）。
 - 与"Positive Design"后续的 Desmet 三成分量表研究、以及"Design for Well-being"课程材料可串联成一条幸福设计的学习线。
 
-## 十、解析与来源
+## 十一、局限与延伸
+
+- 文中七个设计案例（Thankful Rotterdam、Jazz Shower、MijMo、Recordis 等）全部出自作者在代尔夫特开设的课程与学生毕业设计，属于被挑选出来的正面样本，既无对照也无前后测，框架与案例之间存在循环印证的风险。
+- 作者自陈这只是 nascent theory（p.15），并声明五条特征“不完整、也非全部必需”，因此 possibility-driven、balance、personal fit 等只能当启发式清单，尚不构成可检验的构念。
+- 因果链存在断点：作者承认设计到幸福感的联系多半是间接的（体验与幸福感的关联更直接），评估又只能依赖自陈，用户未必意识到设计的作用，故纵向、对照的干预研究仍属空白。
+- 德性维度以 Seligman/Peterson 的六美德为底本，且明言积极设计“并非价值中立”；跨文化语境下“何为好生活”的判定仍可能滑向家长主义，作者自己把“如何在不规定的前提下赋权”列为未决难题。
+
+## 附：解析与来源
 
 PDF 文本层直接抽取（IJDesign 原生数字排版，双栏按阅读顺序重排，13/15 页识别为双栏）。全文见 `source.md`，字段级解析报告见 `parse_report.json`。

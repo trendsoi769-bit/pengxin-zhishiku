@@ -57,11 +57,36 @@
 - 评估原型别只问"好不好用"，要问"它的动作有没有性格"。
 - 形态变化类产品（智能硬件、可变家具、可穿戴）可直接借鉴其品质分类。
 
-## 九、延伸与关联
+## 九、原文摘录
+
+> Interaction design is distinguished from most other design disciplines through its temporal form. Temporal form is the computational structure that enables and demands a temporal expression in the resulting design.
+>
+> —— 交互设计之所以区别于大多数其他设计学科，在于它的时间形式。时间形式即那种使能并要求最终设计作出时间性表达的计算结构。
+
+> Indeed, it is these material manifestations of temporal forms that enable our interactions with computational things, as digital computations in themselves are inaccessible.
+>
+> —— 事实上，正是时间形式的这些材料化显现，才使人与计算物的互动成为可能，因为数字计算本身是不可直接通达的。
+
+> Indeed, the design of the temporal form is always in the shape of a plan or a structure and not the actual execution of events.
+>
+> —— 确实，时间形式的设计始终以计划或结构的面貌出现，而不是事件的实际执行。
+
+> Indeed, behavior cannot just be designed by itself but must be developed in relation with the materials it is expressed in, regardless of whether the aim is to create a tension or the opposite.
+>
+> —— 行为无法被孤立地设计，它必须与承载其表达的材料一起发展，无论目标是制造张力还是相反。
+
+## 十、与库内文献的关系
 
 - Hallnäs & Redström《Interaction Design: Foundations, Experiments》为其理论前身。
 - 与"慢交互（slow interaction）""材料性（materiality）"研究可并读，构成交互设计的形式理论三角。
 
-## 十、解析与来源
+## 十一、局限与延伸
+
+- 实验装置是三个 20×20 英寸的白色盒子（两只舵机、两只步进电机、两组形状记忆合金丝），刻意剥离功能与使用情境，因此结论只覆盖“抽象的时间形式”；作者也承认时间形式从不单独出现。
+- 被试仅 7 位专家（4 位交互设计博士、1 位陶艺家、1 位音乐家、1 位芭蕾舞者），每人约 1.5 小时、单次出声思维，样本小且是专家而非终端用户，所提炼品质词的普适性未经检验。
+- 全部访谈由一位研究者单独编码，Boorstin 的 voyeuristic/vicarious/visceral 三分是分析阶段事后引入的解释框架（作者明言“not used in the moment of coding”），存在事后合理化与单一编码者偏差。
+- 作者自认这只是“a first attempt”，尚未在功能性交互中验证；也承认无法在表达与体验之间建立形式化对应，只能依赖“相似的身体与感知”这一弱假设，并指出进一步研究才能确认体感体验在质上而非仅量上更强。
+
+## 附：解析与来源
 
 PDF 文本层抽取，13/15 页为双栏，已按阅读顺序重排；实验图片说明文字保留。全文见 `source.md`。

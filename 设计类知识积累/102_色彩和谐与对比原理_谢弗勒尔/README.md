@@ -61,12 +61,37 @@
 - 印刷、纺织、彩窗等行业问题，可直接查第二部分的行业条目。
 - 与歌德《色彩论》（本库 20 号）对读：歌德偏现象学与情感，谢弗勒尔偏实验与工艺——两条色彩思想传统的分岔口。
 
-## 九、延伸与关联
+## 九、原文摘录
+
+> The contiguous colours are modified in hue, as if the complementary of the neighbouring colour was added to each.
+>
+> —— 相邻的颜色会在色相上被改变，仿佛把邻色的补色加到了各自身上。
+
+> Black placed beside a colour lowers its tone ; it acts as if we added Black to the complementary of the contiguous colour.
+>
+> —— 黑色置于某色之旁会压低该色的调子；其作用如同把黑色加进了邻色的补色之中。
+
+> We must never lose sight of the fact, that the results predicated of the mixture of colours, taken theoretically, are not obtained by mixing pigments, or paints, and dyes.
+>
+> —— 我们切不可忘记：理论上关于色彩混合所推论的结果，并不能通过混合颜料、涂料与染料而得到。
+
+> It is so difficult to succeed in making associations of hues which will have a satisfactory effect, that I proscribe in general the mutual association of flowers the colours of which belong to neighbouring scales.
+>
+> —— 要配出效果令人满意的色相组合极为困难，因此我一般禁止把属于相邻色阶的花卉彼此搭配。
+
+## 十、与库内文献的关系
 
 - 与 20 号歌德《色彩论》：主观体验 vs 客观法则，是色彩理论最经典的一组对照。
 - 与 102 号拉西内《多彩装饰》、61 号《历史装饰纹样手册》：法则 + 历史配色图库。
 - 后续影响：印象派（修拉的"点彩"直接受其启发）、包豪斯色彩课（伊顿）、现代 UI 配色体系。
 
-## 十、解析与来源
+## 十一、局限与延伸
+
+- 实验以戈布兰织造厂的毛、丝色纱与纸样为材料，观察者基本是作者本人及少数助手，既无多名被试的统计，也无盲测，个体差异与训练效应未被处理。
+- 法则建立在 19 世纪 RYB 三原色与"互补色相加复原白光"的色料体系上；作者虽已区分光混合与颜料混合，但"互补即和谐"的表述无法直接对应现代色度学与显示器的加色模型。
+- 应用部分（挂毯、彩窗、印花布、地图着色、服饰、园艺）多给出"应避免/宜采用"的规范性条目，缺少对成品实际观感与市场反馈的量化检验，法则的效力范围因此停留在工匠经验层面。
+- "和谐是可计算的相邻关系"这一强主张未考虑文化习惯、时尚与材质光泽（作者只把光泽列为影响因素一笔带过），后续印象派与包豪斯色彩教学正是在这些留白处继续推进。
+
+## 附：解析与来源
 
 扫描本无文本层，采用 **IA 官方 OCR 全文 + 本地 RapidOCR 抽样复核**（3 页）。548 页正文 OCR 质量较好（衬线字体、单栏为主），化学名词与法语人名偶有误识；引用数据请对照 `original.pdf`。

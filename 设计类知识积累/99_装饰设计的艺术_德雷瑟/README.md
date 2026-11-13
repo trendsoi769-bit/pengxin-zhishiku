@@ -69,12 +69,38 @@
 - 同一个图形用在不同材质上必须重新设计细节，不能一键套用。
 - "装饰要有理由"：每一处装饰都应能说出它解决了什么问题。
 
-## 九、延伸与关联
+## 九、原文摘录
+
+> Mere imitation is not ornamentation, and is no more art in the higher sense of the term than writing is in itself literature; for in order to the production of ornament there must, at least, be adaptation.
+>
+> —— 单纯模仿不是装饰；就“艺术”的更高意义而言，它之不是艺术，正如书写本身不是文学；因为要产生装饰，至少必须有“适应”。
+
+> This being the case, we may safely take them as types of ornament, and deduce from their habits and mode of growth laws which shall govern the production and arrangement of forms destined to minister to our pleasures.
+>
+> —— 既然如此，我们尽可把它们当作装饰的范型，并从其习性与生长方式中推演出支配形式生产与排布的法则——这些形式注定要服务于我们的愉悦。
+
+> The beautiful is that which satisfies and delights the educated and refined mind, and the most cultivated must be allowed to be the best judges.
+>
+> —— 美就是能满足并愉悦受过教育、精致的心灵者；而最有教养的人应被承认是最好的裁判。
+
+> It is not sufficient that an ornament be pleasing when first viewed, it must give lasting satisfaction.
+>
+> —— 一件装饰初次观看时令人愉悦是不够的，它必须给出持久的满足。
+
+## 十、与库内文献的关系
 
 - 与 82 号戴《自然中的装饰》同题对读：戴更经验主义，德雷瑟更体系化。
 - 与 23 号《工艺美术随笔》、37 号莫里斯文集构成"设计改革"的思想链条：德雷瑟是莫里斯之前的技术派。
 - 与 103 号斯佩尔茨《装饰风格图典》配合，可获得"法则 + 图库"的组合。
 
-## 十、解析与来源
+## 十一、局限与延伸
+
+- 全书建立在目的论的自然观上：植物形态被读作“为”装饰提供的范本，花钟按开花时刻排列植物，这套前提（物种固定、物候可编表）已被现代植物学与生态学修正，其“自然立法”的论证基础因而松动。
+- 曲线等级（双曲最有格调、抛物与螺线次之）与比例偏好（四比四不佳、五比八更佳）没有实验或统计依据，属个人审美断言；他在别处承认“没有绝对的美”，却又给出近乎绝对的排序，两者未加调和。
+- 审美裁判权明确交给“the educated and refined mind”，并把未受教育的趣味比作“harsh and discordant notes gratify the untutored savage”，这种维多利亚精英主义使他的“普遍法则”实际上只对特定阶层的感受力有效。
+- 例证以希腊、哥特、文艺复兴与埃及为主干，中国、印度、摩尔仅在“美并非缺席”一句中被承认，非欧洲装饰没有进入法则推演，所谓普遍性仍是欧洲中心的。
+- 附录花钟与“各国特征花卉”的物候数据取自英国与欧洲园林材料，移用到其他气候带时开花时刻与土壤对应关系并不成立，其“可查表”的工具性因此有明确地理边界。
+
+## 附：解析与来源
 
 扫描本无文本层，采用 **IA 官方 OCR 全文 + 本地 RapidOCR 抽样复核**（3 页）。OCR 对 19 世纪衬线字体识别总体良好，少量长 s 与连字有误；理论段落可读，图表说明需对照 `original.pdf`。

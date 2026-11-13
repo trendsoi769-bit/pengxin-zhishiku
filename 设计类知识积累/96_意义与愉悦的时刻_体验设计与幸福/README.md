@@ -58,11 +58,37 @@
 - 评估方案时问："它让哪种时刻更容易发生？又挤掉了哪种时刻？"
 - 与 85 号（Positive Design）合用：85 给维度，96 给单元，二者可组成"幸福设计"的完整工具箱。
 
-## 九、延伸与关联
+## 九、原文摘录
+
+> We suggest psychological needs as a way to understand and categorize experiences, and “experience patterns” as a tool to distill the “essence” of an experience for inscribing it into artifacts.
+>
+> —— 我们提出以心理需求作为理解与归类体验的方式，并以“体验模式”作为提炼体验“本质”、进而把它写入人工物的工具。
+
+> But as laid out before, the material will inevitably create certain experiences (i.e., actions, feelings, thoughts).
+>
+> —— 但如前所述，物质必然会造成某些体验（即行动、感受与想法）。
+
+> Whether they accept this role or not, designers are “practical ethicists, using matter rather than ideas as a medium of morality” (Verbeek, 2011, p. 90).
+>
+> —— 无论设计师是否接受这一角色，他们都是“实践伦理学家，以物质而非观念作为道德的媒介”（Verbeek, 2011, p. 90）。
+
+> By leaving them implicit rather than at least vaguely thinking about them in the first place, they will most likely not materialize in the way the designer hoped for.
+>
+> —— 若把体验留在隐性状态、而非一开始就至少做个模糊的考虑，它们多半不会以设计师所期望的方式实现。
+
+## 十、与库内文献的关系
 
 - 与 Desmet & Pohlmeyer 的 Positive Design 框架（本库 85 号）同属 IJD Vol.7 No.3 专题，是最自然的对读组合。
 - 与 Verbeek《What Things Do》构成伦理侧的理论支撑。
 
-## 十、解析与来源
+## 十一、局限与延伸
+
+- 论证主要靠概念设计（如 Family TV 及“只有父亲能操作的遥控器”这类反例）推演，未报告任何使用者使用后的幸福感测量，因此“设计可促进幸福”在这一阶段仍是设计论证，而非实证结论。
+- 作者明确回避了规范问题：“what is a morally correct experience”被承认极难回答，文中声明不提供定论，只给出“情感耐久性”和“社会接受度”两条筛查线索，伦理判断的标准实际上被留空。
+- 需求清单取自西方积极心理学传统（自主、胜任、关联、刺激、安全等），被当作跨文化的普适需求使用，未讨论集体主义或非西方语境下需求权重与表达方式的差异。
+- 方法只覆盖“写入”（inscription）一端：作者引 Verbeek 承认用户会以未预见的方式占用人工物，却仍把 experience patterns 交给设计师单向提炼，用户参与生成的环节没有工具。
+- 对“意义”与“愉悦”两种时刻如何在同一产品中配比，文中只给出方向性判断，没有可操作的配比原则或评估量表。
+
+## 附：解析与来源
 
 PDF 文本层抽取，8/11 页双栏按阅读顺序重排。全文见 `source.md`。

@@ -58,12 +58,37 @@
 - 本书图版可作为纺织品、包装、壁纸的高质量参考（公有领域，注意扫描色偏）。
 - 建立自己的图案库，务必做分类索引，否则素材越多越找不到。
 
-## 九、延伸与关联
+## 九、原文摘录
+
+> Thus, an ornamental composition can only be perfectly beautiful when it produces in the spectator that sentiment of repose and satisfaction which results from the equilibrium and perfect harmony of the elements of which it is composed.
+>
+> —— 因此，一件装饰构图之所以能臻于完美，只在于它使观者产生一种安定与满足之感，而这感觉来自构成它的各要素之间的均衡与完美和谐。
+
+> Where the representation of objects is ideal or conventional, the colour is likewise conventional, and the ornamentalist remains master of his palette.
+>
+> —— 当对象的表现方式是理想的或程式化的，色彩也同样是程式化的，装饰家因此始终是自己调色盘的主人。
+
+> But from this very character there arises, as we said just now, a great difficulty in determining its rules otherwise than by example, and in forming a priori the Code of Ornament.
+>
+> —— 但正是这一特性带来了方才所说的巨大困难：除了诉诸范例，很难确定它的规则，也很难先验地编成一部"装饰法典"。
+
+> The extremely moderate use of colour, the abuse of which is so easy, is no less remarkable than the manner of the design.
+>
+> —— 对色彩极其有节制的使用——而色彩又是极易被滥用的——与纹样的处理方式同样值得注意。
+
+## 十、与库内文献的关系
 
 - 与 103 号斯佩尔茨《装饰风格图典》互补：斯佩尔茨重线描与形制分类，拉西内重色彩与文明序列。
 - 与 97、98 号（中、日装饰图例）并读，可见"东方"在 19 世纪装饰史叙事中的位置变化。
 - 与 61 号《历史装饰纹样手册》构成"手册—图典"组合。
 
-## 十、解析与来源
+## 十一、局限与延伸
+
+- 石版套色（chromolithography）是解释性复制：金箔、银底与矿物色靠叠印与手工修版模拟，图版的色相与明度并不等于器物原色，全书关于"某文明色彩体系"的判断只能作相对比较，不能当作测色数据。
+- 作者自陈不做先验的装饰法典，只按历史顺序逐一分析，因此全书没有体系化的比例/配色法则，结论散落在各图版说明中，难以直接转成设计规范。
+- 文明—年代序列以欧洲古典为轴（原始—埃及—亚述—希腊—罗马—文艺复兴—17、18 世纪），中国、日本、印度、波斯被压缩进"东方"段落且断代粗疏，是 19 世纪进化论式艺术史框架的产物。
+- 图版说明对器物来源多依据 Gailhabaud 等二手著录，出土地与年代常有误差；本扫描本无文本层，图注处 OCR 噪声最重，纹样与色彩必须回查 original.pdf。
+
+## 附：解析与来源
 
 扫描本无文本层，采用 **IA 官方 OCR 全文 + 本地 RapidOCR 抽样复核**（3 页）。因图版密集、说明文字为小号衬线体，OCR 在图注处有较多噪声；**色彩与纹样引用必须查看 `original.pdf` 图像**，不可依赖文本。

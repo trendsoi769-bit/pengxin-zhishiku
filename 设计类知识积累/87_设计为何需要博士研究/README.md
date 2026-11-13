@@ -55,11 +55,36 @@
 - 给自己的设计项目建立"研究性问题"：这个问题别人能否复用我的结论？
 - 若考虑读博／做研究型设计，本文给出了判断项目质量的标准（问题是否有知识增量）。
 
-## 九、延伸与关联
+## 九、原文摘录
+
+> But ironically, the greatest skepticism about expanding design research programs seems to reside within the discipline itself, where there is ongoing debate about what constitutes design knowledge.
+>
+> —— 但具有讽刺意味的是，对扩展设计研究项目最大的怀疑恰恰来自学科内部，那里一直在争论什么才算设计知识。
+
+> There is broad recognition that knowledge generation sustains the evolution of a discipline and particular interest in the value of design research in cross-disciplinary investigations.
+>
+> —— 人们普遍承认知识生产支撑着学科的演化，也对设计研究在跨学科探究中的价值抱有特别兴趣。
+
+> It is apparent from these challenges that the traditional knowledge base of design has its limits and that for design practice to remain relevant in this rapidly changing environment, the field must generate new knowledge and methods.
+>
+> —— 这些挑战清楚表明，设计的传统知识基础有其限度；要让设计实践在这个急剧变化的环境中保持相关性，本领域必须生产新的知识与方法。
+
+> It is obvious that the proprietary behavior of design practitioners will not make new knowledge widely available and that universities must take on the roles of knowledge generation and dissemination.
+>
+> —— 显而易见，设计从业者的专有化行为不会让新知识广泛可得，大学必须承担起知识生产与传播的角色。
+
+## 十、与库内文献的关系
 
 - 与 Cross《Designerly Ways of Knowing》、Archer 的设计研究宣言构成同一谱系。
 - 本库 91 号用实验方法比较新手与专家，正是"设计知识能否被研究"的一个实证回答。
 
-## 十、解析与来源
+## 十一、局限与延伸
+
+- 这是一篇 Perspectives 评论而非实证研究，核心证据是 Metropolis 2005 年对 1051 名设计师、教师与学生的调查，作者自己承认受访者对“研究”的理解参差、且“只代表该领域的一小部分”。
+- 论证基本锁定美国语境：四个面向图形与工业设计的博士点、NASAD 认证、IRB 制度与 Carnegie 分类都是美国制度产物，作者也声明“from the perspective of design in the USA”，对欧洲实践型博士只以一段带过。
+- 七项制度门槛（师资、经费、图书馆、评审、发表等）多为规范性主张，缺少对博士毕业生产出、论文选题分布与学科知识增量的追踪数据，“博士会反过来改写本科与硕士教育”这一因果判断并未检验。
+- 对 practice-based 博士的处理偏薄：作者把“生产新知识”与“示范项目”对立，却未回答设计作品本身能否构成知识论证这一核心争议，而这恰是欧洲设计博士点的主要形态。
+
+## 附：解析与来源
 
 PDF 文本层抽取，9 页全部为双栏排版并按阅读顺序重排。全文见 `source.md`。

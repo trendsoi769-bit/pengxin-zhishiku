@@ -56,11 +56,36 @@
 - 评审时先问"这三个属性各自打几分"，再讨论具体造型。
 - 若要做差异化，注意三属性并非独立：过度简洁可能削弱趣味。
 
-## 九、延伸与关联
+## 九、原文摘录
+
+> This present research, however, provides knowledge on how consumers perceive product appearance by identifying appearance attributes that consumers use to distinguish the appearances of durable products.
+>
+> —— 本研究则通过识别消费者用来区分耐用品外观的外观属性，提供关于消费者如何感知产品外观的知识。
+
+> The attributes proved stable across different groups of consumers indicating that they are universal.
+>
+> —— 这些属性在不同消费者群体中表现稳定，说明它们具有普遍性。
+
+> A quick glance seems to show fewer attributes were identified than found in the literature, where often six or more attributes are distinguished.
+>
+> —— 粗略一看，识别出的属性比文献中的更少——文献中往往区分六个以上属性。
+
+> This approach makes the attributes less easy to physically objectify as designers may wish.
+>
+> —— 这种做法使这些属性不像设计师所期望的那样容易在物理层面被对象化。
+
+## 十、与库内文献的关系
 
 - 与 Creusen & Schoormans 的"产品外观的六种角色"、Veryzer 的"统一性与典型性"研究构成产品美学认知的主线。
 - 本库 92 号从社会区隔角度解释"为什么不同人读同一外观会得出不同结论"。
 
-## 十、解析与来源
+## 十一、局限与延伸
+
+- 两个研究的被试均来自荷兰同一消费者 household panel（研究一 58 人、研究二 268 人），刺激全为耐用品（8 类 80 件、6 类 30 件），快消品、服务与跨文化样本均未检验，"universal"仅在荷兰耐用消费品范围内成立。
+- 属性来自自由分类任务中的口头描述，以"至少 10% 被试提及"为门槛删去 108 条描述，被删的低频词很可能正是细分群体（如设计爱好者、特定年龄层）用来区分的依据。
+- 研究二为获得模型拟合，删除了 kitsch、retro、functional、boring、unusual 等描述，属性内涵被收窄，Playfulness 最终只剩 playful 与 funny 两个词支撑，测量稳定性依赖很少的题项。
+- 属性过于抽象、难以反推为具体造型参数；作者也承认"现代"的物理对应关系随时尚漂移（1980 年代棱角造型为现代，如今有机形更当代），因此这套词表的操作价值有时效性。
+
+## 附：解析与来源
 
 PDF 文本层抽取，7/9 页双栏按阅读顺序重排。全文见 `source.md`。

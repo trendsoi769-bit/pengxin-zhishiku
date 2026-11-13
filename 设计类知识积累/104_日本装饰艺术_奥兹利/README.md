@@ -61,12 +61,37 @@
 - 平面构图练习可专攻"一角构图"：把主体压在边角，用大面积留白承重。
 - 本书图版是研究日本纹样与 19 世纪复制技术的重要一手材料。
 
-## 九、延伸与关联
+## 九、原文摘录
+
+> These lessons in ornamental design and these suggestions in manufacture may be taken to heart by our decorative artists and artizans with unalloyed advantage.
+>
+> —— 这些装饰设计上的教益与制造上的启示，足可被我国的装饰艺术家与工匠诚心汲取而受益无穷。
+
+> The great difficulty in an undertaking like the present is not to obtain objects for illustration but to select them.
+>
+> —— 像本书这样的工程，最大的困难不在于找到可作图示的物件，而在于如何挑选。
+
+> One of the characteristics of the best periods of Japanese Art is a peculiarly quiet and refined scale of colour, in which the harmonies of analogy are generally more marked than the harmonies of contrast.
+>
+> —— 日本艺术最佳时期的一个特征，是一种格外沉静精致的色彩序列，其中类似色的和谐通常比对比色的和谐更突出。
+
+> Whatever the manner of this local shading may be, it does not disturb the flatness of the composition.
+>
+> —— 无论这种局部晕染的手法如何，它都不破坏构图的平面性。
+
+## 十、与库内文献的关系
 
 - 与 16 号《日本陶瓷艺术》（同作者）为姊妹篇；与 98 号《日本装饰与设计语法》、103 号德雷瑟《日本》构成"日本工艺三视角"（图典 / 语法 / 现场）。
 - 与 97 号《中国装饰纹样图例》对照，可见 19 世纪英国对中、日装饰的不同接受路径。
 
-## 十、解析与来源
+## 十一、局限与延伸
+
+- 选件取决于英、法、美藏家（Satow、William Anderson、Ernest Hart 等）肯借出的私藏，作者明言未按历史或年代顺序挑选，因此本书是"精品陈列"而非日本工艺通史，无法用于统计性的风格分布研究。
+- 图版由巴黎与柏林的石版、照相制版工坊依原作摹绘（Lemercier 等），金箔、莳绘光泽、织物组织都经过一次转译，色彩与质感存在系统性偏差，作者虽称采用"最先进的套色与照相印刷"，仍不能等同于原件。
+- 文字有意回避编年与作者考订，作者自陈对画师名录"没有特别兴趣"，只重制作工序，因此断代、流派归属与师承关系薄弱，与 16 号《日本陶瓷艺术》的窑口考证体例并不一致。
+- 评价尺度是英国工艺美术运动的：以"工艺精度 + 构图秩序"衡量日本，并明确把日本当作可供本国装饰艺术家取法的教学资源，这种实用主义读法滤掉了日本装饰的用途语境（茶室、武家、町人趣味）与阶层差异。
+
+## 附：解析与来源
 
 扫描本无文本层，采用 **IA 官方 OCR 全文 + 本地 RapidOCR 抽样复核**（3 页）。因图版与装饰性字体密集，OCR 在说明文字处噪声较大；**纹样与色彩必须查看 `original.pdf`**，文本仅用于检索与定位。
 

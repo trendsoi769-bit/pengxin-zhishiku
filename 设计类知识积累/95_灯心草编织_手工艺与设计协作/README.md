@@ -56,11 +56,37 @@
 - 产品化阶段必须解决成本与良率，否则工艺故事无法持续。
 - 与手艺人合作时，明确"谁决定美学、谁决定工艺可行性"的边界。
 
-## 九、延伸与关联
+## 九、原文摘录
+
+> This practice-led research is a process of inquiry for exploring craft-design collaboration and for exploring the possibilities of craft production as a contemporary economic activity based on traditional skills and resources.
+>
+> —— 这项实践导向的研究是一个探究过程，既探索工艺—设计协作，也探索把工艺生产作为一种基于传统技艺与资源的当代经济活动的可能性。
+
+> A design approach to reinventing craft products is to combine “what is desirable in craft” with “what is possible through design”.
+>
+> —— 再造工艺产品的一种设计路径，是把“工艺中令人向往的部分”与“设计所能实现的部分”结合起来。
+
+> Acting as catalysts of change, designers have the ability to help local craft industries by applying their knowledge to create new innovative business scenarios.
+>
+> —— 作为变革的催化剂，设计师能够运用自身知识创造新的创新商业情境，从而帮助地方工艺产业。
+
+> A chief objective of this collaborative project was to empower artisans to further their own innovations, and not confine them to partaking in passive replication.
+>
+> —— 这一协作项目的首要目标之一，是让艺师有能力推进自己的创新，而不是把他们局限于被动复制。
+
+## 十、与库内文献的关系
 
 - 与 Manzini 的社会创新、以及"Design for Craft"系列研究互补。
 - 本库 23 号（工艺美术随笔）、37 号（莫里斯的艺术希望与恐惧）提供工艺运动的历史视角，可与本文的当代案例形成古今对照。
 
-## 十、解析与来源
+## 十一、局限与延伸
+
+- 全文只有一个案例：台湾苑里的蔺草编织社区，参与者是设计系学生而非执业设计师，协作之所以成立很大程度上依赖“设计学校紧邻工艺社区”这一条件，面对面沟通的前提一旦消失，四阶段模型是否仍可运转并未讨论。
+- 协作产出停留在七个设计概念（耳机、鼠标、电子书阅读器、吊灯等），文中没有销售额、良率、成本或订单数据，所谓“市场验证”只有设计团队与艺师的自述，缺少独立的市场证据。
+- 作者自己点出了协作的结构性障碍：艺师习惯把技法用于传统产品、难以回应新产品构想，设计师则因工艺知识不足而提出不可行的方案；文中以迭代打样作为弥合手段，但没有给出判断“可行”的标准。
+- 结论把设计师定位为“变革催化者”，却未触及新设计的知识产权归属、品牌收益如何在设计师与社区之间分配，而这正是后续 craft-design 研究反复追问的问题。
+- 七名学生的专业背景、课程时长与投入工时都未报告，读者无法判断该流程在商业项目的时间与预算约束下能否复现。
+
+## 附：解析与来源
 
 PDF 文本层抽取，12/14 页双栏按阅读顺序重排。全文见 `source.md`。

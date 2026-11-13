@@ -56,12 +56,38 @@
 - 中国装饰的高级感来自**色彩的克制与对比关系**，不是纹样密度。
 - 本书图版可直接作为图案设计、纺织印花、包装纹样的素材库（已进入公有领域）。
 
-## 九、延伸与关联
+## 九、原文摘录
+
+> In the following Plates I have gathered together as great a variety of these new styles of Ornament as have come within my reach, and I trust that no important phase of this Art has escaped me.
+>
+> —— 在以下图版中，我尽可能广泛地汇集了这些新风格装饰中我能接触到的各种样式，并相信这门艺术没有重要方面被遗漏。
+
+> An examination of the plates will satisfactorily prove, that in the style under discussion the principles advocated in the Grammar of Ornament, as derived from natural laws, and found in all the Oriental styles, are here also universally obeyed.
+>
+> —— 检视图版即可充分证明：在所讨论的这一风格中，《装饰的语法》所主张、源自自然法则并在所有东方风格中可见的那些原则，在这里同样被普遍遵循。
+
+> They deal principally with broken colours: pale blue, pale green, and pale pink for the masses; dark pink, dark green, purple, and yellow and white, in much smaller quantities.
+>
+> —— 他们主要使用间色：大面积用淡蓝、淡绿与淡粉，深粉、深绿、紫、黄与白则用量小得多。
+
+> The introduction of the ground colour in the centre of the flowers is very valuable, and materially helps the repose of the composition.
+>
+> —— 在花心引入地色十分可贵，对构图的安定有实质帮助。
+
+## 十、与库内文献的关系
 
 - 本库 10 号《装饰的语法》（Jones, 1856）是理论母本，本书是其中国卷的实证补充，二者应连着读。
 - 本库 97 号与 98 号（日本装饰语法）并置，可比较 19 世纪英国人对中、日装饰的不同读法。
 - 与 84 号普金《对比》、82 号戴《自然中的装饰》构成"装饰理论四联"。
 
-## 十、解析与来源
+## 十一、局限与延伸
+
+- 一百幅图版全部取自南肯辛顿博物馆藏品与莫里森、胡斯等少数私人收藏，样本由 1860 年代英国收藏市场的偏好决定，民间器用、宗教造像与少数民族工艺基本缺席，不能代表中国装饰的整体分布。
+- 序言自陈材料来源是“late war in China, and the Ti-ping rebellion”造成的建筑被毁与文物流出，选样的偶然性与获取方式书中毫无反思，这一背景直接限定了“中国装饰”被看见的部分。
+- 论证方式是先立标准再验收：以《装饰的语法》命题 10—13 逐条比对图版，结论必然是“普遍遵循”；他对中国装饰“表现自然物已到极限”“再多一点浮雕暗示会更艺术”的批评，也出自同一套英国框架。
+- 图注多为一句形制或工艺描述，普遍缺年代、产地与工匠信息，无法支撑风格断代；且正文对“源自伊斯兰”的推测（“we may presume it was derived from them”）只是类比推断，没有实物或文献证据。
+- 扫描 OCR 对图版中的装饰性字体误识较多，正文中的若干词已不可靠，引用具体图版与文字须回查原件图像。
+
+## 附：解析与来源
 
 扫描本无文本层，采用 **Internet Archive 官方 OCR 全文 + 本地 RapidOCR 抽样复核**（随机 3 页比对，识别正常）。OCR 对图版中的装饰性字体误识较多，图注文字可读性中等；引用具体图版请以 `original.pdf` 图像为准。解析报告见 `parse_report.json`。
