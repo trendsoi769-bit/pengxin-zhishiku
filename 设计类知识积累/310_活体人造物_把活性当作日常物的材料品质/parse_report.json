@@ -1,0 +1,15 @@
+{
+ "seq": 310,
+ "title": "Living Artefacts: Conceptualizing Livingness as a Material Quality in Everyday Artefacts",
+ "title_cn": "活体人造物：把活性当作日常物的材料品质",
+ "authors": "Elvin Karana（代尔夫特理工大学／阿文斯应用科技大学）、Bahareh Barati（代尔夫特理工大学）、Elisa Giaccardi（代尔夫特理工大学）",
+ "source": "International Journal of Design, Vol.14 No.3, 2020｜开放获取",
+ "pages": 17,
+ "chars": 83074,
+ "chars_per_page": 4887,
+ "ocr_f1": 0.987,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "06.pdf",
+ "ingested": "2026-11-13"
+}

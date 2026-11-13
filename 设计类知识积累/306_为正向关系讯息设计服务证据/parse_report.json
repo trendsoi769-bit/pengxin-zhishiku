@@ -1,0 +1,15 @@
+{
+ "seq": 306,
+ "title": "Designing Service Evidence for Positive Relational Messages",
+ "title_cn": "为正向关系讯息设计服务证据",
+ "authors": "Kathy Pui Ying Lo 卢佩英（拉夫堡大学）",
+ "source": "International Journal of Design, Vol.5 No.2, 2011｜开放获取",
+ "pages": 9,
+ "chars": 45001,
+ "chars_per_page": 5000,
+ "ocr_f1": 0.974,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "02.pdf",
+ "ingested": "2026-11-13"
+}

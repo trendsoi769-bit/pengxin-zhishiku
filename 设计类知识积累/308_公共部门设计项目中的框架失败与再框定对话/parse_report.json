@@ -1,0 +1,15 @@
+{
+ "seq": 308,
+ "title": "Frame Failures and Reframing Dialogues in the Public Sector Design Projects",
+ "title_cn": "公共部门设计项目中的框架失败与再框定对话",
+ "authors": "Jung-Joo Lee 李贞珠（新加坡国立大学）",
+ "source": "International Journal of Design, Vol.14 No.1, 2020｜开放获取",
+ "pages": 14,
+ "chars": 76450,
+ "chars_per_page": 5461,
+ "ocr_f1": 0.984,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "04.pdf",
+ "ingested": "2026-11-13"
+}

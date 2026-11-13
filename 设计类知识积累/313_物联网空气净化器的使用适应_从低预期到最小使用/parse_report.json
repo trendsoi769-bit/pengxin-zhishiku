@@ -1,0 +1,15 @@
+{
+ "seq": 313,
+ "title": "How Do People Adapt to Use of an IoT Air Purifier: From Low Expectation to Minimal Use",
+ "title_cn": "物联网空气净化器的使用适应：从低预期到最小使用",
+ "authors": "赵敏智 Minji Cho、李相洙 Sangsu Lee（韩国科学技术院工业设计系）、李建杓 Kun-Pyo Lee（香港理工大学设计学院）",
+ "source": "International Journal of Design, Vol.13 No.3, 2019｜开放获取",
+ "pages": 18,
+ "chars": 102281,
+ "chars_per_page": 5682,
+ "ocr_f1": 0.975,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "09.pdf",
+ "ingested": "2026-11-13"
+}

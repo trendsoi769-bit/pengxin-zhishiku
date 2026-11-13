@@ -1,0 +1,15 @@
+{
+ "seq": 309,
+ "title": "Alive. Active. Adaptive: Experiential Knowledge and Emerging Materials",
+ "title_cn": "活着·能动·自适应：新兴材料的体验性知识",
+ "authors": "Elvin Karana（代尔夫特理工大学／阿文斯应用科技大学）、Nithikul Nimkulrat（OCAD 艺术与设计大学）、Elisa Giaccardi（代尔夫特理工大学）、Kristina Niederer（曼彻斯特城市大学）、Jeng-Neng Fan 范振能（台湾科技大学）",
+ "source": "International Journal of Design, Vol.13 No.2, 2019｜开放获取",
+ "pages": 5,
+ "chars": 28117,
+ "chars_per_page": 5623,
+ "ocr_f1": 0.99,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "05.pdf",
+ "ingested": "2026-11-13"
+}

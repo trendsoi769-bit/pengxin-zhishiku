@@ -1,0 +1,15 @@
+{
+ "seq": 311,
+ "title": "Radically Relational Tools: A Design Framework to Explore Materials through Embodied Processes",
+ "title_cn": "激进关系性工具：以具身过程探索材料的设计框架",
+ "authors": "Bruna Petreca（皇家艺术学院）、Carmem Saito（不来梅艺术学院）、Sharon Baurley（皇家艺术学院）、Douglas Atkinson（伦敦大学学院）、Xuemei Yu（伦敦大学学院）、Nadia Bianchi-Berthouze（伦敦大学学院）",
+ "source": "International Journal of Design, Vol.13 No.2, 2019｜开放获取",
+ "pages": 14,
+ "chars": 78330,
+ "chars_per_page": 5595,
+ "ocr_f1": 0.985,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "07.pdf",
+ "ingested": "2026-11-13"
+}

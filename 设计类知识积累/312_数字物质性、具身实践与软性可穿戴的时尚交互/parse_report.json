@@ -1,0 +1,15 @@
+{
+ "seq": 312,
+ "title": "Digital Materiality, Embodied Practices and Fashionable Interactions in the Design of Soft Wearable Technologies",
+ "title_cn": "数字物质性、具身实践与软性可穿戴的时尚交互",
+ "authors": "Frances Joseph、Miranda Smitheram、Donna Cleveland、Caroline Stephen、Hollee Fisher（奥克兰理工大学 Colab 与纺织设计实验室）",
+ "source": "International Journal of Design, Vol.11 No.3, 2017｜开放获取",
+ "pages": 9,
+ "chars": 53623,
+ "chars_per_page": 5958,
+ "ocr_f1": 0.985,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "08.pdf",
+ "ingested": "2026-11-13"
+}

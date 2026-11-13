@@ -1,0 +1,15 @@
+{
+ "seq": 305,
+ "title": "Beneficiaries' View of Actor Networks: Service Resonance for Pluralistic Actor Networks",
+ "title_cn": "受益人视角的行动者网络：服务共鸣与多元网络",
+ "authors": "Martina Čaić（卡尔斯塔德大学 CTF 服务中心）、Stefan Holmlid（林雪平大学）、Dominik Mahr、Gaby Odekerken-Schröder（马斯特里赫特大学）",
+ "source": "International Journal of Design, Vol.13 No.3, 2019｜开放获取",
+ "pages": 20,
+ "chars": 88160,
+ "chars_per_page": 4408,
+ "ocr_f1": 0.967,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "01.pdf",
+ "ingested": "2026-11-13"
+}

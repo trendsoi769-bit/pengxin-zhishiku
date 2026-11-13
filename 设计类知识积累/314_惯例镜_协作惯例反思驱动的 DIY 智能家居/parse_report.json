@@ -1,0 +1,15 @@
+{
+ "seq": 314,
+ "title": "Routinoscope: Collaborative Routine Reflection for Routine-Driven Do-It-Yourself Smart Homes",
+ "title_cn": "惯例镜：协作惯例反思驱动的 DIY 智能家居",
+ "authors": "禹钟范 Jong-bum Woo、林允京 Youn-kyung Lim（韩国科学技术院工业设计系）",
+ "source": "International Journal of Design, Vol.14 No.3, 2020｜开放获取",
+ "pages": 18,
+ "chars": 81381,
+ "chars_per_page": 4521,
+ "ocr_f1": 0.962,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "10.pdf",
+ "ingested": "2026-11-13"
+}
