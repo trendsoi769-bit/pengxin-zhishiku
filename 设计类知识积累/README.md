@@ -15,10 +15,10 @@
 | 分类 | 序号 | 数量 |
 |---|---|---|
 | 设计经典著作（19 世纪—20 世纪初，公有领域） | 01—04、08—10、12—17、32—38、60—61、81—84、97—104、117—124、141—144 | 46 |
-| 设计史与设计研究论文（开放获取） | 05—07、11、18—31、39—59、62—80、85—96、105—116、125—140、145—204、205—224、225—244、245—264、265—284、285—304 | 258 |
-| **合计** | 01—304 | **304** |
+| 设计史与设计研究论文（开放获取） | 05—07、11、18—31、39—59、62—80、85—96、105—116、125—140、145—204、205—224、225—244、245—264、265—284、285—304、305—324 | 278 |
+| **合计** | 01—324 | **324** |
 
-- 已有 PDF 源文件的条目：**299 / 304**（除 04、35、39—41 外全部齐备；04 卢斯《装饰与罪恶》因现代译本版权不收录 PDF，35《两条道路》取得扫描件仅 21 页且缺正文、待换源，39—41 为 2025 年新刊论文）；01—04、08—10、32、34—41 为分章正文＋全文文本（无 PDF，其中 01、02、08—10 已把分章正文合并为 source.md）
+- 已有 PDF 源文件的条目：**319 / 324**（除 04、35、39—41 外全部齐备；04 卢斯《装饰与罪恶》因现代译本版权不收录 PDF，35《两条道路》取得扫描件仅 21 页且缺正文、待换源，39—41 为 2025 年新刊论文）；01—04、08—10、32、34—41 为分章正文＋全文文本（无 PDF，其中 01、02、08—10 已把分章正文合并为 source.md）
 
 ## 二、文献清单（按序号）
 
@@ -328,11 +328,31 @@
 | 302 | 空间可供性、适应反应与自闭症儿童的感知统合 | Space Affordances, Adaptive Responses and Sensory Integration by Autistic Children | 帕拉米塔·阿特莫迪维乔 | IJDesign Vol.8 No.3, 2014 | ✅ | ✅ |
 | 303 | 老年人身体活动的动机画像与行为改变策略 | Identifying a Motivational Profile for Older Adults Towards Increased Physical Activity | 卡莱因·A·法尔克、彼得·洛维、于贝尔·科内利斯、庄雅量、托马斯·维瑟、Pearl Pu、卢元 | IJDesign Vol.15 No.1, 2021 | ✅ | ✅ |
 | 304 | 老年人使用产品说明书的动机、模式与即兴策略 | Older Adults' Motivations, Patterns, and Improvised Strategies of Using Product Manuals | Wang-Chin Tsai、Wendy A. Rogers、Chang-Franw Lee | IJDesign Vol.6 No.2, 2012 | ✅ | ✅ |
+| 305 | 受益人视角的行动者网络：服务共鸣与多元网络 | Beneficiaries' View of Actor Networks: Service Resonance for Pluralistic Actor Networks | Martina Čaić、Stefan Holmlid、Dominik Mahr、Gaby Odekerken-Schröder | IJDesign Vol.13 No.3, 2019 | ✅ | ✅ |
+| 306 | 为正向关系讯息设计服务证据 | Designing Service Evidence for Positive Relational Messages | Kathy Pui Ying Lo 卢佩英 | IJDesign Vol.5 No.2, 2011 | ✅ | ✅ |
+| 307 | 在逻辑多元中设计：精神健康服务的共创转向 | Designing as Negotiating Across Logic Multiplicity: The Case of Mental Healthcare Transformation Toward Co-design and Co-production | Daniela Sangiorgi、Josina Vink、Michelle Farr、Gillian Mulvale、Laura Warwick | IJDesign Vol.16 No.1, 2022 | ✅ | ✅ |
+| 308 | 公共部门设计项目中的框架失败与再框定对话 | Frame Failures and Reframing Dialogues in the Public Sector Design Projects | Jung-Joo Lee 李贞珠 | IJDesign Vol.14 No.1, 2020 | ✅ | ✅ |
+| 309 | 活着·能动·自适应：新兴材料的体验性知识 | Alive. Active. Adaptive: Experiential Knowledge and Emerging Materials | Elvin Karana、Nithikul Nimkulrat、Elisa Giaccardi、Kristina Niederer、Jeng-Neng Fan 范振能 | IJDesign Vol.13 No.2, 2019 | ✅ | ✅ |
+| 310 | 活体人造物：把活性当作日常物的材料品质 | Living Artefacts: Conceptualizing Livingness as a Material Quality in Everyday Artefacts | Elvin Karana、Bahareh Barati、Elisa Giaccardi | IJDesign Vol.14 No.3, 2020 | ✅ | ✅ |
+| 311 | 激进关系性工具：以具身过程探索材料的设计框架 | Radically Relational Tools: A Design Framework to Explore Materials through Embodied Processes | Bruna Petreca、Carmem Saito、Sharon Baurley、Douglas Atkinson、Xuemei Yu、Nadia Bianchi-Berthouze | IJDesign Vol.13 No.2, 2019 | ✅ | ✅ |
+| 312 | 数字物质性、具身实践与软性可穿戴的时尚交互 | Digital Materiality, Embodied Practices and Fashionable Interactions in the Design of Soft Wearable Technologies | Frances Joseph、Miranda Smitheram、Donna Cleveland、Caroline Stephen、Hollee Fisher | IJDesign Vol.11 No.3, 2017 | ✅ | ✅ |
+| 313 | 物联网空气净化器的使用适应：从低预期到最小使用 | How Do People Adapt to Use of an IoT Air Purifier: From Low Expectation to Minimal Use | 赵敏智 Minji Cho、李相洙 Sangsu Lee、李建杓 Kun-Pyo Lee | IJDesign Vol.13 No.3, 2019 | ✅ | ✅ |
+| 314 | 惯例镜：协作惯例反思驱动的 DIY 智能家居 | Routinoscope: Collaborative Routine Reflection for Routine-Driven Do-It-Yourself Smart Homes | 禹钟范 Jong-bum Woo、林允京 Youn-kyung Lim | IJDesign Vol.14 No.3, 2020 | ✅ | ✅ |
+| 315 | 为社会配置而设计：模式语言与普适计算 | Designing for Social Configurations: Pattern Languages to Inform the Design of Ubiquitous Computing | 塞巴斯蒂安·德内夫 Sebastian Denef、莱因哈德·奥珀曼 Reinhard Oppermann、大卫·V·基森 David V. Keyson | IJDesign Vol.5 No.3, 2011 | ✅ | ✅ |
+| 316 | 框定智能消费技术：中介、物质性与设计材料 | Framing Smart Consumer Technology: Mediation, Materiality, and Material for Design | 苏米特·潘迪 Sumit Pandey | IJDesign Vol.12 No.1, 2018 | ✅ | ✅ |
+| 317 | 听觉与视觉对产品情感品质的贡献 | Auditory and Visual Contributions to Affective Product Quality | 埃尔夫·厄兹詹 Elif Özcan、杰拉尔德·C·卡普奇克 Gerald C. Cupchik、亨德里克·N·J·希弗斯坦 Hendrik N. J. Schifferstein | IJDesign Vol.11 No.1, 2017 | ✅ | ✅ |
+| 318 | 视听不一致对产品表达与惊讶的影响 | Effects of Visual-Auditory Incongruity on Product Expression and Surprise | 赫克·D·S·吕登 Geke D. S. Ludden、亨德里克·N·J·希弗斯坦 Hendrik N. J. Schifferstein | IJDesign Vol.1 No.3, 2007 | ✅ | ✅ |
+| 319 | 通过操作隐喻产品考察「后发惊叹」 | Examining the “Later Wow” through Operating a Metaphorical Product | 林明宏 Ming Huang Lin、郑仕宏 Shih Hung Cheng | IJDesign Vol.8 No.3, 2014 | ✅ | ✅ |
+| 320 | 恼人却善意：摩擦性反馈的体验探究 | Annoying, but in a Nice Way: An Inquiry into the Experience of Frictional Feedback | 马蒂亚斯·拉施克 Matthias Laschke、马克·哈森察尔 Marc Hassenzahl、莎拉·迪芬巴赫 Sarah Diefenbach | IJDesign Vol.9 No.2, 2015 | ✅ | ✅ |
+| 321 | 家电能否支持低能耗使用：厨房小家电田野研究 | (How) Can Appliances be Designed to Support Less Energy-Intensive Use? Insights from a Field Study on Kitchen Appliances | Anneli Selvefors、Christian Marx、MariAnne I. C. Karlsson、Ulrike Rahe | IJDesign Vol.12 No.3, 2018 | ✅ | ✅ |
+| 322 | 时尚思维：时尚实践与可持续交互设计 | Fashion Thinking: Fashion Practices and Sustainable Interaction Design | Yue Pan、David Roedl、Eli Blevis、John C. Thomas | IJDesign Vol.9 No.1, 2015 | ✅ | ✅ |
+| 323 | 社会技术实验的设计如何促成激进可持续变革 | How the Design of Socio-technical Experiments Can Enable Radical Changes for Sustainability | Fabrizio Ceschin | IJDesign Vol.8 No.3, 2014 | ✅ | ✅ |
+| 324 | 民主化设计的工作：搭建受主办的公民设计师社群 | The Work of Democratized Design in Setting-up a Hosted Citizen-Designer Community | Sampsa Hyysalo、Virve Hyysalo、Louna Hakkarainen | IJDesign Vol.13 No.1, 2019 | ✅ | ✅ |
 
 ## 三、待补与后续
 
-- **待补 PDF（5 项）**：04（版权原因不补）、35（换更完整扫描源）、39—41（2025 年论文，需作者/期刊开放版本）。其余 279 项均已备 `original.pdf`。
-- **解析全文覆盖率**：304 项**全部**具备 `source.md`（2026-11-09 已把 01、02、08—10 五个早期条目的分章正文合并为单文件，不再依赖 `chapters/` 逐章查阅）。
+- **待补 PDF（5 项）**：04（版权原因不补）、35（换更完整扫描源）、39—41（2025 年论文，需作者/期刊开放版本）。其余 319 项均已备 `original.pdf`。
+- **解析全文覆盖率**：324 项**全部**具备 `source.md`（2026-11-09 已把 01、02、08—10 五个早期条目的分章正文合并为单文件，不再依赖 `chapters/` 逐章查阅）。
 - **第三批（2026-11-06）**：62—80 为 IJDesign Vol.17—20 各期开放获取论文，81—84 为 Internet Archive 公版典籍（莱瑟比 1892、戴 1892、伊斯特莱克 1872、普金 1836），均含分析报告＋解析全文＋PDF。
 - **主题聚类建议**：可持续与材料（18、23、26、29、57、58）、体验与情绪（20、22、24、25、44、54）、社会与公共（21、27、31、42、46、47、59）、智能与交互（19、28、43、48、55、56）、方法与过程（30、51、52）、感官与具身（50、53）、装饰与纹样谱系（10、32—34、61）。
 - **查重规则**：新增文献前，先在第二节表格按"原文题名 + 作者"检索；同题不同版本按"版本注记"追加，不新建目录。
@@ -357,3 +377,4 @@
 | 2026-11-12 | 20 项 | 第十二轮流水线（245—264）：20 篇 International Journal of Design 开放获取论文，主题成组——共情设计与用户理解 4 篇（共情形成罗盘、共情设计多视角系统分析、业界共情设计实践挑战、建构性设计研究中的多重可理解性）；智能产品与物联网 4 篇（支持反思性思维的物联网系统、智能物件系统设计、智能家居是必需还是幻想、智能产品服务系统设计特征）；服务设计方法与实施 4 篇（作为服务设计方式之一的Designing for Service、医疗场景可服务性评估、触点服务创新工具包、服务共创的障碍与使能因素）；材料与用户-材料关系 4 篇（RFID 作为设计材料、计算材料作为时尚材料、材料选择中的用户交互工具、用户-材料-产品关系与意义赋予）；健康与照护设计 2 篇（数字糖尿病实践设计概念、癌症照护的人本设计案例）；文化与跨文化设计 2 篇（Florence Broadhurst 收藏的文化挪用、混合理论映射文化框架转换）。全程使用 MinerU API v4 云端 VLM 高精度解析（model_version=vlm、is_ocr=true，强制 OCR），20 篇全部成功；与 PDF 文本层词集互校全部通过；引文逐字回查通过；入库前自检通过 |
 | 2026-11-12 | 20 项 | 第十三轮流水线（265—284）：20 篇 International Journal of Design 开放获取论文，主题成组——具身体验与现象学 4 篇（身体体验愉悦的现象学探究、具身交互中触摸陌生人的投入体验、产品视觉-触觉不一致体验的纵向研究、包装设计中的具身隐喻）；多感官材料与感知 4 篇（视觉预期对触觉感知的影响与表面纹理评估、视觉触觉输入对牛仔裤评价、产品设计中的气味研究、气味记忆工具包）；社会设计与公共空间 4 篇（旅游社交性与场所、面向复杂情境驾驭关切之事、日常公共空间游击战、时间银行与志愿服务的社区合作设计）；设计管理与创新战略 4 篇（韩国设计管理者胜任力模型、环境不确定性下的时间基础战略、工业设计与企业绩效关系研究议程、不同创新实践中设计思维价值）；可持续与行为改变 4 篇（服装耐久设计、混合动力车绿色线索环保利他信号、Switch 日常能源生态、行为问题-方案 BPS 矩阵）。全程使用 MinerU API v4 云端 VLM 高精度解析（model_version=vlm、is_ocr=true，强制 OCR），20 篇全部成功；与 PDF 文本层词集互校 F1 = 0.921—0.992（均值 0.973）；引文逐字回查全部通过；入库前自检通过（284 目录无缺号、四件齐备、11 章节完整） |
 | 2026-11-13 | 20 项 | 第十四轮流水线（285—304）：20 篇 International Journal of Design 开放获取论文，主题成组——医疗与照护场景的设计 4 篇（儿童癌症家庭的「得体物」设计、尼加拉瓜乡村宫颈癌筛查中 HCD 的自发涌现、住养项目中的情境化建筑设计、以现象学解释学理解医疗利益相关者）；设计研究方法与学科反思 4 篇（改进设计的挑战与可预测性批判、艺术探究对跨学科研究的未言明贡献、工业设计师介入科学研究的三个协作案例、100 个视觉刺激的高效评定法）；用户体验的测量与评价 4 篇（热成像/脑电/自陈三重情感测量、三合一联合会话式用户研究、以珍爱之物使用痕迹为线索的记忆探针、建构格栅法测文化差异）；屏幕界面与交互设计 4 篇（网页地图缩放平移可用性、导航动画的时间空间与运动、小屏幕双任务下的 RSVP 显示、增强现实数据可视化的混合演示）；儿童·老龄与身体多样性 4 篇（游戏景观视角下幼儿身体活动促进、自闭症儿童的空间可供性与感知统合、老年人身体活动动机画像、老年人使用产品说明书的即兴策略）。全程使用 MinerU API v4 云端 VLM 高精度解析（model_version=vlm、is_ocr=true，强制 OCR），20 篇全部成功；与 PDF 文本层词集互校 F1 = 0.954—0.986（均值 0.973）；引文逐字回查全部通过；入库前自检通过（304 目录无缺号、四件齐备、11 章节完整） |
+| 2026-11-13 | 20 项 | 第十五轮流水线（305—324）：20 篇 International Journal of Design 开放获取论文，主题成组——服务设计与公共部门转型 4 篇（受益人自绘行动者网络与服务共鸣、正向关系讯息的服务证据、精神健康转型中的逻辑多元协商、公共部门项目的框架失败与再框定）；材料、具身与生命性 4 篇（活着·能动·自适应的新兴材料体验性知识、活体人造物的活性材料品质、以具身过程探索材料的激进关系性工具、软性可穿戴中的数字物质性与时尚交互）；智能产品·物联网·智能家居 4 篇（IoT 净化器的低预期到最小使用、惯例镜的协作惯例反思、面向社会配置的模式语言、智能消费技术的中介与物质性框定）；情感、愉悦与产品体验 4 篇（视听通道对情感品质的贡献、视听不一致与惊讶、隐喻产品的「后发惊叹」、摩擦性反馈的「恼人却善意」体验）；可持续·行为改变·社会创新 4 篇（厨房家电与低能耗使用、时尚思维与可持续交互设计、社会技术实验促成激进变革、公民设计师社群的民主化设计工作）。全程使用 MinerU API v4 云端 VLM 高精度解析（model_version=vlm、is_ocr=true，强制 OCR），20 篇全部成功；与 PDF 文本层词集互校 F1 = 0.935—0.994（均值 0.977）；引文逐字回查全部通过；入库前自检通过（324 目录无缺号、四件齐备、11 章节完整） |

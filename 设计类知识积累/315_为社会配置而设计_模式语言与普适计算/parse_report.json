@@ -1,0 +1,15 @@
+{
+ "seq": 315,
+ "title": "Designing for Social Configurations: Pattern Languages to Inform the Design of Ubiquitous Computing",
+ "title_cn": "为社会配置而设计：模式语言与普适计算",
+ "authors": "塞巴斯蒂安·德内夫 Sebastian Denef（弗劳恩霍夫 FIT／代尔夫特理工大学）、莱因哈德·奥珀曼 Reinhard Oppermann（弗劳恩霍夫 FIT／科布伦茨大学）、大卫·V·基森 David V. Keyson（代尔夫特理工大学）",
+ "source": "International Journal of Design, Vol.5 No.3, 2011｜开放获取",
+ "pages": 17,
+ "chars": 78682,
+ "chars_per_page": 4628,
+ "ocr_f1": 0.984,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "11.pdf",
+ "ingested": "2026-11-13"
+}

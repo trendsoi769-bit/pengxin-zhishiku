@@ -1,0 +1,15 @@
+{
+ "seq": 324,
+ "title": "The Work of Democratized Design in Setting-up a Hosted Citizen-Designer Community",
+ "title_cn": "民主化设计的工作：搭建受主办的公民设计师社群",
+ "authors": "Sampsa Hyysalo（阿尔托大学设计系）、Virve Hyysalo（赫尔辛基市文化休闲部门／拉普兰大学）、Louna Hakkarainen（Women's Line Finland）",
+ "source": "International Journal of Design, Vol.13 No.1, 2019｜开放获取",
+ "pages": 14,
+ "chars": 84042,
+ "chars_per_page": 6003,
+ "ocr_f1": 0.994,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "20.pdf",
+ "ingested": "2026-11-13"
+}

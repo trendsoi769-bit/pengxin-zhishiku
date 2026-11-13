@@ -1,0 +1,15 @@
+{
+ "seq": 322,
+ "title": "Fashion Thinking: Fashion Practices and Sustainable Interaction Design",
+ "title_cn": "时尚思维：时尚实践与可持续交互设计",
+ "authors": "Yue Pan、David Roedl、Eli Blevis（印第安纳大学伯明顿分校）、John C. Thomas（Problem Solving International）",
+ "source": "International Journal of Design, Vol.9 No.1, 2015｜开放获取",
+ "pages": 14,
+ "chars": 80180,
+ "chars_per_page": 5727,
+ "ocr_f1": 0.989,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "18.pdf",
+ "ingested": "2026-11-13"
+}

@@ -1,0 +1,15 @@
+{
+ "seq": 317,
+ "title": "Auditory and Visual Contributions to Affective Product Quality",
+ "title_cn": "听觉与视觉对产品情感品质的贡献",
+ "authors": "埃尔夫·厄兹詹 Elif Özcan（代尔夫特理工大学工业设计系）、杰拉尔德·C·卡普奇克 Gerald C. Cupchik（多伦多大学士嘉堡分校心理学系）、亨德里克·N·J·希弗斯坦 Hendrik N. J. Schifferstein（代尔夫特理工大学工业设计系）",
+ "source": "International Journal of Design, Vol.11 No.1, 2017｜开放获取",
+ "pages": 16,
+ "chars": 96902,
+ "chars_per_page": 6056,
+ "ocr_f1": 0.964,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "13.pdf",
+ "ingested": "2026-11-13"
+}

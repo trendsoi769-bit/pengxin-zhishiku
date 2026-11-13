@@ -1,0 +1,15 @@
+{
+ "seq": 323,
+ "title": "How the Design of Socio-technical Experiments Can Enable Radical Changes for Sustainability",
+ "title_cn": "社会技术实验的设计如何促成激进可持续变革",
+ "authors": "Fabrizio Ceschin（伦敦布鲁内尔大学设计系）",
+ "source": "International Journal of Design, Vol.8 No.3, 2014｜开放获取",
+ "pages": 21,
+ "chars": 103913,
+ "chars_per_page": 4948,
+ "ocr_f1": 0.982,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "19.pdf",
+ "ingested": "2026-11-13"
+}
