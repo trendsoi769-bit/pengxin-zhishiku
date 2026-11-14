@@ -1,0 +1,15 @@
+{
+ "seq": 330,
+ "title": "Service Designing for Human Relationships to Positively Enable Social Systemic Change",
+ "title_cn": "为人的关系而设计：服务设计撬动社会系统变革",
+ "authors": "Mieke van der Bijl-Brouwer（荷兰代尔夫特理工大学）",
+ "source": "International Journal of Design, Vol.16 No.1, 2022｜开放获取",
+ "pages": 12,
+ "chars": 73136,
+ "chars_per_page": 6095,
+ "ocr_f1": 0.988,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "06.pdf",
+ "ingested": "2026-11-14"
+}

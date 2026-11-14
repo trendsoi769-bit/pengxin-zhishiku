@@ -1,0 +1,15 @@
+{
+ "seq": 333,
+ "title": "Exploring Types and Characteristics of Product Forms",
+ "title_cn": "愉悦产品形态的五种类型与十四项特征",
+ "authors": "张文中（台湾科技大学）、吴天佑（长庚大学）",
+ "source": "International Journal of Design, Vol.1 No.1, 2007｜开放获取",
+ "pages": 11,
+ "chars": 58624,
+ "chars_per_page": 5329,
+ "ocr_f1": 0.951,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "09.pdf",
+ "ingested": "2026-11-14"
+}

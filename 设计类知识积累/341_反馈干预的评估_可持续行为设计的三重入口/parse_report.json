@@ -1,0 +1,15 @@
+{
+ "seq": 341,
+ "title": "Evaluating Feedback Interventions: A Design for Sustainable Behaviour Case Study",
+ "title_cn": "反馈干预的评估：可持续行为设计的三重入口",
+ "authors": "加拉思·T·威尔逊、特雷西·巴姆拉、黛布拉·莉莉（英国拉夫堡大学）",
+ "source": "International Journal of Design, Vol.10 No.2, 2016｜开放获取",
+ "pages": 13,
+ "chars": 78023,
+ "chars_per_page": 6002,
+ "ocr_f1": 0.992,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "17.pdf",
+ "ingested": "2026-11-14"
+}

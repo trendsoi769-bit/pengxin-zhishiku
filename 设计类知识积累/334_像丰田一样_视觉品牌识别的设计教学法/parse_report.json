@@ -1,0 +1,15 @@
+{
+ "seq": 334,
+ "title": "It Looks Like a Toyota: Educational Approaches to Designing for Visual Brand Recognition",
+ "title_cn": "像丰田一样：视觉品牌识别的设计教学法",
+ "authors": "托尼-马蒂·卡亚莱宁（赫尔辛基理工大学 Decode 研究组）",
+ "source": "International Journal of Design, Vol.1 No.1, 2007｜开放获取",
+ "pages": 15,
+ "chars": 58980,
+ "chars_per_page": 3932,
+ "ocr_f1": 0.975,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "10.pdf",
+ "ingested": "2026-11-14"
+}

@@ -1,0 +1,15 @@
+{
+ "seq": 344,
+ "title": "Pioneering Online Design Teaching in a MOOC Format: Tools for Facilitating Experiential Learning",
+ "title_cn": "MOOC 中的在线设计教学：体验式学习的工具",
+ "authors": "亚普·达尔赫伊森（丹麦技术大学）、扬·斯霍尔曼斯（代尔夫特理工大学）",
+ "source": "International Journal of Design, Vol.12 No.2, 2018｜开放获取",
+ "pages": 14,
+ "chars": 73339,
+ "chars_per_page": 5238,
+ "ocr_f1": 0.983,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "20.pdf",
+ "ingested": "2026-11-14"
+}

@@ -1,0 +1,15 @@
+{
+ "seq": 336,
+ "title": "Comparison of Semantic Intent and Realization in Product Design: A Study on High-End Furniture Impressions",
+ "title_cn": "产品设计语义意图与实现的比对：高端家具印象研究",
+ "authors": "贾瓦德·哈拉吉、欧文·佩德格利（中东技术大学／利物浦大学）",
+ "source": "International Journal of Design, Vol.8 No.3, 2014｜开放获取",
+ "pages": 18,
+ "chars": 62562,
+ "chars_per_page": 3476,
+ "ocr_f1": 0.967,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "12.pdf",
+ "ingested": "2026-11-14"
+}

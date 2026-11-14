@@ -1,0 +1,15 @@
+{
+ "seq": 343,
+ "title": "How Design Education Can Use Generative Play to Innovate for Social Change: A Case Study on the Design of South African Children's Health Education Toolkits",
+ "title_cn": "生成性游戏：设计教育如何为社会创新而教",
+ "authors": "奥黛丽·G·班尼特、法蒂玛·卡西姆、玛格丽特·范德梅尔韦（南非比勒陀利亚大学）",
+ "source": "International Journal of Design, Vol.11 No.2, 2017｜开放获取",
+ "pages": 16,
+ "chars": 82326,
+ "chars_per_page": 5145,
+ "ocr_f1": 0.97,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "19.pdf",
+ "ingested": "2026-11-14"
+}

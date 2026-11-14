@@ -1,0 +1,15 @@
+{
+ "seq": 335,
+ "title": "Impacts of Geometrical Manufacturing Quality on the Visual Product Experience",
+ "title_cn": "几何制造质量对视觉产品体验的影响",
+ "authors": "卡琳·福斯隆德、玛丽安妮·卡尔松、里卡德·瑟德贝里（查尔姆斯理工大学）",
+ "source": "International Journal of Design, Vol.7 No.1, 2013｜开放获取",
+ "pages": 16,
+ "chars": 67044,
+ "chars_per_page": 4190,
+ "ocr_f1": 0.953,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "11.pdf",
+ "ingested": "2026-11-14"
+}

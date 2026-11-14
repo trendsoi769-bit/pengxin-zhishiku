@@ -1,0 +1,15 @@
+{
+ "seq": 329,
+ "title": "Narrating Service Design to Account for Cultural Plurality",
+ "title_cn": "以叙事照看文化多元：服务设计主导叙事的解构",
+ "authors": "段志鹏、Josina Vink、Simon Clatworthy（挪威奥斯陆建筑与设计学院）",
+ "source": "International Journal of Design, Vol.15 No.3, 2021｜开放获取",
+ "pages": 18,
+ "chars": 102017,
+ "chars_per_page": 5668,
+ "ocr_f1": 0.994,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "05.pdf",
+ "ingested": "2026-11-14"
+}

@@ -1,0 +1,15 @@
+{
+ "seq": 339,
+ "title": "Designing Objects with Meaningful Associations",
+ "title_cn": "为物注入意义关联：以人生故事定制六件器物",
+ "authors": "丹尼尔·奥思、克莱门汀·瑟古德、埃莉斯·范登霍芬（悉尼科技大学／斯威本科技大学／埃因霍温理工大学）",
+ "source": "International Journal of Design, Vol.12 No.2, 2018｜开放获取",
+ "pages": 14,
+ "chars": 73081,
+ "chars_per_page": 5220,
+ "ocr_f1": 0.985,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "15.pdf",
+ "ingested": "2026-11-14"
+}

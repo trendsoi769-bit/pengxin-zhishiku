@@ -1,0 +1,15 @@
+{
+ "seq": 332,
+ "title": "Meeting the Complex and Unfamiliar: Lessons from Design in the Offshore Industry",
+ "title_cn": "应对复杂与陌生：离岸产业设计的三类挑战与策略",
+ "authors": "Sigrun Lurås、Margareta Lützhöft、Birger Sevaldson（奥斯陆建筑与设计学院；塔斯马尼亚大学澳大利亚海事学院）",
+ "source": "International Journal of Design, Vol.9 No.2, 2015｜开放获取",
+ "pages": 14,
+ "chars": 79774,
+ "chars_per_page": 5698,
+ "ocr_f1": 0.978,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "08.pdf",
+ "ingested": "2026-11-14"
+}

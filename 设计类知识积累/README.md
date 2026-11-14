@@ -15,10 +15,10 @@
 | 分类 | 序号 | 数量 |
 |---|---|---|
 | 设计经典著作（19 世纪—20 世纪初，公有领域） | 01—04、08—10、12—17、32—38、60—61、81—84、97—104、117—124、141—144 | 46 |
-| 设计史与设计研究论文（开放获取） | 05—07、11、18—31、39—59、62—80、85—96、105—116、125—140、145—204、205—224、225—244、245—264、265—284、285—304、305—324 | 278 |
-| **合计** | 01—324 | **324** |
+| 设计史与设计研究论文（开放获取） | 05—07、11、18—31、39—59、62—80、85—96、105—116、125—140、145—204、205—224、225—244、245—264、265—284、285—304、305—324、325—344 | 298 |
+| **合计** | 01—344 | **344** |
 
-- 已有 PDF 源文件的条目：**319 / 324**（除 04、35、39—41 外全部齐备；04 卢斯《装饰与罪恶》因现代译本版权不收录 PDF，35《两条道路》取得扫描件仅 21 页且缺正文、待换源，39—41 为 2025 年新刊论文）；01—04、08—10、32、34—41 为分章正文＋全文文本（无 PDF，其中 01、02、08—10 已把分章正文合并为 source.md）
+- 已有 PDF 源文件的条目：**339 / 344**（除 04、35、39—41 外全部齐备；04 卢斯《装饰与罪恶》因现代译本版权不收录 PDF，35《两条道路》取得扫描件仅 21 页且缺正文、待换源，39—41 为 2025 年新刊论文）；01—04、08—10、32、34—41 为分章正文＋全文文本（无 PDF，其中 01、02、08—10 已把分章正文合并为 source.md）
 
 ## 二、文献清单（按序号）
 
@@ -348,11 +348,31 @@
 | 322 | 时尚思维：时尚实践与可持续交互设计 | Fashion Thinking: Fashion Practices and Sustainable Interaction Design | Yue Pan、David Roedl、Eli Blevis、John C. Thomas | IJDesign Vol.9 No.1, 2015 | ✅ | ✅ |
 | 323 | 社会技术实验的设计如何促成激进可持续变革 | How the Design of Socio-technical Experiments Can Enable Radical Changes for Sustainability | Fabrizio Ceschin | IJDesign Vol.8 No.3, 2014 | ✅ | ✅ |
 | 324 | 民主化设计的工作：搭建受主办的公民设计师社群 | The Work of Democratized Design in Setting-up a Hosted Citizen-Designer Community | Sampsa Hyysalo、Virve Hyysalo、Louna Hakkarainen | IJDesign Vol.13 No.1, 2019 | ✅ | ✅ |
+| 325 | 参与式设计协作系统模型：规划与评估工具 | A Collaboration System Model for Planning and Evaluating Participatory Design Projects | 安德鲁·德雷恩 Andrew Drain、伊丽莎白·B-N·桑德斯 Elizabeth B.-N. Sanders | IJDesign Vol.13 No.3, 2019 | ✅ | ✅ |
+| 326 | 平面设计共创中的张力：与澳洲哮喘教育者合作 | Tensions Facilitating Codesign in Graphic Design: Working with Asthma Educators in Australia | 西蒙娜·塔菲 Simone Taffe | IJDesign Vol.15 No.1, 2021 | ✅ | ✅ |
+| 327 | 参与的工具：面向家庭的代际技术设计 | Tools for Participation: Intergenerational Technology Design for the Home | 索尼娅·佩德尔 Sonja Pedell、弗兰克·韦特里 Frank Vetere、蒂姆·米勒 Tim Miller、史蒂夫·霍华德 Steve Howard、莱昂·斯特林 Leon Sterling | IJDesign Vol.8 No.2, 2014 | ✅ | ✅ |
+| 328 | 东亚焦点小组访谈的动力引导：跨文化实验与工具 | Facilitating Dynamics of Focus Group Interviews in East Asia: Evidence and Tools by Cross-Cultural Study | 李贞珠 Jung-Joo Lee、李建杓 Kun-Pyo Lee | IJDesign Vol.3 No.1, 2009 | ✅ | ✅ |
+| 329 | 以叙事照看文化多元：服务设计主导叙事的解构 | Narrating Service Design to Account for Cultural Plurality | 段志鹏、Josina Vink、Simon Clatworthy | IJDesign Vol.15 No.3, 2021 | ✅ | ✅ |
+| 330 | 为人的关系而设计：服务设计撬动社会系统变革 | Service Designing for Human Relationships to Positively Enable Social Systemic Change | Mieke van der Bijl-Brouwer | IJDesign Vol.16 No.1, 2022 | ✅ | ✅ |
+| 331 | 恰切条件：设计在公共与第三部门产生影响力的前提 | The Goldilocks Conundrum: The ‘Just Right’ Conditions for Design to Achieve Impact in Public and Third Sector Projects | Joyce S. R. Yee、Hazel White | IJDesign Vol.10 No.1, 2016 | ✅ | ✅ |
+| 332 | 应对复杂与陌生：离岸产业设计的三类挑战与策略 | Meeting the Complex and Unfamiliar: Lessons from Design in the Offshore Industry | Sigrun Lurås、Margareta Lützhöft、Birger Sevaldson | IJDesign Vol.9 No.2, 2015 | ✅ | ✅ |
+| 333 | 愉悦产品形态的五种类型与十四项特征 | Exploring Types and Characteristics of Product Forms | 张文中、吴天佑 | IJDesign Vol.1 No.1, 2007 | ✅ | ✅ |
+| 334 | 像丰田一样：视觉品牌识别的设计教学法 | It Looks Like a Toyota: Educational Approaches to Designing for Visual Brand Recognition | 托尼-马蒂·卡亚莱宁 | IJDesign Vol.1 No.1, 2007 | ✅ | ✅ |
+| 335 | 几何制造质量对视觉产品体验的影响 | Impacts of Geometrical Manufacturing Quality on the Visual Product Experience | 卡琳·福斯隆德、玛丽安妮·卡尔松、里卡德·瑟德贝里 | IJDesign Vol.7 No.1, 2013 | ✅ | ✅ |
+| 336 | 产品设计语义意图与实现的比对：高端家具印象研究 | Comparison of Semantic Intent and Realization in Product Design: A Study on High-End Furniture Impressions | 贾瓦德·哈拉吉、欧文·佩德格利 | IJDesign Vol.8 No.3, 2014 | ✅ | ✅ |
+| 337 | 深情何以为深：物的赋魂与传家宝地位 | How Deep Is Your Love: Deep Narratives of Ensoulment and Heirloom Status | 郑希京、肖文·巴泽尔、伊莱·布莱维斯、詹姆斯·皮尔斯、埃里克·斯托尔特曼 | IJDesign Vol.5 No.1, 2011 | ✅ | ✅ |
+| 338 | 情感耐久陶瓷：一次以茶杯为对象的商业设计个案 | Contemporary Ceramic Design for Meaningful Interaction and Emotional Durability: A Case Study | 艾玛·莱西 | IJDesign Vol.3 No.2, 2009 | ✅ | ✅ |
+| 339 | 为物注入意义关联：以人生故事定制六件器物 | Designing Objects with Meaningful Associations | 丹尼尔·奥思、克莱门汀·瑟古德、埃莉斯·范登霍芬 | IJDesign Vol.12 No.2, 2018 | ✅ | ✅ |
+| 340 | 为意外相遇而设计：作为被感受体验的机缘 | Designing for Unexpected Encounters with Digital Products: Case Studies of Serendipity as Felt Experience | 梁容辉 | IJDesign Vol.6 No.1, 2012 | ✅ | ✅ |
+| 341 | 反馈干预的评估：可持续行为设计的三重入口 | Evaluating Feedback Interventions: A Design for Sustainable Behaviour Case Study | 加拉思·T·威尔逊、特雷西·巴姆拉、黛布拉·莉莉 | IJDesign Vol.10 No.2, 2016 | ✅ | ✅ |
+| 342 | 理解日常设计行为：一项探索性实验 | Understanding Everyday Design Behaviour: An Exploratory Experiment | 金素英、亨利·克里斯蒂安斯、金彩中 | IJDesign Vol.15 No.1, 2021 | ✅ | ✅ |
+| 343 | 生成性游戏：设计教育如何为社会创新而教 | How Design Education Can Use Generative Play to Innovate for Social Change: A Case Study on the Design of South African Children's Health Education Toolkits | 奥黛丽·G·班尼特、法蒂玛·卡西姆、玛格丽特·范德梅尔韦 | IJDesign Vol.11 No.2, 2017 | ✅ | ✅ |
+| 344 | MOOC 中的在线设计教学：体验式学习的工具 | Pioneering Online Design Teaching in a MOOC Format: Tools for Facilitating Experiential Learning | 亚普·达尔赫伊森、扬·斯霍尔曼斯 | IJDesign Vol.12 No.2, 2018 | ✅ | ✅ |
 
 ## 三、待补与后续
 
-- **待补 PDF（5 项）**：04（版权原因不补）、35（换更完整扫描源）、39—41（2025 年论文，需作者/期刊开放版本）。其余 319 项均已备 `original.pdf`。
-- **解析全文覆盖率**：324 项**全部**具备 `source.md`（2026-11-09 已把 01、02、08—10 五个早期条目的分章正文合并为单文件，不再依赖 `chapters/` 逐章查阅）。
+- **待补 PDF（5 项）**：04（版权原因不补）、35（换更完整扫描源）、39—41（2025 年论文，需作者/期刊开放版本）。其余 339 项均已备 `original.pdf`。
+- **解析全文覆盖率**：344 项**全部**具备 `source.md`（2026-11-09 已把 01、02、08—10 五个早期条目的分章正文合并为单文件，不再依赖 `chapters/` 逐章查阅）。
 - **第三批（2026-11-06）**：62—80 为 IJDesign Vol.17—20 各期开放获取论文，81—84 为 Internet Archive 公版典籍（莱瑟比 1892、戴 1892、伊斯特莱克 1872、普金 1836），均含分析报告＋解析全文＋PDF。
 - **主题聚类建议**：可持续与材料（18、23、26、29、57、58）、体验与情绪（20、22、24、25、44、54）、社会与公共（21、27、31、42、46、47、59）、智能与交互（19、28、43、48、55、56）、方法与过程（30、51、52）、感官与具身（50、53）、装饰与纹样谱系（10、32—34、61）。
 - **查重规则**：新增文献前，先在第二节表格按"原文题名 + 作者"检索；同题不同版本按"版本注记"追加，不新建目录。
@@ -378,3 +398,4 @@
 | 2026-11-12 | 20 项 | 第十三轮流水线（265—284）：20 篇 International Journal of Design 开放获取论文，主题成组——具身体验与现象学 4 篇（身体体验愉悦的现象学探究、具身交互中触摸陌生人的投入体验、产品视觉-触觉不一致体验的纵向研究、包装设计中的具身隐喻）；多感官材料与感知 4 篇（视觉预期对触觉感知的影响与表面纹理评估、视觉触觉输入对牛仔裤评价、产品设计中的气味研究、气味记忆工具包）；社会设计与公共空间 4 篇（旅游社交性与场所、面向复杂情境驾驭关切之事、日常公共空间游击战、时间银行与志愿服务的社区合作设计）；设计管理与创新战略 4 篇（韩国设计管理者胜任力模型、环境不确定性下的时间基础战略、工业设计与企业绩效关系研究议程、不同创新实践中设计思维价值）；可持续与行为改变 4 篇（服装耐久设计、混合动力车绿色线索环保利他信号、Switch 日常能源生态、行为问题-方案 BPS 矩阵）。全程使用 MinerU API v4 云端 VLM 高精度解析（model_version=vlm、is_ocr=true，强制 OCR），20 篇全部成功；与 PDF 文本层词集互校 F1 = 0.921—0.992（均值 0.973）；引文逐字回查全部通过；入库前自检通过（284 目录无缺号、四件齐备、11 章节完整） |
 | 2026-11-13 | 20 项 | 第十四轮流水线（285—304）：20 篇 International Journal of Design 开放获取论文，主题成组——医疗与照护场景的设计 4 篇（儿童癌症家庭的「得体物」设计、尼加拉瓜乡村宫颈癌筛查中 HCD 的自发涌现、住养项目中的情境化建筑设计、以现象学解释学理解医疗利益相关者）；设计研究方法与学科反思 4 篇（改进设计的挑战与可预测性批判、艺术探究对跨学科研究的未言明贡献、工业设计师介入科学研究的三个协作案例、100 个视觉刺激的高效评定法）；用户体验的测量与评价 4 篇（热成像/脑电/自陈三重情感测量、三合一联合会话式用户研究、以珍爱之物使用痕迹为线索的记忆探针、建构格栅法测文化差异）；屏幕界面与交互设计 4 篇（网页地图缩放平移可用性、导航动画的时间空间与运动、小屏幕双任务下的 RSVP 显示、增强现实数据可视化的混合演示）；儿童·老龄与身体多样性 4 篇（游戏景观视角下幼儿身体活动促进、自闭症儿童的空间可供性与感知统合、老年人身体活动动机画像、老年人使用产品说明书的即兴策略）。全程使用 MinerU API v4 云端 VLM 高精度解析（model_version=vlm、is_ocr=true，强制 OCR），20 篇全部成功；与 PDF 文本层词集互校 F1 = 0.954—0.986（均值 0.973）；引文逐字回查全部通过；入库前自检通过（304 目录无缺号、四件齐备、11 章节完整） |
 | 2026-11-13 | 20 项 | 第十五轮流水线（305—324）：20 篇 International Journal of Design 开放获取论文，主题成组——服务设计与公共部门转型 4 篇（受益人自绘行动者网络与服务共鸣、正向关系讯息的服务证据、精神健康转型中的逻辑多元协商、公共部门项目的框架失败与再框定）；材料、具身与生命性 4 篇（活着·能动·自适应的新兴材料体验性知识、活体人造物的活性材料品质、以具身过程探索材料的激进关系性工具、软性可穿戴中的数字物质性与时尚交互）；智能产品·物联网·智能家居 4 篇（IoT 净化器的低预期到最小使用、惯例镜的协作惯例反思、面向社会配置的模式语言、智能消费技术的中介与物质性框定）；情感、愉悦与产品体验 4 篇（视听通道对情感品质的贡献、视听不一致与惊讶、隐喻产品的「后发惊叹」、摩擦性反馈的「恼人却善意」体验）；可持续·行为改变·社会创新 4 篇（厨房家电与低能耗使用、时尚思维与可持续交互设计、社会技术实验促成激进变革、公民设计师社群的民主化设计工作）。全程使用 MinerU API v4 云端 VLM 高精度解析（model_version=vlm、is_ocr=true，强制 OCR），20 篇全部成功；与 PDF 文本层词集互校 F1 = 0.935—0.994（均值 0.977）；引文逐字回查全部通过；入库前自检通过（324 目录无缺号、四件齐备、11 章节完整） |
+| 2026-11-14 | 20 项 | 第十六轮流水线（325—344）：20 篇 International Journal of Design 开放获取论文，主题成组——参与式设计与协作方法 4 篇（参与式设计协作系统五构件模型、平面设计共创中的张力与角色协商、面向家庭的代际技术设计参与工具包、东亚焦点小组访谈动力引导的跨文化工具）；服务设计与社会系统 4 篇（以叙事照看文化多元的服务设计、为人的关系而设计的服务系统变革、公共与第三部门影响力的「恰切条件」、离岸产业中应对复杂与陌生的设计策略）；产品形态、美学与品牌识别 4 篇（愉悦产品形态的类型与特征、视觉品牌识别的设计教学法、几何制造质量对视觉体验的影响、高端家具语义意图与实现的比对）；意义、情感与物的持久性 4 篇（物的赋魂与传家宝地位的深层叙事、情感耐久陶瓷的商业个案、以人生故事注入意义关联的定制器物、作为被感受体验的机缘与意外相遇）；可持续、日常行为与设计教育 4 篇（可持续行为设计中反馈干预的评估、日常设计行为的探索性实验、生成性游戏与社会创新的设计教育、MOOC 形态的在线设计教学工具）。全程使用 MinerU API v4 云端 VLM 高精度解析（model_version=vlm、is_ocr=true，强制 OCR），20 篇全部成功；与 PDF 文本层词集互校 F1 = 0.951—0.994（均值 0.975）；引文逐字回查全部通过；入库前自检通过（344 目录无缺号、四件齐备、11 章节完整） |

@@ -1,0 +1,15 @@
+{
+ "seq": 327,
+ "title": "Tools for Participation: Intergenerational Technology Design for the Home",
+ "title_cn": "参与的工具：面向家庭的代际技术设计",
+ "authors": "索尼娅·佩德尔 Sonja Pedell（斯威本科技大学）、弗兰克·韦特里 Frank Vetere、蒂姆·米勒 Tim Miller、史蒂夫·霍华德 Steve Howard（墨尔本大学）、莱昂·斯特林 Leon Sterling",
+ "source": "International Journal of Design, Vol.8 No.2, 2014｜开放获取",
+ "pages": 14,
+ "chars": 78187,
+ "chars_per_page": 5585,
+ "ocr_f1": 0.964,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "03.pdf",
+ "ingested": "2026-11-14"
+}
