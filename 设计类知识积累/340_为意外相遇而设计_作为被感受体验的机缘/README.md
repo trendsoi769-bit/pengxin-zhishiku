@@ -6,7 +6,7 @@
 
 - **题名**：Designing for Unexpected Encounters with Digital Products: Case Studies of Serendipity as Felt Experience
 - **中文题名**：为意外相遇而设计：作为被感受体验的机缘
-- **作者**：梁容辉（Rung-Huei Liang）（台湾科技大学设计研究所）
+- **作者**：梁容辉（Rung-Huei Liang）（中国台湾科技大学设计研究所）
 - **出处**：International Journal of Design, Vol.6 No.1, 2012｜开放获取
 - **关键词**：机缘、交互设计、研究-through-design、体验品质、隐式交互、随机性
 - **篇幅**：18 页；解析正文 94109 字符（约 15.2 千词）

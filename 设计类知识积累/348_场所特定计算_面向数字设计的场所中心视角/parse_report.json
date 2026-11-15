@@ -1,0 +1,15 @@
+{
+ "seq": 348,
+ "title": "Place-Specific Computing: A Place-centric Perspective for Digital Designs",
+ "title_cn": "场所特定计算：面向数字设计的场所中心视角",
+ "authors": "约恩·梅塞特（Jörn Messeter）（瑞典马尔默大学艺术与传播学院）",
+ "source": "International Journal of Design, Vol.3 No.1, 2009｜开放获取",
+ "pages": 13,
+ "chars": 86233,
+ "chars_per_page": 6633,
+ "ocr_f1": 0.991,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "04.pdf",
+ "ingested": "2026-11-15"
+}

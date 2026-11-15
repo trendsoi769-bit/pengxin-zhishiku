@@ -1,0 +1,15 @@
+{
+ "seq": 347,
+ "title": "Design Patterns for Cross-cultural Collaboration",
+ "title_cn": "跨文化协作的设计模式：香港远程设计教学",
+ "authors": "妮可·沙德维茨（Nicole Schadewitz）（英国开放大学；田野基于香港理工大学设计学院）",
+ "source": "International Journal of Design, Vol.3 No.3, 2009｜开放获取",
+ "pages": 17,
+ "chars": 75712,
+ "chars_per_page": 4454,
+ "ocr_f1": 0.975,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "03.pdf",
+ "ingested": "2026-11-15"
+}

@@ -1,0 +1,15 @@
+{
+ "seq": 345,
+ "title": "A Cross-Cultural Comparative Study of Users' Perceptions of a Webpage: With a Focus on the Cognitive Styles of Chinese, Koreans and Americans",
+ "title_cn": "认知风格与网页感知：中韩美用户的眼动比较",
+ "authors": "董颖（Ying Dong）、李建杓（Kun-Pyo Lee）（韩国科学技术院 KAIST 工业设计系）",
+ "source": "International Journal of Design, Vol.2 No.2, 2008｜开放获取",
+ "pages": 12,
+ "chars": 41535,
+ "chars_per_page": 3461,
+ "ocr_f1": 0.834,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "01.pdf",
+ "ingested": "2026-11-15"
+}
