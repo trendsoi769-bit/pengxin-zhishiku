@@ -1,0 +1,15 @@
+{
+ "seq": 360,
+ "title": "Designing for Social Interaction in Open-Ended Play Environments",
+ "title_cn": "开放式游戏环境：社会互动的阶段演化与设计",
+ "authors": "琳达·德瓦尔克（Linda de Valk）、蒂尔德·贝克（Tilde Bekker）、贝里·埃根（Berry Eggen）／埃因霍温理工大学工业设计系",
+ "source": "International Journal of Design, Vol.9 No.1, 2015｜开放获取",
+ "pages": 14,
+ "chars": 65907,
+ "chars_per_page": 4708,
+ "ocr_f1": 0.947,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "16.pdf",
+ "ingested": "2026-11-15"
+}

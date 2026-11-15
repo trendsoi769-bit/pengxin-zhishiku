@@ -1,0 +1,15 @@
+{
+ "seq": 363,
+ "title": "Combining 2D and 3D Design for Novel Packaging for Older People",
+ "title_cn": "二维与三维设计结合：面向老年人的新式包装",
+ "authors": "Yada Chavalkul、Andrew Saxon、Robert N. Jerrard（英国伯明翰城市大学）",
+ "source": "International Journal of Design, Vol.5 No.1, 2011｜开放获取",
+ "pages": 16,
+ "chars": 75033,
+ "chars_per_page": 4690,
+ "ocr_f1": 0.977,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "19.pdf",
+ "ingested": "2026-11-15"
+}

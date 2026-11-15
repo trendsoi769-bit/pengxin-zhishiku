@@ -1,0 +1,15 @@
+{
+ "seq": 361,
+ "title": "Understanding Older Adults' Post-adoption Usage Behavior and Perceptions of Mobile Technology",
+ "title_cn": "老年移动技术采纳后的使用行为与用户感知",
+ "authors": "Qingchuan Li、Yan Luximon（香港理工大学设计学院）",
+ "source": "International Journal of Design, Vol.12 No.3, 2018｜开放获取",
+ "pages": 18,
+ "chars": 101294,
+ "chars_per_page": 5627,
+ "ocr_f1": 0.983,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "17.pdf",
+ "ingested": "2026-11-15"
+}
