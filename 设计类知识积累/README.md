@@ -8,17 +8,17 @@
 >
 > 入库原则：**先查重、再入库、一文献一目录**；PDF 与解析全文、分析报告三者同目录，便于对照复核。
 >
-> 模板统一进度：**300 / 364** 条目已具备 11 节标准模板（2026-11-13 为 85—104 补入「原文摘录」「与库内文献的关系」「局限与延伸」，80 条引文逐字回查通过；105—124、125—144 先后完成结构规范化，原「延伸与关联」改为「与库内文献的关系」、「局限与可商榷之处」独立为「局限与延伸」、「解析与来源」降为附录）；2026-11-15 另有 20 个薄占位条目（62—80、84）由占位稿重写为完整 11 节分析；仅 01—61 与 81—83 仍为世界设计史五节格式（内容完整但未按新模板分节），将分批重写。
+> 模板统一进度：**340 / 384** 条目已具备 11 节标准模板（2026-11-13 为 85—104 补入「原文摘录」「与库内文献的关系」「局限与延伸」，80 条引文逐字回查通过；105—124、125—144 先后完成结构规范化，原「延伸与关联」改为「与库内文献的关系」、「局限与可商榷之处」独立为「局限与延伸」、「解析与来源」降为附录）；2026-11-15 两批重写：62—80、84 的 20 个薄占位稿，以及本轮的 01—17 与 81—83 共 20 个世界设计史五节格式条目（含 3 个 1.8—2.2KB 占位稿），均改写为完整 11 节分析；仅 18—61 共 44 项仍为五节格式（内容完整但未按新模板分节），将分批重写。
 
 ## 一、总览
 
 | 分类 | 序号 | 数量 |
 |---|---|---|
 | 设计经典著作（19 世纪—20 世纪初，公有领域） | 01—04、08—10、12—17、32—38、60—61、81—84、97—104、117—124、141—144 | 46 |
-| 设计史与设计研究论文（开放获取） | 05—07、11、18—31、39—59、62—80、85—96、105—116、125—140、145—204、205—224、225—244、245—264、265—284、285—304、305—324、325—344、345—364 | 318 |
-| **合计** | 01—364 | **364** |
+| 设计史与设计研究论文（开放获取） | 05—07、11、18—31、39—59、62—80、85—96、105—116、125—140、145—204、205—224、225—244、245—264、265—284、285—304、305—324、325—344、345—364、365—384 | 338 |
+| **合计** | 01—384 | **384** |
 
-- 已有 PDF 源文件的条目：**359 / 364**（除 04、35、39—41 外全部齐备；04 卢斯《装饰与罪恶》因现代译本版权不收录 PDF，35《两条道路》取得扫描件仅 21 页且缺正文、待换源，39—41 为 2025 年新刊论文）；01—04、08—10、32、34—41 为分章正文＋全文文本（无 PDF，其中 01、02、08—10 已把分章正文合并为 source.md）
+- 已有 PDF 源文件的条目：**379 / 384**（除 04、35、39—41 外全部齐备；04 卢斯《装饰与罪恶》因现代译本版权不收录 PDF，35《两条道路》取得扫描件仅 21 页且缺正文、待换源，39—41 为 2025 年新刊论文）；01、02、08—10、32、34、36—38 的公有领域扫描本已于 2026-11-08 补入 original.pdf，其余早期条目以「全文文本 + 分章正文」形式留存，与 PDF 版并行
 
 ## 二、文献清单（按序号）
 
@@ -388,6 +388,26 @@
 | 362 | 为积极生活而设计：与失智症患者一起动起来 | Designing for Active Life: Moving and Being Moved Together with Dementia Patients | Helena Tobiasson、Yngve Sundblad、Åke Walldius、Anders Hedman | IJDesign Vol.9 No.3, 2015 | ✅ | ✅ |
 | 363 | 二维与三维设计结合：面向老年人的新式包装 | Combining 2D and 3D Design for Novel Packaging for Older People | Yada Chavalkul、Andrew Saxon、Robert N. Jerrard | IJDesign Vol.5 No.1, 2011 | ✅ | ✅ |
 | 364 | 主观幸福感在开放式辅具共创中的作用 | The Role of Subjective Well-Being in Co-Designing Open-Design Assistive Devices | Lieven De Couvreur、Walter Dejonghe、Jan Detand、Richard Goossens | IJDesign Vol.7 No.3, 2013 | ✅ | ✅ |
+| 365 | 元胞自动机生成千鸟格：从涌现行为到时装系列 | Cellular Automata-Based Generative Design of Pied-de-poule Patterns using Emergent Behavior: Case Study of how Fashion Pieces can Help to Understand Modern Complexity | 洛・费斯、玛丽娜・图特斯 | IJDesign Vol.12 No.3, 2018 | ✅ | ✅ |
+| 366 | 行为复杂性作为计算材料策略：五种编程模式 | Behavioral Complexity as a Computational Material Strategy | 马兹・霍比耶、玛雅・法格贝里・兰滕 | IJDesign Vol.13 No.2, 2019 | ✅ | ✅ |
+| 367 | 计算式构图：美学、材料与交互设计 | Computational Compositions: Aesthetics, Materials, and Interaction Design | 米卡埃尔・维贝里、埃丽卡・罗布尔斯 | IJDesign Vol.4 No.2, 2010 | ✅ | ✅ |
+| 368 | ML-Rapid：面向设计师的机器学习原型工具包 | Developing a Toolkit for Prototyping Machine Learning-Empowered Products: The Design and Evaluation of ML-Rapid | 孙凌云、Zhibin Zhou、Wenqi Wu、Yuyang Zhang、Rui Zhang、Wei Xiang | IJDesign Vol.14 No.2, 2020 | ✅ | ✅ |
+| 369 | 为感知交叉而设计：设计概念的落地与检验 | Designing for Perceptual Crossing: Applying and Evaluating Design Notions | 伊娃・德克斯、皮埃尔・莱维、斯蒂芬・文斯维恩、勒内・安、基斯・奥弗贝克 | IJDesign Vol.6 No.3, 2012 | ✅ | ✅ |
+| 370 | 以弹性运动表达复杂情感：银饰设计的新媒介 | Exploring Elastic Movement as a Medium for Complex Emotional Expression in Silver Design | 克里斯蒂娜・尼德雷尔 | IJDesign Vol.6 No.3, 2012 | ✅ | ✅ |
+| 371 | 享乐触觉播放器：把振动写成皮肤的音乐 | The Hedonic Haptic Player | 安娜・瓦尔高、劳伦斯・博尔、本・卡希尔 | IJDesign Vol.11 No.3, 2017 | ✅ | ✅ |
+| 372 | 迈向可穿戴与时尚交互的下一波 | Towards a Next Wave of Wearable and Fashionable Interactions | 奥斯卡・托米科、拉尔斯・哈尔奈斯、梁容辉、斯蒂芬・文斯维恩 | IJDesign Vol.11 No.3, 2017 | ✅ | ✅ |
+| 373 | 换一把锤子：范式性创新对设计实践的含义 | Changing your Hammer: The Implications of Paradigmatic Innovation for Design Practice | Paul Gardien、Tom Djajadiningrat；Caroline Hummels、Aarnout Brombacher | IJDesign Vol.8 No.2, 2014 | ✅ | ✅ |
+| 374 | 新产品开发中与设计团队的跨职能合作 | Cross-Functional Cooperation with Design Teams in New Product Development | Bo-Young Kim、Bum-Kyu Kang | IJDesign Vol.2 No.3, 2008 | ✅ | ✅ |
+| 375 | 设计、风险与五家小型创意公司的新产品开发 | Design, Risk and New Product Development in Five Small Creative Companies | Robert N. Jerrard、Nick Barnes、Adele Reid | IJDesign Vol.2 No.1, 2008 | ✅ | ✅ |
+| 376 | 设计创新光谱：设计对制造企业创新的影响 | The Design Innovation Spectrum: An Overview of Design Influences on Innovation for Manufacturing Companies | Jea Hoo Na、Youngok Choi、David Harrison | IJDesign Vol.11 No.2, 2017 | ✅ | ✅ |
+| 377 | 影响中心设计：设计心理与行为效应的整合框架 | Impact-Centered Design: Introducing an Integrated Framework of the Psychological and Behavioral Effects of Design | Fokkinga、Desmet、Hekkert | IJDesign Vol.14 No.3, 2020 | ✅ | ✅ |
+| 378 | 产品使用生命周期中的正向用户体验与人口因素 | Positive User Experience over Product Usage Life Cycle and the Influence of Demographic Factors | Yoon、Kim、Kang | IJDesign Vol.14 No.2, 2020 | ✅ | ✅ |
+| 379 | 以造句法评估产品的象征意义 | Sentence Completion for Evaluating Symbolic Meaning | Kujala、Nurkka | IJDesign Vol.6 No.3, 2012 | ✅ | ✅ |
+| 380 | 用户价值：竞争性理论与模型 | User Value: Competing Theories and Models | Boztepe | IJDesign Vol.1 No.2, 2007 | ✅ | ✅ |
+| 381 | 非正式语境中的设计：恩卡尼尼卫生设施干预个案 | Designing for Informal Contexts: A Case Study of Enkanini Sanitation Intervention | 洛林·安博莱/ 马克·斯威林/ 穆根迪·K·姆里塔 | IJDesign Vol.10 No.3, 2016 | ✅ | ✅ |
+| 382 | 泰国北部织造存续的设计路径与落地 | Potential Areas for Design and Its Implementation to Enable the Future Viability of Weaving Practices in Northern Thailand | 迪萨亚·楚达斯里/ 斯图尔特·沃克/ 马丁·埃文斯 | IJDesign Vol.14 No.1, 2020 | ✅ | ✅ |
+| 383 | 面向低资源情境的整体性情境设计框架 | Towards A Framework for Holistic Contextual Design for Low-Resource Settings | 克拉拉·B·阿兰达-扬/ 桑托什·贾格塔普/ 詹姆斯·莫尔特里 | IJDesign Vol.10 No.3, 2016 | ✅ | ✅ |
+| 384 | 把「网络化城市」的产品连根拔起 | Uprooting Products of the Networked City | 约恩·克努森 | IJDesign Vol.8 No.1, 2014 | ✅ | ✅ |
 
 ## 三、待补与后续
 
@@ -421,3 +441,4 @@
 | 2026-11-14 | 20 项 | 第十六轮流水线（325—344）：20 篇 International Journal of Design 开放获取论文，主题成组——参与式设计与协作方法 4 篇（参与式设计协作系统五构件模型、平面设计共创中的张力与角色协商、面向家庭的代际技术设计参与工具包、东亚焦点小组访谈动力引导的跨文化工具）；服务设计与社会系统 4 篇（以叙事照看文化多元的服务设计、为人的关系而设计的服务系统变革、公共与第三部门影响力的「恰切条件」、离岸产业中应对复杂与陌生的设计策略）；产品形态、美学与品牌识别 4 篇（愉悦产品形态的类型与特征、视觉品牌识别的设计教学法、几何制造质量对视觉体验的影响、高端家具语义意图与实现的比对）；意义、情感与物的持久性 4 篇（物的赋魂与传家宝地位的深层叙事、情感耐久陶瓷的商业个案、以人生故事注入意义关联的定制器物、作为被感受体验的机缘与意外相遇）；可持续、日常行为与设计教育 4 篇（可持续行为设计中反馈干预的评估、日常设计行为的探索性实验、生成性游戏与社会创新的设计教育、MOOC 形态的在线设计教学工具）。全程使用 MinerU API v4 云端 VLM 高精度解析（model_version=vlm、is_ocr=true，强制 OCR），20 篇全部成功；与 PDF 文本层词集互校 F1 = 0.951—0.994（均值 0.975）；引文逐字回查全部通过；入库前自检通过（344 目录无缺号、四件齐备、11 章节完整） |
 | 2026-11-15 | 20 项 | 第十七轮流水线（345—364）：20 篇 International Journal of Design 开放获取论文，主题成组——跨文化与文化语境设计 4 篇（中韩美用户认知风格与网页感知的眼动比较、可用性测试中非言语沟通的文化差异、香港远程设计教学中的跨文化协作设计模式、场所特定计算的场所中心视角）；产品审美与用户评价 4 篇（产品暴露对时髦感与审美评价的影响、曲率与专业背景对移动设备审美偏好的作用、设计师意图知识如何改变产品评价、「感到安全时才欣赏创新」的情境依赖）；情感设计与技术物 4 篇（「血色机器人」的情感结构如何改写技术预期、亲密情感表情符的形态与状态、以关切冲突激励主观幸福感的情绪驱动设计、消费者视角下的情感化设计得失权衡）；声音·叙事与游戏化交互 4 篇（音频剧桌游中的声音价值与未来想象、包豪斯遗产与基础声音交互设计、具身故事为日常产品注入游戏价值、开放式游戏环境中的社会互动阶段演化）；老龄·辅具与包容设计 4 篇（老年移动技术采纳后的使用行为与感知、与失智症患者一起动起来的积极生活设计、面向老年人的 2D+3D 新式包装、主观幸福感在开放式辅具共创中的作用）。全程使用 MinerU API v4 云端 VLM 高精度解析（model_version=vlm、is_ocr=true，强制 OCR），20 篇全部成功；与 PDF 文本层词集互校 F1 = 0.834—0.991（均值 0.966；345 号偏低源于页面含大量眼动截图与网页样张，VLM 额外识别了图内文字）；88 条引文逐字回查全部通过；卷期年份 20/20 与 PDF 页脚一致；入库前自检通过（364 目录无缺号、四件齐备、11 章节完整） |
 | 2026-11-15 | 20 项重写 | 历史薄条目分析重写（62—80、84）：这 20 个条目原为第 1—4 轮流水线留下的占位稿（「内容概要：（见 source.md 首页摘要）」），本轮按标准 11 节模板逐篇重写——文献信息／一句话定位／文本结构／论证链／核心观点／知识点／可复用方法／实践启示／原文摘录／库内文献关系／局限与延伸；每篇通读 source.md 全文，共 93 条英文摘句逐字回查通过；目录名、source.md、original.pdf 未改动，仅替换 README.md。标准模板覆盖 280 → 300 / 364 |
+| 2026-11-15 | 20 项 | 第十八轮流水线（365—384）：20 篇 International Journal of Design 开放获取论文，主题成组——计算与生成式设计 4 篇（元胞自动机生成千鸟格纹样并以时装系列验证涌现复杂性、行为复杂性作为计算材料策略的五种编程模式、计算式构图的美学-材料-交互三元框架、ML-Rapid 机器学习产品原型工具包的设计与评估）；交互·触觉与具身 4 篇（感知交叉概念的设计落地与检验、以弹性运动表达复杂情感的银饰媒介、享乐触觉播放器、可穿戴与时尚交互的下一波议程）；设计驱动的创新与商业 4 篇（范式性创新对设计实践的重塑、新产品开发中与设计团队的跨职能合作、五家小型创意公司的设计·风险与新品开发、设计创新光谱综述）；体验·意义与价值 4 篇（影响中心设计的心理与行为效应整合框架、产品使用生命周期中的正向体验与人口因素、以造句法评估象征意义、用户价值的竞争性理论与模型）；社会创新与低资源语境 4 篇（Enkanini 非正式住区卫生设施干预、泰国北部织造实践存续的设计路径、低资源情境的整体性情境设计框架、网络化城市产品的「连根拔起」）。全程使用 MinerU API v4 云端 VLM 高精度解析（model_version=vlm、is_ocr=true，强制 OCR），20 篇全部成功；与 PDF 文本层词集互校 F1 = 0.949—0.989（均值 0.972）；引文逐字回查全部通过；入库前自检通过（384 目录无缺号、四件齐备、11 章节完整）。同批把 01—17 与 81—83 共 20 个历史条目由世界设计史五节格式重写为标准 11 节，引文逐字回查通过 |

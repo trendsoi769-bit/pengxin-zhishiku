@@ -6,7 +6,7 @@
 
 - **题名**：Alive. Active. Adaptive: Experiential Knowledge and Emerging Materials
 - **中文题名**：活着·能动·自适应：新兴材料的体验性知识
-- **作者**：Elvin Karana（代尔夫特理工大学／阿文斯应用科技大学）、Nithikul Nimkulrat（OCAD 艺术与设计大学）、Elisa Giaccardi（代尔夫特理工大学）、Kristina Niederer（曼彻斯特城市大学）、Jeng-Neng Fan 范振能（台湾科技大学）
+- **作者**：Elvin Karana（代尔夫特理工大学／阿文斯应用科技大学）、Nithikul Nimkulrat（OCAD 艺术与设计大学）、Elisa Giaccardi（代尔夫特理工大学）、Kristina Niederer（曼彻斯特城市大学）、Jeng-Neng Fan 范振能（中国台湾科技大学）
 - **出处**：International Journal of Design, Vol.13 No.2, 2019｜开放获取
 - **关键词**：材料体验、体验性知识、活体材料、能动材料、自适应材料、材料驱动设计
 - **篇幅**：5 页；解析正文 28117 字符（约 4.5 千词）

@@ -6,7 +6,7 @@
 
 - **题名**：Service Design for Social Innovation through Participatory Action Research
 - **中文题名**：以参与式行动研究推动服务设计的社会创新
-- **作者**：Chen-Fu Yang、Tung-Jung Sung（台湾科技大学）
+- **作者**：Chen-Fu Yang、Tung-Jung Sung（中国台湾科技大学）
 - **出处**：International Journal of Design, Vol.10 No.1, 2016, pp.21-36｜开放获取
 - **关键词**：价值共创、服务设计、社会创新、参与式行动研究、设计行动主义
 - **篇幅**：16 页；解析正文 78882 字符（约 12.7 千词）

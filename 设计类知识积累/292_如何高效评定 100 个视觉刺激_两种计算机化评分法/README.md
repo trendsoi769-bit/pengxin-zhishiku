@@ -6,7 +6,7 @@
 
 - **题名**：How to Rate 100 Visual Stimuli Efficiently
 - **中文题名**：如何高效评定 100 个视觉刺激：两种计算机化评分法
-- **作者**：Yaliang Chuang、Lin-Lin Chen（台湾科技大学）
+- **作者**：Yaliang Chuang、Lin-Lin Chen（中国台湾科技大学）
 - **出处**：International Journal of Design, Vol.2 No.1, 2008｜开放获取
 - **关键词**：知觉图、属性评分、语义差分量表、层级分类法、分治法、产品意象
 - **篇幅**：13 页；解析正文 61095 字符（约 9.9 千词）

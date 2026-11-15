@@ -6,7 +6,7 @@
 
 - **题名**：Package Design: Colour Harmony and Consumer Expectations
 - **中文题名**：包装色彩和谐与消费者预期
-- **作者**：Shuo-Ting Wei、Li-Chen Ou、M. Ronnier Luo、John B. Hutchings（环球科技大学视觉传达设计系、台湾科技大学、利兹大学）
+- **作者**：Shuo-Ting Wei、Li-Chen Ou、M. Ronnier Luo、John B. Hutchings（环球科技大学视觉传达设计系、中国台湾科技大学、利兹大学）
 - **出处**：International Journal of Design, Vol.8 No.1, 2014, pp.109-126｜开放获取
 - **关键词**：色彩和谐、包装设计、消费者预期、语义差异法、果汁包装
 - **篇幅**：18 页；解析正文 64147 字符（约 10.3 千词）

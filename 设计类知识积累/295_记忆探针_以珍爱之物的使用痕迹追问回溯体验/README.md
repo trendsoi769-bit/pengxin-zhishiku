@@ -6,7 +6,7 @@
 
 - **题名**：Memory Probes: Exploring Retrospective User Experience Through Traces of Use on Cherished Objects
 - **中文题名**：记忆探针：以珍爱之物的使用痕迹追问回溯体验
-- **作者**：Wenn-Chieh Tsai（悉尼科技大学／台湾大学）、Elise van den Hoven（悉尼科技大学／埃因霍温理工大学）
+- **作者**：Wenn-Chieh Tsai（悉尼科技大学／中国台湾大学）、Elise van den Hoven（悉尼科技大学／埃因霍温理工大学）
 - **出处**：International Journal of Design, Vol.12 No.3, 2018｜开放获取
 - **关键词**：珍爱之物、设计探针、参与式探究范式、记忆经验、回溯性用户体验、使用痕迹
 - **篇幅**：16 页；解析正文 84097 字符（约 13.6 千词）

@@ -3,12 +3,12 @@
 ## 一、文献信息
 
 - **篇名**：Visual-Textual Integration: Emoji as a Supplement in Health Information Design（图文整合：表情符号作为健康信息设计的补充手段）
-- **作者**：Tingyi S. Lin（台湾科技大学设计系）、Yue Luo（广东技术师范大学美术学院，通讯作者）
+- **作者**：Tingyi S. Lin（中国台湾科技大学设计系）、Yue Luo（广东技术师范大学美术学院，通讯作者）
 - **出处**：International Journal of Design, Vol.18 No.2, August 2024, pp.37–58
 - **DOI**：https://doi.org/10.57698/v18i2.03
 - **关键词**：Emoji（表情符号）；Health Information（健康信息）；Usage Patterns（使用模式）；Visual Language（视觉语言）；Multimodal（多模态）；Information Design（信息设计）
 - **解析方式**：PyMuPDF 文本层直读 + OCR 兜底（22 页，文本层完整，未触发 OCR）
-- **资助**：台湾国科会（MoST 111-2410-H-011-033-MY2）
+- **资助**：中国台湾国科会（MoST 111-2410-H-011-033-MY2）
 - **栏目**：ORIGINAL ARTICLE，开放获取
 
 ## 二、摘要（原文）
