@@ -1,0 +1,15 @@
+{
+ "seq": 367,
+ "title": "Computational Compositions: Aesthetics, Materials, and Interaction Design",
+ "title_cn": "计算式构图：美学、材料与交互设计",
+ "authors": "米卡埃尔・维贝里（Mikael Wiberg）（乌普萨拉大学信息与媒介系）、埃丽卡・罗布尔斯（Erica Robles）（纽约大学媒体、文化与传播系）",
+ "source": "International Journal of Design, Vol.4 No.2, 2010｜开放获取",
+ "pages": 12,
+ "chars": 63653,
+ "chars_per_page": 5304,
+ "ocr_f1": 0.974,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "03.pdf",
+ "ingested": "2026-11-15"
+}

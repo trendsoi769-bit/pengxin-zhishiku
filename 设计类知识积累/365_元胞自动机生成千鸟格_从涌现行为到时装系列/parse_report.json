@@ -1,0 +1,15 @@
+{
+ "seq": 365,
+ "title": "Cellular Automata-Based Generative Design of Pied-de-poule Patterns using Emergent Behavior: Case Study of how Fashion Pieces can Help to Understand Modern Complexity",
+ "title_cn": "元胞自动机生成千鸟格：从涌现行为到时装系列",
+ "authors": "洛・费斯（Loe Feijs）（埃因霍温理工大学工业设计学院）、玛丽娜・图特斯（Marina Toeters）（by-wire.net 时尚科技设计与研究，乌得勒支）",
+ "source": "International Journal of Design, Vol.12 No.3, 2018｜开放获取",
+ "pages": 18,
+ "chars": 76778,
+ "chars_per_page": 4265,
+ "ocr_f1": 0.967,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "01.pdf",
+ "ingested": "2026-11-15"
+}

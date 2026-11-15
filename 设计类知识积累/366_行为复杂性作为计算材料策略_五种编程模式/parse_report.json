@@ -1,0 +1,15 @@
+{
+ "seq": 366,
+ "title": "Behavioral Complexity as a Computational Material Strategy",
+ "title_cn": "行为复杂性作为计算材料策略：五种编程模式",
+ "authors": "马兹・霍比耶（Mads Hobye）、玛雅・法格贝里・兰滕（Maja Fagerberg Ranten）（罗斯基勒大学人与技术系计算机科学专业，丹麦）",
+ "source": "International Journal of Design, Vol.13 No.2, 2019｜开放获取",
+ "pages": 16,
+ "chars": 70217,
+ "chars_per_page": 4389,
+ "ocr_f1": 0.968,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "02.pdf",
+ "ingested": "2026-11-15"
+}

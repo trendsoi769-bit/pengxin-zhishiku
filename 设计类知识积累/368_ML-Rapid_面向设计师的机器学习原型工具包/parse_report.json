@@ -1,0 +1,15 @@
+{
+ "seq": 368,
+ "title": "Developing a Toolkit for Prototyping Machine Learning-Empowered Products: The Design and Evaluation of ML-Rapid",
+ "title_cn": "ML-Rapid：面向设计师的机器学习原型工具包",
+ "authors": "孙凌云（Lingyun Sun）、Zhibin Zhou、Wenqi Wu、Yuyang Zhang、Rui Zhang、Wei Xiang（浙江大学计算机辅助设计与图形学国家重点实验室、浙江省设计智能与数字创意重点实验室、阿里巴巴—浙江大学前沿技术联合研究中心）",
+ "source": "International Journal of Design, Vol.14 No.2, 2020｜开放获取",
+ "pages": 16,
+ "chars": 77554,
+ "chars_per_page": 4847,
+ "ocr_f1": 0.95,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "04.pdf",
+ "ingested": "2026-11-15"
+}

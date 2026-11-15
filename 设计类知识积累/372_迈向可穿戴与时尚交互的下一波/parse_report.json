@@ -1,0 +1,15 @@
+{
+ "seq": 372,
+ "title": "Towards a Next Wave of Wearable and Fashionable Interactions",
+ "title_cn": "迈向可穿戴与时尚交互的下一波",
+ "authors": "奥斯卡・托米科（Oscar Tomico，埃因霍温理工大学／西班牙 ELISAVA）、拉尔斯・哈尔奈斯（Lars Hallnäs，瑞典布罗斯大学）、梁容辉（Rung-Huei Liang，中国台湾科技大学）、斯蒂芬・文斯维恩（Stephan A. G. Wensveen，埃因霍温理工大学）",
+ "source": "International Journal of Design, Vol.11 No.3, 2017｜开放获取",
+ "pages": 6,
+ "chars": 32604,
+ "chars_per_page": 5434,
+ "ocr_f1": 0.949,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "08.pdf",
+ "ingested": "2026-11-15"
+}
