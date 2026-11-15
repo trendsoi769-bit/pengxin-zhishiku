@@ -1,35 +1,117 @@
-# 文献分析报告：平凡无奇的增强_忙碌从业者的环境计算
+# 文献分析报告：平凡无奇的增强：忙碌从业者的环境计算
+
+> 序号 079｜分析报告重写 2026-11-15｜题名：Unremarkable Augmentation in Busy Practitioners’ Surrounding: Exploring Peripheral Interaction with Teachers and Nurses
 
 ## 一、文献信息
 
-- **题名**：Unremarkable Augmentation in Busy Practitioners’ Surrounding Exploring Peripheral Interaction with Teachers and Nurses
-- **作者**：An、Bakker、Cabral Guerra、van Bentum、Eggen
-- **期刊**：International Journal of Design，Vol.17 No.1，开放获取（CC BY-NC-ND）
-- **DOI**：—
-- **来源**：https://www.ijdesign.org/index.php/IJDesign/article/view/4265
+- **题名**：Unremarkable Augmentation in Busy Practitioners’ Surrounding: Exploring Peripheral Interaction with Teachers and Nurses
+- **中文题名**：平凡无奇的增强：忙碌从业者的环境计算
+- **作者**：An Pengcheng（南方科技大学）、Saskia Bakker（飞利浦设计）、Miguel Cabral Guerra、Jesper van Bentum（飞利浦研究院）、Berry Eggen（埃因霍温理工大学）
+- **出处**：International Journal of Design 17(1) 2023, pp.71-90｜开放获取（CC BY 4.0）
+- **关键词**：平静技术、周边交互、实践智性、职业惯例、前台实践、行动中反思、 ubiquitous computing
+- **篇幅**：20 页；解析正文 120153 字符（约 19.4 千词）
+- **解析方式**：历史条目（原 PDF 文本层 / OCR 抽取，记录见 parse_report.json）；本轮 2026-11-15 重写分析报告，原文摘录逐条回查 source.md
 
-## 二、文章结构
+## 二、一句话定位
 
-1. **ORIGINAL ARTICLE**
-2. **2 Philips Design, Eindhoven, the Netherlands**
+针对前台从业者（教师、护士）在与技术交互只是次级任务时被焦点式界面干扰的问题，作者综合四个已在真实现场评估过的周边交互设计案例，论证周边物理交互可丰富从业者的行动库、周边信息显示可增强其行动中反思，并提炼出"附属於主实践"与"开放于实践认知"两条设计属性及六条可操作考虑。
 
-## 三、内容概要
+## 三、文本结构
 
-（见 source.md 首页摘要）
+| 部分 | 内容 | 作用 |
+|---|---|---|
+| 引言 | 前台情境复杂高强度，技术使用既非唯一也非核心任务，要求焦点注意的现有人机界面因此干扰既有工作流；提出以周边交互实现"不起眼的增强" | 确立问题的社会相关性与紧迫性 |
+| 理论背景：理解从业者的日常惯例 | 借 Schön、Polanyi、Eraut 论证惯例是从业者实践智性的载体，析出行动库（repertoire of action）与行动中反思（reflection-in-action）两个关键方面 | 建立贯穿全文的理论框架 |
+| 相关设计研究：周边交互 | 溯源 Weiser & Brown 的平静技术，区分周边信息显示（Dangling String、Data Fountain 等）与周边物理交互（实体微操作、手势、下肢交互）两大范式 | 把两类设计分别对接反思与行动库 |
+| 设计探索总述 | 四个 RtD 案例横跨学校教师与 NICU 护士两种前台职业、覆盖两类周边交互，均经真实现场评估并已另行发表 | 交代案例矩阵与知识概括的资格 |
+| 案例一 FeetForward | 教师用可定制脚踏快捷键控制交互白板，五周中学教室部署显示技术任务被移入注意力周边、数字资源使用更即兴 | 例证周边物理交互丰富行动库（教师） |
+| 案例二 ClassBeacons | 课桌灯以黄绿渐变外显教师课堂近端性分配，教师瞥一眼即可在观察学生的同时获得反馈并即时调整走位 | 例证周边信息显示增强行动中反思（教师） |
+| 案例三 Beepless Pedal | 脚踏开关让护士在保温箱内双手被占时静音非 actionable 报警，避免中断—恢复循环，实测中护士在移动或操作监护仪时仍用原按钮 | 例证周边物理交互丰富行动库（护士），并显示新旧路径并存的必要性 |
+| 案例四 CheckMates | 贴附设备的光物件以绿转蓝提前约一小时显示耗材余量，支持护士在移动中前瞻规划补给时点，评估采用新生儿模拟人 | 例证周边信息显示增强行动中反思（护士） |
+| 概括：属性一 附属於主实践 | 三条考虑——支持有益但不关键的任务、实现瞬时省力的参与、在正确的地点/时刻/模态提供支持（ubiety 与模态分布） | 中层知识的第一条属性 |
+| 概括：属性二 开放于实践认知 | 三条考虑——做有意义的替代而非替换既有做法、支持实践中的修改与长期实验、鼓励从业者对呈现信息的自主解读 | 中层知识的第二条属性 |
+| 展望：以不起眼的增强扩展实践智性 | 对照 AI 取代职业的预言，主张借人机共生系统放大而非取代从业者的前台智能 | 收束并升华设计愿景 |
 
-## 四、核心重点
+## 四、主要内容与论证链
 
-- **研究问题**：围绕"平凡无奇的增强_忙碌从业者的环境计算"展开的设计研究与实证探索。
-- **关键词**：Calm Technology、Peripheral Interaction、Practical Intelligence、Professional Practice、Routines、Ubiquitous Computing
-- **方法特征**：IJDesign 论文普遍采用"文献综述 + 案例研究/工作坊/田野实验 + 讨论提炼"的路径，可对照学习其研究设计。
-- **可借鉴点**：关注作者如何把抽象设计议题操作化为可验证的研究问题与可复用的设计启示。
+1. 因为教师、护士等前台从业者要在复杂、高强度、高不确定性的情境中边做多想，与技术的交互往往只是次级任务，所以要求持续焦点注意的现有界面难以嵌入其工作流。
+2. 因为职业惯例是从业者实践智性的载体，其两个关键方面是行动库与行动中反思，所以支持技术的设计目标应是服务这两方面，而非另立任务或促成多任务。
+3. 因为周边交互源自平静技术、主张让交互发生在注意力连续统的周边，所以它天然适配前台从业者有限的注意力预算。
+4. 因为 FeetForward 与 Beepless Pedal 把次级操作压缩为不精确、易发起易放弃的脚部微交互，所以技术得以进入从业者的行动库、成为上手状态的工具。
+5. 因为 ClassBeacons 与 CheckMates 以低分辨率、中性的环境光呈现信息，无需焦点阅读，所以从业者能在执行主任务的同时将其纳入行动中的反思。
+6. 因为四个案例横跨两种专业与两类周边交互、且均经真实现场评估，所以跨案例常量比较足以提炼超越单一器物与领域的中层设计属性。
+7. 因为设计的交互若作为独立任务存在就会打断既有惯例，所以第一属性要求它附属於主实践、靠附属觉知完成。
+8. 因为从业者的身体习惯与解读系统高度个人化、情境依赖，且理想做法没有统一标准，所以第二属性要求设计对实践认知开放、把解释权交还从业者。
+9. 因此，未来职场的设计目标是借不起眼的增强扩展实践智性，使从业者在与计算技术的共生中被赋能而非被边缘化。
 
-## 五、知识点清单
+## 五、核心观点
 
-- **领域关键词**：Calm Technology、Peripheral Interaction、Practical Intelligence、Professional Practice、Routines、Ubiquitous Computing
-- **关键概念**：从摘要中提取的核心构念已在"内容概要"标出；建议结合正文 Discussion 部分整理成卡片。
-- **可迁移方法**：摘要中提及的方法组合：Calm Technology、Peripheral Interaction、Practical Intelligence、Professional Practice、Routines、Ubiquitous Computing。
+- 前台场合中，与技术的交互多半既非唯一也非核心任务，现有焦点式界面因此不适配从业者的真实工作流。
+- 从业者的惯例不只是日常活动的粘合剂，更是其实践智性的载体。
+- 周边信息显示可支持行动中反思，周边物理交互可丰富行动库，两条路径分别对应惯例的两个关键方面。
+- 被支持的应是"有益但不关键"的次级任务，关键任务不应交给周边交互。
+- 信息应分布在正确的地点、时刻与模态：ubiety（技术放对地方）与 ubiquity（计算无处不在）同样重要。
+- 新交互应作为既有做法的有意义的替代而非替换，旧路径必须保留以备情境所需。
+- 对设计的修改与实验是长期过程：FeetForward 部署五周后教师仍在重新分配快捷键功能。
+- 中性、低判断性的呈现（黄绿、绿蓝光谱）可避免系统武断评价，把情境化解读的空间留给从业者。
 
-## 六、与设计实践的关系
+## 六、知识点清单
 
-本文为设计实践提供了可对照的实证依据与方法模板：既可作为同类主题毕业设计/课题的核心引文，也可借鉴其研究框架迁移到自己的设计场景中。完整英文全文见 `source.md`，PDF 源文件见 `original.pdf`。
+- **前台实践（frontstage practice）**：借 Goffman/Eraut 的划分：从业者在复杂社会—物质环境中当众、即时、多线程地应对人与事的时段，如授课与护理班次
+- **实践智性（practical intelligence）**：Sternberg & Wagner 所指内嵌于有效实践中的实践性理解，以前台边做边想的默会形式存在，而非后台的长时间分析
+- **行动库（repertoire of action）**：从业者应对多变情境时可即取即用的一组现成动作（Schön），可由与器物的熟练配合构成
+- **行动中反思（reflection-in-action）**：Schön 界定的在行动之中、凭直觉对展开情境做的即时意义建构，区别于后台的反思-on-action
+- **周边交互（peripheral interaction）**：可发生在注意力连续统中间地带的人机交互，含信息感知与身体操作两种形态
+- **平静技术（calm technology）**：Weiser & Brown 的愿景：计算应既能在注意中心也能在注意周边服务用户，并按需在两者间移动
+- **周边信息显示（peripheral information display）**：以低分辨率、不显眼的方式呈现信息，目标是让用户不经有意识的"阅读"即吸收，如 AmbientROOM、Dangling String
+- **周边物理交互（peripheral physical interaction）**：用户对计算装置不精确却有意图的身体操作，发生在意识与潜意识之间，如脚踏、下肢或全身输入
+- **附属觉知（subsidiary awareness）**：Polanyi 默会认识论概念：对细节的边缘性觉知，使交互能作为整体实践的从属部分而非独立任务完成
+- **微交互（microinteraction）**：以极简动作完成的交互（Ashbrook），用于把次级操作压缩到对主任务的干扰最小
+- **器物生态（artifact ecology）**：Bødker & Klokmose 的概念：实践情境中事件、器物与环境要素构成的复合体，设计需以生态视角审读
+- **ubiety（位置得当）**：Buxton 强调的"把对的技术放在对的地方"，与 ubiquity（无处不在）相对，是属性一中"分布"原则的空间维度
+
+## 七、方法（可复用）
+
+- 以四个已完成真实现场评估并另行发表的 RtD 案例为分析素材，覆盖教师/NICU 护士×信息显示/物理交互的 2×2 矩阵。
+- 由第一作者主导跨案例常量比较分析（Glaser 1965），随后与多位资深设计研究者持续商讨、演化一年以上方定稿。
+- 案例证据回溯各有设计：FeetForward 五周中学教室部署并采自评行为自动化量表；ClassBeacons 在真实课堂；Beepless Pedal 在医院实地测试；CheckMates 以新生儿模拟人保障安全。
+- 依 Höök & Löwgren 的中层知识框架，把跨案例共性提炼为两条交互设计属性，再细化为六条可操作的设计考虑。
+- 布点遵循实地观察证据：踏板置于白板下方、灯放课桌、光物件贴附对应设备，以生态视角决定地点、时刻与模态的分布。
+
+## 八、对设计实践的启示
+
+- 先区分前台的主实践与次级任务，只把"有益但不关键"的任务交给周边交互，关键任务不在此列。
+- 把次级操作压缩为瞬时、省力的微交互（如脚部动作），避免占用已被主任务占据的手与焦点视觉。
+- 让信息与相关器物同址、随工作流自然出现，把整个环境变成隐性的空间可视化。
+- 提供新交互时保留旧路径，让从业者能按情境在替代方案之间自由选择。
+- 支持功能与外观两级的用户修改，并预期"使用中实验"长期不会结束。
+- 用中性、低判断的色彩与表征呈现数据，避免系统武断打分，把解读权交还一线从业者。
+
+## 九、原文摘录
+
+> we illustrate how peripheral interaction designs could seamlessly enrich the practitioners’ action repertoire (readily available actions) or enhance their reflection-in-action (sensemaking of the unfolding situation) without interfering with their ongoing routines.
+>
+> —— 我们展示周边交互设计如何在不干扰从业者既有惯例的前提下，无缝丰富其行动库（即取即用的动作）或增强其行动中反思（对展开情境的直观意义建构）。
+
+> routines are not only the glue of their frontstage activities but also the carrier of their practical intelligence
+>
+> —— 惯例不仅是前台活动的粘合剂，更是从业者实践智性的载体。
+
+> the idea of distribution does not only concern the ubiquity (Weiser, 1993) of computing artifacts, but also their ubiety—the right technology at the right place (Buxton, 2018).
+>
+> —— 分布理念所关切的不仅是计算器物的无处不在，更是它们的位置得当——把对的技术放在对的地方。
+
+> ClassBeacons was designed as a neutral portrayal of proximity data and obviated using negative colors such as red or orange.
+>
+> —— ClassBeacons 被设计为对近端性数据的中性呈现，避免使用红色或橙色等负面色彩。
+
+## 十、与库内文献的关系
+
+与 106 关系性适应：公共服务剧本重写、107 公共部门创新实验室：再协商与维护同属公共/专业服务情境的技术设计研究，但本文把单元从服务流程下沉到从业者注意力分配；与 78 deformTable 同刊同卷，一个研究家庭中器物被挪用、一个研究职场中交互嵌入惯例，可对照长期部署与跨案例概括两种知识产出方式；其"行动库—行动中反思"框架亦可与 108 地方政府设计实践的制度化稳定中惯例化议题互读。
+
+## 十一、局限与延伸
+
+- 四个案例均为既往发表结果的再综合与再诠释，而非预先注册的对照研究，概括过程依赖作者的回溯性分析。
+- 教师与护士虽是前台实践的典型代表，但两条属性向其他行业（如厨师、消防员）外推仍需新证据。
+- CheckMates 的评估以新生儿模拟人替代真实婴儿，情境保真度与压力水平打了折扣。
+- 作者已言明高关键性任务不适用周边交互，但两条属性冲突时的取舍策略未展开。

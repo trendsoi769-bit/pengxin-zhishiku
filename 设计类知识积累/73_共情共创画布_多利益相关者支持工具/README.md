@@ -1,34 +1,119 @@
-# 文献分析报告：共情共创画布_多利益相关者支持工具
+# 文献分析报告：共情共创画布：多利益相关者支持工具
+
+> 序号 073｜分析报告重写 2026-11-15｜题名：The Empathic Co-Design Canvas: A Tool for Supporting Multi-Stakeholder Co-Design Processes
 
 ## 一、文献信息
 
-- **题名**：The Empathic Co-Design Canvas A Tool for Supporting Multi-Stakeholder Co-Design Processes
-- **作者**：Smeenk
-- **期刊**：International Journal of Design，Vol.17 No.2，开放获取（CC BY-NC-ND）
-- **DOI**：—
-- **来源**：https://www.ijdesign.org/index.php/IJDesign/article/view/4482
+- **题名**：The Empathic Co-Design Canvas: A Tool for Supporting Multi-Stakeholder Co-Design Processes
+- **中文题名**：共情共创画布：多利益相关者支持工具
+- **作者**：Wina Smeenk（荷兰应用科学大学 Inholland／Wiens ontwerperschap）
+- **出处**：International Journal of Design 17(2), 2023｜开放获取（CC BY 4.0）
+- **关键词**：系统性共创、共情设计、中层知识、多利益相关者联盟、权力、社会影响
+- **篇幅**：18 页；解析正文 91321 字符（约 14.7 千词）
+- **解析方式**：历史条目（原 PDF 文本层 / OCR 抽取，记录见 parse_report.json）；本轮 2026-11-15 重写分析报告，原文摘录逐条回查 source.md
 
-## 二、文章结构
+## 二、一句话定位
 
-1. **DESIGN CASE STUDY**
+宏大挑战由多主体纠缠而成，联盟常缺一张能俯瞰共创全过程的工具；作者把 Lee 等基于十三个项目的决策框架改写为八张可打印卡组成的共情共创画布，并在 EU H2020 的村民—市政联盟中两轮迭代，使权力与缺席者成为议题。
 
-## 三、内容概要
+## 三、文本结构
 
-（见 source.md 首页摘要）
+| 部分 | 内容 | 作用 |
+|---|---|---|
+| Introduction | 指出宏大挑战没有单一责任主体、要素彼此纠缠，联盟常不知从何开始、该邀请谁、如何防止边缘者被忽略。 | 提出工具缺口与论文主张。 |
+| The Landscape of Co-Design | 界定共创、共情设计与系统设计，强调共情是在自我与他人、情感与认知之间往复的"共情形成"。 | 建立概念基座。 |
+| Co-Design Tools and Methods | 综述边界物、共融工具与中层知识产品，说明视觉化、可操作的物件如何支撑跨域对话。 | 为"画布"这一形态提供合法性。 |
+| Design Choices Framework（Lee et al., 2018） | 介绍基于十三个共创项目的四类十项设计选择：项目前提、参与者、共创活动、项目结果，并列出其相互影响关系。 | 提供画布的理论骨架。 |
+| An Intermediate-Level Knowledge Product | 批评该框架视觉抽象、术语偏项目管理、尚未在实践中验证，主张改写为适合实践与教学的中层制品。 | 交代改写的必要性与标准。 |
+| Case Study | 描述 EU H2020 项目中的荷兰小村情境：居民合作社与市政厅协作失效，二十五位利益相关者（21 居民、3 政策方、1 战略师）参与七项活动。 | 提供经验场域与样本构成。 |
+| Analysis 与 Representation／Vocabulary／Guidance | 记录两轮原型 P1、P2 的共研与共评，据测试改术语：brief→context、participants→stakeholders、purpose of change→purpose、scope→focus、outputs→results、outcomes→impact。 | 说明术语改写如何由使用者驱动。 |
+| The Final Canvas | 八张决策卡构成 A1 画布：情境、目的、焦点（黄）；利益相关者（红，含利益、知识、权力与谁缺席）；活动、场景（绿）；结果、影响（蓝）。 | 呈现最终制品的空间逻辑。 |
+| Co-Design Framework | 把卡片连线关系与 Lee 的框架逐条比对，补上"影响反作用于情境与利益相关者"的闭环。 | 说明画布本身即是一个理论模型。 |
+| Case Study Findings 与 Discussion | 报告联盟评价（共同语汇、共享决策、过程俯瞰、开放对话），指出 COVID-19 使效果评估受限、引导是关键变量。 | 给出经验证据与边界。 |
+| Strengths and Recommendations | 归纳实践优势（用利益相关者卡做自我介绍、可放大为地毯）与问题（所有权、过于文本化、集体维度缺失）。 | 把使用经验转为改进清单。 |
 
-## 四、核心重点
+## 四、主要内容与论证链
 
-- **研究问题**：围绕"共情共创画布_多利益相关者支持工具"展开的设计研究与实证探索。
-- **关键词**：Systemic Co-design、Empathic Design、Intermediate-level Knowledge、Multi-stakeholder Coalitions、Power、Societal Impact
-- **方法特征**：IJDesign 论文普遍采用"文献综述 + 案例研究/工作坊/田野实验 + 讨论提炼"的路径，可对照学习其研究设计。
-- **可借鉴点**：关注作者如何把抽象设计议题操作化为可验证的研究问题与可复用的设计启示。
+1. 因为宏大挑战没有单一责任主体、要素彼此纠缠，所以联盟首先缺的不是方法，而是一套能共同俯瞰全局的语言。
+2. 因为共创理论多以研究语言写成、面向设计专家，所以非设计者与设计新手难以据此判断"下一步该共同决定什么"。
+3. 因为决策比原则具体、比方法抽象，所以它适合充当可跨领域共享的中层单位。
+4. 因为 Lee 等基于十三个项目的框架尚未在实践中验证且视觉抽象，所以作者把它带进真实联盟做两轮原型迭代。
+5. 因为居民拒绝"参与者"这一称呼并自称共同研究者，所以 participants 改为 stakeholders，画布由此从"被邀请参加"转向"共同拥有"。
+6. 因为居民把"变革的目的"误读为"要改变我的生活"，所以 purpose of change 被删减为 purpose，并配以叙事样例。
+7. 因为居民觉得"权力"一词刺耳却又不愿忽视它，所以权力卡保留，并把权力拆成专长、所有权、意愿、网络与支持等可讨论的面向。
+8. 因为测试显示人们总先讲利益再讲知识与权力，所以利益相关者卡的子项顺序被调整，并加上个人与集体两列。
+9. 因为影响会反过来改变情境与参与者，所以作者在框架图上补了一条闭环线，使画布不止是线性流程。
 
-## 五、知识点清单
+## 五、核心观点
 
-- **领域关键词**：Systemic Co-design、Empathic Design、Intermediate-level Knowledge、Multi-stakeholder Coalitions、Power、Societal Impact
-- **关键概念**：从摘要中提取的核心构念已在"内容概要"标出；建议结合正文 Discussion 部分整理成卡片。
-- **可迁移方法**：摘要中提及的方法组合：Systemic Co-design、Empathic Design、Intermediate-level Knowledge、Multi-stakeholder Coalitions、Power、Societal Impact。
+- 联盟失败常因权力不对等未被公开讨论，而非缺少方法。
+- 画布的价值首先在共同语汇，其次才是流程结构。
+- 术语不是包装：把 participants 改成 stakeholders，实质是把所有权从主办方转移到联盟。
+- 八张卡之间的关系比单张卡的内容更重要，迭代使用优于逐格填写。
+- 引导问题被移到卡面上方，是为了阻止"逐格打勾"式的假对话。
+- 画布必须有人引导，手册无法替代现场的把关与追问。
+- 共情不是氛围词，而是自我与他人、情感与认知之间持续往复的形成过程。
+- 中层知识产品的价值在于把理论转成可打印、可携带、可修改的物件。
 
-## 六、与设计实践的关系
+## 六、知识点清单
 
-本文为设计实践提供了可对照的实证依据与方法模板：既可作为同类主题毕业设计/课题的核心引文，也可借鉴其研究框架迁移到自己的设计场景中。完整英文全文见 `source.md`，PDF 源文件见 `original.pdf`。
+- **系统性共创**：在把系统视为要素与关系整体的前提下，让多主体共同决定干预位置的共创取向与流程。
+- **中层知识产品**：介于抽象理论与具体实例之间、可被直接使用与改编的知识形态，如卡片、画布、手册。
+- **共创决策**：比原则具体、比方法抽象的可共享决定单元，用于跨领域对齐"要一起决定什么"。
+- **共情形成**：在自我导向与他人导向、情感体验与认知加工之间反复切换以理解他人的过程。
+- **边界物**：能被不同社群各自使用又维持一定共同含义的物件，画布即属此类。
+- **杠杆点**：系统中微小改动即可引发整体转变的位置，共创由此寻找干预入口。
+- **利益相关者卡**：画布核心红卡，含利益、知识、权力与"谁缺席"四项，按个人与集体两列填写。
+- **共同语汇**：跨学科、跨生活领域可被同时理解的术语集，是画布被联盟接受的首要原因。
+- **共创前提／手段／终点**：画布的三段式结构，分别回答为什么做（情境、目的、焦点）、怎么做（活动、场景）、做出什么（结果、影响）。
+
+## 七、方法（可复用）
+
+- 七项活动的研究设计：情境需求梳理→需求与草图→P1 开发→P1 三轮可用性测试（两次由居民共同研究者主持、一次由研究者对市政方主持）→P2 开发→P2 共评→终版与双语手册。
+- 居民作为共同研究者：四名核心居民接受线上讲解后，各自组织一场真实议题的测试（幼儿园存续、气候景观），一人主持一人记录，事后集体反思。
+- 双人独立转录核查：两名研究者各自扫描逐字稿寻找证据句，讨论至一致，另辅以现场观察记录。
+- 术语迭代法：把每个术语放回使用者语境测试其可理解性与情感反应，据反馈替换（如 scope→focus、outputs→results）。
+- 原型—评估循环：P1、P2 均在真实联盟中使用后再改版，依据为可用性反馈与"是否引发对话"，而非填写完成率。
+- 事后追踪：案例结束后收集教育与实践中的使用情形（1.5 小时工作坊到一年期项目、线上 Miro 与 3×4 米地毯版），作为外推证据。
+
+## 八、对设计实践的启示
+
+- 第一次开会不要先讲项目背景，用利益相关者卡做自我介绍：讲清我的利益、我知道什么、我有什么权力。
+- 把"谁不在这张桌子旁"写成固定一栏，缺席者往往比在场者更能解释僵局。
+- 权力要换词但不删项：用影响力、专长、所有权、网络、支持等具体面向替代抽象的"权力"。
+- 引导问题只作提示，并明确告诉参与者不必逐条回答，否则画布会退化成表格。
+- 同一张画布要跨多次会议持续使用并留下修改痕迹，一次性填完即弃等于浪费。
+- 若议题需要今天就有决定，不要用画布；它适合需要长期共同演化的议题。
+
+## 九、原文摘录
+
+> Therefore, this paper proposes the empathic Co-Design Canvas as a new intermediate-level knowledge product existing of eight co-design decision cards, which together make up the Canvas as a whole.
+>
+> —— 因此，本文提出共情共创画布这一新的中层知识产品，它由八张共创决策卡组成，八张卡合起来构成整张画布。
+
+> The Canvas is based on an existing theoretical framework defined by Lee et al. (2018), an empirical case study, and a diversity of experiences in education and practice.
+>
+> —— 该画布基于 Lee 等（2018）提出的既有理论框架、一个经验案例研究，以及教育与实践中多样经验的综合。
+
+> However, interestingly enough, citizens and policymakers ultimately agreed that although “talking about power makes people feel uncomfortable, this does not mean that we should ignore it.”
+>
+> —— 然而有趣的是，居民与政策方最终一致认为："谈论权力让人不舒服，但这不意味着我们应该忽视它。"
+
+> The coalition described the final Co-Design Canvas as a “concrete, clear, visually attractive, but also playful tool that can be used for different types of challenges.”
+>
+> —— 联盟把最终的共创画布描述为"具体、清晰、视觉上吸引人，同时又好玩，可用于不同类型挑战"的工具。
+
+> First, as a research instrument, the empathic Co-Design Canvas elicits knowledge about its stakeholders’ perspectives and personal and professional life.
+>
+> —— 首先，作为研究工具，共情共创画布能引出关于利益相关者视角及其个人与职业生活的知识。
+
+## 十、与库内文献的关系
+
+直接继承 234《共创项目的十项设计选择框架》，把 Lee 等的四类十项改写为八张决策卡；与 245《共情形成罗盘》同出斯敏克之手，前者导航共情，本文导航流程。与 186《超越善意》互补，两者都把权力从隐含前提变成显式议题；与 325《参与式设计协作系统模型》可对照粒度差异。
+
+## 十一、局限与延伸
+
+- 单一案例、单一村落、二十五人，且受 COVID-19 影响多为线上，作者自认难以评估真实影响与规模化效果。
+- 效果证据多为参与者自述与研究者观察，缺少对照与长期追踪，社会创新层面的结论仍属推测。
+- 画布偏文本，联盟整体的利益、知识、权力在终版中仍缺专门列，作者在后续安全产业项目中才补上。
+- 引导被证明是关键变量，但手册能否替代专业引导尚未解答，作者也坦言"少即是多"的平衡尚未找到。

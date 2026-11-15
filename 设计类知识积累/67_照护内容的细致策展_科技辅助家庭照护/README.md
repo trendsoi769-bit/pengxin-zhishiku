@@ -1,36 +1,116 @@
-# 文献分析报告：照护内容的细致策展_科技辅助家庭照护
+# 文献分析报告：照护内容的细致策展：科技辅助家庭照护
+
+> 序号 067｜分析报告重写 2026-11-15｜题名：Careful Curation of Care Content: A Case Study of a Technology-Supported Atrial Fibrillation Outpatient Clinic
 
 ## 一、文献信息
 
-- **题名**：Careful Curation of Care Content A Case Study of a Technology-Supported Atrial Fibrillation Outpatient Clinic
-- **作者**：Noortman、Burghoorn、Lovei、Jansen、Deckers、Vermeer、Vinck-de Greef、Dekker、Funk
-- **期刊**：International Journal of Design，Vol.17 No.3，开放获取（CC BY-NC-ND）
-- **DOI**：—
-- **来源**：https://www.ijdesign.org/index.php/IJDesign/article/view/4805
+- **题名**：Careful Curation of Care Content: A Case Study of a Technology-Supported Atrial Fibrillation Outpatient Clinic
+- **中文题名**：照护内容的细致策展：科技辅助家庭照护
+- **作者**：Renee Noortman、Anne Wil Burghoorn、Peter Lovei、Jos-marien Jansen、Eva Deckers、Jasper Vermeer、Tineke Vinck-de Greef、Lukas Dekker、Mathias Funk（埃因霍温理工大学／飞利浦体验设计／Catharina 医院）
+- **出处**：International Journal of Design 17(3), 79-94, 2023｜开放获取（CC BY 4.0）
+- **关键词**：临床设计、共创、内容设计、数据驱动设计、生活方式干预
+- **篇幅**：16 页；解析正文 86450 字符（约 13.9 千词）
+- **解析方式**：历史条目（原 PDF 文本层 / OCR 抽取，记录见 parse_report.json）；本轮 2026-11-15 重写分析报告，原文摘录逐条回查 source.md
 
-## 二、文章结构
+## 二、一句话定位
 
-1. **DESIGN CASE STUDY**
-2. **2 Philips Experience Design, Eindhoven, the Netherlands**
-3. **3 Catharina Hospital, Eindhoven, the Netherlands**
+把常被当作平台附庸的"照护内容"本身当作设计对象，记录荷兰房颤门诊从路径重绘到上线签核的六步流程、16 个程序与 231 条条目的制作史，并给出 15 条内容要求与约 7.5 人月的真实投入。
 
-## 三、内容概要
+## 三、文本结构
 
-（见 source.md 首页摘要）
+| 部分 | 内容 | 作用 |
+|---|---|---|
+| 引言 | 指出生活方式病负担沉重、数字健康内容使用率却偏低，经临床验证的内容还要与社媒争夺注意力，而内容制作过程本身几乎没有研究。 | 提出被忽略的研究对象 |
+| 背景：生活方式教练 | 综述行为改变与目标设定的证据，强调可持续改变需要个人化路径，并同时干预社会与环境条件。 | 为内容策略提供行为科学依据 |
+| 背景：共创与协同设计 | 界定共创与协同设计的差别，引既有综述说明数字医疗方案的协同设计能提高落地成功率，但医生工时是参与障碍。 | 确立方法论取向 |
+| 背景：内容设计 | 梳理手册、网页、App、短信等载体与既往短信干预的临床效果，指出文献多谈内容验证与投递、少谈制作。 | 精确锁定文献缺口 |
+| 个案：新设房颤门诊 | 交代 POP 随机对照试验（NCT05148338，150 人按 1:1 分组），干预组在消融前接受最长六个月的护士主导生活方式照护。 | 说明案例的临床与试验语境 |
+| 内容与投递平台 | 描述 50 至 200 字、配图与视频的条目如何组合成程序，以及 Engage 平台的阅读、目标设定、聊天与医护看板功能。 | 界定设计物与中介 |
+| 方法：团队与内容要求 | 列出 15 条要求（信息 I-1 至 I-7、体验 U-1 至 U-4、语言 L-1 至 L-3）及设计研究者、服务设计师、文案、护士执业师等分工。 | 给出可核对的验收标尺 |
+| 六步流程与工时 | 逐段记录照护路径设计（两个月、5 轮）、内容策略（一个月、3 轮）、内容创作（五个月、2 轮）、验证（一个月、2 轮）、实施（1.5 个月）、投递（1 天）。 | 把隐性劳动显性化为可复用工序 |
+| 过程反思：语言、信息、协作 | 说明复用既有视频与图示的局限、B1 荷兰语与"说教感"的冲突，以及焦虑专题与同伴故事如何回应情感需求。 | 交代要求达成的程度与代价 |
+| 体验数据与患者访谈 | 29 名完成者共阅读 2578 条（79.64%），基础方案 56.09%、导论 91.92%；7 名患者访谈显示内容多为已知信息的"集中化安抚"。 | 提供初步效果证据 |
+| 讨论与展望 | 讨论设计与临床能力矩阵、个性化导致条目指数增长、数字鸿沟与伦理，以及动态内容与预防性使用。 | 把个案上升为领域建议 |
 
-## 四、核心重点
+## 四、主要内容与论证链
 
-- **研究问题**：围绕"照护内容的细致策展_科技辅助家庭照护"展开的设计研究与实证探索。
-- **关键词**：Clinical Design、Co-Design、Content Design、Data-Enabled Design、Lifestyle Interventions
-- **方法特征**：IJDesign 论文普遍采用"文献综述 + 案例研究/工作坊/田野实验 + 讨论提炼"的路径，可对照学习其研究设计。
-- **可借鉴点**：关注作者如何把抽象设计议题操作化为可验证的研究问题与可复用的设计启示。
+1. 因为房颤复发率高而生活方式是可控风险因素，所以把内容教育前置到消融之前具有临床正当性。
+2. 因为患者获取健康信息的渠道已被社媒稀释，所以经临床验证的内容必须同时解决可信度与可读性两个问题。
+3. 因为内容制作长期被视作平台开发的附属劳动，所以它的真实工序与工时从未被记录，也就无法被别的团队复用。
+4. 因为团队把历时一年的过程切成六个可命名、可数轮次的步骤，所以后来者拿到了一张能对照执行的工序表。
+5. 因为语言、信息与体验三类要求彼此拉扯（简化对准确、亲切对专业），所以内容质量只能是多方协商的产物。
+6. 因为个性化目前只做到"按风险因素分配程序"，所以每增加一层个性化就会指数级增加条目数与工作量。
+7. 因为平台只支持网页登录且每次需邮件验证码，所以精心设计的时间节奏被患者"攒几天一起看"的行为消解。
+8. 因为准入条件本身要求基本数字素养与 B1 荷兰语，所以该方案在提升一部分人体验的同时复制了数字鸿沟。
+9. 因此作者主张把内容做成参数化、多形态并向家庭与预防场景延伸，而不是继续堆条目。
 
-## 五、知识点清单
+## 五、核心观点
 
-- **领域关键词**：Clinical Design、Co-Design、Content Design、Data-Enabled Design、Lifestyle Interventions
-- **关键概念**：从摘要中提取的核心构念已在"内容概要"标出；建议结合正文 Discussion 部分整理成卡片。
-- **可迁移方法**：摘要中提及的方法组合：Clinical Design、Co-Design、Content Design、Data-Enabled Design、Lifestyle Interventions。
+- 内容是生活方式干预真正起作用的物质，而不是平台功能完成后的填充物。
+- 该门诊的新意不在技术，而在把生活方式内容嵌进护士主导的临床路径，并随问诊节奏排期投放。
+- "临床准确"与"B1 可读"经常互斥，文案与临床专家的反复拉扯不是浪费，而是必要工序。
+- 在既有数据基础设施下，个性化几乎等同于条目数量的指数膨胀。
+- 患者并不要求内容全新，他们要的是一个可信、可回看、能与家属共享的集中处。
+- 上线前的双签（临床确认准确、文案确认语言）是这类内容不可省略的质量闸门。
 
-## 六、与设计实践的关系
+## 六、知识点清单
 
-本文为设计实践提供了可对照的实证依据与方法模板：既可作为同类主题毕业设计/课题的核心引文，也可借鉴其研究框架迁移到自己的设计场景中。完整英文全文见 `source.md`，PDF 源文件见 `original.pdf`。
+- **照护内容（care content）**：本文界定为以告知、教育、激励患者认识自身疾病与生活方式为目的的文字、图像与视频。
+- **跨壁照护（transmural care）**：跨越医院与家庭边界、由医院、全科与私营机构共同承担的治疗与康复安排。
+- **风险因素程序**：针对高血压、营养、胆固醇、睡眠呼吸暂停、活动不足、过量饮酒与吸烟七类风险分别编排的内容集合。
+- **B1 语言水平**：荷兰语能力分级中的基础独立使用者水平，本文把它设为全部内容的可读性下限。
+- **内容条目（content item）**：平台上一次投递的最小内容单位，约 50 至 200 字，附图片、链接或外部视频。
+- **签核（sign-off）**：上线前由临床方确认医学准确、由文案确认语言质量的正式确认环节，缺一不可。
+- **数据驱动设计**：以真实情境中持续采集的数据触发设计决策与内容投放的做法，本文用于排期与效果分析。
+- **数字鸿沟**：因年龄、社会经济地位或身心障碍而在获取数字健康信息上形成的系统性不平等。
+- **目标设定模块**：平台中让患者自设并跟踪健康目标、并供医护查看进度的功能，是行为改变策略的载体。
+
+## 七、方法（可复用）
+
+- 要求先行：以既往项目经验与文献合成 15 条内容要求，作为贯穿六个步骤的验收标尺。
+- 路径重绘：用多次协作会议画出患者从确诊到消融的现有步骤，再据此插入生活方式支持节点（两个月、5 轮）。
+- 共创工作坊对齐目标：把临床目标、设计目标与行为改变目标并置，再由之确定内容主题与投放时点。
+- 分角色验证：由营养师、心理师、戒烟门诊护士、肺科与睡眠专家分别核对对应程序，共 2 轮修订。
+- 预发布体验测试：让一名设计研究者充当"假患者"在 staging 环境按真实节奏接收内容，检验排期与表述一致性。
+- 混合评估：平台元数据（登录、打开、标记已读、排期时间）加 7 人半结构化访谈，访谈转写后做主题聚类。
+
+## 八、对设计实践的启示
+
+- 把内容制作排进项目计划并计工时（本例核心团队约 7.5 人月），否则它一定被挤到上线前仓促补做。
+- 先定"内容要求"再写第一条文案，让临床、设计、文案三方对"合格"持有同一把尺。
+- 为每类风险因素指定一名临床对口人，按程序而非按篇审稿，可显著降低返工与口径不一。
+- 让文案与临床专家直接对话，而不是由设计师在中间转译，语气与准确性的冲突才能当面解决。
+- 若数据基础设施尚不支持参数化，就不要承诺"千人千面"，先做"按风险分配程序"这种诚实的个性化。
+
+## 九、原文摘录
+
+> We describe the close collaboration between clinicians, design researchers, data designers, and a copywriter, and reflect on how to streamline and formalize the clinical content creation process.
+>
+> —— 我们描述了临床医生、设计研究者、数据设计师与一位文案之间紧密的协作，并反思如何精简并使临床内容创作流程规范化。
+
+> In this article, we aim to shed light on the elaborate process of creating high-quality clinical content that engages patients in their own care path.
+>
+> —— 本文旨在揭示创作高质量临床内容、使患者投入自身照护路径的这一繁复过程。
+
+> The novelty of the program compared to the existing care pathway is that it is nurse-led and that the lifestyle content is deeply embedded in the clinical pathway through the involvement of the nurse practitioner.
+>
+> —— 与既有照护路径相比，该项目的新意在于由护士主导，且生活方式内容通过护士执业师的参与深嵌于临床路径之中。
+
+> Oversimplification, on the other hand, could also lead to clinical inaccuracy or statements that came across as too bold.
+>
+> —— 另一方面，过度简化也可能导致临床上的不准确，或让表述显得过于武断。
+
+> Although the content might not always be the core contribution of healthcare platform design, the process of content creation, validation, and delivery must be smooth in all its complexity.
+>
+> —— 尽管内容未必总是医疗平台设计的核心贡献，但内容创作、验证与投递的过程必须在其全部复杂性中被理顺。
+
+## 十、与库内文献的关系
+
+与 70《患者就医旅程研究》同样以患者经验为素材，但落点从可视化转向可投递的内容实体；与 262《超越治愈》的人本照护主张一致，本文进一步给出工序与工时账；与 65《以厌恶情绪引导健康饮食》共享呈现方式影响行为的前提，本文补上语言分级与临床签核两道约束。
+
+## 十一、局限与延伸
+
+- 单院单病种，干预组仅 150 人且试验仍在入组，效果结论只能算初步。
+- 内容大量复用既往项目素材，7.5 人月低估了从零开始的真实成本。
+- 患者访谈仅 7 人，平台阅读率又受登录摩擦干扰，难以区分"不感兴趣"与"用不进去"。
+- 团队缺视觉设计专才，图像与视频只能复用，体验维度的结论因此受限。
