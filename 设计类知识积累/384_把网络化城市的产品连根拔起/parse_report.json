@@ -1,0 +1,15 @@
+{
+ "seq": 384,
+ "title": "Uprooting Products of the Networked City",
+ "title_cn": "把「网络化城市」的产品连根拔起",
+ "authors": "约恩·克努森（奥斯陆建筑与设计学院设计研究所）",
+ "source": "International Journal of Design, Vol.8 No.1, 2014｜开放获取",
+ "pages": 16,
+ "chars": 86378,
+ "chars_per_page": 5399,
+ "ocr_f1": 0.987,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "20.pdf",
+ "ingested": "2026-11-15"
+}

@@ -1,0 +1,15 @@
+{
+ "seq": 383,
+ "title": "Towards A Framework for Holistic Contextual Design for Low-Resource Settings",
+ "title_cn": "面向低资源情境的整体性情境设计框架",
+ "authors": "克拉拉·B·阿兰达-扬（剑桥大学制造研究院）/ 桑托什·贾格塔普（孟买理工学院、隆德大学）/ 詹姆斯·莫尔特里（剑桥大学）",
+ "source": "International Journal of Design, Vol.10 No.3, 2016｜开放获取",
+ "pages": 21,
+ "chars": 109230,
+ "chars_per_page": 5201,
+ "ocr_f1": 0.964,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "19.pdf",
+ "ingested": "2026-11-15"
+}

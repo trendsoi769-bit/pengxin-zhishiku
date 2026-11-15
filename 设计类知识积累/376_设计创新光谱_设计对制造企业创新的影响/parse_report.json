@@ -1,0 +1,15 @@
+{
+ "seq": 376,
+ "title": "The Design Innovation Spectrum: An Overview of Design Influences on Innovation for Manufacturing Companies",
+ "title_cn": "设计创新光谱：设计对制造企业创新的影响",
+ "authors": "Jea Hoo Na（曼彻斯特艺术学院）、Youngok Choi、David Harrison（布鲁内尔大学伦敦）",
+ "source": "International Journal of Design, Vol.11 No.2, 2017｜开放获取",
+ "pages": 12,
+ "chars": 73824,
+ "chars_per_page": 6152,
+ "ocr_f1": 0.972,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "12.pdf",
+ "ingested": "2026-11-15"
+}

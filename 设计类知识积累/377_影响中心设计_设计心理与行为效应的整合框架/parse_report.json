@@ -1,0 +1,15 @@
+{
+ "seq": 377,
+ "title": "Impact-Centered Design: Introducing an Integrated Framework of the Psychological and Behavioral Effects of Design",
+ "title_cn": "影响中心设计：设计心理与行为效应的整合框架",
+ "authors": "Fokkinga、Desmet、Hekkert（代尔夫特理工大学工业设计工程学院／Emotion Studio）",
+ "source": "International Journal of Design, Vol.14 No.3, 2020｜开放获取",
+ "pages": 20,
+ "chars": 111776,
+ "chars_per_page": 5589,
+ "ocr_f1": 0.987,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "13.pdf",
+ "ingested": "2026-11-15"
+}

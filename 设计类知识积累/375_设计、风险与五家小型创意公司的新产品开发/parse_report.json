@@ -1,0 +1,15 @@
+{
+ "seq": 375,
+ "title": "Design, Risk and New Product Development in Five Small Creative Companies",
+ "title_cn": "设计、风险与五家小型创意公司的新产品开发",
+ "authors": "Robert N. Jerrard（伯明翰城市大学）、Nick Barnes（开放大学）、Adele Reid（伯明翰城市大学）",
+ "source": "International Journal of Design, Vol.2 No.1, 2008｜开放获取",
+ "pages": 10,
+ "chars": 51688,
+ "chars_per_page": 5169,
+ "ocr_f1": 0.976,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "11.pdf",
+ "ingested": "2026-11-15"
+}

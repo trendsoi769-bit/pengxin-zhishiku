@@ -1,0 +1,15 @@
+{
+ "seq": 380,
+ "title": "User Value: Competing Theories and Models",
+ "title_cn": "用户价值：竞争性理论与模型",
+ "authors": "Boztepe（中东技术大学，安卡拉）",
+ "source": "International Journal of Design, Vol.1 No.2, 2007｜开放获取",
+ "pages": 9,
+ "chars": 50854,
+ "chars_per_page": 5650,
+ "ocr_f1": 0.978,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "16.pdf",
+ "ingested": "2026-11-15"
+}

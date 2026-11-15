@@ -1,0 +1,15 @@
+{
+ "seq": 378,
+ "title": "Positive User Experience over Product Usage Life Cycle and the Influence of Demographic Factors",
+ "title_cn": "产品使用生命周期中的正向用户体验与人口因素",
+ "authors": "Yoon（康奈尔大学设计与环境分析系）、Kim（蔚山科学技术院UNIST）、Kang（I.M.LAB）",
+ "source": "International Journal of Design, Vol.14 No.2, 2020｜开放获取",
+ "pages": 18,
+ "chars": 92968,
+ "chars_per_page": 5165,
+ "ocr_f1": 0.986,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "14.pdf",
+ "ingested": "2026-11-15"
+}

@@ -1,0 +1,15 @@
+{
+ "seq": 379,
+ "title": "Sentence Completion for Evaluating Symbolic Meaning",
+ "title_cn": "以造句法评估产品的象征意义",
+ "authors": "Kujala（阿尔托大学设计系）、Nurkka（坦佩雷理工大学以人为中心技术组）",
+ "source": "International Journal of Design, Vol.6 No.3, 2012｜开放获取",
+ "pages": 11,
+ "chars": 53706,
+ "chars_per_page": 4882,
+ "ocr_f1": 0.98,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "15.pdf",
+ "ingested": "2026-11-15"
+}
