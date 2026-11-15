@@ -1,0 +1,15 @@
+{
+ "seq": 350,
+ "title": "Influence of Curvature and Expertise on Aesthetic Preferences for Mobile Device Designs",
+ "title_cn": "曲率与专业背景如何影响移动设备审美偏好",
+ "authors": "Chun-Heng Ho、Yen-Nien Lu（台湾成功大学工业设计系）、Chun-Hsien Chen（新加坡南洋理工大学机械与宇航工程学院）",
+ "source": "International Journal of Design, Vol.10 No.3, 2016｜开放获取",
+ "pages": 9,
+ "chars": 40297,
+ "chars_per_page": 4477,
+ "ocr_f1": 0.958,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "06.pdf",
+ "ingested": "2026-11-15"
+}

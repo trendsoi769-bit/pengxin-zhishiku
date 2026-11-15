@@ -1,0 +1,15 @@
+{
+ "seq": 356,
+ "title": "Emotions by Design: A Consumer Perspective",
+ "title_cn": "情感化设计：消费者视角下的得失权衡",
+ "authors": "拉文德拉·奇图里（美国理海大学）",
+ "source": "International Journal of Design, Vol.3 No.2, 2009｜开放获取",
+ "pages": 11,
+ "chars": 61563,
+ "chars_per_page": 5597,
+ "ocr_f1": 0.961,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "12.pdf",
+ "ingested": "2026-11-15"
+}

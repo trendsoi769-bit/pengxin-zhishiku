@@ -1,0 +1,15 @@
+{
+ "seq": 358,
+ "title": "Bauhaus Legacy in Research through Design: The Case of Basic Sonic Interaction Design",
+ "title_cn": "包豪斯遗产与研究型设计：基础声音交互设计",
+ "authors": "斯特凡诺·德莱莫纳凯（Stefano Delle Monache）、达维德·罗凯索（Davide Rocchesso）／威尼斯 IUAV 大学建筑与艺术系",
+ "source": "International Journal of Design, Vol.8 No.3, 2014｜开放获取",
+ "pages": 16,
+ "chars": 81635,
+ "chars_per_page": 5102,
+ "ocr_f1": 0.986,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "14.pdf",
+ "ingested": "2026-11-15"
+}

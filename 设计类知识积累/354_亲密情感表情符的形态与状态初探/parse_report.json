@@ -1,0 +1,15 @@
+{
+ "seq": 354,
+ "title": "A Preliminary Study of the Form and Status of Passionate Affection Emoticons",
+ "title_cn": "亲密情感表情符的形态与状态初探",
+ "authors": "林婷如、陈建雄（台湾科技大学）",
+ "source": "International Journal of Design, Vol.12 No.2, 2018｜开放获取",
+ "pages": 16,
+ "chars": 73722,
+ "chars_per_page": 4608,
+ "ocr_f1": 0.984,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "10.pdf",
+ "ingested": "2026-11-15"
+}

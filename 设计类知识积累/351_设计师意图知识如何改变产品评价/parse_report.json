@@ -1,0 +1,15 @@
+{
+ "seq": 351,
+ "title": "How People's Appreciation of Products Is Affected by Their Knowledge of the Designers' Intentions",
+ "title_cn": "设计师意图知识如何改变产品评价",
+ "authors": "Odette da Silva、Paul Hekkert（代尔夫特理工大学工业设计学院）、Nathan Crilly（剑桥大学工程系）",
+ "source": "International Journal of Design, Vol.9 No.2, 2015｜开放获取",
+ "pages": 13,
+ "chars": 64953,
+ "chars_per_page": 4996,
+ "ocr_f1": 0.965,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "07.pdf",
+ "ingested": "2026-11-15"
+}

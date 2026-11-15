@@ -1,0 +1,15 @@
+{
+ "seq": 357,
+ "title": "Listening is Believing: Exploring the Value of Sounds in an Audio Drama Board Game for Shaping Technology Futures",
+ "title_cn": "倾听即相信：音频剧桌游中的声音与未来想象",
+ "authors": "钟伟明（Wei-Ming Chung）、梁容辉（Rung-Huei Liang）／台湾科技大学",
+ "source": "International Journal of Design, Vol.15 No.2, 2021｜开放获取",
+ "pages": 14,
+ "chars": 80917,
+ "chars_per_page": 5780,
+ "ocr_f1": 0.985,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "13.pdf",
+ "ingested": "2026-11-15"
+}
