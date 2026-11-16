@@ -1,0 +1,15 @@
+{
+ "seq": 392,
+ "title": "Briefing Beyond Documentation: An Interview Study on Industrial Design Consulting Practices in Finland",
+ "title_cn": "简报之外：芬兰工业设计咨询实践的访谈研究",
+ "authors": "朴胜浩（Seungho Park-Lee）、奥斯卡·佩尔松（Oscar Person）（阿尔托大学艺术设计与建筑学院）",
+ "source": "International Journal of Design, Vol.12 No.3, 2018｜开放获取",
+ "pages": 19,
+ "chars": 97182,
+ "chars_per_page": 5115,
+ "ocr_f1": 0.99,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "08.pdf",
+ "ingested": "2026-11-16"
+}

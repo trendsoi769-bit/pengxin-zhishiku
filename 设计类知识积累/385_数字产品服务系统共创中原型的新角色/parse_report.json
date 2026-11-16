@@ -1,0 +1,15 @@
+{
+ "seq": 385,
+ "title": "The (New) Roles of Prototypes During the Co-Development of Digital Product Service Systems",
+ "title_cn": "数字产品服务系统共创中原型的新角色",
+ "authors": "玛伊克·克莱因斯曼（Maaike Kleinsmann，代尔夫特理工大学）、马丁·滕·伯默（Martijn ten Bhömer，诺丁汉大学宁波校区）",
+ "source": "International Journal of Design, Vol.14 No.1, 2020｜开放获取",
+ "pages": 15,
+ "chars": 83057,
+ "chars_per_page": 5537,
+ "ocr_f1": 0.955,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "01.pdf",
+ "ingested": "2026-11-16"
+}

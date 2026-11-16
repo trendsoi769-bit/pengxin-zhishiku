@@ -1,0 +1,15 @@
+{
+ "seq": 388,
+ "title": "Collaborative 3D Workspace and Interaction Techniques for Synchronous Distributed Product Design Reviews",
+ "title_cn": "面向同步分布式产品设计评审的协作 3D 工作台",
+ "authors": "南 Tek-Jin（Tek-Jin Nam）、Kyung Sakong（韩国科学技术院工业设计系）",
+ "source": "International Journal of Design, Vol.3 No.1, 2009｜开放获取",
+ "pages": 13,
+ "chars": 60707,
+ "chars_per_page": 4670,
+ "ocr_f1": 0.961,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "04.pdf",
+ "ingested": "2026-11-16"
+}

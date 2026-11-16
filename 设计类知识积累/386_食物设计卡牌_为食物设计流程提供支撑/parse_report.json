@@ -1,0 +1,15 @@
+{
+ "seq": 386,
+ "title": "Supporting Food Design Processes: Development of Food Design Cards",
+ "title_cn": "食物设计卡牌：为食物设计流程提供支撑",
+ "authors": "李英实（Youngsil Lee）、卡罗拉·布罗伊尔（Carola Breuer）、亨德里克·N·J·希弗斯坦（Hendrik N. J. Schifferstein，代尔夫特理工大学人本设计系）",
+ "source": "International Journal of Design, Vol.14 No.2, 2020｜开放获取",
+ "pages": 14,
+ "chars": 75685,
+ "chars_per_page": 5406,
+ "ocr_f1": 0.967,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "02.pdf",
+ "ingested": "2026-11-16"
+}

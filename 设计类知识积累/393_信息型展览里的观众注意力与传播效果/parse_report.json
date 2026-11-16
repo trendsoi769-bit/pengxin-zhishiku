@@ -1,0 +1,15 @@
+{
+ "seq": 393,
+ "title": "Visitor Attention and Communication in Information-Based Exhibitions",
+ "title_cn": "信息型展览里的观众注意力与传播效果",
+ "authors": "Soyeon Kim、Hyunju Lee（韩国延世大学人居设计系视觉传达设计实验室）",
+ "source": "International Journal of Design, Vol.10 No.2, 2016｜开放获取",
+ "pages": 16,
+ "chars": 69507,
+ "chars_per_page": 4344,
+ "ocr_f1": 0.967,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "09.pdf",
+ "ingested": "2026-11-16"
+}

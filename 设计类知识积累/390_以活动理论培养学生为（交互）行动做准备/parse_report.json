@@ -1,0 +1,15 @@
+{
+ "seq": 390,
+ "title": "Preparing Students for (Inter-)Action with Activity Theory",
+ "title_cn": "以活动理论培养学生为（交互）行动做准备",
+ "authors": "苏珊娜·伯德克（Susanne Bødker）、克莱门斯·尼兰斯泰德·克洛克莫塞（Clemens Nylandsted Klokmose）（奥胡斯大学计算机科学系）",
+ "source": "International Journal of Design, Vol.6 No.3, 2012｜开放获取",
+ "pages": 13,
+ "chars": 59334,
+ "chars_per_page": 4564,
+ "ocr_f1": 0.971,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "06.pdf",
+ "ingested": "2026-11-16"
+}

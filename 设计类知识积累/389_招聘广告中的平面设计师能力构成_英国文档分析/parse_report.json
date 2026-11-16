@@ -1,0 +1,15 @@
+{
+ "seq": 389,
+ "title": "Graphic Designer Wanted: A Document Analysis of the Described Skill Set of Graphic Designers in Job Advertisements from the United Kingdom",
+ "title_cn": "招聘广告中的平面设计师能力构成：英国文档分析",
+ "authors": "保罗·罗伯托·尼科莱蒂·焦布琴斯基（Paulo Roberto Nicoletti Dziobczenski）、奥斯卡·佩尔松（Oscar Person）（阿尔托大学；巴西 CAPES 基金会）",
+ "source": "International Journal of Design, Vol.11 No.2, 2017｜开放获取",
+ "pages": 15,
+ "chars": 73545,
+ "chars_per_page": 4903,
+ "ocr_f1": 0.977,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "05.pdf",
+ "ingested": "2026-11-16"
+}

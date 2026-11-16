@@ -1,0 +1,15 @@
+{
+ "seq": 387,
+ "title": "Investigating the Unexplored Possibilities of Digital–Physical Toolkits in Lay Design",
+ "title_cn": "数字—实体工具包与外行设计的未开发可能",
+ "authors": "吉多·赫尔曼斯（Guido Hermans，于默奥大学设计学院）",
+ "source": "International Journal of Design, Vol.8 No.2, 2014｜开放获取",
+ "pages": 14,
+ "chars": 69414,
+ "chars_per_page": 4958,
+ "ocr_f1": 0.983,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "03.pdf",
+ "ingested": "2026-11-16"
+}

@@ -1,0 +1,15 @@
+{
+ "seq": 394,
+ "title": "Effect of Visual Quality and Animation of Concept Representations on Users' Responses to Early Design Concepts: A Study on the Adaptive Patient Room Concept",
+ "title_cn": "概念表征的视觉质量与动画如何塑造用户反馈",
+ "authors": "Derya Ozcelik Buskermolen、Jacques Terken、Berry Eggen（荷兰埃因霍温理工大学）、Evert van Loenen（荷兰飞利浦研究院）",
+ "source": "International Journal of Design, Vol.9 No.1, 2015｜开放获取",
+ "pages": 16,
+ "chars": 81707,
+ "chars_per_page": 5107,
+ "ocr_f1": 0.979,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "10.pdf",
+ "ingested": "2026-11-16"
+}
