@@ -1,0 +1,15 @@
+{
+ "seq": 399,
+ "title": "The Effect of a Business-like Personality on the Perceived Performance Quality of Products",
+ "title_cn": "商务型产品人格与性能质量感知",
+ "authors": "Ruth Mugge（代尔夫特理工大学）",
+ "source": "International Journal of Design, Vol.5 No.3, 2011｜开放获取",
+ "pages": 10,
+ "chars": 54819,
+ "chars_per_page": 5482,
+ "ocr_f1": 0.974,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "15.pdf",
+ "ingested": "2026-11-16"
+}

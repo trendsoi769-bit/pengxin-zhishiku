@@ -1,0 +1,15 @@
+{
+ "seq": 397,
+ "title": "Store Design: Visual Complexity and Consumer Responses",
+ "title_cn": "店铺视觉复杂度与消费者情绪反应",
+ "authors": "Ju Yeun Jang、Eunsoo Baek、So-Yeon Yoon、Ho Jung Choo（首尔大学／香港理工大学／康奈尔大学）",
+ "source": "International Journal of Design, Vol.12 No.2, 2018｜开放获取",
+ "pages": 14,
+ "chars": 75139,
+ "chars_per_page": 5367,
+ "ocr_f1": 0.982,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "13.pdf",
+ "ingested": "2026-11-16"
+}

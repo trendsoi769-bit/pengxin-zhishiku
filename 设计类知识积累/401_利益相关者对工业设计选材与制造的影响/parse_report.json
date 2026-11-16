@@ -1,0 +1,15 @@
+{
+ "seq": 401,
+ "title": "Influence of Stakeholders on Industrial Design Materials and Manufacturing Selection",
+ "title_cn": "利益相关者对工业设计选材与制造的影响",
+ "authors": "欧文·佩德格利（中东技术大学工业设计系）",
+ "source": "International Journal of Design, Vol.3 No.1, 2009｜开放获取",
+ "pages": 15,
+ "chars": 72624,
+ "chars_per_page": 4842,
+ "ocr_f1": 0.972,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "17.pdf",
+ "ingested": "2026-11-16"
+}

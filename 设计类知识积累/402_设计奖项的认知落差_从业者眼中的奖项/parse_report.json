@@ -1,0 +1,15 @@
+{
+ "seq": 402,
+ "title": "Mind the Gap: Perceptions of Design Awards from the Wild",
+ "title_cn": "设计奖项的认知落差：从业者眼中的奖项",
+ "authors": "詹姆斯·A·塞尔夫（蔚山科学技术院设计与人因工程学系）",
+ "source": "International Journal of Design, Vol.8 No.3, 2014｜开放获取",
+ "pages": 16,
+ "chars": 76438,
+ "chars_per_page": 4777,
+ "ocr_f1": 0.968,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "18.pdf",
+ "ingested": "2026-11-16"
+}

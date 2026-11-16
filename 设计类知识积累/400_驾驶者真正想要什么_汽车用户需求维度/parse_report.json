@@ -1,0 +1,15 @@
+{
+ "seq": 400,
+ "title": "What Drivers Really Want: Investigating Dimensions in Automobile User Needs",
+ "title_cn": "驾驶者真正想要什么：汽车用户需求维度",
+ "authors": "Dimitrios Gkouskos、Carl Jörgen Normark、Sus Lundgren（查尔姆斯理工大学／吕勒奥理工大学）",
+ "source": "International Journal of Design, Vol.8 No.1, 2014｜开放获取",
+ "pages": 13,
+ "chars": 62983,
+ "chars_per_page": 4845,
+ "ocr_f1": 0.962,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "16.pdf",
+ "ingested": "2026-11-16"
+}
