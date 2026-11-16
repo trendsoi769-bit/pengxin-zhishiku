@@ -6,7 +6,7 @@
 
 - **题名**：Creating Economic Value by Design
 - **中文题名**：以设计创造经济价值
-- **作者**：John Heskett（香港理工大学设计学院）
+- **作者**：John Heskett（中国香港理工大学设计学院）
 - **出处**：International Journal of Design, Vol.3 No.1, 2009, pp.71-84｜开放获取
 - **关键词**：设计、价值创造、创新、经济理论
 - **篇幅**：14 页；解析正文 79208 字符（约 12.8 千词）

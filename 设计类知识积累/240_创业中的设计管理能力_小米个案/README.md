@@ -6,7 +6,7 @@
 
 - **题名**：Design Management Capability in Entrepreneurship: A Case Study of Xiaomi
 - **中文题名**：创业中的设计管理能力：小米个案
-- **作者**：刘希慧（Xihui Sylvia Liu）（香港理工大学）、艾莉森·里普尔（Alison Rieple）（英国威斯敏斯特大学）
+- **作者**：刘希慧（Xihui Sylvia Liu）（中国香港理工大学）、艾莉森·里普尔（Alison Rieple）（英国威斯敏斯特大学）
 - **出处**：International Journal of Design, Vol.13 No.3, 2019｜开放获取
 - **关键词**：创业、设计能力、设计管理、创业型设计管理、动态能力、生态链
 - **篇幅**：14 页；解析正文 76221 字符（约 12.3 千词）

@@ -6,7 +6,7 @@
 
 - **题名**：Design Accountability: When Design Research Entangles Theory and Practice
 - **中文题名**：设计问责：研究如何纠缠理论与实践
-- **作者**：Ilpo Koskinen（香港理工大学设计学院）／Peter Gall Krogh（丹麦奥胡斯建筑学院）
+- **作者**：Ilpo Koskinen（中国香港理工大学设计学院）／Peter Gall Krogh（丹麦奥胡斯建筑学院）
 - **出处**：International Journal of Design, Vol.9 No.1, 2015｜开放获取
 - **关键词**：设计研究、问责性、建构式设计研究、理论、原型、批判设计
 - **篇幅**：7 页；解析正文 42342 字符（约 6.8 千词）

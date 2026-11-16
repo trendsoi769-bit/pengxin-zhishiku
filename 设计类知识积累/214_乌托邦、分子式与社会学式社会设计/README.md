@@ -6,7 +6,7 @@
 
 - **题名**：Utopian, Molecular and Sociological Social Design
 - **中文题名**：乌托邦、分子式与社会学式社会设计
-- **作者**：Ilpo Koskinen（香港理工大学设计学院）、Gordon Hush（格拉斯哥艺术学院设计创新研究所）
+- **作者**：Ilpo Koskinen（中国香港理工大学设计学院）、Gordon Hush（格拉斯哥艺术学院设计创新研究所）
 - **出处**：International Journal of Design, Vol.10 No.1, 2016｜开放获取
 - **关键词**：社会设计、乌托邦、分子式社会学、弱现代性、社会学理论、设计话语
 - **篇幅**：7 页；解析正文 41776 字符（约 6.7 千词）

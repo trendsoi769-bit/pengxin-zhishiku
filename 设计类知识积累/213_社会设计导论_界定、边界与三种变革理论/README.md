@@ -6,7 +6,7 @@
 
 - **题名**：Social Design: An Introduction
 - **中文题名**：社会设计导论：界定、边界与三种变革理论
-- **作者**：Dung-Sheng Chen 陈东升（中国台湾大学社会学系）、Lu-Lin Cheng 郑陆霖（实践大学工业设计系）、Caroline Hummels（埃因霍温理工大学）、Ilpo Koskinen（香港理工大学设计学院）
+- **作者**：Dung-Sheng Chen 陈东升（中国台湾大学社会学系）、Lu-Lin Cheng 郑陆霖（实践大学工业设计系）、Caroline Hummels（埃因霍温理工大学）、Ilpo Koskinen（中国香港理工大学设计学院）
 - **出处**：International Journal of Design, Vol.10 No.1, 2016｜开放获取
 - **关键词**：社会设计、社会创新、社会责任设计、参与式设计、行动研究、共同体与社会、专辑导言
 - **篇幅**：5 页；解析正文 27347 字符（约 4.4 千词）

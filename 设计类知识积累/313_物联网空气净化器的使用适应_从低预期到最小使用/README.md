@@ -6,7 +6,7 @@
 
 - **题名**：How Do People Adapt to Use of an IoT Air Purifier: From Low Expectation to Minimal Use
 - **中文题名**：物联网空气净化器的使用适应：从低预期到最小使用
-- **作者**：赵敏智 Minji Cho、李相洙 Sangsu Lee（韩国科学技术院工业设计系）、李建杓 Kun-Pyo Lee（香港理工大学设计学院）
+- **作者**：赵敏智 Minji Cho、李相洙 Sangsu Lee（韩国科学技术院工业设计系）、李建杓 Kun-Pyo Lee（中国香港理工大学设计学院）
 - **出处**：International Journal of Design, Vol.13 No.3, 2019｜开放获取
 - **关键词**：物联网、适应阶段、家庭用户研究、传感器数据、自动化、智能家居
 - **篇幅**：18 页；解析正文 102281 字符（约 16.5 千词）
