@@ -1,0 +1,15 @@
+{
+ "seq": 406,
+ "title": "Do Users Know What Designers Are Up To? Product Experience and the Inference of Persuasive Intentions",
+ "title_cn": "用户知道设计师在想什么吗：说服意图的推断",
+ "authors": "内森·克里利 Nathan Crilly（剑桥大学工程设计中心）",
+ "source": "International Journal of Design, Vol.5 No.3, 2011｜开放获取",
+ "pages": 15,
+ "chars": 87974,
+ "chars_per_page": 5865,
+ "ocr_f1": 0.988,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "02.pdf",
+ "ingested": "2026-11-25"
+}

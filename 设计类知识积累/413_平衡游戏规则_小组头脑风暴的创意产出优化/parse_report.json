@@ -1,0 +1,15 @@
+{
+ "seq": 413,
+ "title": "Balancing Game Rules for Improving Creative Output of Group Brainstorms",
+ "title_cn": "平衡游戏规则：小组头脑风暴的创意产出优化",
+ "authors": "尼科·维赫特（Niko Vegt）、瓦伦丁·维施（Valentijn Visch）、阿诺德·维尔梅伦（Arnold Vermeeren）、胡布·德·里德（Huib de Ridder）、若尔特·海德（Zsolt Hayde）／代尔夫特理工大学工业设计工程学院",
+ "source": "International Journal of Design, Vol.13 No.1, 2019｜开放获取",
+ "pages": 19,
+ "chars": 80746,
+ "chars_per_page": 4250,
+ "ocr_f1": 0.975,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "09.pdf",
+ "ingested": "2026-11-25"
+}

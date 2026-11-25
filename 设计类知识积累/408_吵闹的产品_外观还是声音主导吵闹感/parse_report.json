@@ -1,0 +1,15 @@
+{
+ "seq": 408,
+ "title": "Noisy Products: Does Appearance Matter?",
+ "title_cn": "吵闹的产品：外观还是声音主导吵闹感",
+ "authors": "安娜·芬科 Anna Fenko（特文特大学行为科学学院）、亨德里克·N·J·希弗斯坦 Hendrik N. J. Schifferstein、保罗·海克特 Paul Hekkert（代尔夫特理工大学工业设计系）",
+ "source": "International Journal of Design, Vol.5 No.3, 2011｜开放获取",
+ "pages": 11,
+ "chars": 49623,
+ "chars_per_page": 4511,
+ "ocr_f1": 0.954,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "04.pdf",
+ "ingested": "2026-11-25"
+}

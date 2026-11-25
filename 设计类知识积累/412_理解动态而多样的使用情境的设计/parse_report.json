@@ -1,0 +1,15 @@
+{
+ "seq": 412,
+ "title": "Understanding Design for Dynamic and Diverse Use Situations",
+ "title_cn": "理解动态而多样的使用情境的设计",
+ "authors": "米克·范德拜尔-布劳维尔（悉尼科技大学）、玛莎·范德福特（特温特大学）",
+ "source": "International Journal of Design, Vol.8 No.2, 2014｜开放获取",
+ "pages": 14,
+ "chars": 67769,
+ "chars_per_page": 4841,
+ "ocr_f1": 0.981,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "08.pdf",
+ "ingested": "2026-11-25"
+}

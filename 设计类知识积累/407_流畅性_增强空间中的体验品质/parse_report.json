@@ -1,0 +1,15 @@
+{
+ "seq": 407,
+ "title": "Fluency as an Experiential Quality in Augmented Spaces",
+ "title_cn": "流畅性：增强空间中的体验品质",
+ "authors": "约纳斯·勒夫格伦 Jonas Löwgren（瑞典马尔默大学）",
+ "source": "International Journal of Design, Vol.1 No.3, 2007｜开放获取",
+ "pages": 10,
+ "chars": 57135,
+ "chars_per_page": 5714,
+ "ocr_f1": 0.986,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "03.pdf",
+ "ingested": "2026-11-25"
+}

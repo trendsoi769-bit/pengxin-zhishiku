@@ -1,0 +1,15 @@
+{
+ "seq": 409,
+ "title": "Approachability: How People Interpret Automatic Door Movement as Gesture",
+ "title_cn": "接近性：自动门运动如何被读作手势",
+ "authors": "温迪·朱（斯坦福大学／加州艺术学院）、莱拉·塔卡亚玛（Willow Garage）",
+ "source": "International Journal of Design, Vol.3 No.2, 2009｜开放获取",
+ "pages": 10,
+ "chars": 45579,
+ "chars_per_page": 4558,
+ "ocr_f1": 0.948,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "05.pdf",
+ "ingested": "2026-11-25"
+}

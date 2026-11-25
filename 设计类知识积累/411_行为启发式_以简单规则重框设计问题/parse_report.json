@@ -1,0 +1,15 @@
+{
+ "seq": 411,
+ "title": "Exploring Problem-framing through Behavioural Heuristics",
+ "title_cn": "行为启发式：以简单规则重框设计问题",
+ "authors": "丹·洛克顿、大卫·J·哈里森、丽贝卡·凯恩、内维尔·A·斯坦顿、保罗·詹宁斯（华威大学／布鲁内尔大学／南安普顿大学）",
+ "source": "International Journal of Design, Vol.7 No.1, 2013｜开放获取",
+ "pages": 17,
+ "chars": 92929,
+ "chars_per_page": 5466,
+ "ocr_f1": 0.977,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "07.pdf",
+ "ingested": "2026-11-25"
+}

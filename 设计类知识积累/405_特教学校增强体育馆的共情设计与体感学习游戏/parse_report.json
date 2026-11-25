@@ -1,0 +1,15 @@
+{
+ "seq": 405,
+ "title": "An Empathic Design Approach to an Augmented Gymnasium in a Special Needs School Setting",
+ "title_cn": "特教学校增强体育馆的共情设计与体感学习游戏",
+ "authors": "Issey Takahashi（高桥一生）、Mika Oki（冲美佳）、Baptiste Bourreau、Itaru Kitahara（北原格）、Kenji Suzuki（铃木健司）（筑波大学人工智能实验室／计算科学中心）",
+ "source": "International Journal of Design, Vol.12 No.3, 2018｜开放获取",
+ "pages": 15,
+ "chars": 83765,
+ "chars_per_page": 5584,
+ "ocr_f1": 0.981,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "01.pdf",
+ "ingested": "2026-11-25"
+}
