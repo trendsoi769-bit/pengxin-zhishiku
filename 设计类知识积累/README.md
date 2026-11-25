@@ -8,17 +8,17 @@
 >
 > 入库原则：**先查重、再入库、一文献一目录**；PDF 与解析全文、分析报告三者同目录，便于对照复核。
 >
-> 模板统一进度：**360 / 404** 条目已具备 11 节标准模板（2026-11-13 为 85—104 补入「原文摘录」「与库内文献的关系」「局限与延伸」，80 条引文逐字回查通过；105—144 先后完成结构规范化，原「延伸与关联」改为「与库内文献的关系」、「局限与可商榷之处」独立为「局限与延伸」、「解析与来源」降为附录）；2026-11-15 重写 62—80、84 薄占位稿与 01—17、81—83 五节条目；2026-11-16 重写 18—37 共 20 个五节格式条目（含 6 部典籍 32—37），均改写为完整 11 节分析；仅 38—61 共 24 项仍为五节格式（内容完整但未按新模板分节），将分批重写。
+> 模板统一进度：**420 / 424** 条目已具备 11 节标准模板（2026-11-13 为 85—104 补入「原文摘录」「与库内文献的关系」「局限与延伸」，80 条引文逐字回查通过；105—144 先后完成结构规范化，原「延伸与关联」改为「与库内文献的关系」、「局限与可商榷之处」独立为「局限与延伸」、「解析与来源」降为附录）；2026-11-15 重写 62—80、84 薄占位稿与 01—17、81—83 五节条目；2026-11-16 重写 18—37 共 20 个五节格式条目（含 6 部典籍 32—37）；2026-11-25 重写 42—61 共 20 个五节格式条目（含 2 部典籍 60—61），均改写为完整 11 节分析；仅 38—41 共 4 项仍为五节格式（其中 39—41 为 2025 年新刊论文、解析文本仅摘要，待补全后重写）。
 
 ## 一、总览
 
 | 分类 | 序号 | 数量 |
 |---|---|---|
 | 设计经典著作（19 世纪—20 世纪初，公有领域） | 01—04、08—10、12—17、32—38、60—61、81—84、97—104、117—124、141—144 | 46 |
-| 设计史与设计研究论文（开放获取） | 05—07、11、18—31、39—59、62—80、85—96、105—116、125—140、145—204、205—224、225—244、245—264、265—284、285—304、305—324、325—344、345—364、365—384、385—404 | 358 |
-| **合计** | 01—404 | **404** |
+| 设计史与设计研究论文（开放获取） | 05—07、11、18—31、39—59、62—80、85—96、105—116、125—140、145—204、205—224、225—244、245—264、265—284、285—304、305—324、325—344、345—364、365—384、385—404、405—424 | 378 |
+| **合计** | 01—424 | **424** |
 
-- 已有 PDF 源文件的条目：**399 / 404**（除 04、35、39—41 外全部齐备；04 卢斯《装饰与罪恶》因现代译本版权不收录 PDF，35《两条道路》取得扫描件仅 21 页且缺正文、待换源，39—41 为 2025 年新刊论文）；01、02、08—10、32、34、36—38 的公有领域扫描本已于 2026-11-08 补入 original.pdf，其余早期条目以「全文文本 + 分章正文」形式留存，与 PDF 版并行
+- 已有 PDF 源文件的条目：**419 / 424**（除 04、35、39—41 外全部齐备；04 卢斯《装饰与罪恶》因现代译本版权不收录 PDF，35《两条道路》取得扫描件仅 21 页且缺正文、待换源，39—41 为 2025 年新刊论文）；01、02、08—10、32、34、36—38 的公有领域扫描本已于 2026-11-08 补入 original.pdf，其余早期条目以「全文文本 + 分章正文」形式留存，与 PDF 版并行
 
 ## 二、文献清单（按序号）
 
@@ -428,6 +428,26 @@
 | 402 | 设计奖项的认知落差：从业者眼中的奖项 | Mind the Gap: Perceptions of Design Awards from the Wild | 詹姆斯·A·塞尔夫 | IJDesign Vol.8 No.3, 2014 | ✅ | ✅ |
 | 403 | 保护与欣赏：用户中心设计的伦理正当性 | Protect and Appreciate - Notes on the Justification of User-Centered Design | 图尔卡·凯诺宁 | IJDesign Vol.4 No.1, 2010 | ✅ | ✅ |
 | 404 | T 形的位移：第四工业时代的交互设计师 | T-Shifting Identities and Practices: Interaction Designers in the Fourth Industrial Age | 杰米·斯蒂恩、乔·布里格斯、乔伊·易 | IJDesign Vol.14 No.3, 2020 | ✅ | ✅ |
+| 405 | 特教学校增强体育馆的共情设计与体感学习游戏 | An Empathic Design Approach to an Augmented Gymnasium in a Special Needs School Setting | Issey Takahashi、Mika Oki、Baptiste Bourreau、Itaru Kitahara、Kenji Suzuki | IJDesign Vol.12 No.3, 2018 | ✅ | ✅ |
+| 406 | 用户知道设计师在想什么吗：说服意图的推断 | Do Users Know What Designers Are Up To? Product Experience and the Inference of Persuasive Intentions | 内森·克里利 Nathan Crilly | IJDesign Vol.5 No.3, 2011 | ✅ | ✅ |
+| 407 | 流畅性：增强空间中的体验品质 | Fluency as an Experiential Quality in Augmented Spaces | 约纳斯·勒夫格伦 Jonas Löwgren | IJDesign Vol.1 No.3, 2007 | ✅ | ✅ |
+| 408 | 吵闹的产品：外观还是声音主导吵闹感 | Noisy Products: Does Appearance Matter? | 安娜·芬科 Anna Fenko、亨德里克·N·J·希弗斯坦 Hendrik N. J. Schifferstein、保罗·海克特 Paul Hekkert | IJDesign Vol.5 No.3, 2011 | ✅ | ✅ |
+| 409 | 接近性：自动门运动如何被读作手势 | Approachability: How People Interpret Automatic Door Movement as Gesture | 温迪·朱、莱拉·塔卡亚玛 | IJDesign Vol.3 No.2, 2009 | ✅ | ✅ |
+| 410 | 交互中的行为设计：以审美体验为设计机制 | Designing Behavior in Interaction: Using Aesthetic Experience as a Mechanism for Design | 菲利普·R·罗斯、斯蒂芬·A·G·文斯维恩 | IJDesign Vol.4 No.2, 2010 | ✅ | ✅ |
+| 411 | 行为启发式：以简单规则重框设计问题 | Exploring Problem-framing through Behavioural Heuristics | 丹·洛克顿、大卫·J·哈里森、丽贝卡·凯恩、内维尔·A·斯坦顿、保罗·詹宁斯 | IJDesign Vol.7 No.1, 2013 | ✅ | ✅ |
+| 412 | 理解动态而多样的使用情境的设计 | Understanding Design for Dynamic and Diverse Use Situations | 米克·范德拜尔-布劳维尔、玛莎·范德福特 | IJDesign Vol.8 No.2, 2014 | ✅ | ✅ |
+| 413 | 平衡游戏规则：小组头脑风暴的创意产出优化 | Balancing Game Rules for Improving Creative Output of Group Brainstorms | 尼科·维赫特、瓦伦丁·维施、阿诺德·维尔梅伦、胡布·德·里德、若尔特·海德／代尔夫特理工大学工业设计工程学院 | IJDesign Vol.13 No.1, 2019 | ✅ | ✅ |
+| 414 | 以边界物促进匠人与设计师的知识交流与协作 | Enhancing Knowledge Exchange and Collaboration Between Craftspeople and Designers Using the Concept of Boundary Objects | 莎拉·S·S·B·苏伊卜、乔·M·L·范恩赫伦、马塞尔·R·M·克鲁尔 | IJDesign Vol.14 No.1, 2020 | ✅ | ✅ |
+| 415 | 概念设计中的信息使用：既有分类与新方法 | Information Use in Conceptual Design: Existing Taxonomies and New Approaches | 安德鲁·J·沃德豪斯、威廉·J·艾恩／斯特拉思克莱德大学 | IJDesign Vol.4 No.3, 2010 | ✅ | ✅ |
+| 416 | 网络自助服务中的创造力支持：九条设计原则 | Supporting Creativity Within Web-based Self-services | 伊丽莎白·M·格伯、凯特琳·K·马丁／西北大学 | IJDesign Vol.6 No.1, 2012 | ✅ | ✅ |
+| 417 | 网站视觉信息不确定性与情绪的文化关系 | Exploration in Emotion and Visual Information Uncertainty of Websites in Culture Relations | 蔡子薇、张恬君、庄明振、王鼎铭 | IJDesign Vol.2 No.2, 2008 | ✅ | ✅ |
+| 418 | 新复古风格：包装设计中的时髦与真实 | Hip and Authentic: Defining Neo-Retro Style in Package Design | 弗兰克·塞尔艾、丽丝·马尼耶、扬·斯库尔曼斯 | IJDesign Vol.14 No.1, 2020 | ✅ | ✅ |
+| 419 | 设计师与营销者如何协作支撑消费者幸福 | How Designers and Marketers Can Work Together to Support Consumers' Happiness | 玛丽亚·赛克斯耶尔维、卡塔里娜·赫伦 | IJDesign Vol.7 No.3, 2013 | ✅ | ✅ |
+| 420 | 产品图片与品牌名对中文隐喻广告记忆的影响 | Impact of Product Pictures and Brand Names on Memory of Chinese Metaphorical Advertisements | 林品章、杨朝明 | IJDesign Vol.4 No.1, 2010 | ✅ | ✅ |
+| 421 | 正向描绘疼痛：以患者自绘图片确立情感化视觉品质 | Positively Picturing Pain? Using Patient-generated Pictures to Establish Affective Visual Design Qualities | 凯瑟琳·斯通斯 | IJDesign Vol.7 No.1, 2013 | ✅ | ✅ |
+| 422 | 麻醉用药模板的实践中心设计：减少手术室用药差错 | Practice-Centered Design of an Anesthesia Medication Template to Reduce Medication Handling Errors in the Operating Room | 阿克塞尔·勒斯勒、艾略特·格里格、莉莎白·马丁等 | IJDesign Vol.13 No.1, 2019 | ✅ | ✅ |
+| 423 | 物联网服务与系统设计成功的前因：制造业双案例 | The Antecedents of Successful IoT Service and System Design: Cases from the Manufacturing Industry | 德尼兹·萨亚尔、厄兹莱姆·埃尔 | IJDesign Vol.12 No.1, 2018 | ✅ | ✅ |
+| 424 | 操作恼人电子产品时的用户特征与行为 | User Characteristics and Behaviour in Operating Annoying Electronic Products | 金彩中 | IJDesign Vol.8 No.1, 2014 | ✅ | ✅ |
 
 ## 三、待补与后续
 
@@ -463,3 +483,4 @@
 | 2026-11-15 | 20 项重写 | 历史薄条目分析重写（62—80、84）：这 20 个条目原为第 1—4 轮流水线留下的占位稿（「内容概要：（见 source.md 首页摘要）」），本轮按标准 11 节模板逐篇重写——文献信息／一句话定位／文本结构／论证链／核心观点／知识点／可复用方法／实践启示／原文摘录／库内文献关系／局限与延伸；每篇通读 source.md 全文，共 93 条英文摘句逐字回查通过；目录名、source.md、original.pdf 未改动，仅替换 README.md。标准模板覆盖 280 → 300 / 364 |
 | 2026-11-15 | 20 项 | 第十八轮流水线（365—384）：20 篇 International Journal of Design 开放获取论文，主题成组——计算与生成式设计 4 篇（元胞自动机生成千鸟格纹样并以时装系列验证涌现复杂性、行为复杂性作为计算材料策略的五种编程模式、计算式构图的美学-材料-交互三元框架、ML-Rapid 机器学习产品原型工具包的设计与评估）；交互·触觉与具身 4 篇（感知交叉概念的设计落地与检验、以弹性运动表达复杂情感的银饰媒介、享乐触觉播放器、可穿戴与时尚交互的下一波议程）；设计驱动的创新与商业 4 篇（范式性创新对设计实践的重塑、新产品开发中与设计团队的跨职能合作、五家小型创意公司的设计·风险与新品开发、设计创新光谱综述）；体验·意义与价值 4 篇（影响中心设计的心理与行为效应整合框架、产品使用生命周期中的正向体验与人口因素、以造句法评估象征意义、用户价值的竞争性理论与模型）；社会创新与低资源语境 4 篇（Enkanini 非正式住区卫生设施干预、泰国北部织造实践存续的设计路径、低资源情境的整体性情境设计框架、网络化城市产品的「连根拔起」）。全程使用 MinerU API v4 云端 VLM 高精度解析（model_version=vlm、is_ocr=true，强制 OCR），20 篇全部成功；与 PDF 文本层词集互校 F1 = 0.949—0.989（均值 0.972）；引文逐字回查全部通过；入库前自检通过（384 目录无缺号、四件齐备、11 章节完整）。同批把 01—17 与 81—83 共 20 个历史条目由世界设计史五节格式重写为标准 11 节，引文逐字回查通过 |
 | 2026-11-16 | 20 项 | 第十九轮流水线（385—404）：20 篇 International Journal of Design 开放获取论文，主题成组——共创·协作与原型方法 4 篇（数字产品服务系统协同开发中原型的新角色、食品设计卡片工具包、外行设计中的数字-物理工具包、同步分布式产品设计的协作 3D 工作空间）；设计教育与设计能力 4 篇（招聘文档中的平面设计师技能集、活动理论Prepare学生交互行动、设计师传递工匠隐性知识、工业设计咨询实践中的简报研究）；展示·展览与视觉呈现 4 篇（信息型展览的访客注意力与沟通、概念表征的视觉质量与动画对用户反应的影响、建筑动画中的电影技法与观众情绪、以草图与实物物化体验愿景）；消费情境中的体验与评价 4 篇（商店设计视觉复杂度与消费者反应、网站设计·自我一致性与心流对行为意向的影响、商业人格对感知性能品质的作用、汽车用户需求维度调查）；设计管理·职业与伦理 4 篇（利益相关者对材料与制造选择的影响、设计奖项的实地感知、用户中心设计的正当性辩护、第四次工业革命中交互设计师的 T 型身份转变）。全程使用 MinerU API v4 云端 VLM 高精度解析（model_version=vlm、is_ocr=true，强制 OCR），20 篇全部成功；与 PDF 文本层词集互校 F1 = 0.936—0.995（均值 0.971）；引文逐字回查全部通过；入库前自检通过（404 目录无缺号、四件齐备、11 章节完整）。同批把 18—37 共 20 个历史条目（14 篇论文＋6 部典籍）由世界设计史五节格式重写为标准 11 节，引文逐字回查通过 |
+| 2026-11-25 | 20 项 | 第二十轮流水线（405—424）：20 篇 International Journal of Design 开放获取论文，主题成组——产品体验、情绪与审美感知 4 篇（特殊教育学校情境下增强体育馆的共情设计、产品体验中用户对说服意图的推断、增强空间中的流畅性体验质量、「噪声产品」外观是否影响评价）；交互行为、启发式与动态使用 4 篇（自动门运动作为手势的可接近性解读、以审美体验为机制设计交互行为、行为启发式下的问题框定、面向动态多样使用情境的设计理解）；创意协作与设计知识交流 4 篇（以游戏规则平衡提升团队头脑风暴产出、边界物视角下工匠与设计师的知识交换、概念设计中的信息使用分类学、网页自助服务中的创造力支持）；文化语境、消费与广告传播 4 篇（网站情绪与视觉信息不确定性中的文化关系、包装设计中「时髦而真实」的新复古风格、设计师与营销者共同支持消费者幸福、产品图片与品牌名对中文隐喻广告记忆的影响）；医疗健康与日常技术使用 4 篇（患者生成图片建立情感化视觉设计品质、麻醉用药模板的实践中心设计、制造业 IoT 服务与系统设计成功的前因、操作恼人电子产品时的用户特征与行为）。全程使用 MinerU API v4 云端 VLM 高精度解析（model_version=vlm、is_ocr=true，强制 OCR），20 篇全部成功；与 PDF 文本层词集互校 F1 = 0.944—0.995（均值 0.974）；引文逐字回查全部通过；入库前自检通过（424 目录无缺号、四件齐备、11 章节完整）。同批把 42—61 共 20 个历史条目（18 篇论文＋2 部典籍）由五节格式重写为标准 11 节，引文逐字回查通过 |

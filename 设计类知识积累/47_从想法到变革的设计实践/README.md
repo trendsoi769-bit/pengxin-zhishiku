@@ -1,55 +1,123 @@
-# 《从想法到变革：公共部门设计中的实施挑战与新兴设计实践》· 分析报告
+# 文献分析报告：从想法到变革的设计实践
+
+> 序号 047｜分析报告重写 2026-11-25｜题名：From Ideas to Change: Emergent Design Practices to Overcome Implementation Challenges When Designing in the Public Sector
 
 ## 一、文献信息
 
-- **篇名**：From Ideas to Change: Emergent Design Practices to Overcome Implementation Challenges When Designing in the Public Sector（从想法到变革：克服公共部门设计实施挑战的新兴设计实践）
-- **作者**：Thomas van Arkel、Nynke Tromp、Değer Özkaramanlı、Bregje F. van Eekelen（均属代尔夫特理工大学工业设计工程学院；Tromp 兼任荷兰设计基金会项目总监，van Eekelen 兼任鹿特丹伊拉斯姆斯大学"智慧城市设计、文化与社会"教授）
-- **出处**：《International Journal of Design》Vol.19 No.2，2025 年 8 月，pp.57–77
-- **DOI**：https://doi.org/10.57698/v19i2.05
-- **关键词**：Design Practices（设计实践）；Societal Impact（社会影响）；Implementation（实施）；Public Sector Innovation（公共部门创新）
-- **解析方式**：PyMuPDF 文本层直读（21 页，text 层完整，未触发 OCR 兜底）
+- **题名**：From Ideas to Change: Emergent Design Practices to Overcome Implementation Challenges When Designing in the Public Sector
+- **中文题名**：从想法到变革的设计实践
+- **作者**：Thomas van Arkel、Nynke Tromp、Deger Ozkaramanli、Bregje F. van Eekelen（代尔夫特理工大学、荷兰设计基金会、鹿特丹伊拉斯姆斯大学）
+- **出处**：International Journal of Design, Vol. 19 No. 2, 2025, 57–77｜开放获取
+- **关键词**：设计实践、社会影响、落地实施、公共部门创新、实践理论、张力、边界物
+- **篇幅**：21 页；解析正文 116322 字符（约 18.8 千词）
+- **解析方式**：历史条目（原 PDF 文本层 / OCR 抽取，记录见 parse_report.json）；本轮 2026-11-25 重写分析报告，原文摘录逐条回查 source.md
 
-## 二、摘要（原文）
+## 二、一句话定位
 
-> There is renewed interest in leveraging design in the public sector to address complex societal challenges. While collaborations between designers and public sector organizations hold potential, they often face significant challenges, leading to minimal uptake and impact of project outcomes. Hence, in this article, we investigate implementation as a practice, namely the practice of turning ideas into action. The study retrospectively explores implementation challenges in collaborations between external designers and public sector organizations. Based on a multiple case study, we identified eight implementation challenges across initiative, organization, and system levels, along with 13 design practices that help address these challenges. Our findings highlight that effective implementation requires designers to navigate inherent tensions between temporary and enduring elements, situated and systemic approaches, and stabilising and transforming organizational practices. This research contributes to understanding design's impact in the public sector by proposing a tension-driven framework for implementation, emphasising the need to shift focus from generating meaningful ideas to strategically orchestrating their practical realisation and sustainable impact.
+以荷兰公共安全领域四个「外部设计师×公共机构」协作的回溯性多案例，把落地重新定义为自起点即持续的实践，识别三层八项挑战与十三项设计实践，并提出三组张力作为调配注意力的框架。
 
-**中文导读**：公共部门"用设计"的热情与项目成果的低落地率之间存在长期落差。本文不再追问"如何让公共组织更接受设计"，而是把"实施"本身当作一种可研究的实践，回溯四个荷兰公共安全领域的合作案例，归纳出倡议层、组织层、系统层共八项实施挑战，以及十三项应对这些挑战的设计实践，并进一步把它们压缩为三对必须同时兼顾的张力：临时—持久、在地—系统、稳定—变革。作者的核心主张是：设计的价值不止于产出有意义的想法，更在于对这些想法的落地过程进行策略性编排。
+## 三、文本结构
 
-## 三、内容结构与论点分析
+| 部分 | 内容 | 作用 |
+|---|---|---|
+| Introduction | 指出公共部门设计项目常在原型阶段终止、成果采纳率低，既有研究多致力于让公共组织「接纳设计」，却少问设计实践自身是否也在制造落地障碍 | 把「落地」确立为研究对象而非项目末端环节，从而改写问题方向 |
+| Understanding Implementation in a Complex Public Sector Context | 界定复杂社会议题缺少清晰用户与客户，需要跨多个干预的系统性转变；公共组织受官僚、法规与政治问责约束，倾向渐进而非颠覆式变革 | 为「落地即持续实践」提供理论前提，并解释公私协作的结构张力 |
+| Context of the Study | 交代由社会设计咨询团队、中小型社会设计机构与自由设计师组成的研究联盟，三者共同关切社会设计在安全领域影响微弱的问题 | 说明案例来源与产业情境，交代研究问题的现实出处 |
+| Research Method | 采用回溯性多案例研究，以「外部设计师与公共安全机构的协作」为分析单元，访谈 16 人并辅以项目文档与四场反思会 | 说明抽样逻辑与资料三角，界定外部设计师这一协作形态 |
+| Findings：Implementation Challenges | 把挑战分置三层：倡议层的跨学科摩擦、势头维持、价值转译；组织层的中层管理、组织整合、可持续资源；系统层的越界重构与行动者组合 | 建立「三层八挑战」的问题地图，为实践配对提供索引 |
+| Findings：Design Practices | 归纳十三项实践并聚为三个实践复合体：培育实验空间、培养组织接受度、编排系统变革 | 给出应对挑战的行动清单，并把零散技巧组织成复合体 |
+| Towards A Tension-Driven Approach | 论证三层并非可依次完成的嵌套层级，而是需同时兼顾的注意力领域，独占其一会削弱其他领域的成效 | 从清单转向张力框架，把描述性发现提升为判断工具 |
+| Tension 4—6：Temporary–Enduring, Situated–Systemic, Stabilising–Transformative | 逐一分析三组张力，用「早餐俱乐部」作翻译空间、用认证平台作情境与系统的平衡、并指出稳定与转化最缺实践证据 | 呈现框架的三个分析轴，并标出其中最薄弱的一环 |
+| Discussion：Leveraging Tensions Productively | 主张把张力当作创新场所而非待消除的矛盾，并把现状诊断为「反应式」而非「战略式」落地，呼吁引入系统性设计推理 | 把描述性框架提升为规范性主张，指出改进方向 |
+| Limitations and Future Research | 承认只纳入相对成功的案例、且全为荷兰安全领域、资料为回溯访谈，可能美化协作过程，并提出外部与内部设计师的比较研究议程 | 界定结论的适用边界，同时为后续研究留下可操作题目 |
+| Conclusion | 重申落地是贯穿全程的持续实践，从想法到改变所需的投入不亚于干预物本身的设计 | 收束全文主张，把重心从「想出好点子」移回「让点子活下来」 |
 
-1. **引言（Introduction）**：以"设计项目在公共部门常常收效有限"为问题起点，评述既有研究多把设计视为"值得嵌入的不变实践"，关注组织如何接纳设计；本文则反向审视设计实践自身是否也在制造落地障碍。论证方法为文献定位＋问题重构。
-2. **概念框架（Understanding Implementation in a Complex Public Sector Context）**：三项理论动作——(a) 把实施定义为"从设计行动之初就开始的、持续的、适应性的把成果转化为持续行动与影响的实践"，反对"线性的最后阶段"模型；(b) 引入实践理论（Reckwitz、Schatzki、Shove）与"设计作为实践"（design-as-practice, Kimbell），把设计看作一组社会—物质实践的组合；(c) 提出倡议（initiative）—组织（organization）—系统（system）三层嵌套分析单位，并援引作者前作的四项设计能力：整合（integrating）、重构（reframing）、赋形（formgiving）、编排（orchestrating）。论证方法为概念辨析与理论嫁接。
-3. **研究方法（Research Method / Context / Case Selection / Data Collection and Analysis）**：回溯性多案例研究；四个案例（Social Design Police、No Place for Sex Trafficking、Systemic Design & Money Laundering、The Night Club），均为外部设计师与荷兰公共安全、司法机构合作；16 场半结构回溯访谈（项目启动后 1—2 年进行）、项目文档、四场一小时反思会；两轮归纳编码（先识别挑战，再识别应对实践），并以"挑战—实践"关系图聚成实践复合体。论证方法为案例比较与归纳建构。
-4. **发现一：八项实施挑战**——倡议层：跨学科摩擦（cross-disciplinary friction）、维持动能（maintaining momentum）、价值转译（value translation）；组织层：组织整合与嵌入（organizational integration）、中层参与（engaging middle management）、可持续资源（sustainable resources）；系统层：越出职权重构系统边界（reframing system boundaries beyond mandate）、动员多元行动者组合（involving various actor constellations）。作者特别指出"经费不足"常是被受访者首选的"方便解释"，真正难点在年度预算与设计迭代节奏的结构性错配。
-5. **发现二：十三项设计实践与三个实践复合体**——"培育实验空间"（营造安全环境、留出反思空间、创造有吸引力的体验、生产性地利用张力、与受益者协作）回应倡议层；"培育组织接受度"（使观点行动化、构建叙事、重新连接需求与欲望、创造平等场域、以学习建设能力）回应组织层；"编排系统变革"（工具化天真、建设运动、招募大使）回应系统层。论证方法为案例例证＋参与者引语互证，作者自陈因非全部案例都出现全部实践，故只称"新兴（emergent）"而不主张因果。
-6. **发现三：三对张力（Towards a Tension-Driven Approach）**——临时—持久（temporary–enduring）：实验空间保护了创新品质却难以嵌入结构，The Night Club 用"早餐会"作转译机制；在地—系统（situated–systemic）：No Place for Sex Trafficking 以行业认证项目把局部经验放大为可复制方案；稳定—变革（stabilising–transformative）：案例中证据最弱，作者坦言设计实践尚未能真正处理"组织既是问题一部分又要保持稳定"的悖论。
-7. **讨论（Discussion）**：把上述实践判为"基本上是反应性的而非策略性的"，提出需要系统设计推理（systemic design reasoning）来前置判断；主张"与张力共处"而非规范性选边；并讨论外包型设计师相对于内部设计师、公共创新实验室的独特优势与代价。
-8. **局限与结论**：样本仅荷兰公共安全部门、仅回溯访谈、仅"相对成功"的案例可被访谈；结论重申"从想法到变革的路径，值得与干预本身同等分量的关注"。
+## 四、主要内容与论证链
 
-## 四、重点总结
+1. 公共部门设计协作的困境不在于缺少有意义的想法，而在于想法转化为持续行动的过程被当作项目末端而疏于经营，于是成果停在「尚未成为物」的状态。
+2. 把落地理解为自起点即展开的持续实践，意味着设计活动与落地活动必须并行，而非先设计后实施的两段式，预算与角色安排也应据此重排。
+3. 在倡议层，设计师面对的是专业文化冲突、势头流失与价值难以转译，需要用安全空间、吸引力与张力利用来维持协作，使差异不被磨平也不致破裂。
+4. 在组织层，成果能否留下取决于中层管理是否被卷入、能否嵌入既有流程与预算周期，以及能否讲出组织听得懂的故事，三者缺一都会导致停滞。
+5. 在系统层，问题重构会扩张相关行动者并越出机构法定职责，使成果失去合法归属而难以维持，预防性平台找不到承接方即为例证。
+6. 十三项实践因此并非零散技巧，而是沿三层聚成的三个实践复合体，彼此在时序与同步上相互依赖，单独抽取一项往往失效。
+7. 三层同时兼顾会产生三组张力：临时与持久、情境与系统、稳定与转化，它们无法被一次性解决，只能被反复协商并阶段性偏向某一极。
+8. 现有实践中，前两组张力已有可借鉴的翻译空间与降门槛策略，稳定与转化一组仍缺乏证据，指向「反应式落地」的普遍缺陷。
+9. 项目被安置在组织边缘的创新单元，是这一缺陷的结构性来源：避开官僚阻力的同时，也切断了日后的整合通路，使成果成为「异物」。
+10. 因此作者的规范主张不是给出更多清单，而是要求设计师在项目全程显式判断「此刻该偏向哪一极」，并为另一极保留可返回的接口。
 
-- **实施前移**：把实施从"项目终点"改写为"从第一天起就在进行的持续实践"，与"管家式延续（stewardship）""持续实施"研究相接，直接挑战"好设计自然会被采纳"的隐性假设。
-- **三层挑战—十三实践—三复合体**构成一个可操作的诊断框架：先定位挑战所在层级，再调用对应实践组合，避免"只做倡议层实验、不管组织层通道"的常见失败。
-- **三对张力**是本文最可迁移的分析工具：它把"落地难"从清单式障碍转化为必须持续权衡的结构性矛盾，且明确承认"稳定—变革"一档目前缺少有效方法。
-- **对设计教育的提示**：整合、重构、赋形、编排四项能力不仅用于解题，也用于"推销与嵌入"；这为把公共部门设计纳入课程提供了能力清单。
-- **批判性自觉**：作者承认实践多为事后应变、案例选择偏成功样本、部门特性（链条式问责、严格职权）可能放大结论，方法论上较为克制。
+## 五、核心观点
 
-## 五、知识点提炼
+- 落地不是一个线性过程的最后阶段，而是与生成性设计并行的持续实践，起点在项目开始处，结束于成果被组织常规吸收之后。
+- 项目常被安置在组织边缘的创新单元，这虽避开官僚阻力，却同时切断日后整合进既有结构的通路，边缘性因此是双刃的。
+- 资金约束常被当作停滞的便利解释，真正的障碍是年度预算、采购门槛与设计迭代节奏之间的结构性错配，钱只是其可见形式。
+- 中层管理是最难卷入的层级，其消极不参与比公开反对更具杀伤力，因为它不留可对话的对手，也不产生可被记录的反对意见。
+- 把复杂问题拆成行业可执行的小问题，可以同时获得情境贴合与系统触达，认证平台即为例证：它把敏感议题转成可被接受的日常合规动作。
+- 设计实践目前多为对挑战的即时反应，依赖偶遇、私人关系与组织偶然性，而非可预期的战略部署，这使得成功难以复制。
+- 以张力而非规范立场来组织判断，能避免在「该做临时实验还是该改结构」这类假二选一中过早站队，并为后续转向留出余地。
+- 外部设计师的价值恰在于「工具化天真」：提出在行内看来幼稚的方案，从而松动被视作理所当然的结构假设，代价是方案需要被翻译才能存活。
 
-- **实施即实践（implementation as practice）**：把想法转为行动与持续影响的连续、适应性实践，而非线性流程末段。
-- **设计作为实践（design-as-practice）**：源自 Kimbell 的视角，把设计视为由身体活动、心智过程、物质要素与共享理解构成的可重复模式。
-- **实践复合体（practice complex）**：Schatzki、Shove 意义上的相互依赖的复合实践，在本文中指三个"实施实践"集群。
-- **四项设计能力**：整合 integrating、重构 reframing、赋形 formgiving、编排 orchestrating。
-- **三层分析单位**：倡议层 initiative／组织层 organization／系统层 system。
-- **张力驱动框架（tension-driven framework）**：临时—持久、在地—系统、稳定—变革。
-- **边界物（boundary object）与转译空间**：如"早餐会""警察之爱"一书，把夜间体验转译为白天组织可用的洞见。
-- **系统设计推理（systemic design reasoning）**：把设计的溯因逻辑与系统理论结合，用于说明"人造物—工作原理—系统价值"的链条。
-- **工具化天真（instrumentalising naivety）**：以外部者视角提出"幼稚"方案，撬动组织内被视作理所当然的结构。
+## 六、知识点清单
 
-## 六、与本库其他条目的关联
+- **落地实施（implementation）**：本文界定为把设计成果转化为持续行动与影响的连续、适应性实践，自项目起点即开始。
+- **实践（practice）**：由身体活动、心智过程、物质要素与共享理解交织而成、被群体在时空中集体生产与再生产的程式化模式。
+- **实践复合体（complex of practices）**：相互连接、在时序与同步上彼此依赖的复合实践，如培育实验空间所包含的一组实践。
+- **倡议层（initiative level）**：外部设计师与公共专业人员日常交锋的即时协作空间，是专业文化与制度逻辑交汇之处。
+- **组织层（organization level）**：正式规则、层级、流程与资源分配机制所在的环境，决定成果能否被嵌入并留存。
+- **系统层（system level）**：议题所处的宏观语境，涉及跨组织行动者网络与超出单一机构职责的结构性条件。
+- **边界物（boundary object）**：能被不同专业群体共同使用、从而支撑跨边界对话与协作的人工物或文档。
+- **翻译空间（translation space）**：把夜间活动中的质性经验转译为白天组织可处理议题的中介安排，如「早餐俱乐部」。
+- **工具化天真（instrumentalising naivety）**：有意提出在既有专业看来幼稚的方案，以撕开被视作理所当然的结构假设。
+- **陌生人朋友（strange friends）**：把警察与设计师的差异明确框定为互相学习的机会，从而把摩擦转为协作资源。
+- **系统性设计推理（systemic design reasoning）**：结合设计的溯因逻辑与系统理论，明确连接人工物、运作原理与期望系统效果的推理方式。
+- **价值转译（value translation）**：把设计产生的思维方式、关系质量等非量化价值，转成组织可识别、可计量、可继续投资的表述。
 
-- 与 **27「变形者：AI 争议的参与式评估」**、**31「社区小店的触点设计」** 同属"设计进入真实社会场景"的一类：前者关心多方协商的认识论，本文关心协商之后的制度化路径，可并读以补足"参与—落地"两段。
-- 与 **30「生长的镶嵌：跨学科协商与寻路」** 呼应：两者都把跨专业摩擦视为资源而非障碍，本文的"怪朋友（strange friends）"框架可作为该条目的组织情境版本。
-- 与 **23「愉悦型产品服务系统设计原则」**、**19「交互技术设计的关系性」** 构成"从原则到实施"的对照：前者给设计原则，本文给原则进入组织后的变形机制。
-- 与 **40「设计主体的历史演变」** 的"设计师作为意义赋能者、对话发起者、整合者"判断可互为注脚：本文用经验材料说明这三种角色在公共部门的具体动作。
-- 与 **05—17、32—38 的设计典籍**距离较远，但可作"设计职业化"叙事的当代续篇：19 世纪设计论著关心趣味与制造，本文关心设计知识如何在官僚制中取得合法性。
+## 七、方法（可复用）
+
+- 采用回溯性多案例研究，在协作启动 1—2 年后访谈 4—5 名参与者，以覆盖同一项目的多种立场而非只听主导者叙述。
+- 以实践理论为分析框架，先归纳挑战，再追问「设计师当时怎么应对」，把挑战与实践配对后聚成复合体。
+- 通过两轮编码（挑战编码、实践编码）与作者间的反复讨论，识别三层之间的张力而非罗列单一成功因素清单。
+- 以项目计划、资助申请、报价与报告等文档补充访谈，降低事后叙述的选择性遗忘，并为时间线提供交叉印证。
+- 用四场一小时的参与者反思会检验初步主题，唯独洗钱系统设计案例未能组织，故其结论权重较低且已如实标注。
+- 按「案例内—跨案例」两步推进：先复原每个项目的时序与关键节点，再横向比对挑战与实践的对应关系，避免过早归并。
+
+## 八、对设计实践的启示
+
+- 在项目合同中就把落地活动写进工作范围与预算，而不是等到原型完成后再寻找接管方，否则落地只能靠运气与私人关系。
+- 为协作刻意设计「安全空间」的物质与仪式装置（场地、学习手册、共同发现缺陷的时刻），以降低参与者的表现焦虑与专业防御。
+- 尽早识别并卷入中层管理者，把他们视为落地闸门而非沟通对象；只说服高层通常无效，因为执行权在中层手中。
+- 把成果预先做成低门槛、可执行、可说不的小方案包，让合作方能在一次会议内完成决策，而不必回到部门内部再做一轮论证。
+- 为实验空间配置常设的翻译机制，把质性经验定期转译为组织可用的议题、语言与提案，避免经验随项目结束而蒸发。
+- 主动说明三组张力当前偏向哪一极，并据此分配注意力，而不是同时宣称要临时见效又要结构变革，使团队陷入自我矛盾。
+
+## 九、原文摘录
+
+> Hence, in this paper, we will explore the question: What emergent implementation practices can be identified in collaborations between external designers and public sector organizations when working on complex societal challenges?
+>
+> —— 因此，本文要探究的问题是：在外部设计师与公共部门组织围绕复杂社会议题的协作中，可以识别出哪些涌现的落地实践？
+
+> Here we see implementation as the continuous, adaptive practice of turning design outcomes into sustained action and impact
+>
+> —— 在此我们把落地视为一种持续、适应性的实践，即把设计成果转化为持续的行动与影响。
+
+> A practice is a routinised pattern of interconnected bodily activities, mental processes, material elements, and shared understandings that is collectively produced and reproduced by groups of individuals across time and space
+>
+> —— 实践是由身体活动、心智过程、物质要素与共享理解相互连接而成的程式化模式，由群体在时间与空间中被集体生产与再生产。
+
+> Design practices are said to have characteristics that make them suitable for the ambiguous, uncertain, and networked nature of complex issues
+>
+> —— 设计实践被认为具备某些特性，使其适合应对复杂议题所具有的模糊、不确定与网络化特征。
+
+> Our findings demonstrate that implementation is not a final stage but a continuous, adaptive practice beginning at the outset of design initiatives
+>
+> —— 我们的发现表明，落地不是最后阶段，而是自设计倡议起始处即展开的持续、适应性实践。
+
+## 十、与库内文献的关系
+
+与 105《与公共部门一起设计什么：解构服务设计交付物》同样追问设计在公共部门究竟交付了什么，但 105 解构交付物形态，本文追踪交付之后如何被维持，构成前后接力；与 108《稳定地方政府中的设计实践》共享「稳定化」关切，本文补充了稳定与转化之间的张力这一未解部分；与 107《再协商与维护：公共部门创新实验室的互动》互补，107 关注实验室内日常维持，本文关注外部设计师撤场后的组织整合；与 125《公共部门设计的关系性转向》在「关系即成果」上一致。
+
+## 十一、局限与延伸
+
+- 仅纳入相对成功的案例——只有较顺利的协作才愿意让多名成员受访，容易筛掉彻底失败的项目，挑战清单因此偏向「最难缠」而非「最普遍」。
+- 全部案例来自荷兰公共安全与司法链，其强跨组织依赖与严守核心职责的特征在其他公共部门较弱，迁移到卫生、教育等领域需重新校准变量。
+- 资料以回溯访谈为主，参与者可能遗忘或美化关键片段，缺少对协作过程的实时民族志观察，因果推断因此无从建立，只能陈述条件共现。
+- 十三项实践未在所有案例中出现，作者亦明确不主张因果关系；「稳定—转化」张力的应对仍接近轶事，尚不足以指导操作，需更系统的工具开发与纵向验证，也难以判断这些张力在不同政治周期下是否同构。

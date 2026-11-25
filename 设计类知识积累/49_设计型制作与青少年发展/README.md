@@ -1,57 +1,123 @@
-# 《为彼此而做：设计型制作与青少年积极发展》· 分析报告
+# 文献分析报告：设计型制作与青少年发展
+
+> 序号 049｜分析报告重写 2026-11-25｜题名：Making for One Another: Design-based Making and Positive Youth Development
 
 ## 一、文献信息
 
-- **篇名**：Making for One Another: Design-based Making and Positive Youth Development（为彼此而做：设计型制作与青少年积极发展）
-- **作者**：William A. Nickley、Sébastien Proulx、Elizabeth B.-N. Sanders、Lauren McInroy、Susan Melsop（俄亥俄州立大学设计系；Proulx 现属魁北克大学蒙特利尔高等技术学院设计系；McInroy 属俄亥俄州立大学社会工作学院）
-- **出处**：《International Journal of Design》Vol.19 No.1，2025 年 4 月，pp.21–44
-- **DOI**：https://doi.org/10.57698/v19i1.02
-- **关键词**：Design-based Making（设计型制作）；Positive Youth Development（青少年积极发展）；Self-efficacy（自我效能）；Design-based Learning（设计型学习）；Youth-led Design（青少年主导设计）
-- **解析方式**：PyMuPDF 文本层直读（24 页，text 层完整，未触发 OCR 兜底）
+- **题名**：Making for One Another: Design-based Making and Positive Youth Development
+- **中文题名**：设计型制作与青少年发展
+- **作者**：William A. Nickley、Sébastien Proulx、Elizabeth B.-N. Sanders、Lauren McInroy、Susan Melsop（美国俄亥俄州立大学、加拿大魁北克高等技术学院）
+- **出处**：International Journal of Design, Vol. 19 No. 1, 2025, 21–44｜开放获取
+- **关键词**：设计型制作、正向青少年发展、自我效能、设计型学习、青少年主导设计、贡献
+- **篇幅**：24 页；解析正文 101025 字符（约 16.3 千词）
+- **解析方式**：历史条目（原 PDF 文本层 / OCR 抽取，记录见 parse_report.json）；本轮 2026-11-25 重写分析报告，原文摘录逐条回查 source.md
 
-## 二、摘要（原文）
+## 二、一句话定位
 
-> This study explores integrating design-based making within Positive Youth Development (PYD) frameworks to expand design's role beyond established educational contexts. While PYD programs have traditionally utilized arts- and sciences-based making, this research introduces design-based making as an approach that aligns with core PYD goals of fostering competence, confidence, connection, character, caring, and contribution (6Cs). The research details a six-week pilot program, Improve Our Club!, where 26 youths engaged in design-based making activities such as problem identification, sketching, and prototyping. Thematic analysis of youth design artifacts and presentations reveals that design-based making promotes expressions of the 6Cs and fosters self-efficacies connected to the activity of design. Using a novel network emergence mapping technique, the study illustrates how design-based making facilitated an emergent network of contributions among participants. Findings highlight how design-based making afforded youth opportunities to express contribution, providing evidence that the current 6Cs model does not account for the nature of design-based making, which essentially differs from arts-based and science-based making. This research shows how integrating design practices into youth development programs expands the relevancy of design as it fosters personal growth and social engagement and empowers youth to actively shape their own worlds beyond traditional educational contexts.
+以六周校外项目「改善我们的俱乐部！」中 26 名青少年为对象，检验以设计型制作替代艺术型、科学型制作能否达成 6Cs；结果显示它最强烈地激发联结与贡献，并用网络涌现图呈现随时间生长的互相贡献网络。
 
-**中文导读**：青少年积极发展（PYD）项目长期依赖艺术型与科学型"制作"，却很少把"设计"本身当作一种独立的制作文化。本文在俄亥俄州哥伦布市南区男孩女孩俱乐部开展为期六周的试点项目"Improve Our Club!"，让 26 名 7—12 岁青少年经历"发现问题—画草图—做原型—公开展示"的完整设计流程，并用主题分析加自创的"网络涌现图谱"追踪物证与展示如何把孩子们连成一张互相贡献的网。结论是：设计型制作最突出地激发了"联结"与"贡献"两项，而"贡献"在既有 6Cs 理论中本应最后出现——这构成对 6Cs 模型的一次实质性挑战。
+## 三、文本结构
 
-## 三、内容结构与论点分析
+| 部分 | 内容 | 作用 |
+|---|---|---|
+| Introduction | 指出设计在青少年发展中的角色长期局限于学习辅助，呼吁考察学习之外的赋权效应，并引入正向青少年发展（PYD）与 6Cs 作为可测的发展框架 | 把设计从教育框架移入发展框架，扩展设计的社会相关性 |
+| Background：Positive Youth Development | 界定 PYD 为以优势为本、情境化的跨学科实践，目标是培养有生产力且投入的社会成员，而非修补问题少年 | 奠定项目的价值取向，说明为何以校外项目为载体 |
+| Background：PYD Goals | 说明 6Cs 模型由 5Cs 扩展而来，其中「贡献」只在其余五者具备时才涌现，故被视作最高阶指标 | 给出可观察的发展指标，也埋下后文质疑因果方向的伏笔 |
+| Background：Self-efficacy | 以班杜拉自我效能理论界定「信心」，并区分一般与特殊化测量、四种原型经验与五类相关领域量表 | 提供第二套分析透镜，使「成长」可被具体指认 |
+| Background：'Making' in PYD and Design | 借 Cross 的设计、艺术、科学三种认识方式，区分三类制作的目的、方法与价值优先，并指出 PYD 长期只用艺术与 STEM 制作 | 提出核心区分假设，为研究设计提供对照坐标 |
+| Methodology | 采用探索性混合方法：先做主题分析，再因数据呈现网络特征而自创网络涌现分析，以回答三组递进问题 | 说明方法随发现调整的过程，体现探索性研究的开放性 |
+| Sample, Data Collection and Procedure | 交代俄亥俄州哥伦布南侧男孩女孩俱乐部的 26 名 7—12 岁青少年、六名员工与志愿者，以及 2020 年初六周、每周两次一小时的活动序列：发现问题、观看他人问题、为他人问题做草图与原型并录像展示 | 界定样本、场域与阶段编排，使项目结构可被复制 |
+| Findings：Overlap and Thematic Overview | 以三张图呈现展示类型与 6Cs、原型经验、特殊化自我效能的对应，并归纳两大主题七个子题 | 给出量化概览与质性骨架，为个案叙述提供分布背景 |
+| Findings：A Design Journey is Personal | 跟踪 P132 从「我的问题」到「我们的问题」再到「我们的方案」的转变，展示同理、多模态沟通与自我效能证据 | 个案层面证明机制，使抽象指标落到具体行为 |
+| Findings：Design Facilitates an Emergent Network of Contribution | 以网络涌现图与「闪粉容器」案例说明青少年异步协作、按自己项目调整制作顺序 | 项目层面呈现贡献网络，补足个体视角看不到的结构 |
+| Additional Discussion and Conclusion | 讨论 6Cs 的因果方向可能被设计型制作倒置，指出特殊化设计自我效能尚待建立，并给出项目设计建议 | 收束理论贡献与实践主张，同时明确研究的未完成处 |
 
-1. **引言（Introduction）**：从 PYD 项目"重视学习成果、忽视其他赋权效应"的缺口切入，提出把设计型制作（design-based making, DBM）引入青少年项目，并把它与设计型学习（DBL）区分开——后者把设计当作教学工具，前者把"做设计"本身当作发展经验。论证方法为文献缺口＋概念区分。
-2. **背景（Background）**：
-   - **PYD 与 6Cs**：能力（competence）、自信（confidence）、联结（connection）、品格（character）、关怀（caring）、贡献（contribution）；作者特别指出第六个 C 依理论只在其余五者具备时才涌现（King 等、Lerner 等）。
-   - **自我效能（self-efficacy）**：以 Bandura 理论为基础，区分"原型经验"（performance/mastery、vicarious、imagined、verbal persuasion）与"领域化自我效能"（创造性、沟通、情绪、技术、社会正义五类），并说明学界尚无经过验证的"设计自我效能"量表。
-   - **PYD 与设计中的"制作"**：借 Cross（1982）的设计／艺术／科学三种文化，建立三类制作的对照表——设计型以"为他人解决物质世界的问题"为目的，方法为建模、模式生成、综合，价值取向为实用性、机巧、共情、恰当性；艺术型重在表达与评价；科学型重在受控实验与分类分析。
-3. **方法论（Methodology / Methods）**：探索性混合方法。**场地与样本**：俄亥俄州中部男孩女孩俱乐部南区俱乐部（Reeb-Hosack 社区，属于县域内资源最匮乏的地块之一），2020 年初六周，26 名青少年分 7—9 岁与 10—12 岁两组，另有 6 名员工与志愿者。**流程**：每周两次、每次一小时；第 1—2 周发现并定义"我的问题"并录制问题陈述视频；第 3—6 周观看他人问题、选择"别人的问题"来做，产出草图与原型展示。**数据**：78 段视频（22 名青少年，共 65 分 08 秒）、396 个发言轮次、7,012 条编码、60 个归纳与演绎码、121 张作品照片、出勤记录与项目文档。**分析**：主题分析＋扎根理论取向；"由内而外"（归纳，围绕青少年交付物）与"由外而内"（演绎，用 6Cs、五类自我效能、四类原型经验编码）两路并进，再比对重叠；另创"网络涌现图谱"，借社会网络分析的社网图但加入时间维度。
-4. **发现一：量化重叠**——展示中"联结"（48）与"贡献"（37）出现最多，"关怀"（9）、"能力"（6）、"自信"（5）、"品格"（2）较少；原型经验中以"想象"与"表现"最强，"言语说服"仅 9、"替代经验"为 0（作者归因于研究设计只录展示、未录日常互动）；领域化自我效能中"沟通"最高（19），"技术"随问题→草图→原型由 7 升至 14 再升至 16，"情绪与共情"则由 12 降至 9 再降至 4。
-5. **发现二：两大主题七个子题**——主题一"设计之旅是个人的"：1A 我的问题（青少年自然联结自己的世界）、1B 我们的问题（由联结走向贡献）、1C 我们的方案（以草图与原型进行多模态沟通）、1D 我们的设计项目（与 PYD 及自我效能的联结）；主题二"设计促成涌现的贡献网络"：2A 网络涌现图及其内容、2B 青少年会改造设计型制作以适配自己的项目（出现"非典型"的物证推进顺序）、2C 设计型制作支持异步协作（如 P129 为 P109 的问题做了四张草图与五个原型，虽不同步却形成互惠）。论证方法为个案细读＋视频转录＋物证照片互证。
-6. **讨论（Additional Discussion）**：三点推进——(a) 设计型制作可被拆成"挑战式活动结构＋问题识别／草图／原型＋视频展示机制"的项目配方；(b) 6Cs 的因果方向可能需重写：设计型制作或许"从贡献开始"，也可能只是让贡献更早可见；(c) 为建立"设计自我效能"量表铺路，但明确承认尚未确定设计专属的"标准任务"。
-7. **结论（Conclusion）**：以蒙台梭利"释放儿童潜能"的引语收束，主张设计应把 PYD 视为新的实践领域，把青少年视为能扩展我们对物质世界理解的设计者；同时承认样本单一、缺乏与其他制作类型的直接比较。
+## 四、主要内容与论证链
 
-## 四、重点总结
+1. 设计对青少年的价值长期被限定为学习辅助，这一限定使设计的社会相关性被窄化，也遮蔽了它在发展领域的可能。
+2. 正向青少年发展为测量「学习之外」的成长提供了成熟框架，其 6Cs 中「贡献」是最高阶也最难达成的指标，因为它要求其余五项已在场。
+3. 设计型制作与艺术型、科学型制作分属不同认识文化：前者为他人解决物质世界的问题，靠建模、模式生成与综合，而非表达或建模自然。
+4. 因此可以预期，以设计型制作组织的项目会以不同于艺术或科学项目的方式激发 6Cs，尤其是联结与贡献，因为它的目的本身就是「为他人」。
+5. 在六周项目中，青少年先从自身生活发现问题，再选择他人的问题做方案，这一结构把「我的问题」转为「我们的问题」，同理因此不是被教授的，而是被流程要求的。
+6. 展示环节使草图与原型成为多模态沟通媒介，青少年边指、边演、边说，从而把同理与贡献外化为可观察的行为，也降低了语言能力的门槛。
+7. 编码结果显示联结与贡献的出现频次远高于其他四 C，且不同展示类型对应不同的 6Cs 与特殊化自我效能，说明阶段与目标存在对应关系。
+8. 网络涌现图进一步显示，作品留在房间里、展示被录像，使缺席者也能接力贡献，形成异步协作的贡献网络，出勤不稳定因此不再是参与障碍。
+9. 这一发现反过来质疑 6Cs 的因果假设：设计型制作可能以贡献为起点，而非以贡献为终点，其余五 C 在过程中被倒逼出现。
+10. 作者据此提出「设计型制作或许是通往贡献的捷径」这一待检验命题，并把它列为与艺术型、科学型制作作比较研究的核心问题。
 
-- **概念贡献**：明确提出"设计型制作"是与艺术型、科学型并列的第三种制作文化，并以目的—方法—价值三段式给出可比较的定义，这是本文最耐引用的部分。
-- **经验发现**：设计型制作最稳定地激发"联结"与"贡献"，且不同设计阶段对应不同的 6Cs 与自我效能——问题阶段偏共情，原型阶段偏技术，说明设计流程本身可作为 PYD 的"目标调度器"。
-- **理论挑战**：第六个 C"贡献"在数据中反而最突出，动摇了"贡献必须后发"的既有假设；作者给出四种可能解释（挑战理论、捷径、测量遗漏、模型只适配艺术与科学型制作），态度谨慎而未下定论。
-- **方法贡献**："网络涌现图谱"把时间引入社网图，使"谁在何时因哪件物证与谁发生关联"可视化，对设计教育研究有独立的方法价值。
-- **实践配方**：挑战式活动、问题识别、草图与原型、视频展示、异步协作，五要素可直接迁移到校外教育或社区设计课程。
+## 五、核心观点
 
-## 五、知识点提炼
+- 设计型制作把「为他人解决物质世界的问题」作为目的，这一定义使它区别于以表达为目的的艺术型制作与以建模自然为目的的科学型制作。
+- 青少年会自然地从自身生活发现问题，个人联结是后续贡献得以发生的地基，而非需要被纠正的狭隘。
+- 从「我的问题」转向「我们的问题」的关键动作是同理：为他人的处境想象未来感受，并据此改造方案，同理在此是可被设计流程激发的。
+- 设计人工物让沟通变为多模态：粗糙的草图与原型同样能承载并传达复杂想法，这对读写能力较弱的青少年尤其重要。
+- 设计型制作最常激发的是联结与贡献，这一分布挑战了「贡献须待其余五 C 具备后才出现」的经典假设，也提示因果方向可能被倒置。
+- 作品与录像的持久性使协作可以异步发生，出勤不稳定的青少年仍能参与并留下贡献，连续性由物而非由人在场维持。
+- 网络涌现图不仅是分析工具，也可作为项目诊断工具，帮助实践者看出哪些项目与个体被连接、哪些被孤立，从而调整认领与展示安排。
+- 设计型制作在不同阶段支持不同发展目标，因此它可能提供一种整体性的 PYD 制作路径，而非与其他制作方式互斥或可简单替代。
 
-- **设计型制作（design-based making, DBM）**：以"为他人解决物质世界问题"为目的的制作，区别于艺术型的表达与科学型的建模。
-- **青少年积极发展（Positive Youth Development, PYD）**：以优势为本、强调情境嵌入的青少年发展取向。
-- **6Cs 模型**：能力、自信、联结、品格、关怀、贡献；第六个 C 依理论须在前五者具备后出现。
-- **自我效能（self-efficacy）**：Bandura 意义上的能力信念；分原型经验与领域化测量两条路线。
-- **原型经验（archetypal experiences）**：表现／精通、替代、想象、言语说服四类。
-- **由内而外／由外而内分析（inside-out / outside-in）**：前者自下而上从交付物归纳，后者自上而下用理论编码。
-- **网络涌现图谱（network emergence mapping）**：在社网图基础上加入时间轴的编码关系可视化方法。
-- **异步协作（asynchronous collaboration）**：参与者不必同时在场，通过物证与展示接力完成互助。
-- **多模态沟通（multimodal communication）**：以草图、原型等非文字非言语方式表达想法，对阅读水平较低的青少年尤为关键。
+## 六、知识点清单
 
-## 六、与本库其他条目的关联
+- **正向青少年发展（PYD）**：以优势为本的发展取向与项目设计方法，主张识别并增强青少年的资源与能力，而非修补其缺陷，并以校外项目为主要载体。
+- **6Cs**：能力、信心、联结、品格、关怀、贡献六项发展目标的合称，其中贡献被视为其余五项具备后才涌现的结果，本文对此提出质疑。
+- **贡献（contribution）**：指向自我、社区、家庭、学校与社会的给予行为，本文发现它在设计型制作中可先于其他 C 出现。
+- **自我效能（self-efficacy）**：个体对自身能否运用能力达成目标的信念；本文视其为 6Cs 中「信心」的理论基础。
+- **原型经验（archetypal experience）**：已知能培养自我效能的四类经验：亲历掌握、替代观察、想象演练、言语说服。
+- **特殊化自我效能**：针对特定领域关键任务的效能测量；本文选取创造、沟通、情绪共情、技术、社会正义五项。
+- **设计型制作（design-based making）**：以发现、界定、发展、交付为非线性流程，并坚持以人为本、沟通、协作、迭代原则的制作。
+- **设计型学习（DBL）**：把设计作为学习媒介的教育框架，本文的批判对象正是把设计局限于这一角色。
+- **网络涌现图（network emergence mapping）**：借社会网络社会图并加入时间维度的自创可视化，用连续快照呈现人、项目与关系如何逐场生成。
+- **多模态沟通**：同时借助语言、手势、身体演示与物质人工物传达意义；本文以「指向、演示、讲述」三类动作编码。
+- **由内而外／由外而内分析**：前者对青少年作品与展示作归纳编码，后者以 6Cs、自我效能等既有框架作演绎编码，两者叠合寻找机制。
+- **异步协作**：参与者不在同一场次同时在场，仍通过留存的作品、录像与场域布置接力推进同一设计项目。
 
-- 与 **27「变形者：AI 争议的参与式评估」** 同属参与式方法谱系，但对象不同：后者是成年人围绕争议的协商，本文是青少年围绕身边问题的设计，可对照"参与深度"与"赋权程度"的差异。
-- 与 **20「照护者体验框架与包容性游乐场」** 在教育—照护的交叉处呼应：两者都关心"被服务者的能力如何被环境承认"，本文把承认落实到制作与展示的具体环节。
-- 与 **23「愉悦型产品服务系统设计原则」**、**31「社区小店的触点设计」** 共享"以设计介入日常场景"的取向，本文提供了"介入之后人的变化如何测量"的一套编码方案。
-- 与 **40「设计主体的历史演变」** 可对读：该文预言设计师将转向"意义赋能者"与"整合者"，本文则显示非专业青少年在六周内即可完成类似动作，为"设计民主化"提供了经验注脚。
-- 与 **33／34 克莱恩的设计基础、线与形** 构成跨度较大的对照：两者都相信"做"先于"说"，本文用视频与原型证明这一信念在当代青少年身上依然成立。
+## 七、方法（可复用）
+
+- 采用探索性混合方法：先以主题分析与扎根理论取向对录像转写做归纳编码，再以演绎编码套用 6Cs、五种特殊化自我效能与四种原型经验。
+- 把「由内而外」与「由外而内」两条编码路径叠合，寻找交集以回答设计型制作如何达成 PYD 目标，而非各说各话。
+- 自创网络涌现分析：以社会网络社会图为基础加入时间轴，用逐场快照呈现人、项目与关系的新增，弥补静态图的盲区。
+- 以青少年自己制作的草图、原型照片与录像展示为核心资料，辅以出勤记录与项目文档，避免研究活动干扰项目本身。
+- 通过三名研究者协作编码、长期浸入与备忘，以及 60 个归纳与演绎码、7012 条编码引用来保证可追溯性与内部一致。
+- 以「展示」而非「作品质量」作为分析单位，因为展示同时承载语言、手势与人工物，最能反映意义如何被传达给他人。
+
+## 八、对设计实践的启示
+
+- 把项目结构设为「为他人解决一个问题」：先各自发现问题并公开陈述，再由他人认领，贡献因此有了制度性入口而非依赖自觉。
+- 让草图与原型承担沟通任务，允许粗糙与不精确；对读写能力有限的青少年，物质化表达比文字更可靠，也更少触发学校式的挫败经验。
+- 为展示环节录像并保留作品在原场地，使缺席者能接力，协作因此不必同步，出勤波动也不再等于退出。
+- 按设计阶段分配发展目标：发现与界定阶段偏向联结与关怀，草图与原型阶段偏向技术与创造效能，避免用单一指标评价全过程。
+- 用网络图做过程诊断：若某项目只有一人连接，说明贡献入口过窄，需要重新编排认领与展示，或增加跨组观看环节。
+- 不要以识字或绘图水平筛选参与者；设计型制作的门槛应设在「愿意为他人想办法」，而非技法熟练度，否则会复制既有的排斥。
+
+## 九、原文摘录
+
+> Given that, as once suggested by Cross (1982), the cultures of design, the arts, and the sciences have different ways of knowing
+>
+> —— 正如 Cross 曾经指出的，设计、艺术与科学这三种文化拥有不同的认识方式。
+
+> We understand design-based making as a nonlinear process through which designers discover, define, develop, and deliver while upholding the design principles of centering on people, communicating, collaborating, and iterating
+>
+> —— 我们把设计型制作理解为一种非线性过程：设计者在此中发现、界定、发展并交付，同时坚持以人为本、沟通、协作与迭代的设计原则。
+
+> This research highlights how design-based making can be integrated into youth development programs to support personal growth and social engagement.
+>
+> —— 本研究说明设计型制作如何能被整合进青少年发展项目，以支持个人成长与社会参与。
+
+> In one sense, these findings may challenge the notion that the other 5Cs are necessary for contribution to occur in a PYD program setting.
+>
+> —— 在一种意义上，这些发现可能挑战了「其余五个 C 是贡献得以在 PYD 项目中发生的前提」这一看法。
+
+> design-based making permitted youth to express the 6Cs of PYD asynchronously, further demonstrating how design-based making accomplishes PYD program goals
+>
+> —— 设计型制作使青少年能够异步地表达 PYD 的 6Cs，进一步说明设计型制作如何达成 PYD 的项目目标。
+
+## 十、与库内文献的关系
+
+与 343《生成性游戏：设计教育如何为社会创新而教》同属「设计教育超出技能训练」的论证，但 343 在课堂内以游戏化教学为手段，本文把场景移到校外青少年发展项目，把设计当作发展机制而非课程内容；与 390《以活动理论培养学生为（交互）行动做准备》互补，后者给学习过程以理论骨架，本文给发展结果以测量框架；与 137《人道主义创客空间中的边缘人群设计》在服务弱势青少年上呼应，但本文强调「为他人制作」而非「与受益者共创」，路径不同。
+
+## 十一、局限与延伸
+
+- 样本为美国中西部一个俱乐部的 26 名青少年、单一六周项目，缺乏对照组，无法与艺术型或科学型制作项目作直接比较，外推需谨慎。
+- 6Cs 与自我效能的判定依赖编码者对录像展示的解读，青少年未必在展示中充分表露，未被编码不等于不存在，指标因此偏向可见行为。
+- 作者承认 5Cs 可能实际存在而未被方法捕捉，「贡献先行」因此是一种待检验的替代解释，而非定论，需更细的时序数据方可判断方向。
+- 特殊化设计自我效能尚未建立关键任务清单，本研究只铺路，不能提供可复用的测量工具，也无法据此评估不同项目的优劣或个体的长期变化，而这正是作者呼吁的下一步：以纵向追踪与跨项目比较替代单点描述。

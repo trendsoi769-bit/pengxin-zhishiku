@@ -1,0 +1,15 @@
+{
+ "seq": 417,
+ "title": "Exploration in Emotion and Visual Information Uncertainty of Websites in Culture Relations",
+ "title_cn": "网站视觉信息不确定性与情绪的文化关系",
+ "authors": "蔡子薇、张恬君、庄明振、王鼎铭（中国台湾交通大学应用艺术研究所、玄奘大学视觉传达设计系）",
+ "source": "International Journal of Design, Vol.2 No.2, 2008｜开放获取",
+ "pages": 12,
+ "chars": 63353,
+ "chars_per_page": 5279,
+ "ocr_f1": 0.982,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "13.pdf",
+ "ingested": "2026-11-25"
+}

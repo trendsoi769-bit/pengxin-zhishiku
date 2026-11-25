@@ -1,0 +1,15 @@
+{
+ "seq": 416,
+ "title": "Supporting Creativity Within Web-based Self-services",
+ "title_cn": "网络自助服务中的创造力支持：九条设计原则",
+ "authors": "伊丽莎白·M·格伯（Elizabeth M. Gerber）、凯特琳·K·马丁（Caitlin K. Martin）／西北大学",
+ "source": "International Journal of Design, Vol.6 No.1, 2012｜开放获取",
+ "pages": 16,
+ "chars": 86683,
+ "chars_per_page": 5418,
+ "ocr_f1": 0.985,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "12.pdf",
+ "ingested": "2026-11-25"
+}
