@@ -1,0 +1,15 @@
+{
+ "seq": 423,
+ "title": "The Antecedents of Successful IoT Service and System Design: Cases from the Manufacturing Industry",
+ "title_cn": "物联网服务与系统设计成功的前因：制造业双案例",
+ "authors": "德尼兹·萨亚尔（伊兹密尔经济大学）、厄兹莱姆·埃尔（伊斯坦布尔技术大学）",
+ "source": "International Journal of Design, Vol.12 No.1, 2018｜开放获取",
+ "pages": 12,
+ "chars": 70973,
+ "chars_per_page": 5914,
+ "ocr_f1": 0.977,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "19.pdf",
+ "ingested": "2026-11-25"
+}

@@ -1,0 +1,15 @@
+{
+ "seq": 421,
+ "title": "Positively Picturing Pain? Using Patient-generated Pictures to Establish Affective Visual Design Qualities",
+ "title_cn": "正向描绘疼痛：以患者自绘图片确立情感化视觉品质",
+ "authors": "凯瑟琳·斯通斯（英国利兹大学设计学院）",
+ "source": "International Journal of Design, Vol.7 No.1, 2013｜开放获取",
+ "pages": 13,
+ "chars": 68042,
+ "chars_per_page": 5234,
+ "ocr_f1": 0.995,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "17.pdf",
+ "ingested": "2026-11-25"
+}

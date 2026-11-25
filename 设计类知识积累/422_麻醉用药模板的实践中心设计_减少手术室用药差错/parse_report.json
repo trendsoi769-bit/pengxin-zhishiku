@@ -1,0 +1,15 @@
+{
+ "seq": 422,
+ "title": "Practice-Centered Design of an Anesthesia Medication Template to Reduce Medication Handling Errors in the Operating Room",
+ "title_cn": "麻醉用药模板的实践中心设计：减少手术室用药差错",
+ "authors": "阿克塞尔·勒斯勒、艾略特·格里格、莉莎白·马丁等（华盛顿大学设计学部／西雅图儿童医院）",
+ "source": "International Journal of Design, Vol.13 No.1, 2019｜开放获取",
+ "pages": 16,
+ "chars": 76324,
+ "chars_per_page": 4770,
+ "ocr_f1": 0.964,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "18.pdf",
+ "ingested": "2026-11-25"
+}

@@ -1,0 +1,15 @@
+{
+ "seq": 424,
+ "title": "User Characteristics and Behaviour in Operating Annoying Electronic Products",
+ "title_cn": "操作恼人电子产品时的用户特征与行为",
+ "authors": "金彩中（韩国蔚山科学技术院设计与人因工程系）",
+ "source": "International Journal of Design, Vol.8 No.1, 2014｜开放获取",
+ "pages": 16,
+ "chars": 66623,
+ "chars_per_page": 4164,
+ "ocr_f1": 0.966,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "20.pdf",
+ "ingested": "2026-11-25"
+}
