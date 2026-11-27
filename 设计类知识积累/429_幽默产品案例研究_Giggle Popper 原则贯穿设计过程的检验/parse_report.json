@@ -1,0 +1,15 @@
+{
+ "seq": 429,
+ "title": "Products with A Sense of Humor: Case Study of Humorous Products with Giggle Popper",
+ "title_cn": "幽默产品案例研究：Giggle Popper 原则贯穿设计过程的检验",
+ "authors": "余沇洙（Yeonsu Yu，白石大学）、南卓晋（Tek-Jin Nam，韩国科学技术院 KAIST）",
+ "source": "International Journal of Design, Vol.11 No.1, 2017｜开放获取",
+ "pages": 14,
+ "chars": 58929,
+ "chars_per_page": 4209,
+ "ocr_f1": 0.962,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "05.pdf",
+ "ingested": "2026-11-27"
+}

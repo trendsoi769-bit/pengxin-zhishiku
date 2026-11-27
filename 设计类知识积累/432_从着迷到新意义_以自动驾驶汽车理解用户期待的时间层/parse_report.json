@@ -1,0 +1,15 @@
+{
+ "seq": 432,
+ "title": "Travelling from Fascination to New Meanings: Understanding User Expectations Through a Case Study of Autonomous Cars",
+ "title_cn": "从着迷到新意义：以自动驾驶汽车理解用户期待的时间层",
+ "authors": "英格丽德·彼得松（Ingrid Pettersson，查尔姆斯理工大学／沃尔沃汽车集团）",
+ "source": "International Journal of Design, Vol.11 No.2, 2017｜开放获取",
+ "pages": 11,
+ "chars": 58272,
+ "chars_per_page": 5297,
+ "ocr_f1": 0.985,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "08.pdf",
+ "ingested": "2026-11-27"
+}

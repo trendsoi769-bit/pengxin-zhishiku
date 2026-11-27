@@ -1,0 +1,15 @@
+{
+ "seq": 434,
+ "title": "A Framework and Representation for Universal Product Design",
+ "title_cn": "通用产品设计的分析框架与表征",
+ "authors": "丹尼尔·A·麦克亚当斯／Daniel A. McAdams、文森特·科斯托维奇／Vincent Kostovich（得克萨斯农工大学）",
+ "source": "International Journal of Design, Vol.5 No.1, 2011｜开放获取",
+ "pages": 14,
+ "chars": 57826,
+ "chars_per_page": 4130,
+ "ocr_f1": 0.943,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "10.pdf",
+ "ingested": "2026-11-27"
+}

@@ -1,0 +1,15 @@
+{
+ "seq": 426,
+ "title": "Studies of Dancers: Moving from Experience to Interaction Design",
+ "title_cn": "舞者研究：从身体经验走向交互设计",
+ "authors": "连·洛克 Lian Loke、托妮·罗伯逊 Toni Robertson（澳大利亚悉尼科技大学）",
+ "source": "International Journal of Design, Vol.4 No.2, 2010｜开放获取",
+ "pages": 16,
+ "chars": 81877,
+ "chars_per_page": 5117,
+ "ocr_f1": 0.951,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "02.pdf",
+ "ingested": "2026-11-27"
+}

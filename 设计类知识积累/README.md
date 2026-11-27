@@ -8,17 +8,17 @@
 >
 > 入库原则：**先查重、再入库、一文献一目录**；PDF 与解析全文、分析报告三者同目录，便于对照复核。
 >
-> 模板统一进度：**420 / 424** 条目已具备 11 节标准模板（2026-11-13 为 85—104 补入「原文摘录」「与库内文献的关系」「局限与延伸」，80 条引文逐字回查通过；105—144 先后完成结构规范化，原「延伸与关联」改为「与库内文献的关系」、「局限与可商榷之处」独立为「局限与延伸」、「解析与来源」降为附录）；2026-11-15 重写 62—80、84 薄占位稿与 01—17、81—83 五节条目；2026-11-16 重写 18—37 共 20 个五节格式条目（含 6 部典籍 32—37）；2026-11-25 重写 42—61 共 20 个五节格式条目（含 2 部典籍 60—61），均改写为完整 11 节分析；仅 38—41 共 4 项仍为五节格式（其中 39—41 为 2025 年新刊论文、解析文本仅摘要，待补全后重写）。
+> 模板统一进度：**440 / 444** 条目已具备 11 节标准模板（2026-11-13 为 85—104 补入「原文摘录」「与库内文献的关系」「局限与延伸」，80 条引文逐字回查通过；105—144 先后完成结构规范化，原「延伸与关联」改为「与库内文献的关系」、「局限与可商榷之处」独立为「局限与延伸」、「解析与来源」降为附录）；2026-11-15 重写 62—80、84 薄占位稿与 01—17、81—83 五节条目；2026-11-16 重写 18—37 共 20 个五节格式条目（含 6 部典籍 32—37）；2026-11-25 重写 42—61 共 20 个五节格式条目（含 2 部典籍 60—61），均改写为完整 11 节分析；仅 38—41 共 4 项仍为五节格式（其中 39—41 为 2025 年新刊论文、解析文本仅摘要，待补全后重写）。
 
 ## 一、总览
 
 | 分类 | 序号 | 数量 |
 |---|---|---|
 | 设计经典著作（19 世纪—20 世纪初，公有领域） | 01—04、08—10、12—17、32—38、60—61、81—84、97—104、117—124、141—144 | 46 |
-| 设计史与设计研究论文（开放获取） | 05—07、11、18—31、39—59、62—80、85—96、105—116、125—140、145—204、205—224、225—244、245—264、265—284、285—304、305—324、325—344、345—364、365—384、385—404、405—424 | 378 |
-| **合计** | 01—424 | **424** |
+| 设计史与设计研究论文（开放获取） | 05—07、11、18—31、39—59、62—80、85—96、105—116、125—140、145—204、205—224、225—244、245—264、265—284、285—304、305—324、325—344、345—364、365—384、385—404、405—424、425—444 | 398 |
+| **合计** | 01—444 | **444** |
 
-- 已有 PDF 源文件的条目：**419 / 424**（除 04、35、39—41 外全部齐备；04 卢斯《装饰与罪恶》因现代译本版权不收录 PDF，35《两条道路》取得扫描件仅 21 页且缺正文、待换源，39—41 为 2025 年新刊论文）；01、02、08—10、32、34、36—38 的公有领域扫描本已于 2026-11-08 补入 original.pdf，其余早期条目以「全文文本 + 分章正文」形式留存，与 PDF 版并行
+- 已有 PDF 源文件的条目：**439 / 444**（除 04、35、39—41 外全部齐备；04 卢斯《装饰与罪恶》因现代译本版权不收录 PDF，35《两条道路》取得扫描件仅 21 页且缺正文、待换源，39—41 为 2025 年新刊论文）；01、02、08—10、32、34、36—38 的公有领域扫描本已于 2026-11-08 补入 original.pdf，其余早期条目以「全文文本 + 分章正文」形式留存，与 PDF 版并行
 
 ## 二、文献清单（按序号）
 
@@ -448,10 +448,30 @@
 | 422 | 麻醉用药模板的实践中心设计：减少手术室用药差错 | Practice-Centered Design of an Anesthesia Medication Template to Reduce Medication Handling Errors in the Operating Room | 阿克塞尔·勒斯勒、艾略特·格里格、莉莎白·马丁等 | IJDesign Vol.13 No.1, 2019 | ✅ | ✅ |
 | 423 | 物联网服务与系统设计成功的前因：制造业双案例 | The Antecedents of Successful IoT Service and System Design: Cases from the Manufacturing Industry | 德尼兹·萨亚尔、厄兹莱姆·埃尔 | IJDesign Vol.12 No.1, 2018 | ✅ | ✅ |
 | 424 | 操作恼人电子产品时的用户特征与行为 | User Characteristics and Behaviour in Operating Annoying Electronic Products | 金彩中 | IJDesign Vol.8 No.1, 2014 | ✅ | ✅ |
+| 425 | 感知与被感知：交互中的共享知觉与知觉交汇 | Perceiving While Being Perceived | 帕特里齐亚·马蒂 Patrizia Marti（意大利锡耶纳大学传播科学系） | IJDesign Vol.4 No.2, 2010 | ✅ | ✅ |
+| 426 | 舞者研究：从身体经验走向交互设计 | Studies of Dancers: Moving from Experience to Interaction Design | 连·洛克 Lian Loke、托妮·罗伯逊 Toni Robertson（澳大利亚悉尼科技大学） | IJDesign Vol.4 No.2, 2010 | ✅ | ✅ |
+| 427 | 耦合之美：一场不可能的婚姻 | The Aesthetics of Coupling: An Impossible Marriage | 卢卡斯·范·坎彭豪特 Lukas Van Campenhout、克里斯托弗·瓦埃斯 Kristof Vaes（安特卫普大学产品设计系）、约普·弗伦斯 Joep Frens、卡罗琳·胡梅尔斯 Caroline Hummels（埃因霍温理工大学工业设计系） | IJDesign Vol.14 No.2, 2020 | ✅ | ✅ |
+| 428 | 交互性属性：面向表达导向的交互设计 | Interactivity Attributes for Expression-oriented Interaction Design | 林永景 Youn-kyung Lim、李相秀 Sang-Su Lee、金多贞 Da-jung Kim（韩国科学技术院 KAIST 工业设计系） | IJDesign Vol.5 No.3, 2011 | ✅ | ✅ |
+| 429 | 幽默产品案例研究：Giggle Popper 原则贯穿设计过程的检验 | Products with A Sense of Humor: Case Study of Humorous Products with Giggle Popper | 余沇洙（Yeonsu Yu，白石大学）、南卓晋（Tek-Jin Nam，韩国科学技术院 KAIST） | IJDesign Vol.11 No.1, 2017 | ✅ | ✅ |
+| 430 | 唤起性平衡：以互动赋权为目标的情感交互体验品质 | Evocative Balance: Designing for Interactional Empowerment | 安娜·斯托尔（Anna Ståhl，瑞典计算机科学研究所）、约纳斯·勒夫格伦（Jonas Löwgren，马尔默大学）、克里斯蒂娜·胡克（Kristina Höök，皇家理工学院 KTH） | IJDesign Vol.8 No.1, 2014 | ✅ | ✅ |
+| 431 | 素描想象体验：经由生动人工物从操作走向反思 | Sketching Imaginative Experiences: From Operation to Reflection via Lively Interactive Artifacts | 周凯能（Kenny K. N. Chow，中国香港理工大学） | IJDesign Vol.12 No.2, 2018 | ✅ | ✅ |
+| 432 | 从着迷到新意义：以自动驾驶汽车理解用户期待的时间层 | Travelling from Fascination to New Meanings: Understanding User Expectations Through a Case Study of Autonomous Cars | 英格丽德·彼得松（Ingrid Pettersson，查尔姆斯理工大学／沃尔沃汽车集团） | IJDesign Vol.11 No.2, 2017 | ✅ | ✅ |
+| 433 | 产品生态：理解社会性产品使用与支撑设计文化 | The Product Ecology: Understanding Social Product Use and Supporting Design Culture | 乔迪·福利齐／Jodi Forlizzi（卡内基梅隆大学设计学院） | IJDesign Vol.2 No.1, 2007 | ✅ | ✅ |
+| 434 | 通用产品设计的分析框架与表征 | A Framework and Representation for Universal Product Design | 丹尼尔·A·麦克亚当斯／Daniel A. McAdams、文森特·科斯托维奇／Vincent Kostovich（得克萨斯农工大学） | IJDesign Vol.5 No.1, 2011 | ✅ | ✅ |
+| 435 | 用户—产品交互的感知信息：以吸尘器为例 | Perceptual Information for User-Product Interaction: Using Vacuum Cleaner as Example | 陈立豪／Li-Hao Chen、李昌范／Chang-Franw Lee（中国台湾云林科技大学设计研究所） | IJDesign Vol.2 No.1, 2008 | ✅ | ✅ |
+| 436 | 高级驾驶辅助系统的设计要求：中瑞驾驶员差异 | Requirements for the Design of Advanced Driver Assistance Systems – The Differences between Swedish and Chinese Drivers | 安德斯·林格伦／Anders Lindgren、陈芳／Fang Chen、帕特里克·W·乔丹／Patrick W. Jordan、张海新／Haixin Zhang（查尔姆斯理工大学；大连海事大学中欧可用性中心） | IJDesign Vol.2 No.2, 2008 | ✅ | ✅ |
+| 437 | 可穿戴健康技术的配饰路径：一个人本主义方案 | Wearable Health Technology Design: A Humanist Accessory Approach | 特丽娜·默勒（丹麦科灵设计学院）／莎拉·凯特利（英国爱丁堡大学） | IJDesign Vol.11 No.3, 2017 | ✅ | ✅ |
+| 438 | "我可以穿这个吗"：穿着动态织物融合服装与数字表达 | "Can I Wear This?" Blending Clothing and Digital Expression by Wearing Dynamic Fabric | 安杰拉·麦基（埃因霍温理工大学／飞利浦照明研究）、罗恩·瓦卡里（埃因霍温理工／西蒙弗雷泽大学）、斯蒂芬·文斯维恩、奥斯卡·托米科（ELISAVA） | IJDesign Vol.11 No.3, 2017 | ✅ | ✅ |
+| 439 | 首次机器人用户的适应画像：适应模式与设计启示 | Adaptation Profiles in First-Time Robot Users: Towards Understanding Adaptation Patterns and Their Implications for Design | 胡安·蒙塔尔万（韩国KAIST工业设计系）、申熙善（KAIST科技政策研究生院）、弗朗西斯科·库埃利亚尔（秘鲁PUCP先进制造中心）、李建杓（KAIST） | IJDesign Vol.11 No.1, 2017 | ✅ | ✅ |
+| 440 | 走向女性偏好设计：一项探索性研究 | Towards Female Preferences in Design – A Pilot Study | 薛丽珊、严清泉（新加坡国立大学建筑系） | IJDesign Vol.1 No.3, 2007 | ✅ | ✅ |
+| 441 | 群体音乐即兴系统：十年设计研究教育实践 | Designing Group Music Improvisation Systems: A Decade of Design Research in Education | 巴特·J·亨赫费尔德（Bart J. Hengeveld）、马蒂亚斯·芬克（Mathias Funk）（埃因霍温理工大学未来日常组） | IJDesign Vol.15 No.2, 2021 | ✅ | ✅ |
+| 442 | 相同但更好：为渐进式创新而设计的实践 | The Same, but Better: Understanding the Practice of Designing for Incremental Innovation in Web Design | 迈克尔·莫泽·比斯克亚尔（Michael Mose Biskjaer）、彼得·达尔茨加德（Peter Dalsgaard）、金·哈尔斯科夫（Kim Halskov）（奥胡斯大学数字创意中心） | IJDesign Vol.13 No.3, 2019 | ✅ | ✅ |
+| 443 | 以开放式挑衅把田野带进陈列室 | Designing to Bring the Field to the Showroom through Open-ended Provocation | 珍妮特·凯利（Janet Kelly）（南丹麦大学 SPIRE 中心）、斯蒂芬·A·G·文斯维恩（Stephan A. G. Wensveen）（埃因霍温理工大学工业设计系） | IJDesign Vol.8 No.2, 2014 | ✅ | ✅ |
+| 444 | 观众知识：暴露型外行知识在类型动画制作中的应用 | Viewer Knowledge: Application of Exposure-based Layperson Knowledge in Genre-specific Animation Production | 瓦伦泰因·维施（Valentijn Visch）（代尔夫特理工大学）、埃德·坦（Ed Tan）（阿姆斯特丹大学）、丹尼尔·萨克斯（Daniel Saakes）（韩国科学技术院） | IJDesign Vol.9 No.1, 2015 | ✅ | ✅ |
 
 ## 三、待补与后续
 
-- **待补 PDF（5 项）**：04（版权原因不补）、35（换更完整扫描源）、39—41（2025 年论文，需作者/期刊开放版本）。其余 359 项均已备 `original.pdf`。
+- **待补 PDF（5 项）**：04（版权原因不补）、35（换更完整扫描源）、39—41（2025 年论文，需作者/期刊开放版本）。其余 379 项均已备 `original.pdf`。
 - **解析全文覆盖率**：364 项**全部**具备 `source.md`（2026-11-09 已把 01、02、08—10 五个早期条目的分章正文合并为单文件，不再依赖 `chapters/` 逐章查阅）。
 - **第三批（2026-11-06）**：62—80 为 IJDesign Vol.17—20 各期开放获取论文，81—84 为 Internet Archive 公版典籍（莱瑟比 1892、戴 1892、伊斯特莱克 1872、普金 1836），均含分析报告＋解析全文＋PDF。
 - **主题聚类建议**：可持续与材料（18、23、26、29、57、58）、体验与情绪（20、22、24、25、44、54）、社会与公共（21、27、31、42、46、47、59）、智能与交互（19、28、43、48、55、56）、方法与过程（30、51、52）、感官与具身（50、53）、装饰与纹样谱系（10、32—34、61）。
@@ -484,3 +504,4 @@
 | 2026-11-15 | 20 项 | 第十八轮流水线（365—384）：20 篇 International Journal of Design 开放获取论文，主题成组——计算与生成式设计 4 篇（元胞自动机生成千鸟格纹样并以时装系列验证涌现复杂性、行为复杂性作为计算材料策略的五种编程模式、计算式构图的美学-材料-交互三元框架、ML-Rapid 机器学习产品原型工具包的设计与评估）；交互·触觉与具身 4 篇（感知交叉概念的设计落地与检验、以弹性运动表达复杂情感的银饰媒介、享乐触觉播放器、可穿戴与时尚交互的下一波议程）；设计驱动的创新与商业 4 篇（范式性创新对设计实践的重塑、新产品开发中与设计团队的跨职能合作、五家小型创意公司的设计·风险与新品开发、设计创新光谱综述）；体验·意义与价值 4 篇（影响中心设计的心理与行为效应整合框架、产品使用生命周期中的正向体验与人口因素、以造句法评估象征意义、用户价值的竞争性理论与模型）；社会创新与低资源语境 4 篇（Enkanini 非正式住区卫生设施干预、泰国北部织造实践存续的设计路径、低资源情境的整体性情境设计框架、网络化城市产品的「连根拔起」）。全程使用 MinerU API v4 云端 VLM 高精度解析（model_version=vlm、is_ocr=true，强制 OCR），20 篇全部成功；与 PDF 文本层词集互校 F1 = 0.949—0.989（均值 0.972）；引文逐字回查全部通过；入库前自检通过（384 目录无缺号、四件齐备、11 章节完整）。同批把 01—17 与 81—83 共 20 个历史条目由世界设计史五节格式重写为标准 11 节，引文逐字回查通过 |
 | 2026-11-16 | 20 项 | 第十九轮流水线（385—404）：20 篇 International Journal of Design 开放获取论文，主题成组——共创·协作与原型方法 4 篇（数字产品服务系统协同开发中原型的新角色、食品设计卡片工具包、外行设计中的数字-物理工具包、同步分布式产品设计的协作 3D 工作空间）；设计教育与设计能力 4 篇（招聘文档中的平面设计师技能集、活动理论Prepare学生交互行动、设计师传递工匠隐性知识、工业设计咨询实践中的简报研究）；展示·展览与视觉呈现 4 篇（信息型展览的访客注意力与沟通、概念表征的视觉质量与动画对用户反应的影响、建筑动画中的电影技法与观众情绪、以草图与实物物化体验愿景）；消费情境中的体验与评价 4 篇（商店设计视觉复杂度与消费者反应、网站设计·自我一致性与心流对行为意向的影响、商业人格对感知性能品质的作用、汽车用户需求维度调查）；设计管理·职业与伦理 4 篇（利益相关者对材料与制造选择的影响、设计奖项的实地感知、用户中心设计的正当性辩护、第四次工业革命中交互设计师的 T 型身份转变）。全程使用 MinerU API v4 云端 VLM 高精度解析（model_version=vlm、is_ocr=true，强制 OCR），20 篇全部成功；与 PDF 文本层词集互校 F1 = 0.936—0.995（均值 0.971）；引文逐字回查全部通过；入库前自检通过（404 目录无缺号、四件齐备、11 章节完整）。同批把 18—37 共 20 个历史条目（14 篇论文＋6 部典籍）由世界设计史五节格式重写为标准 11 节，引文逐字回查通过 |
 | 2026-11-25 | 20 项 | 第二十轮流水线（405—424）：20 篇 International Journal of Design 开放获取论文，主题成组——产品体验、情绪与审美感知 4 篇（特殊教育学校情境下增强体育馆的共情设计、产品体验中用户对说服意图的推断、增强空间中的流畅性体验质量、「噪声产品」外观是否影响评价）；交互行为、启发式与动态使用 4 篇（自动门运动作为手势的可接近性解读、以审美体验为机制设计交互行为、行为启发式下的问题框定、面向动态多样使用情境的设计理解）；创意协作与设计知识交流 4 篇（以游戏规则平衡提升团队头脑风暴产出、边界物视角下工匠与设计师的知识交换、概念设计中的信息使用分类学、网页自助服务中的创造力支持）；文化语境、消费与广告传播 4 篇（网站情绪与视觉信息不确定性中的文化关系、包装设计中「时髦而真实」的新复古风格、设计师与营销者共同支持消费者幸福、产品图片与品牌名对中文隐喻广告记忆的影响）；医疗健康与日常技术使用 4 篇（患者生成图片建立情感化视觉设计品质、麻醉用药模板的实践中心设计、制造业 IoT 服务与系统设计成功的前因、操作恼人电子产品时的用户特征与行为）。全程使用 MinerU API v4 云端 VLM 高精度解析（model_version=vlm、is_ocr=true，强制 OCR），20 篇全部成功；与 PDF 文本层词集互校 F1 = 0.944—0.995（均值 0.974）；引文逐字回查全部通过；入库前自检通过（424 目录无缺号、四件齐备、11 章节完整）。同批把 42—61 共 20 个历史条目（18 篇论文＋2 部典籍）由五节格式重写为标准 11 节，引文逐字回查通过 |
+| 2026-11-27 | 20 项 | 第二十一轮流水线（425—444）：20 篇 International Journal of Design 开放获取论文，主题成组——A 交互美学与体验本体 4 篇（感知与被感知：交互中的共享知觉与知觉交汇、舞者研究：从身体经验走向交互设计 等）；B 产品情感、幽默与意义建构 4 篇（幽默产品案例研究：Giggle Popper 原则贯穿设计过程的检验、唤起性平衡：以互动赋权为目标的情感交互体验品质 等）；C 产品生态、通用性与人因约束 4 篇（产品生态：理解社会性产品使用与支撑设计文化、通用产品设计的分析框架与表征 等）；D 身体、穿戴与人群差异 4 篇（可穿戴健康技术的配饰路径：一个人本主义方案、"我可以穿这个吗"：穿着动态织物融合服装与数字表达 等）；E 设计研究、教育与产业创新 4 篇（群体音乐即兴系统：十年设计研究教育实践、相同但更好：为渐进式创新而设计的实践 等）。全程使用 MinerU API v4 云端 VLM 高精度解析（model_version=vlm、is_ocr=true，强制 OCR），20 篇全部成功；与 PDF 文本层词集互校 F1 = 0.935—0.991（均值 0.969）；引文逐字回查全部通过；入库前自检通过（444 目录无缺号、四件齐备、11 章节完整） |

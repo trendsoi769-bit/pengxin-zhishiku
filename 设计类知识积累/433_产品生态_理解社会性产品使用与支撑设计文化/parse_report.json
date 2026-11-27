@@ -1,0 +1,15 @@
+{
+ "seq": 433,
+ "title": "The Product Ecology: Understanding Social Product Use and Supporting Design Culture",
+ "title_cn": "产品生态：理解社会性产品使用与支撑设计文化",
+ "authors": "乔迪·福利齐／Jodi Forlizzi（卡内基梅隆大学设计学院）",
+ "source": "International Journal of Design, Vol.2 No.1, 2007｜开放获取",
+ "pages": 10,
+ "chars": 61215,
+ "chars_per_page": 6122,
+ "ocr_f1": 0.985,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "09.pdf",
+ "ingested": "2026-11-27"
+}

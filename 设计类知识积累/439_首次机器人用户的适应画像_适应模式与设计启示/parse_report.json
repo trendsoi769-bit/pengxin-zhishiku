@@ -1,0 +1,15 @@
+{
+ "seq": 439,
+ "title": "Adaptation Profiles in First-Time Robot Users: Towards Understanding Adaptation Patterns and Their Implications for Design",
+ "title_cn": "首次机器人用户的适应画像：适应模式与设计启示",
+ "authors": "胡安·蒙塔尔万（韩国KAIST工业设计系）、申熙善（KAIST科技政策研究生院）、弗朗西斯科·库埃利亚尔（秘鲁PUCP先进制造中心）、李建杓（KAIST）",
+ "source": "International Journal of Design, Vol.11 No.1, 2017｜开放获取",
+ "pages": 19,
+ "chars": 93367,
+ "chars_per_page": 4914,
+ "ocr_f1": 0.968,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "15.pdf",
+ "ingested": "2026-11-27"
+}

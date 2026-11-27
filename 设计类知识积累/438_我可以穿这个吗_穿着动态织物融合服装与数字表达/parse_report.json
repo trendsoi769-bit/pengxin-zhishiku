@@ -1,0 +1,15 @@
+{
+ "seq": 438,
+ "title": "\"Can I Wear This?\" Blending Clothing and Digital Expression by Wearing Dynamic Fabric",
+ "title_cn": "\"我可以穿这个吗\"：穿着动态织物融合服装与数字表达",
+ "authors": "安杰拉·麦基（埃因霍温理工大学／飞利浦照明研究）、罗恩·瓦卡里（埃因霍温理工／西蒙弗雷泽大学）、斯蒂芬·文斯维恩、奥斯卡·托米科（ELISAVA）",
+ "source": "International Journal of Design, Vol.11 No.3, 2017｜开放获取",
+ "pages": 15,
+ "chars": 88085,
+ "chars_per_page": 5872,
+ "ocr_f1": 0.968,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "14.pdf",
+ "ingested": "2026-11-27"
+}

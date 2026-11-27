@@ -1,0 +1,15 @@
+{
+ "seq": 442,
+ "title": "The Same, but Better: Understanding the Practice of Designing for Incremental Innovation in Web Design",
+ "title_cn": "相同但更好：为渐进式创新而设计的实践",
+ "authors": "迈克尔·莫泽·比斯克亚尔（Michael Mose Biskjaer）、彼得·达尔茨加德（Peter Dalsgaard）、金·哈尔斯科夫（Kim Halskov）（奥胡斯大学数字创意中心）",
+ "source": "International Journal of Design, Vol.13 No.3, 2019｜开放获取",
+ "pages": 16,
+ "chars": 91648,
+ "chars_per_page": 5728,
+ "ocr_f1": 0.991,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "18.pdf",
+ "ingested": "2026-11-27"
+}

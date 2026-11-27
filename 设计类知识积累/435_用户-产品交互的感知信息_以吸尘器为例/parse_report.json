@@ -1,0 +1,15 @@
+{
+ "seq": 435,
+ "title": "Perceptual Information for User-Product Interaction: Using Vacuum Cleaner as Example",
+ "title_cn": "用户—产品交互的感知信息：以吸尘器为例",
+ "authors": "陈立豪／Li-Hao Chen、李昌范／Chang-Franw Lee（中国台湾云林科技大学设计研究所）",
+ "source": "International Journal of Design, Vol.2 No.1, 2008｜开放获取",
+ "pages": 9,
+ "chars": 42420,
+ "chars_per_page": 4713,
+ "ocr_f1": 0.948,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "11.pdf",
+ "ingested": "2026-11-27"
+}

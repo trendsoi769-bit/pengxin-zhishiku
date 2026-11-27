@@ -1,0 +1,15 @@
+{
+ "seq": 431,
+ "title": "Sketching Imaginative Experiences: From Operation to Reflection via Lively Interactive Artifacts",
+ "title_cn": "素描想象体验：经由生动人工物从操作走向反思",
+ "authors": "周凯能（Kenny K. N. Chow，中国香港理工大学）",
+ "source": "International Journal of Design, Vol.12 No.2, 2018｜开放获取",
+ "pages": 17,
+ "chars": 74187,
+ "chars_per_page": 4364,
+ "ocr_f1": 0.984,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "07.pdf",
+ "ingested": "2026-11-27"
+}

@@ -1,0 +1,15 @@
+{
+ "seq": 444,
+ "title": "Viewer Knowledge: Application of Exposure-based Layperson Knowledge in Genre-specific Animation Production",
+ "title_cn": "观众知识：暴露型外行知识在类型动画制作中的应用",
+ "authors": "瓦伦泰因·维施（Valentijn Visch）（代尔夫特理工大学）、埃德·坦（Ed Tan）（阿姆斯特丹大学）、丹尼尔·萨克斯（Daniel Saakes）（韩国科学技术院）",
+ "source": "International Journal of Design, Vol.9 No.1, 2015｜开放获取",
+ "pages": 7,
+ "chars": 36308,
+ "chars_per_page": 5187,
+ "ocr_f1": 0.961,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "20.pdf",
+ "ingested": "2026-11-27"
+}

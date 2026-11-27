@@ -1,0 +1,15 @@
+{
+ "seq": 436,
+ "title": "Requirements for the Design of Advanced Driver Assistance Systems – The Differences between Swedish and Chinese Drivers",
+ "title_cn": "高级驾驶辅助系统的设计要求：中瑞驾驶员差异",
+ "authors": "安德斯·林格伦／Anders Lindgren、陈芳／Fang Chen、帕特里克·W·乔丹／Patrick W. Jordan、张海新／Haixin Zhang（查尔姆斯理工大学；大连海事大学中欧可用性中心）",
+ "source": "International Journal of Design, Vol.2 No.2, 2008｜开放获取",
+ "pages": 14,
+ "chars": 81006,
+ "chars_per_page": 5786,
+ "ocr_f1": 0.985,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "12.pdf",
+ "ingested": "2026-11-27"
+}

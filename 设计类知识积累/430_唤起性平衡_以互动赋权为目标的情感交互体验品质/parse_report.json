@@ -1,0 +1,15 @@
+{
+ "seq": 430,
+ "title": "Evocative Balance: Designing for Interactional Empowerment",
+ "title_cn": "唤起性平衡：以互动赋权为目标的情感交互体验品质",
+ "authors": "安娜·斯托尔（Anna Ståhl，瑞典计算机科学研究所）、约纳斯·勒夫格伦（Jonas Löwgren，马尔默大学）、克里斯蒂娜·胡克（Kristina Höök，皇家理工学院 KTH）",
+ "source": "International Journal of Design, Vol.8 No.1, 2014｜开放获取",
+ "pages": 15,
+ "chars": 63370,
+ "chars_per_page": 4225,
+ "ocr_f1": 0.979,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "06.pdf",
+ "ingested": "2026-11-27"
+}

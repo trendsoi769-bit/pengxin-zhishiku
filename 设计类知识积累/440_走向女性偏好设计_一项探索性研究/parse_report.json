@@ -1,0 +1,15 @@
+{
+ "seq": 440,
+ "title": "Towards Female Preferences in Design – A Pilot Study",
+ "title_cn": "走向女性偏好设计：一项探索性研究",
+ "authors": "薛丽珊、严清泉（新加坡国立大学建筑系）",
+ "source": "International Journal of Design, Vol.1 No.3, 2007｜开放获取",
+ "pages": 17,
+ "chars": 69284,
+ "chars_per_page": 4076,
+ "ocr_f1": 0.935,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "16.pdf",
+ "ingested": "2026-11-27"
+}

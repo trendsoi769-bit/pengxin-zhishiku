@@ -1,0 +1,15 @@
+{
+ "seq": 437,
+ "title": "Wearable Health Technology Design: A Humanist Accessory Approach",
+ "title_cn": "可穿戴健康技术的配饰路径：一个人本主义方案",
+ "authors": "特丽娜·默勒（丹麦科灵设计学院）／莎拉·凯特利（英国爱丁堡大学）",
+ "source": "International Journal of Design, Vol.11 No.3, 2017｜开放获取",
+ "pages": 15,
+ "chars": 73769,
+ "chars_per_page": 4918,
+ "ocr_f1": 0.982,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "13.pdf",
+ "ingested": "2026-11-27"
+}

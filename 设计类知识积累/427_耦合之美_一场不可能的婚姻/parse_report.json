@@ -1,0 +1,15 @@
+{
+ "seq": 427,
+ "title": "The Aesthetics of Coupling: An Impossible Marriage",
+ "title_cn": "耦合之美：一场不可能的婚姻",
+ "authors": "卢卡斯·范·坎彭豪特 Lukas Van Campenhout、克里斯托弗·瓦埃斯 Kristof Vaes（安特卫普大学产品设计系）、约普·弗伦斯 Joep Frens、卡罗琳·胡梅尔斯 Caroline Hummels（埃因霍温理工大学工业设计系）",
+ "source": "International Journal of Design, Vol.14 No.2, 2020｜开放获取",
+ "pages": 16,
+ "chars": 67310,
+ "chars_per_page": 4207,
+ "ocr_f1": 0.971,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "03.pdf",
+ "ingested": "2026-11-27"
+}

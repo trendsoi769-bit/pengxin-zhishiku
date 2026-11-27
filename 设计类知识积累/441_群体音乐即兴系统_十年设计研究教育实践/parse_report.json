@@ -1,0 +1,15 @@
+{
+ "seq": 441,
+ "title": "Designing Group Music Improvisation Systems: A Decade of Design Research in Education",
+ "title_cn": "群体音乐即兴系统：十年设计研究教育实践",
+ "authors": "巴特·J·亨赫费尔德（Bart J. Hengeveld）、马蒂亚斯·芬克（Mathias Funk）（埃因霍温理工大学未来日常组）",
+ "source": "International Journal of Design, Vol.15 No.2, 2021｜开放获取",
+ "pages": 13,
+ "chars": 72866,
+ "chars_per_page": 5605,
+ "ocr_f1": 0.98,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "17.pdf",
+ "ingested": "2026-11-27"
+}

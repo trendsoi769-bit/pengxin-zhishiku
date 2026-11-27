@@ -1,0 +1,15 @@
+{
+ "seq": 425,
+ "title": "Perceiving While Being Perceived",
+ "title_cn": "感知与被感知：交互中的共享知觉与知觉交汇",
+ "authors": "帕特里齐亚·马蒂 Patrizia Marti（意大利锡耶纳大学传播科学系）",
+ "source": "International Journal of Design, Vol.4 No.2, 2010｜开放获取",
+ "pages": 12,
+ "chars": 43735,
+ "chars_per_page": 3645,
+ "ocr_f1": 0.966,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer by word-set F1",
+ "source_file": "01.pdf",
+ "ingested": "2026-11-27"
+}
