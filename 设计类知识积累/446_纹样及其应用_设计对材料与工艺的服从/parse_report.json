@@ -1,0 +1,16 @@
+{
+ "seq": 446,
+ "title": "Ornament & Its Application",
+ "title_cn": "纹样及其应用：设计对材料与工艺的服从",
+ "authors": "Lewis F. Day（刘易斯·F·戴）（1845—1928）",
+ "source": "Internet Archive 公有领域扫描本，1904 年初版｜Internet Archive 馆藏扫描本",
+ "pages": 362,
+ "chars": 367575,
+ "chars_per_page": 1015,
+ "ocr_f1": 0.893,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer (papers) / IA official OCR (books) by word-set F1",
+ "source_file": "02.pdf",
+ "kind": "book",
+ "ingested": "2026-11-28"
+}

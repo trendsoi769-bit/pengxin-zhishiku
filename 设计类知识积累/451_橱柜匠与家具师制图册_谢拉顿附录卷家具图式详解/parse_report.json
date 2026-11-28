@@ -1,0 +1,16 @@
+{
+ "seq": 451,
+ "title": "The Cabinet-Maker and Upholsterer's Drawing-Book, Appendix",
+ "title_cn": "橱柜匠与家具师制图册：谢拉顿附录卷家具图式详解",
+ "authors": "托马斯·谢拉顿（Thomas Sheraton）（约1751—1806）",
+ "source": "Internet Archive 公有领域扫描本，1793 年初版",
+ "pages": 125,
+ "chars": 78279,
+ "chars_per_page": 626,
+ "ocr_f1": 0.855,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer (papers) / IA official OCR (books) by word-set F1",
+ "source_file": "07.pdf",
+ "kind": "book",
+ "ingested": "2026-11-28"
+}
