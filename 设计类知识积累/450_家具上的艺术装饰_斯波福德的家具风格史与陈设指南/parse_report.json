@@ -1,0 +1,16 @@
+{
+ "seq": 450,
+ "title": "Art Decoration Applied to Furniture",
+ "title_cn": "家具上的艺术装饰：斯波福德的家具风格史与陈设指南",
+ "authors": "哈丽特·普雷斯科特·斯波福德（Harriet Prescott Spofford）（1835—1921）",
+ "source": "Internet Archive 公有领域扫描本，1878 年初版（archive.org/details/artdecorationapp00spof）",
+ "pages": 252,
+ "chars": 489443,
+ "chars_per_page": 1942,
+ "ocr_f1": 0.957,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer (papers) / IA official OCR (books) by word-set F1",
+ "source_file": "06.pdf",
+ "kind": "book",
+ "ingested": "2026-11-28"
+}
