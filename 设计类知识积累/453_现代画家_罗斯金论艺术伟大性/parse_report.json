@@ -1,0 +1,16 @@
+{
+ "seq": 453,
+ "title": "Modern Painters, Vols. I and II",
+ "title_cn": "现代画家：罗斯金论艺术伟大性",
+ "authors": "约翰·罗斯金（John Ruskin）（1819—1900）",
+ "source": "Internet Archive 公有领域扫描本，1885 年纽约 John B. Alden 合卷版｜https://archive.org/details/modernpainters12rusk",
+ "pages": 790,
+ "chars": 1742981,
+ "chars_per_page": 2206,
+ "ocr_f1": 0.869,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer (papers) / IA official OCR (books) by word-set F1",
+ "source_file": "09.pdf",
+ "kind": "book",
+ "ingested": "2026-11-28"
+}

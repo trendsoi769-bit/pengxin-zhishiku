@@ -1,0 +1,16 @@
+{
+ "seq": 455,
+ "title": "An Essay on Design in Gardening",
+ "title_cn": "园林设计随笔：自然与规则之辨",
+ "authors": "乔治·史密斯（George Smith）（18 世纪，活跃于 1768—1795）",
+ "source": "Internet Archive 公有领域扫描本，1768 年伦敦 Benjamin White 初版｜https://archive.org/details/anessayondesigni00masoiala",
+ "pages": 192,
+ "chars": 205196,
+ "chars_per_page": 1069,
+ "ocr_f1": 0.882,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer (papers) / IA official OCR (books) by word-set F1",
+ "source_file": "11.pdf",
+ "kind": "book",
+ "ingested": "2026-11-28"
+}
