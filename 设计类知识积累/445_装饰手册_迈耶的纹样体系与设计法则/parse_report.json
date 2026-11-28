@@ -1,0 +1,16 @@
+{
+ "seq": 445,
+ "title": "A Handbook of Ornament",
+ "title_cn": "装饰手册：迈耶的纹样体系与设计法则",
+ "authors": "Franz Sales Meyer（弗朗茨·萨勒斯·迈耶）（1849—1927）",
+ "source": "Internet Archive 公有领域扫描本，1898 年初版｜http://www.archive.org/details/handbookoforname00meye",
+ "pages": 572,
+ "chars": 583319,
+ "chars_per_page": 1020,
+ "ocr_f1": 0.875,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer (papers) / IA official OCR (books) by word-set F1",
+ "source_file": "01.pdf",
+ "kind": "book",
+ "ingested": "2026-11-28"
+}

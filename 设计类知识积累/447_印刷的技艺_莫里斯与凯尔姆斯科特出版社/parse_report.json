@@ -1,0 +1,16 @@
+{
+ "seq": 447,
+ "title": "The Art and Craft of Printing",
+ "title_cn": "印刷的技艺：莫里斯与凯尔姆斯科特出版社",
+ "authors": "William Morris（威廉·莫里斯）（1834—1896）",
+ "source": "Internet Archive 公有领域扫描本，1902 年 H. M. O'Kane 编本｜Internet Archive 扫描本（2007 年数字化）",
+ "pages": 92,
+ "chars": 128126,
+ "chars_per_page": 1393,
+ "ocr_f1": 0.954,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer (papers) / IA official OCR (books) by word-set F1",
+ "source_file": "03.pdf",
+ "kind": "book",
+ "ingested": "2026-11-28"
+}

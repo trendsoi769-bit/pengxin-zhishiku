@@ -1,0 +1,16 @@
+{
+ "seq": 448,
+ "title": "The Elements of Drawing in Its Various Branches",
+ "title_cn": "绘画基础分科教程：汉密尔顿的描形与明暗法则",
+ "authors": "George Hamilton（乔治·汉密尔顿）（活跃于十九世纪初，伦敦绘画教师）",
+ "source": "Internet Archive 公有领域扫描本，1812 年初版｜Internet Archive 馆藏扫描本",
+ "pages": 204,
+ "chars": 235199,
+ "chars_per_page": 1153,
+ "ocr_f1": 0.841,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer (papers) / IA official OCR (books) by word-set F1",
+ "source_file": "04.pdf",
+ "kind": "book",
+ "ingested": "2026-11-28"
+}
