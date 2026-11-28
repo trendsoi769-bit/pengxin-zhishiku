@@ -1,0 +1,16 @@
+{
+ "seq": 461,
+ "title": "Addressing the Need to Capture Scenarios, Intentions and Preferences: Interactive Intentional Programming in the Smart Home",
+ "title_cn": "情境·意图·偏好：智能家居的交互式意图编程",
+ "authors": "Mathias Funk（马蒂亚斯·芬克）、Lin-Lin Chen（陈玲玲）、Shao-Wen Yang（杨绍文）、Yen-Kuang Chen（陈彦光）（2010 年代活跃）",
+ "source": "International Journal of Design, Vol.12 No.1, 2018｜开放获取",
+ "pages": 14,
+ "chars": 80779,
+ "chars_per_page": 5770,
+ "ocr_f1": 0.938,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer (papers) / IA official OCR (books) by word-set F1",
+ "source_file": "17.pdf",
+ "kind": "journal-article",
+ "ingested": "2026-11-28"
+}

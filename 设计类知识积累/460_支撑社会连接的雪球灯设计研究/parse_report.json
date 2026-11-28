@@ -1,0 +1,16 @@
+{
+ "seq": 460,
+ "title": "Designing to Support Social Connectedness: The Case of SnowGlobe",
+ "title_cn": "支撑社会连接的雪球灯设计研究",
+ "authors": "Thomas Visser（托马斯·维瑟）、Martijn H. Vastenburg（马丁·法斯滕堡）、David V. Keyson（大卫·凯森）（2011 年活跃）",
+ "source": "International Journal of Design, 5(3), 2011｜开放获取",
+ "pages": 14,
+ "chars": 66495,
+ "chars_per_page": 4750,
+ "ocr_f1": 0.934,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer (papers) / IA official OCR (books) by word-set F1",
+ "source_file": "16.pdf",
+ "kind": "journal-article",
+ "ingested": "2026-11-28"
+}

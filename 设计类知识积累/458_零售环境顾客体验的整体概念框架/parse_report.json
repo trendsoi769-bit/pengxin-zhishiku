@@ -1,0 +1,16 @@
+{
+ "seq": 458,
+ "title": "A Holistic Framework for Conceptualizing Customer Experiences in Retail Environments",
+ "title_cn": "零售环境顾客体验的整体概念框架",
+ "authors": "Ann Petermans（安·佩特曼斯）、Wim Janssens（维姆·扬森斯）、Koenraad Van Cleempoel（科恩拉德·范克莱姆普尔）（2013 年活跃）",
+ "source": "International Journal of Design, 7(2), 2013｜开放获取",
+ "pages": 18,
+ "chars": 93135,
+ "chars_per_page": 5174,
+ "ocr_f1": 0.969,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer (papers) / IA official OCR (books) by word-set F1",
+ "source_file": "14.pdf",
+ "kind": "journal-article",
+ "ingested": "2026-11-28"
+}

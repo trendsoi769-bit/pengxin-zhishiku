@@ -8,17 +8,17 @@
 >
 > 入库原则：**先查重、再入库、一文献一目录**；PDF 与解析全文、分析报告三者同目录，便于对照复核。
 >
-> 模板统一进度：**440 / 444** 条目已具备 11 节标准模板（2026-11-13 为 85—104 补入「原文摘录」「与库内文献的关系」「局限与延伸」，80 条引文逐字回查通过；105—144 先后完成结构规范化，原「延伸与关联」改为「与库内文献的关系」、「局限与可商榷之处」独立为「局限与延伸」、「解析与来源」降为附录）；2026-11-15 重写 62—80、84 薄占位稿与 01—17、81—83 五节条目；2026-11-16 重写 18—37 共 20 个五节格式条目（含 6 部典籍 32—37）；2026-11-25 重写 42—61 共 20 个五节格式条目（含 2 部典籍 60—61），均改写为完整 11 节分析；仅 38—41 共 4 项仍为五节格式（其中 39—41 为 2025 年新刊论文、解析文本仅摘要，待补全后重写）。
+> 模板统一进度：**460 / 464** 条目已具备 11 节标准模板（2026-11-13 为 85—104 补入「原文摘录」「与库内文献的关系」「局限与延伸」，80 条引文逐字回查通过；105—144 先后完成结构规范化，原「延伸与关联」改为「与库内文献的关系」、「局限与可商榷之处」独立为「局限与延伸」、「解析与来源」降为附录）；2026-11-15 重写 62—80、84 薄占位稿与 01—17、81—83 五节条目；2026-11-16 重写 18—37 共 20 个五节格式条目（含 6 部典籍 32—37）；2026-11-25 重写 42—61 共 20 个五节格式条目（含 2 部典籍 60—61），均改写为完整 11 节分析；仅 38—41 共 4 项仍为五节格式（其中 39—41 为 2025 年新刊论文、解析文本仅摘要，待补全后重写）。
 
 ## 一、总览
 
 | 分类 | 序号 | 数量 |
 |---|---|---|
-| 设计经典著作（19 世纪—20 世纪初，公有领域） | 01—04、08—10、12—17、32—38、60—61、81—84、97—104、117—124、141—144 | 46 |
-| 设计史与设计研究论文（开放获取） | 05—07、11、18—31、39—59、62—80、85—96、105—116、125—140、145—204、205—224、225—244、245—264、265—284、285—304、305—324、325—344、345—364、365—384、385—404、405—424、425—444 | 398 |
-| **合计** | 01—444 | **444** |
+| 设计经典著作（19 世纪—20 世纪初，公有领域） | 01—04、08—10、12—17、32—38、60—61、81—84、97—104、117—124、141—144、445—456 | 58 |
+| 设计史与设计研究论文（开放获取） | 05—07、11、18—31、39—59、62—80、85—96、105—116、125—140、145—204、205—224、225—244、245—264、265—284、285—304、305—324、325—344、345—364、365—384、385—404、405—424、425—444、457—464 | 406 |
+| **合计** | 01—464 | **464** |
 
-- 已有 PDF 源文件的条目：**439 / 444**（除 04、35、39—41 外全部齐备；04 卢斯《装饰与罪恶》因现代译本版权不收录 PDF，35《两条道路》取得扫描件仅 21 页且缺正文、待换源，39—41 为 2025 年新刊论文）；01、02、08—10、32、34、36—38 的公有领域扫描本已于 2026-11-08 补入 original.pdf，其余早期条目以「全文文本 + 分章正文」形式留存，与 PDF 版并行
+- 已有 PDF 源文件的条目：**459 / 464**（除 04、35、39—41 外全部齐备；04 卢斯《装饰与罪恶》因现代译本版权不收录 PDF，35《两条道路》取得扫描件仅 21 页且缺正文、待换源，39—41 为 2025 年新刊论文）；01、02、08—10、32、34、36—38 的公有领域扫描本已于 2026-11-08 补入 original.pdf，其余早期条目以「全文文本 + 分章正文」形式留存，与 PDF 版并行
 
 ## 二、文献清单（按序号）
 
@@ -468,6 +468,26 @@
 | 442 | 相同但更好：为渐进式创新而设计的实践 | The Same, but Better: Understanding the Practice of Designing for Incremental Innovation in Web Design | 迈克尔·莫泽·比斯克亚尔（Michael Mose Biskjaer）、彼得·达尔茨加德（Peter Dalsgaard）、金·哈尔斯科夫（Kim Halskov）（奥胡斯大学数字创意中心） | IJDesign Vol.13 No.3, 2019 | ✅ | ✅ |
 | 443 | 以开放式挑衅把田野带进陈列室 | Designing to Bring the Field to the Showroom through Open-ended Provocation | 珍妮特·凯利（Janet Kelly）（南丹麦大学 SPIRE 中心）、斯蒂芬·A·G·文斯维恩（Stephan A. G. Wensveen）（埃因霍温理工大学工业设计系） | IJDesign Vol.8 No.2, 2014 | ✅ | ✅ |
 | 444 | 观众知识：暴露型外行知识在类型动画制作中的应用 | Viewer Knowledge: Application of Exposure-based Layperson Knowledge in Genre-specific Animation Production | 瓦伦泰因·维施（Valentijn Visch）（代尔夫特理工大学）、埃德·坦（Ed Tan）（阿姆斯特丹大学）、丹尼尔·萨克斯（Daniel Saakes）（韩国科学技术院） | IJDesign Vol.9 No.1, 2015 | ✅ | ✅ |
+| 445 | 装饰手册：迈耶的纹样体系与设计法则 | A Handbook of Ornament | Franz Sales Meyer | Internet Archive 公有领域扫描本，1898 年初版｜http://www.archive.org/details/handbookoforname00meye | ✅ | ✅ |
+| 446 | 纹样及其应用：设计对材料与工艺的服从 | Ornament & Its Application | Lewis F. Day | Internet Archive 公有领域扫描本，1904 年初版｜Internet Archive 馆藏扫描本 | ✅ | ✅ |
+| 447 | 印刷的技艺：莫里斯与凯尔姆斯科特出版社 | The Art and Craft of Printing | William Morris | Internet Archive 公有领域扫描本，1902 年 H. M. O'Kane 编本｜Internet Archive 扫描本（2007 年数字化） | ✅ | ✅ |
+| 448 | 绘画基础分科教程：汉密尔顿的描形与明暗法则 | The Elements of Drawing in Its Various Branches | George Hamilton | Internet Archive 公有领域扫描本，1812 年初版｜Internet Archive 馆藏扫描本 | ✅ | ✅ |
+| 449 | 日本住宅及其周边：莫尔斯的民居构造与装饰实录 | Japanese Homes and Their Surroundings | 爱德华·S·莫尔斯 | Internet Archive 公有领域扫描本，1885 年初版（1886 年第二版） | ✅ | ✅ |
+| 450 | 家具上的艺术装饰：斯波福德的家具风格史与陈设指南 | Art Decoration Applied to Furniture | 哈丽特·普雷斯科特·斯波福德 | Internet Archive 公有领域扫描本，1878 年初版（archive.org/details/artdecorationapp00spof） | ✅ | ✅ |
+| 451 | 橱柜匠与家具师制图册：谢拉顿附录卷家具图式详解 | The Cabinet-Maker and Upholsterer's Drawing-Book, Appendix | 托马斯·谢拉顿 | Internet Archive 公有领域扫描本，1793 年初版 | ✅ | ✅ |
+| 452 | 美国柱式教程下卷：韦尔的拱券穹顶与楼梯作图法 | The American Vignola, Part II | 威廉·R·韦尔 | Internet Archive 公有领域扫描本，1906 年版权页（序言作于 1905 年） | ✅ | ✅ |
+| 453 | 现代画家：罗斯金论艺术伟大性 | Modern Painters, Vols. I and II | 约翰·罗斯金 | Internet Archive 公有领域扫描本，1885 年纽约 John B. Alden 合卷版｜https://archive.org/details/modernpainters12rusk | ✅ | ✅ |
+| 454 | 花园配色方案：杰基尔的色彩花境 | Colour Scheme in the Flower Garden | 格特鲁德·杰基尔 | Internet Archive 公有领域扫描本，1911 年 Country Life 版｜https://archive.org/details/colourschemeinf00jekygoog | ✅ | ✅ |
+| 455 | 园林设计随笔：自然与规则之辨 | An Essay on Design in Gardening | 乔治·史密斯 | Internet Archive 公有领域扫描本，1768 年伦敦 Benjamin White 初版｜https://archive.org/details/anessayondesigni00masoiala | ✅ | ✅ |
+| 456 | 透视绘画艺术：几何与机械方法 | The Art of Drawing in Perspective | 查尔斯·弗雷德里克·帕灵顿 | Internet Archive 公有领域扫描本，1797 年伦敦第六版｜https://archive.org/details/artdrawinginper00unkngoog | ✅ | ✅ |
+| 457 | 宠物犬行为特质赋能车内情感交互 | Using Pet-Dog Behavior Traits to Enhance the Emotional Experience of In-Car Interaction | Yea-Kyung Row、Se-Young Kim、Tek-Jin Nam | IJDesign 14(1), 2020 | ✅ | ✅ |
+| 458 | 零售环境顾客体验的整体概念框架 | A Holistic Framework for Conceptualizing Customer Experiences in Retail Environments | Ann Petermans、Wim Janssens、Koenraad Van Cleempoel | IJDesign 7(2), 2013 | ✅ | ✅ |
+| 459 | 获取消费者共识的认知结构模型 | An Application of Implementing a Cognitive Structure Model to Obtain Consensus from Consumers | Ming-Hsuan Hsieh、Cheng-Yong Huang、Ding-Bang Luh、Shuo-Fang Liu、Chia-Hsiang Ma | IJDesign 7(2), 2013 | ✅ | ✅ |
+| 460 | 支撑社会连接的雪球灯设计研究 | Designing to Support Social Connectedness: The Case of SnowGlobe | Thomas Visser、Martijn H. Vastenburg、David V. Keyson | IJDesign 5(3), 2011 | ✅ | ✅ |
+| 461 | 情境·意图·偏好：智能家居的交互式意图编程 | Addressing the Need to Capture Scenarios, Intentions and Preferences: Interactive Intentional Programming in the Smart Home | Mathias Funk、Lin-Lin Chen、Shao-Wen Yang、Yen-Kuang Chen | IJDesign Vol.12 No.1, 2018 | ✅ | ✅ |
+| 462 | 游戏引擎模拟用户情境：海事设计的实时探索 | Design and Computer Simulated User Scenarios: Exploring Real-time 3D Game Engines and Simulation in the Maritime Sector | Snorre Hjelseth、Andrew Morrison、Kjetil Nordby | IJDesign Vol.9 No.3, 2015 | ✅ | ✅ |
+| 463 | 供应商网站能启发灯具设计师吗 | Supplier Websites: Could They be Inspiring to Lighting Designers? | Jarmila A. Kopecka、Sicco C. Santema、Erik Jan Hultink | IJDesign Vol.4 No.1, 2010 | ✅ | ✅ |
+| 464 | 路径依赖：英格兰西北户外用品业的全球崛起 | Path-dependent Foundation of Global Design-driven Outdoor Trade in the Northwest of England | Mary B. Rose、Terence Love、Mike Parsons | IJDesign Vol.1 No.3, 2007 | ✅ | ✅ |
 
 ## 三、待补与后续
 
@@ -505,3 +525,4 @@
 | 2026-11-16 | 20 项 | 第十九轮流水线（385—404）：20 篇 International Journal of Design 开放获取论文，主题成组——共创·协作与原型方法 4 篇（数字产品服务系统协同开发中原型的新角色、食品设计卡片工具包、外行设计中的数字-物理工具包、同步分布式产品设计的协作 3D 工作空间）；设计教育与设计能力 4 篇（招聘文档中的平面设计师技能集、活动理论Prepare学生交互行动、设计师传递工匠隐性知识、工业设计咨询实践中的简报研究）；展示·展览与视觉呈现 4 篇（信息型展览的访客注意力与沟通、概念表征的视觉质量与动画对用户反应的影响、建筑动画中的电影技法与观众情绪、以草图与实物物化体验愿景）；消费情境中的体验与评价 4 篇（商店设计视觉复杂度与消费者反应、网站设计·自我一致性与心流对行为意向的影响、商业人格对感知性能品质的作用、汽车用户需求维度调查）；设计管理·职业与伦理 4 篇（利益相关者对材料与制造选择的影响、设计奖项的实地感知、用户中心设计的正当性辩护、第四次工业革命中交互设计师的 T 型身份转变）。全程使用 MinerU API v4 云端 VLM 高精度解析（model_version=vlm、is_ocr=true，强制 OCR），20 篇全部成功；与 PDF 文本层词集互校 F1 = 0.936—0.995（均值 0.971）；引文逐字回查全部通过；入库前自检通过（404 目录无缺号、四件齐备、11 章节完整）。同批把 18—37 共 20 个历史条目（14 篇论文＋6 部典籍）由世界设计史五节格式重写为标准 11 节，引文逐字回查通过 |
 | 2026-11-25 | 20 项 | 第二十轮流水线（405—424）：20 篇 International Journal of Design 开放获取论文，主题成组——产品体验、情绪与审美感知 4 篇（特殊教育学校情境下增强体育馆的共情设计、产品体验中用户对说服意图的推断、增强空间中的流畅性体验质量、「噪声产品」外观是否影响评价）；交互行为、启发式与动态使用 4 篇（自动门运动作为手势的可接近性解读、以审美体验为机制设计交互行为、行为启发式下的问题框定、面向动态多样使用情境的设计理解）；创意协作与设计知识交流 4 篇（以游戏规则平衡提升团队头脑风暴产出、边界物视角下工匠与设计师的知识交换、概念设计中的信息使用分类学、网页自助服务中的创造力支持）；文化语境、消费与广告传播 4 篇（网站情绪与视觉信息不确定性中的文化关系、包装设计中「时髦而真实」的新复古风格、设计师与营销者共同支持消费者幸福、产品图片与品牌名对中文隐喻广告记忆的影响）；医疗健康与日常技术使用 4 篇（患者生成图片建立情感化视觉设计品质、麻醉用药模板的实践中心设计、制造业 IoT 服务与系统设计成功的前因、操作恼人电子产品时的用户特征与行为）。全程使用 MinerU API v4 云端 VLM 高精度解析（model_version=vlm、is_ocr=true，强制 OCR），20 篇全部成功；与 PDF 文本层词集互校 F1 = 0.944—0.995（均值 0.974）；引文逐字回查全部通过；入库前自检通过（424 目录无缺号、四件齐备、11 章节完整）。同批把 42—61 共 20 个历史条目（18 篇论文＋2 部典籍）由五节格式重写为标准 11 节，引文逐字回查通过 |
 | 2026-11-27 | 20 项 | 第二十一轮流水线（425—444）：20 篇 International Journal of Design 开放获取论文，主题成组——A 交互美学与体验本体 4 篇（感知与被感知：交互中的共享知觉与知觉交汇、舞者研究：从身体经验走向交互设计 等）；B 产品情感、幽默与意义建构 4 篇（幽默产品案例研究：Giggle Popper 原则贯穿设计过程的检验、唤起性平衡：以互动赋权为目标的情感交互体验品质 等）；C 产品生态、通用性与人因约束 4 篇（产品生态：理解社会性产品使用与支撑设计文化、通用产品设计的分析框架与表征 等）；D 身体、穿戴与人群差异 4 篇（可穿戴健康技术的配饰路径：一个人本主义方案、"我可以穿这个吗"：穿着动态织物融合服装与数字表达 等）；E 设计研究、教育与产业创新 4 篇（群体音乐即兴系统：十年设计研究教育实践、相同但更好：为渐进式创新而设计的实践 等）。全程使用 MinerU API v4 云端 VLM 高精度解析（model_version=vlm、is_ocr=true，强制 OCR），20 篇全部成功；与 PDF 文本层词集互校 F1 = 0.935—0.991（均值 0.969）；引文逐字回查全部通过；入库前自检通过（444 目录无缺号、四件齐备、11 章节完整） |
+| 2026-11-28 | 20 项 | 第二十二轮流水线（445—464）：8 篇 International Journal of Design 开放获取论文＋12 部 Internet Archive 公有领域典籍，主题成组——A 装饰与图案设计经典 4 部（迈耶《装饰手册》、戴《纹样及其应用》、莫里斯《印刷的技艺》、哈密尔顿《绘画基础分科教程》）；B 住宅·家具·建筑经典 4 部（莫斯《日本住宅及其周边》、斯波福德《家具上的艺术装饰》、谢拉顿《橱柜匠与家具师制图册》附录卷、韦尔《美国柱式教程》下卷）；C 绘画·色彩·园林与制图传统 4 部（罗斯金《现代画家》一、二卷合卷、杰基尔《花园配色方案》、《园林设计随笔》（1772）、《透视绘画艺术》）；D 体验·共识·情感与社交情境 4 篇（宠物犬行为特质提升车内互动情感体验、零售环境顾客体验整体框架、认知结构模型获取消费者共识、SnowGlobe 社会联结支持设计）；E 情境·产业·灵感资源与设计模拟 4 篇（捕捉场景意图与偏好的交互智能、实时 3D 游戏引擎的计算机模拟用户场景、灯具设计师眼中的供应商网站、英格兰西北部设计驱动户外贸易的路径依赖基础）。全程使用 MinerU API v4 云端 VLM 高精度解析（model_version=vlm、is_ocr=true，强制 OCR）；超 200 页扫描本按 ≤195 页分卷提交后合并，20/20 全部成功；词集 F1 互校：论文对 PDF 文本层、典籍对 IA 官方 OCR；引文逐字回查通过；入库前自检通过（464 目录无缺号、四件齐备、11 章节完整） |

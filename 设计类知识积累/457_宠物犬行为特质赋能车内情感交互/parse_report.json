@@ -1,0 +1,16 @@
+{
+ "seq": 457,
+ "title": "Using Pet-Dog Behavior Traits to Enhance the Emotional Experience of In-Car Interaction",
+ "title_cn": "宠物犬行为特质赋能车内情感交互",
+ "authors": "Yea-Kyung Row（罗艺京）、Se-Young Kim（金世英）、Tek-Jin Nam（南泰镇）（2020 年活跃）",
+ "source": "International Journal of Design, 14(1), 2020｜开放获取",
+ "pages": 16,
+ "chars": 90991,
+ "chars_per_page": 5687,
+ "ocr_f1": 0.935,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer (papers) / IA official OCR (books) by word-set F1",
+ "source_file": "13.pdf",
+ "kind": "journal-article",
+ "ingested": "2026-11-28"
+}

@@ -1,0 +1,16 @@
+{
+ "seq": 462,
+ "title": "Design and Computer Simulated User Scenarios: Exploring Real-time 3D Game Engines and Simulation in the Maritime Sector",
+ "title_cn": "游戏引擎模拟用户情境：海事设计的实时探索",
+ "authors": "Snorre Hjelseth（斯诺雷·耶尔塞斯）、Andrew Morrison（安德鲁·莫里森）、Kjetil Nordby（谢提尔·诺德比）（2000—2010 年代活跃）",
+ "source": "International Journal of Design, Vol.9 No.3, 2015｜开放获取",
+ "pages": 13,
+ "chars": 73504,
+ "chars_per_page": 5654,
+ "ocr_f1": 0.976,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer (papers) / IA official OCR (books) by word-set F1",
+ "source_file": "18.pdf",
+ "kind": "journal-article",
+ "ingested": "2026-11-28"
+}

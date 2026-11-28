@@ -1,0 +1,16 @@
+{
+ "seq": 459,
+ "title": "An Application of Implementing a Cognitive Structure Model to Obtain Consensus from Consumers",
+ "title_cn": "获取消费者共识的认知结构模型",
+ "authors": "Ming-Hsuan Hsieh（谢明轩）、Cheng-Yong Huang（黄承勇）、Ding-Bang Luh（陆定邦）、Shuo-Fang Liu（刘树芳）、Chia-Hsiang Ma（马嘉祥）（2013 年活跃）",
+ "source": "International Journal of Design, 7(2), 2013｜开放获取",
+ "pages": 13,
+ "chars": 62384,
+ "chars_per_page": 4799,
+ "ocr_f1": 0.837,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer (papers) / IA official OCR (books) by word-set F1",
+ "source_file": "15.pdf",
+ "kind": "journal-article",
+ "ingested": "2026-11-28"
+}
