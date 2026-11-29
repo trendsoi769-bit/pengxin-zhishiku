@@ -1,0 +1,16 @@
+{
+ "seq": 473,
+ "title": "The Art of Interior Decoration",
+ "title_cn": "室内装饰的艺术：以线条与色调经营居住的舞台布景",
+ "authors": "格蕾丝·伍德、艾米莉·伯班克（Grace Wood & Emily Burbank，20 世纪初活跃）",
+ "source": "Internet Archive 公有领域扫描本，1917（1916 年版权）｜https://archive.org/details/artofinteriordec0000unse_h5m2",
+ "pages": 384,
+ "chars": 265598,
+ "chars_per_page": 692,
+ "ocr_f1": 0.945,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer (papers) / IA official OCR (books) by word-set F1",
+ "source_file": "09.pdf",
+ "kind": "book",
+ "ingested": "2026-11-29"
+}

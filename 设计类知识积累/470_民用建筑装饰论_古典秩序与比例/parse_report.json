@@ -1,0 +1,16 @@
+{
+ "seq": 470,
+ "title": "A Treatise on the Decorative Part of Civil Architecture",
+ "title_cn": "民用建筑装饰论：古典秩序与比例",
+ "authors": "William Chambers（威廉·钱伯斯爵士）（1723—1796）；Gwilt 编注（1784—1863）",
+ "source": "Internet Archive 公有领域扫描本，1825 年 Gwilt 编注版｜https://archive.org/details/treatiseondecora02cham",
+ "pages": 358,
+ "chars": 473242,
+ "chars_per_page": 1322,
+ "ocr_f1": 0.913,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer (papers) / IA official OCR (books) by word-set F1",
+ "source_file": "06.pdf",
+ "kind": "book",
+ "ingested": "2026-11-29"
+}

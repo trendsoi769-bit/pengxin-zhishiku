@@ -1,0 +1,16 @@
+{
+ "seq": 472,
+ "title": "The Story of Architecture in America（The Story of Architecture）",
+ "title_cn": "美国建筑故事：从殖民到摩天楼",
+ "authors": "Thomas E. Tallmadge（托马斯·E·塔尔梅奇）（1875—1940）",
+ "source": "Internet Archive 公有领域扫描本，1927 年｜https://archive.org/details/storyofarchitect0000thom",
+ "pages": 372,
+ "chars": 585246,
+ "chars_per_page": 1573,
+ "ocr_f1": 0.956,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer (papers) / IA official OCR (books) by word-set F1",
+ "source_file": "08.pdf",
+ "kind": "book",
+ "ingested": "2026-11-29"
+}
