@@ -1,0 +1,16 @@
+{
+ "seq": 477,
+ "title": "Etching and Etchers",
+ "title_cn": "蚀刻与蚀刻家：针刻铜版的心智与技艺",
+ "authors": "Philip Gilbert Hamerton（菲利普·吉尔伯特·哈默顿）（1834—1904）",
+ "source": "Internet Archive 公有领域扫描本，1868 年初版（本扫描本为 1892 年第六版）｜https://archive.org/details/etchingetchers0000unse",
+ "pages": 554,
+ "chars": 981382,
+ "chars_per_page": 1771,
+ "ocr_f1": 0.954,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer (papers) / IA official OCR (books) by word-set F1",
+ "source_file": "13.pdf",
+ "kind": "book",
+ "ingested": "2026-11-29"
+}

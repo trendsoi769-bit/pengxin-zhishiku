@@ -1,0 +1,16 @@
+{
+ "seq": 479,
+ "title": "The Art of Wood-Carving",
+ "title_cn": "木雕艺术：业余者实用指南与艺术简史",
+ "authors": "George Alfred Rogers（乔治·阿尔弗雷德·罗杰斯）（活跃于 1860 年代，生卒年不详）",
+ "source": "Internet Archive 公有领域扫描本，1867｜https://archive.org/details/artwoodcarving00rogegoog",
+ "pages": 97,
+ "chars": 72289,
+ "chars_per_page": 745,
+ "ocr_f1": 0.934,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer (papers) / IA official OCR (books) by word-set F1",
+ "source_file": "15.pdf",
+ "kind": "book",
+ "ingested": "2026-11-29"
+}

@@ -1,0 +1,16 @@
+{
+ "seq": 476,
+ "title": "The Art of Caricature",
+ "title_cn": "漫画的艺术：从蛋形比例到夸张的法则",
+ "authors": "格兰特·赖特（Grant Wright，1865—）",
+ "source": "Internet Archive 公有领域扫描本，1903｜https://archive.org/details/artofcaricature00wrig_0",
+ "pages": 88,
+ "chars": 38848,
+ "chars_per_page": 441,
+ "ocr_f1": 0.628,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer (papers) / IA official OCR (books) by word-set F1",
+ "source_file": "12.pdf",
+ "kind": "book",
+ "ingested": "2026-11-29"
+}

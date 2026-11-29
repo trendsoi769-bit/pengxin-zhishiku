@@ -1,0 +1,16 @@
+{
+ "seq": 475,
+ "title": "The Art of Landscape Gardening",
+ "title_cn": "景观造园的艺术：雷普顿的红皮书与固定原则",
+ "authors": "汉弗莱·雷普顿（Humphry Repton，1752—1818）；约翰·诺伦（John Nolen，1869—1937）编",
+ "source": "Internet Archive 公有领域扫描本，1907（诺伦编本，辑《草图与提示》《理论与实践》二书）｜https://archive.org/details/artoflandscapega00rept",
+ "pages": 338,
+ "chars": 442797,
+ "chars_per_page": 1310,
+ "ocr_f1": 0.936,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer (papers) / IA official OCR (books) by word-set F1",
+ "source_file": "11.pdf",
+ "kind": "book",
+ "ingested": "2026-11-29"
+}
