@@ -1,0 +1,16 @@
+{
+ "seq": 482,
+ "title": "The Colours of Flowers",
+ "title_cn": "花卉的色彩：从雄蕊到花瓣的进化配色律",
+ "authors": "Grant Allen（格兰特·艾伦）（1848—1899）",
+ "source": "Internet Archive 公有领域扫描本，1882（1891 年重印）｜https://archive.org/details/in.ernet.dli.2015.110317",
+ "pages": 140,
+ "chars": 177599,
+ "chars_per_page": 1269,
+ "ocr_f1": 0.929,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer (papers) / IA official OCR (books) by word-set F1",
+ "source_file": "18.pdf",
+ "kind": "book",
+ "ingested": "2026-11-29"
+}

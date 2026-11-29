@@ -1,0 +1,16 @@
+{
+ "seq": 484,
+ "title": "The Poetry of Architecture",
+ "title_cn": "建筑的诗学：一座建筑对心灵意味着什么",
+ "authors": "Frank Rutter（弗兰克·拉特）（活跃于 20 世纪初—1930 年代）",
+ "source": "Internet Archive 公有领域扫描本，1924｜https://archive.org/details/poetryofarchitec0000fran",
+ "pages": 248,
+ "chars": 259579,
+ "chars_per_page": 1047,
+ "ocr_f1": 0.953,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer (papers) / IA official OCR (books) by word-set F1",
+ "source_file": "20.pdf",
+ "kind": "book",
+ "ingested": "2026-11-29"
+}

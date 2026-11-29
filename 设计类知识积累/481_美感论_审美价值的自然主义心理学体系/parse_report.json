@@ -1,0 +1,16 @@
+{
+ "seq": 481,
+ "title": "The Sense of Beauty",
+ "title_cn": "美感论：审美价值的自然主义心理学体系",
+ "authors": "George Santayana（乔治·桑塔亚那）（1863—1952）",
+ "source": "Internet Archive 公有领域扫描本，1896｜https://archive.org/details/bwb_P9-AUQ-644",
+ "pages": 232,
+ "chars": 432350,
+ "chars_per_page": 1864,
+ "ocr_f1": 0.956,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer (papers) / IA official OCR (books) by word-set F1",
+ "source_file": "17.pdf",
+ "kind": "book",
+ "ingested": "2026-11-29"
+}

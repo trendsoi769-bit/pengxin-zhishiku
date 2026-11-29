@@ -1,0 +1,16 @@
+{
+ "seq": 483,
+ "title": "Historic Costume",
+ "title_cn": "历代服饰：从古埃及到二十世纪的服装类型史",
+ "authors": "Katherine Morris Lester（凯瑟琳·莫里斯·莱斯特）（活跃于 20 世纪前期）",
+ "source": "Internet Archive 公有领域扫描本，1925｜https://archive.org/details/historiccostume0000kath_f3i2",
+ "pages": 256,
+ "chars": 409654,
+ "chars_per_page": 1600,
+ "ocr_f1": 0.931,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer (papers) / IA official OCR (books) by word-set F1",
+ "source_file": "19.pdf",
+ "kind": "book",
+ "ingested": "2026-11-29"
+}

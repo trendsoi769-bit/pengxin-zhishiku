@@ -8,17 +8,17 @@
 >
 > 入库原则：**先查重、再入库、一文献一目录**；PDF 与解析全文、分析报告三者同目录，便于对照复核。
 >
-> 模板统一进度：**460 / 464** 条目已具备 11 节标准模板（2026-11-13 为 85—104 补入「原文摘录」「与库内文献的关系」「局限与延伸」，80 条引文逐字回查通过；105—144 先后完成结构规范化，原「延伸与关联」改为「与库内文献的关系」、「局限与可商榷之处」独立为「局限与延伸」、「解析与来源」降为附录）；2026-11-15 重写 62—80、84 薄占位稿与 01—17、81—83 五节条目；2026-11-16 重写 18—37 共 20 个五节格式条目（含 6 部典籍 32—37）；2026-11-25 重写 42—61 共 20 个五节格式条目（含 2 部典籍 60—61），均改写为完整 11 节分析；仅 38—41 共 4 项仍为五节格式（其中 39—41 为 2025 年新刊论文、解析文本仅摘要，待补全后重写）。
+> 模板统一进度：**480 / 484** 条目已具备 11 节标准模板（2026-11-13 为 85—104 补入「原文摘录」「与库内文献的关系」「局限与延伸」，80 条引文逐字回查通过；105—144 先后完成结构规范化，原「延伸与关联」改为「与库内文献的关系」、「局限与可商榷之处」独立为「局限与延伸」、「解析与来源」降为附录）；2026-11-15 重写 62—80、84 薄占位稿与 01—17、81—83 五节条目；2026-11-16 重写 18—37 共 20 个五节格式条目（含 6 部典籍 32—37）；2026-11-25 重写 42—61 共 20 个五节格式条目（含 2 部典籍 60—61），均改写为完整 11 节分析；仅 38—41 共 4 项仍为五节格式（其中 39—41 为 2025 年新刊论文、解析文本仅摘要，待补全后重写）。
 
 ## 一、总览
 
 | 分类 | 序号 | 数量 |
 |---|---|---|
-| 设计经典著作（19 世纪—20 世纪初，公有领域） | 01—04、08—10、12—17、32—38、60—61、81—84、97—104、117—124、141—144、445—456 | 58 |
+| 设计经典著作（19 世纪—20 世纪初，公有领域） | 01—04、08—10、12—17、32—38、60—61、81—84、97—104、117—124、141—144、445—456、465—484 | 78 |
 | 设计史与设计研究论文（开放获取） | 05—07、11、18—31、39—59、62—80、85—96、105—116、125—140、145—204、205—224、225—244、245—264、265—284、285—304、305—324、325—344、345—364、365—384、385—404、405—424、425—444、457—464 | 406 |
-| **合计** | 01—464 | **464** |
+| **合计** | 01—484 | **484** |
 
-- 已有 PDF 源文件的条目：**459 / 464**（除 04、35、39—41 外全部齐备；04 卢斯《装饰与罪恶》因现代译本版权不收录 PDF，35《两条道路》取得扫描件仅 21 页且缺正文、待换源，39—41 为 2025 年新刊论文）；01、02、08—10、32、34、36—38 的公有领域扫描本已于 2026-11-08 补入 original.pdf，其余早期条目以「全文文本 + 分章正文」形式留存，与 PDF 版并行
+- 已有 PDF 源文件的条目：**479 / 484**（除 04、35、39—41 外全部齐备；04 卢斯《装饰与罪恶》因现代译本版权不收录 PDF，35《两条道路》取得扫描件仅 21 页且缺正文、待换源，39—41 为 2025 年新刊论文）；01、02、08—10、32、34、36—38 的公有领域扫描本已于 2026-11-08 补入 original.pdf，其余早期条目以「全文文本 + 分章正文」形式留存，与 PDF 版并行
 
 ## 二、文献清单（按序号）
 
@@ -488,6 +488,26 @@
 | 462 | 游戏引擎模拟用户情境：海事设计的实时探索 | Design and Computer Simulated User Scenarios: Exploring Real-time 3D Game Engines and Simulation in the Maritime Sector | Snorre Hjelseth、Andrew Morrison、Kjetil Nordby | IJDesign Vol.9 No.3, 2015 | ✅ | ✅ |
 | 463 | 供应商网站能启发灯具设计师吗 | Supplier Websites: Could They be Inspiring to Lighting Designers? | Jarmila A. Kopecka、Sicco C. Santema、Erik Jan Hultink | IJDesign Vol.4 No.1, 2010 | ✅ | ✅ |
 | 464 | 路径依赖：英格兰西北户外用品业的全球崛起 | Path-dependent Foundation of Global Design-driven Outdoor Trade in the Northwest of England | Mary B. Rose、Terence Love、Mike Parsons | IJDesign Vol.1 No.3, 2007 | ✅ | ✅ |
+| 465 | 装饰书籍插画：克雷恩的书页装饰设计体系 | Of the Decorative Illustration of Books Old and New | 沃尔特·克莱恩 | Internet Archive 公有领域扫描本，1896｜https://archive.org/details/cu31924029555467 | ✅ | ✅ |
+| 466 | 费索莱法则：罗斯金的素描与色彩教学体系 | The Laws of Fésole | 约翰·罗斯金 | Internet Archive 公有领域扫描本，1879｜https://archive.org/details/lawsoffesole0001john | ✅ | ✅ |
+| 467 | 装饰艺术的主张：克莱恩论艺术与社会生活 | The Claims of Decorative Art | 沃尔特·克莱恩 | Internet Archive 公有领域扫描本，1892｜https://archive.org/details/claimsofdecoocad00cranuoft | ✅ | ✅ |
+| 468 | 金属珐琅工艺：费舍尔的珐琅技法与配色手册 | The Art of Enamelling upon Metal | 亚历山大·费舍尔 | Internet Archive 公有领域扫描本，1906｜https://archive.org/details/the-art-of-enamelling-upon-metal-alexander-fisher-1906 | ✅ | ✅ |
+| 469 | 建筑与绘画讲座：罗斯金论真实与高贵 | Lectures on Architecture and Painting | John Ruskin | Internet Archive 公有领域扫描本，1853 年爱丁堡讲演、1902 年第九千册｜https://archive.org/details/lecturesonarchi00ruskgoog | ✅ | ✅ |
+| 470 | 民用建筑装饰论：古典秩序与比例 | A Treatise on the Decorative Part of Civil Architecture | William Chambers；Gwilt 编注 | Internet Archive 公有领域扫描本，1825 年 Gwilt 编注版｜https://archive.org/details/treatiseondecora02cham | ✅ | ✅ |
+| 471 | 建筑史教程：文明与风格的通史 | A History of Architecture（A Text-book of the History of Architecture） | Alfred Dwight Foster Hamlin | Internet Archive 公有领域扫描本，1896 年｜https://archive.org/details/atextbookhistor01hamlgoog | ✅ | ✅ |
+| 472 | 美国建筑故事：从殖民到摩天楼 | The Story of Architecture in America（The Story of Architecture） | Thomas E. Tallmadge | Internet Archive 公有领域扫描本，1927 年｜https://archive.org/details/storyofarchitect0000thom | ✅ | ✅ |
+| 473 | 室内装饰的艺术：以线条与色调经营居住的舞台布景 | The Art of Interior Decoration | 格蕾丝·伍德、艾米莉·伯班克 | Internet Archive 公有领域扫描本，1917（1916 年版权）｜https://archive.org/details/artofinteriordec0000unse_h5m2 | ✅ | ✅ |
+| 474 | 英国的规则式花园：建筑师的园林设计史论战 | The Formal Garden in England | 雷金纳德·布卢姆菲尔德；插图 F. 伊尼戈·托马斯 | Internet Archive 公有领域扫描本，1901（1892 年初版，本卷为第三版）｜https://archive.org/details/formalgardenine01thomgoog | ✅ | ✅ |
+| 475 | 景观造园的艺术：雷普顿的红皮书与固定原则 | The Art of Landscape Gardening | 汉弗莱·雷普顿；约翰·诺伦编 | Internet Archive 公有领域扫描本，1907（诺伦编本，辑《草图与提示》《理论与实践》二书）｜https://archive.org/details/artoflandscapega00rept | ✅ | ✅ |
+| 476 | 漫画的艺术：从蛋形比例到夸张的法则 | The Art of Caricature | 格兰特·赖特 | Internet Archive 公有领域扫描本，1903｜https://archive.org/details/artofcaricature00wrig_0 | ✅ | ✅ |
+| 477 | 蚀刻与蚀刻家：针刻铜版的心智与技艺 | Etching and Etchers | Philip Gilbert Hamerton | Internet Archive 公有领域扫描本，1868 年初版（本扫描本为 1892 年第六版）｜https://archive.org/details/etchingetchers0000unse | ✅ | ✅ |
+| 478 | 英语印刷简史：从卡克斯顿到凯尔姆斯科特 | A Short History of English Printing | Henry R. Plomer | Internet Archive 公有领域扫描本，1900 年初版（本为 1915 年第二版）｜https://archive.org/details/shorthistoryofen0000henr | ✅ | ✅ |
+| 479 | 木雕艺术：业余者实用指南与艺术简史 | The Art of Wood-Carving | George Alfred Rogers | Internet Archive 公有领域扫描本，1867｜https://archive.org/details/artwoodcarving00rogegoog | ✅ | ✅ |
+| 480 | 永恒的欢乐：艺术的政治经济学 | A Joy for Ever | John Ruskin | Internet Archive 公有领域扫描本，1857 年初版（曼彻斯特两讲，本为 1904 年 George Allen 版）｜https://archive.org/details/joyforever0000john_o6z9 | ✅ | ✅ |
+| 481 | 美感论：审美价值的自然主义心理学体系 | The Sense of Beauty | George Santayana | Internet Archive 公有领域扫描本，1896｜https://archive.org/details/bwb_P9-AUQ-644 | ✅ | ✅ |
+| 482 | 花卉的色彩：从雄蕊到花瓣的进化配色律 | The Colours of Flowers | Grant Allen | Internet Archive 公有领域扫描本，1882（1891 年重印）｜https://archive.org/details/in.ernet.dli.2015.110317 | ✅ | ✅ |
+| 483 | 历代服饰：从古埃及到二十世纪的服装类型史 | Historic Costume | Katherine Morris Lester | Internet Archive 公有领域扫描本，1925｜https://archive.org/details/historiccostume0000kath_f3i2 | ✅ | ✅ |
+| 484 | 建筑的诗学：一座建筑对心灵意味着什么 | The Poetry of Architecture | Frank Rutter | Internet Archive 公有领域扫描本，1924｜https://archive.org/details/poetryofarchitec0000fran | ✅ | ✅ |
 
 ## 三、待补与后续
 
@@ -526,3 +546,4 @@
 | 2026-11-25 | 20 项 | 第二十轮流水线（405—424）：20 篇 International Journal of Design 开放获取论文，主题成组——产品体验、情绪与审美感知 4 篇（特殊教育学校情境下增强体育馆的共情设计、产品体验中用户对说服意图的推断、增强空间中的流畅性体验质量、「噪声产品」外观是否影响评价）；交互行为、启发式与动态使用 4 篇（自动门运动作为手势的可接近性解读、以审美体验为机制设计交互行为、行为启发式下的问题框定、面向动态多样使用情境的设计理解）；创意协作与设计知识交流 4 篇（以游戏规则平衡提升团队头脑风暴产出、边界物视角下工匠与设计师的知识交换、概念设计中的信息使用分类学、网页自助服务中的创造力支持）；文化语境、消费与广告传播 4 篇（网站情绪与视觉信息不确定性中的文化关系、包装设计中「时髦而真实」的新复古风格、设计师与营销者共同支持消费者幸福、产品图片与品牌名对中文隐喻广告记忆的影响）；医疗健康与日常技术使用 4 篇（患者生成图片建立情感化视觉设计品质、麻醉用药模板的实践中心设计、制造业 IoT 服务与系统设计成功的前因、操作恼人电子产品时的用户特征与行为）。全程使用 MinerU API v4 云端 VLM 高精度解析（model_version=vlm、is_ocr=true，强制 OCR），20 篇全部成功；与 PDF 文本层词集互校 F1 = 0.944—0.995（均值 0.974）；引文逐字回查全部通过；入库前自检通过（424 目录无缺号、四件齐备、11 章节完整）。同批把 42—61 共 20 个历史条目（18 篇论文＋2 部典籍）由五节格式重写为标准 11 节，引文逐字回查通过 |
 | 2026-11-27 | 20 项 | 第二十一轮流水线（425—444）：20 篇 International Journal of Design 开放获取论文，主题成组——A 交互美学与体验本体 4 篇（感知与被感知：交互中的共享知觉与知觉交汇、舞者研究：从身体经验走向交互设计 等）；B 产品情感、幽默与意义建构 4 篇（幽默产品案例研究：Giggle Popper 原则贯穿设计过程的检验、唤起性平衡：以互动赋权为目标的情感交互体验品质 等）；C 产品生态、通用性与人因约束 4 篇（产品生态：理解社会性产品使用与支撑设计文化、通用产品设计的分析框架与表征 等）；D 身体、穿戴与人群差异 4 篇（可穿戴健康技术的配饰路径：一个人本主义方案、"我可以穿这个吗"：穿着动态织物融合服装与数字表达 等）；E 设计研究、教育与产业创新 4 篇（群体音乐即兴系统：十年设计研究教育实践、相同但更好：为渐进式创新而设计的实践 等）。全程使用 MinerU API v4 云端 VLM 高精度解析（model_version=vlm、is_ocr=true，强制 OCR），20 篇全部成功；与 PDF 文本层词集互校 F1 = 0.935—0.991（均值 0.969）；引文逐字回查全部通过；入库前自检通过（444 目录无缺号、四件齐备、11 章节完整） |
 | 2026-11-28 | 20 项 | 第二十二轮流水线（445—464）：8 篇 International Journal of Design 开放获取论文＋12 部 Internet Archive 公有领域典籍，主题成组——A 装饰与图案设计经典 4 部（迈耶《装饰手册》、戴《纹样及其应用》、莫里斯《印刷的技艺》、哈密尔顿《绘画基础分科教程》）；B 住宅·家具·建筑经典 4 部（莫斯《日本住宅及其周边》、斯波福德《家具上的艺术装饰》、谢拉顿《橱柜匠与家具师制图册》附录卷、韦尔《美国柱式教程》下卷）；C 绘画·色彩·园林与制图传统 4 部（罗斯金《现代画家》一、二卷合卷、杰基尔《花园配色方案》、《园林设计随笔》（1772）、《透视绘画艺术》）；D 体验·共识·情感与社交情境 4 篇（宠物犬行为特质提升车内互动情感体验、零售环境顾客体验整体框架、认知结构模型获取消费者共识、SnowGlobe 社会联结支持设计）；E 情境·产业·灵感资源与设计模拟 4 篇（捕捉场景意图与偏好的交互智能、实时 3D 游戏引擎的计算机模拟用户场景、灯具设计师眼中的供应商网站、英格兰西北部设计驱动户外贸易的路径依赖基础）。全程使用 MinerU API v4 云端 VLM 高精度解析（model_version=vlm、is_ocr=true，强制 OCR）；超 200 页扫描本按 ≤195 页分卷提交后合并，20/20 全部成功；词集 F1 互校：论文对 PDF 文本层、典籍对 IA 官方 OCR；引文逐字回查通过；入库前自检通过（464 目录无缺号、四件齐备、11 章节完整） |
+| 2026-11-29 | 20 项 | 第二十五轮流水线（465—484）：20 部 Internet Archive 公有领域设计/装饰/建筑/工艺/美学典籍，主题成组——A 装饰纹样与图案理论 4 部（克雷恩《装饰书籍插画》、罗斯金《费索莱法则》、克雷恩《装饰艺术的主张》、费舍尔《金属珐琅工艺》）；B 建筑理论与建筑史 4 部（罗斯金《建筑与绘画讲座》、钱伯斯《民用建筑装饰论》、哈姆林《建筑史教程》、塔尔梅奇《美国建筑故事》）；C 园林·室内·工艺 4 部（伍德与伯班克《室内装饰的艺术》、布洛姆菲尔德《英国的规则式花园》、雷普顿《景观造园的艺术》、赖特《漫画的艺术》）；D 工艺技术·印刷·蚀刻 4 部（哈默顿《蚀刻与蚀刻家》、普洛默《英语印刷简史》、罗杰斯《木雕艺术》、罗斯金《永恒的欢乐》）；E 美学·色彩·服饰·建筑诗学 4 部（桑塔亚那《美感论》、艾伦《花卉的色彩》、莱斯特《历代服饰》、拉特《建筑的诗学》）。全程使用 MinerU API v4 云端 VLM 高精度解析（model_version=vlm、is_ocr=true，强制 OCR）；超 200 页扫描本按 ≤190 页分卷提交后合并，38 个分卷全部成功（20/20）；词集 F1 互校典籍对 IA 官方 OCR，均值 0.919；引文逐字回查通过；入库前自检通过（484 目录无缺号、四件齐备、11 章节完整） |

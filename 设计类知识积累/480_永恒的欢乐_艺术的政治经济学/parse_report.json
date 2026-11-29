@@ -1,0 +1,16 @@
+{
+ "seq": 480,
+ "title": "A Joy for Ever",
+ "title_cn": "永恒的欢乐：艺术的政治经济学",
+ "authors": "John Ruskin（约翰·罗斯金）（1819—1900）",
+ "source": "Internet Archive 公有领域扫描本，1857 年初版（曼彻斯特两讲，本为 1904 年 George Allen 版）｜https://archive.org/details/joyforever0000john_o6z9",
+ "pages": 298,
+ "chars": 343913,
+ "chars_per_page": 1154,
+ "ocr_f1": 0.937,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer (papers) / IA official OCR (books) by word-set F1",
+ "source_file": "16.pdf",
+ "kind": "book",
+ "ingested": "2026-11-29"
+}
