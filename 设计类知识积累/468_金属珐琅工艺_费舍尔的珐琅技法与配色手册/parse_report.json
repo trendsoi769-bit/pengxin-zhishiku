@@ -1,0 +1,16 @@
+{
+ "seq": 468,
+ "title": "The Art of Enamelling upon Metal",
+ "title_cn": "金属珐琅工艺：费舍尔的珐琅技法与配色手册",
+ "authors": "亚历山大·费舍尔（Alexander Fisher）（1864—1936）",
+ "source": "Internet Archive 公有领域扫描本，1906｜https://archive.org/details/the-art-of-enamelling-upon-metal-alexander-fisher-1906",
+ "pages": 84,
+ "chars": 73133,
+ "chars_per_page": 871,
+ "ocr_f1": 0.949,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer (papers) / IA official OCR (books) by word-set F1",
+ "source_file": "04.pdf",
+ "kind": "book",
+ "ingested": "2026-11-29"
+}

@@ -1,0 +1,16 @@
+{
+ "seq": 467,
+ "title": "The Claims of Decorative Art",
+ "title_cn": "装饰艺术的主张：克莱恩论艺术与社会生活",
+ "authors": "沃尔特·克莱恩（Walter Crane）（1845—1915）",
+ "source": "Internet Archive 公有领域扫描本，1892｜https://archive.org/details/claimsofdecoocad00cranuoft",
+ "pages": 212,
+ "chars": 316984,
+ "chars_per_page": 1495,
+ "ocr_f1": 0.97,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer (papers) / IA official OCR (books) by word-set F1",
+ "source_file": "03.pdf",
+ "kind": "book",
+ "ingested": "2026-11-29"
+}

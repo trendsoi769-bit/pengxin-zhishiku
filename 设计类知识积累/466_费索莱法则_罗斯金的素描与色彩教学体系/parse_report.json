@@ -1,0 +1,16 @@
+{
+ "seq": 466,
+ "title": "The Laws of Fésole",
+ "title_cn": "费索莱法则：罗斯金的素描与色彩教学体系",
+ "authors": "约翰·罗斯金（John Ruskin）（1819—1900）",
+ "source": "Internet Archive 公有领域扫描本，1879｜https://archive.org/details/lawsoffesole0001john",
+ "pages": 192,
+ "chars": 273322,
+ "chars_per_page": 1424,
+ "ocr_f1": 0.92,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer (papers) / IA official OCR (books) by word-set F1",
+ "source_file": "02.pdf",
+ "kind": "book",
+ "ingested": "2026-11-29"
+}

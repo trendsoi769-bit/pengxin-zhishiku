@@ -1,0 +1,16 @@
+{
+ "seq": 469,
+ "title": "Lectures on Architecture and Painting",
+ "title_cn": "建筑与绘画讲座：罗斯金论真实与高贵",
+ "authors": "John Ruskin（约翰·罗斯金）（1819—1900）",
+ "source": "Internet Archive 公有领域扫描本，1853 年爱丁堡讲演、1902 年第九千册｜https://archive.org/details/lecturesonarchi00ruskgoog",
+ "pages": 302,
+ "chars": 305541,
+ "chars_per_page": 1012,
+ "ocr_f1": 0.943,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer (papers) / IA official OCR (books) by word-set F1",
+ "source_file": "05.pdf",
+ "kind": "book",
+ "ingested": "2026-11-29"
+}

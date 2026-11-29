@@ -1,0 +1,16 @@
+{
+ "seq": 465,
+ "title": "Of the Decorative Illustration of Books Old and New",
+ "title_cn": "装饰书籍插画：克雷恩的书页装饰设计体系",
+ "authors": "沃尔特·克莱恩（Walter Crane）（1845—1915）",
+ "source": "Internet Archive 公有领域扫描本，1896｜https://archive.org/details/cu31924029555467",
+ "pages": 366,
+ "chars": 233457,
+ "chars_per_page": 638,
+ "ocr_f1": 0.841,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer (papers) / IA official OCR (books) by word-set F1",
+ "source_file": "01.pdf",
+ "kind": "book",
+ "ingested": "2026-11-29"
+}
