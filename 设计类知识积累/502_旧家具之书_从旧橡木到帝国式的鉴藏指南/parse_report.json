@@ -1,0 +1,16 @@
+{
+ "seq": 502,
+ "title": "The Old Furniture Book",
+ "title_cn": "旧家具之书：从旧橡木到帝国式的鉴藏指南",
+ "authors": "N.哈德森·摩尔（N. Hudson Moore）（生卒年不详，活跃于 1900 年前后）",
+ "source": "Internet Archive 公有领域扫描本，1903｜来源 URL：https://archive.org/details/oldfurniturebook0000nhud_e8u6",
+ "pages": 374,
+ "chars": 440227,
+ "chars_per_page": 1177,
+ "ocr_f1": 0.912,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer (papers) / IA official OCR (books) by word-set F1",
+ "source_file": "18.pdf",
+ "kind": "book",
+ "ingested": "2026-11-30"
+}

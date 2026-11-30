@@ -14,11 +14,11 @@
 
 | 分类 | 序号 | 数量 |
 |---|---|---|
-| 设计经典著作（19 世纪—20 世纪初，公有领域） | 01—04、08—10、12—17、32—38、60—61、81—84、97—104、117—124、141—144、445—456、465—484 | 78 |
+| 设计经典著作（19 世纪—20 世纪初，公有领域） | 01—04、08—10、12—17、32—38、60—61、81—84、97—104、117—124、141—144、445—456、465—504 | 98 |
 | 设计史与设计研究论文（开放获取） | 05—07、11、18—31、39—59、62—80、85—96、105—116、125—140、145—204、205—224、225—244、245—264、265—284、285—304、305—324、325—344、345—364、365—384、385—404、405—424、425—444、457—464 | 406 |
-| **合计** | 01—484 | **484** |
+| **合计** | 01—504 | **504** |
 
-- 已有 PDF 源文件的条目：**479 / 484**（除 04、35、39—41 外全部齐备；04 卢斯《装饰与罪恶》因现代译本版权不收录 PDF，35《两条道路》取得扫描件仅 21 页且缺正文、待换源，39—41 为 2025 年新刊论文）；01、02、08—10、32、34、36—38 的公有领域扫描本已于 2026-11-08 补入 original.pdf，其余早期条目以「全文文本 + 分章正文」形式留存，与 PDF 版并行
+- 已有 PDF 源文件的条目：**499 / 504**（除 04、35、39—41 外全部齐备；04 卢斯《装饰与罪恶》因现代译本版权不收录 PDF，35《两条道路》取得扫描件仅 21 页且缺正文、待换源，39—41 为 2025 年新刊论文）；01、02、08—10、32、34、36—38 的公有领域扫描本已于 2026-11-08 补入 original.pdf，其余早期条目以「全文文本 + 分章正文」形式留存，与 PDF 版并行
 
 ## 二、文献清单（按序号）
 
@@ -508,6 +508,26 @@
 | 482 | 花卉的色彩：从雄蕊到花瓣的进化配色律 | The Colours of Flowers | Grant Allen | Internet Archive 公有领域扫描本，1882（1891 年重印）｜https://archive.org/details/in.ernet.dli.2015.110317 | ✅ | ✅ |
 | 483 | 历代服饰：从古埃及到二十世纪的服装类型史 | Historic Costume | Katherine Morris Lester | Internet Archive 公有领域扫描本，1925｜https://archive.org/details/historiccostume0000kath_f3i2 | ✅ | ✅ |
 | 484 | 建筑的诗学：一座建筑对心灵意味着什么 | The Poetry of Architecture | Frank Rutter | Internet Archive 公有领域扫描本，1924｜https://archive.org/details/poetryofarchitec0000fran | ✅ | ✅ |
+| 485 | 旧瓷闲话：海登的英国瓷器收藏指南 | CHATS ON OLD CHINA | Arthur Hayden | Internet Archive 公有领域扫描本，1904 年初版｜https://archive.org/details/india.history.resource.100190 | ✅ | ✅ |
+| 486 | 旧瓷之书：摩尔的英美蓝白瓷收藏指南 | THE OLD CHINA BOOK: INCLUDING STAFFORDSHIRE, WEDGWOOD, LUSTRE, AND OTHER ENGLISH POTTERY AND PORCELAIN | N. Hudson Moore | Internet Archive 公有领域扫描本，1903 年初版｜https://archive.org/details/in.ernet.dli.2015.156494 | ✅ | ✅ |
+| 487 | 珐琅与珐琅工艺：釉料配制的实用手册 | ENAMELS AND ENAMELLING | Paul Randau | Internet Archive 公有领域扫描本，1912 年第二英文增订版｜https://archive.org/details/in.ernet.dli.2015.38388 | ✅ | ✅ |
+| 488 | 旧锡器闲话：马塞的锡器收藏与辨伪指南 | CHATS ON OLD PEWTER | H. J. L. J. Massé | Internet Archive 公有领域扫描本，1911 年初版｜https://archive.org/details/chatsonoldpewter00mass | ✅ | ✅ |
+| 489 | 珠宝闲话：达文波特的历代首饰形制分类指南 | Jewellery | Cyril Davenport | Internet Archive 公有领域扫描本，1905｜来源 URL：https://archive.org/details/jewellery00davegoog | ✅ | ✅ |
+| 490 | 旧铜旧黄铜闲话：伯吉斯的金属古物收藏指南 | Chats on Old Copper and Brass | Fred W. Burgess | Internet Archive 公有领域扫描本，1914｜来源 URL：https://archive.org/details/chatsonoldcopper0000fred | ✅ | ✅ |
+| 491 | 埃及装饰艺术：佩特里的纹样源流五讲 | Egyptian Decorative Art | W. M. Flinders Petrie | Internet Archive 公有领域扫描本，1895｜来源 URL：https://archive.org/details/in.gov.ignca.12725 | ✅ | ✅ |
+| 492 | 旧银与旧谢菲尔德镀银：奥基的戳记鉴定大典 | Old Silver and Old Sheffield Plate | Howard Pitcher Okie | Internet Archive 公有领域扫描本，1928｜来源 URL：https://archive.org/details/oldsilveroldshef0000howa_y6i9 | ✅ | ✅ |
+| 493 | 刺绣装帧：达文波特论英国刺绣书衣的源流与分类 | English Embroidered Bookbindings | 西里尔·达文波特 | Internet Archive 公有领域扫描本，1899｜来源 URL：https://archive.org/details/englishbookbindings00davenuoft | ✅ | ✅ |
+| 494 | 旧蕾丝与针绣闲话：洛斯的蕾丝鉴别与英国刺绣史 | Chats on Old Lace and Needlework | 艾米莉·利·洛斯 | Internet Archive 公有领域扫描本，1908｜来源 URL：https://archive.org/details/cu31924014066298 | ✅ | ✅ |
+| 495 | 手工织机：托德的小学织造教学手册 | Hand-Loom Weaving | 玛蒂·菲普斯·托德 | Internet Archive 公有领域扫描本，1902 年初版（本为 1914 年修订版）｜来源 URL：https://archive.org/details/handloomweaving0000matt | ✅ | ✅ |
+| 496 | 印度工艺美术：伯德伍德的印度万神殿与百工图志 | The Industrial Arts of India | 乔治·克里斯托弗·莫尔斯沃思·伯德伍德 | Internet Archive 公有领域扫描本，1880｜来源 URL：https://archive.org/details/S0001967 | ✅ | ✅ |
+| 497 | 现代插画：佩内尔的黑白画艺术与方法论 | Modern Illustration | 约瑟夫·佩内尔 | Internet Archive 公有领域扫描本，1895｜https://archive.org/details/modernillustrati00penn | ✅ | ✅ |
+| 498 | 木刻大师：林顿以刻工之眼重写木版画史 | The Masters of Wood-Engraving | 威廉·詹姆斯·林顿 | Internet Archive 公有领域扫描本，1889｜https://archive.org/details/gri_33125010483309 | ✅ | ✅ |
+| 499 | 木版印刷：以日本技法为本的木刻套色手册 | Wood-Block Printing | 弗兰克·莫利·弗莱彻 | Internet Archive 公有领域扫描本，1916｜https://archive.org/details/dli.bengal.10689.10473 | ✅ | ✅ |
+| 500 | 日本彩色版画：按时代重排的浮世绘全史 | Japanese Colour Prints | 劳伦斯·比尼恩、J. J. 奥布莱恩·塞克斯顿 | Internet Archive 公有领域扫描本，1923｜https://archive.org/details/japanesecolourpr01biny | ✅ | ✅ |
+| 501 | 家居装典：住宅营造、室内陈饰与庭院花木指南 | Our Homes and Their Adornments; or, How to Build, Finish, Furnish and Adorn a Home | 阿尔蒙·克洛瑟·瓦尼等多位分科作者执笔 | Internet Archive 公有领域扫描本，1884｜来源 URL：https://archive.org/details/ourhomestheirado01varn | ✅ | ✅ |
+| 502 | 旧家具之书：从旧橡木到帝国式的鉴藏指南 | The Old Furniture Book | N.哈德森·摩尔 | Internet Archive 公有领域扫描本，1903｜来源 URL：https://archive.org/details/oldfurniturebook0000nhud_e8u6 | ✅ | ✅ |
+| 503 | 服饰之史：从埃及到裁剪纸样的服装结构史 | A History of Costume | 卡尔·克勒原著，艾玛·冯·西哈尔特编订 | Internet Archive 公有领域扫描本，1928（克勒原著约成于 1870 年代前）｜来源 URL：https://archive.org/details/historyofcost00khle | ✅ | ✅ |
+| 504 | 装饰字母谱：自古至今的书写图版与罗马字母解析 | The Book of Ornamental Alphabets, Ancient and Modern, from the Eighth to the Nineteenth Century; with Numerals | 弗里曼·盖奇·德拉莫特 | Internet Archive 公有领域扫描本，1859（第二版）｜来源 URL：https://archive.org/details/bookornamentala00delagoog | ✅ | ✅ |
 
 ## 三、待补与后续
 
@@ -547,3 +567,4 @@
 | 2026-11-27 | 20 项 | 第二十一轮流水线（425—444）：20 篇 International Journal of Design 开放获取论文，主题成组——A 交互美学与体验本体 4 篇（感知与被感知：交互中的共享知觉与知觉交汇、舞者研究：从身体经验走向交互设计 等）；B 产品情感、幽默与意义建构 4 篇（幽默产品案例研究：Giggle Popper 原则贯穿设计过程的检验、唤起性平衡：以互动赋权为目标的情感交互体验品质 等）；C 产品生态、通用性与人因约束 4 篇（产品生态：理解社会性产品使用与支撑设计文化、通用产品设计的分析框架与表征 等）；D 身体、穿戴与人群差异 4 篇（可穿戴健康技术的配饰路径：一个人本主义方案、"我可以穿这个吗"：穿着动态织物融合服装与数字表达 等）；E 设计研究、教育与产业创新 4 篇（群体音乐即兴系统：十年设计研究教育实践、相同但更好：为渐进式创新而设计的实践 等）。全程使用 MinerU API v4 云端 VLM 高精度解析（model_version=vlm、is_ocr=true，强制 OCR），20 篇全部成功；与 PDF 文本层词集互校 F1 = 0.935—0.991（均值 0.969）；引文逐字回查全部通过；入库前自检通过（444 目录无缺号、四件齐备、11 章节完整） |
 | 2026-11-28 | 20 项 | 第二十二轮流水线（445—464）：8 篇 International Journal of Design 开放获取论文＋12 部 Internet Archive 公有领域典籍，主题成组——A 装饰与图案设计经典 4 部（迈耶《装饰手册》、戴《纹样及其应用》、莫里斯《印刷的技艺》、哈密尔顿《绘画基础分科教程》）；B 住宅·家具·建筑经典 4 部（莫斯《日本住宅及其周边》、斯波福德《家具上的艺术装饰》、谢拉顿《橱柜匠与家具师制图册》附录卷、韦尔《美国柱式教程》下卷）；C 绘画·色彩·园林与制图传统 4 部（罗斯金《现代画家》一、二卷合卷、杰基尔《花园配色方案》、《园林设计随笔》（1772）、《透视绘画艺术》）；D 体验·共识·情感与社交情境 4 篇（宠物犬行为特质提升车内互动情感体验、零售环境顾客体验整体框架、认知结构模型获取消费者共识、SnowGlobe 社会联结支持设计）；E 情境·产业·灵感资源与设计模拟 4 篇（捕捉场景意图与偏好的交互智能、实时 3D 游戏引擎的计算机模拟用户场景、灯具设计师眼中的供应商网站、英格兰西北部设计驱动户外贸易的路径依赖基础）。全程使用 MinerU API v4 云端 VLM 高精度解析（model_version=vlm、is_ocr=true，强制 OCR）；超 200 页扫描本按 ≤195 页分卷提交后合并，20/20 全部成功；词集 F1 互校：论文对 PDF 文本层、典籍对 IA 官方 OCR；引文逐字回查通过；入库前自检通过（464 目录无缺号、四件齐备、11 章节完整） |
 | 2026-11-29 | 20 项 | 第二十五轮流水线（465—484）：20 部 Internet Archive 公有领域设计/装饰/建筑/工艺/美学典籍，主题成组——A 装饰纹样与图案理论 4 部（克雷恩《装饰书籍插画》、罗斯金《费索莱法则》、克雷恩《装饰艺术的主张》、费舍尔《金属珐琅工艺》）；B 建筑理论与建筑史 4 部（罗斯金《建筑与绘画讲座》、钱伯斯《民用建筑装饰论》、哈姆林《建筑史教程》、塔尔梅奇《美国建筑故事》）；C 园林·室内·工艺 4 部（伍德与伯班克《室内装饰的艺术》、布洛姆菲尔德《英国的规则式花园》、雷普顿《景观造园的艺术》、赖特《漫画的艺术》）；D 工艺技术·印刷·蚀刻 4 部（哈默顿《蚀刻与蚀刻家》、普洛默《英语印刷简史》、罗杰斯《木雕艺术》、罗斯金《永恒的欢乐》）；E 美学·色彩·服饰·建筑诗学 4 部（桑塔亚那《美感论》、艾伦《花卉的色彩》、莱斯特《历代服饰》、拉特《建筑的诗学》）。全程使用 MinerU API v4 云端 VLM 高精度解析（model_version=vlm、is_ocr=true，强制 OCR）；超 200 页扫描本按 ≤190 页分卷提交后合并，38 个分卷全部成功（20/20）；词集 F1 互校典籍对 IA 官方 OCR，均值 0.919；引文逐字回查通过；入库前自检通过（484 目录无缺号、四件齐备、11 章节完整） |
+| 2026-11-30 | 20 项 | 第二十六轮流水线（485—504）：20 部 Internet Archive 公有领域设计/装饰/工艺/收藏典籍，主题成组——A 陶瓷·珐琅·锡器收藏经典 4 部（海登《旧瓷闲话》、穆尔《旧瓷之书》、兰道《珐琅与珐琅工艺》、马塞《旧锡器闲话》）；B 珠宝·金属工艺·埃及装饰 4 部（达文波特《珠宝》、伯吉斯《旧铜器与黄铜闲话》、皮特里《埃及装饰艺术》、奥基《旧银器与旧谢菲尔德镀银器》）；C 纺织·蕾丝·织造·印度工艺 4 部（达文波特《英国刺绣书籍装帧》、洛斯《旧蕾丝与针线闲话》、托德《手工织布》、伯德伍德《印度工业艺术》）；D 版画·插画·日本浮世绘 4 部（彭内尔《现代插画》、林顿《木刻大师》、弗莱彻《木版印刷》、比尼恩《日本彩色版画》）；E 家居·家具·服饰·字母装饰 4 部（瓦尼《我们的家居及其装饰》、穆尔《旧家具之书》、克勒《服饰史》、德拉莫特《古今装饰字母》）。全程使用 MinerU API v4 云端 VLM 高精度解析（model_version=vlm、is_ocr=true，强制 OCR）；超 200 页扫描本按 ≤190 页分卷提交后合并，43 个分卷全部成功（20/20）；词集 F1 互校典籍对 IA 官方 OCR，均值 0.830（低分项为图版密集书，RapidOCR 抽页复核确认内容完整）；引文逐字回查通过；入库前自检通过（504 目录无缺号、四件齐备、11 章节完整） |

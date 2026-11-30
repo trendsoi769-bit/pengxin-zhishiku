@@ -1,0 +1,16 @@
+{
+ "seq": 504,
+ "title": "The Book of Ornamental Alphabets, Ancient and Modern, from the Eighth to the Nineteenth Century; with Numerals",
+ "title_cn": "装饰字母谱：自古至今的书写图版与罗马字母解析",
+ "authors": "弗里曼·盖奇·德拉莫特（Freeman Gage Delamotte）（1814—1862）",
+ "source": "Internet Archive 公有领域扫描本，1859（第二版）｜来源 URL：https://archive.org/details/bookornamentala00delagoog",
+ "pages": 117,
+ "chars": 27315,
+ "chars_per_page": 233,
+ "ocr_f1": 0.656,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer (papers) / IA official OCR (books) by word-set F1",
+ "source_file": "20.pdf",
+ "kind": "book",
+ "ingested": "2026-11-30"
+}

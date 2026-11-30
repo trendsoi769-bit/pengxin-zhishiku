@@ -1,0 +1,16 @@
+{
+ "seq": 503,
+ "title": "A History of Costume",
+ "title_cn": "服饰之史：从埃及到裁剪纸样的服装结构史",
+ "authors": "卡尔·克勒（Carl Köhler）原著（1825—1876），艾玛·冯·西哈尔特（Emma von Sichart）编订",
+ "source": "Internet Archive 公有领域扫描本，1928（克勒原著约成于 1870 年代前）｜来源 URL：https://archive.org/details/historyofcost00khle",
+ "pages": 520,
+ "chars": 634563,
+ "chars_per_page": 1220,
+ "ocr_f1": 0.883,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer (papers) / IA official OCR (books) by word-set F1",
+ "source_file": "19.pdf",
+ "kind": "book",
+ "ingested": "2026-11-30"
+}

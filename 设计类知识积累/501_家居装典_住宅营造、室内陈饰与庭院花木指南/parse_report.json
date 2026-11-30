@@ -1,0 +1,16 @@
+{
+ "seq": 501,
+ "title": "Our Homes and Their Adornments; or, How to Build, Finish, Furnish and Adorn a Home",
+ "title_cn": "家居装典：住宅营造、室内陈饰与庭院花木指南",
+ "authors": "阿尔蒙·克洛瑟·瓦尼（Almon C. Varney）等多位分科作者执笔（瓦尼生于 1849 年）",
+ "source": "Internet Archive 公有领域扫描本，1884｜来源 URL：https://archive.org/details/ourhomestheirado01varn",
+ "pages": 524,
+ "chars": 684169,
+ "chars_per_page": 1306,
+ "ocr_f1": 0.871,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer (papers) / IA official OCR (books) by word-set F1",
+ "source_file": "17.pdf",
+ "kind": "book",
+ "ingested": "2026-11-30"
+}
