@@ -1,0 +1,16 @@
+{
+ "seq": 486,
+ "title": "THE OLD CHINA BOOK: INCLUDING STAFFORDSHIRE, WEDGWOOD, LUSTRE, AND OTHER ENGLISH POTTERY AND PORCELAIN",
+ "title_cn": "旧瓷之书：摩尔的英美蓝白瓷收藏指南",
+ "authors": "N. Hudson Moore（N·哈德森·摩尔）（活跃于十九世纪末至二十世纪初）",
+ "source": "Internet Archive 公有领域扫描本，1903 年初版｜https://archive.org/details/in.ernet.dli.2015.156494",
+ "pages": 400,
+ "chars": 488480,
+ "chars_per_page": 1221,
+ "ocr_f1": 0.914,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer (papers) / IA official OCR (books) by word-set F1",
+ "source_file": "02.pdf",
+ "kind": "book",
+ "ingested": "2026-11-30"
+}

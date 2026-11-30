@@ -1,0 +1,16 @@
+{
+ "seq": 489,
+ "title": "Jewellery",
+ "title_cn": "珠宝闲话：达文波特的历代首饰形制分类指南",
+ "authors": "Cyril Davenport（西里尔·达文波特）（1848—1941）",
+ "source": "Internet Archive 公有领域扫描本，1905｜来源 URL：https://archive.org/details/jewellery00davegoog",
+ "pages": 188,
+ "chars": 193099,
+ "chars_per_page": 1027,
+ "ocr_f1": 0.957,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer (papers) / IA official OCR (books) by word-set F1",
+ "source_file": "05.pdf",
+ "kind": "book",
+ "ingested": "2026-11-30"
+}

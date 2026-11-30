@@ -1,0 +1,16 @@
+{
+ "seq": 487,
+ "title": "ENAMELS AND ENAMELLING",
+ "title_cn": "珐琅与珐琅工艺：釉料配制的实用手册",
+ "authors": "Paul Randau（保罗·兰道）（活跃于二十世纪初，金银工艺与化工专家）",
+ "source": "Internet Archive 公有领域扫描本，1912 年第二英文增订版｜https://archive.org/details/in.ernet.dli.2015.38388",
+ "pages": 208,
+ "chars": 334527,
+ "chars_per_page": 1608,
+ "ocr_f1": 0.599,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer (papers) / IA official OCR (books) by word-set F1",
+ "source_file": "03.pdf",
+ "kind": "book",
+ "ingested": "2026-11-30"
+}
