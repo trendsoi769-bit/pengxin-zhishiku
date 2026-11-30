@@ -1,0 +1,16 @@
+{
+ "seq": 492,
+ "title": "Old Silver and Old Sheffield Plate",
+ "title_cn": "旧银与旧谢菲尔德镀银：奥基的戳记鉴定大典",
+ "authors": "Howard Pitcher Okie（霍华德·皮彻·奥基）（活跃于二十世纪上半叶）",
+ "source": "Internet Archive 公有领域扫描本，1928｜来源 URL：https://archive.org/details/oldsilveroldshef0000howa_y6i9",
+ "pages": 468,
+ "chars": 1108225,
+ "chars_per_page": 2368,
+ "ocr_f1": 0.458,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer (papers) / IA official OCR (books) by word-set F1",
+ "source_file": "08.pdf",
+ "kind": "book",
+ "ingested": "2026-11-30"
+}

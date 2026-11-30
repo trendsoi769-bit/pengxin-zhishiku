@@ -1,0 +1,16 @@
+{
+ "seq": 493,
+ "title": "English Embroidered Bookbindings",
+ "title_cn": "刺绣装帧：达文波特论英国刺绣书衣的源流与分类",
+ "authors": "西里尔·达文波特（Cyril James Humphries Davenport，1848—1941）",
+ "source": "Internet Archive 公有领域扫描本，1899｜来源 URL：https://archive.org/details/englishbookbindings00davenuoft",
+ "pages": 261,
+ "chars": 182494,
+ "chars_per_page": 699,
+ "ocr_f1": 0.949,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer (papers) / IA official OCR (books) by word-set F1",
+ "source_file": "09.pdf",
+ "kind": "book",
+ "ingested": "2026-11-30"
+}

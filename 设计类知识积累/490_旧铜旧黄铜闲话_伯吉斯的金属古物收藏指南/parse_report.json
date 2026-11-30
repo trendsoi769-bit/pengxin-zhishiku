@@ -1,0 +1,16 @@
+{
+ "seq": 490,
+ "title": "Chats on Old Copper and Brass",
+ "title_cn": "旧铜旧黄铜闲话：伯吉斯的金属古物收藏指南",
+ "authors": "Fred W. Burgess（弗雷德·W·伯吉斯）（活跃于十九世纪末至二十世纪初）",
+ "source": "Internet Archive 公有领域扫描本，1914｜来源 URL：https://archive.org/details/chatsonoldcopper0000fred",
+ "pages": 414,
+ "chars": 363439,
+ "chars_per_page": 878,
+ "ocr_f1": 0.96,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer (papers) / IA official OCR (books) by word-set F1",
+ "source_file": "06.pdf",
+ "kind": "book",
+ "ingested": "2026-11-30"
+}
