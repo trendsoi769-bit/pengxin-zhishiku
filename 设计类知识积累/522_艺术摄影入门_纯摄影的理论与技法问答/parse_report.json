@@ -1,0 +1,16 @@
+{
+ "seq": 522,
+ "title": "The ABC of Artistic Photography in Theory and Practice",
+ "title_cn": "艺术摄影入门：纯摄影的理论与技法问答",
+ "authors": "A. J. Anderson（A. J. 安德森）（活跃于 20 世纪初）",
+ "source": "Internet Archive 公有领域扫描本，1917（1910 年初版，本书为第三版）｜https://archive.org/details/cihm_97151",
+ "pages": 361,
+ "chars": 461837,
+ "chars_per_page": 1279,
+ "ocr_f1": 0.947,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer (papers) / IA official OCR (books) by word-set F1",
+ "source_file": "18.pdf",
+ "kind": "book",
+ "ingested": "2026-12-01"
+}

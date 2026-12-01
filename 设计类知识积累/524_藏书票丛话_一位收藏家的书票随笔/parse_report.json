@@ -1,0 +1,16 @@
+{
+ "seq": 524,
+ "title": "Ex Libris: Essays of a Collector",
+ "title_cn": "藏书票丛话：一位收藏家的书票随笔",
+ "authors": "Charles Dexter Allen（查尔斯·德克斯特·艾伦）（活跃于 19 世纪后半叶）",
+ "source": "Internet Archive 公有领域扫描本，1896｜https://archive.org/details/exlibrisessaysa02allegoog",
+ "pages": 249,
+ "chars": 282233,
+ "chars_per_page": 1133,
+ "ocr_f1": 0.95,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer (papers) / IA official OCR (books) by word-set F1",
+ "source_file": "20.pdf",
+ "kind": "book",
+ "ingested": "2026-12-01"
+}

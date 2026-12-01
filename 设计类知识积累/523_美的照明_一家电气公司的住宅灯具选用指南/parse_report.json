@@ -1,0 +1,16 @@
+{
+ "seq": 523,
+ "title": "Beautiful Lighting",
+ "title_cn": "美的照明：一家电气公司的住宅灯具选用指南",
+ "authors": "E.R. Beers Electric Co.（E. R. 比尔斯电气公司）（20 世纪上半叶活跃于宾夕法尼亚州）",
+ "source": "Internet Archive 公有领域扫描本，1941｜https://archive.org/details/beautifullightin00erbe_0",
+ "pages": 90,
+ "chars": 85307,
+ "chars_per_page": 948,
+ "ocr_f1": 0.815,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer (papers) / IA official OCR (books) by word-set F1",
+ "source_file": "19.pdf",
+ "kind": "book",
+ "ingested": "2026-12-01"
+}
