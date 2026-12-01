@@ -1,0 +1,16 @@
+{
+ "seq": 518,
+ "title": "Simple Jewellery: A Practical Handbook Dealing with Certain Elementary Methods of Design and Construction",
+ "title_cn": "简明珠宝：以线材单元生长出设计的入门手册",
+ "authors": "R. Ll. B. 拉思伯恩（Richard Llewelyn Benson Rathbone，活跃于 20 世纪初）",
+ "source": "Internet Archive 公有领域扫描本，1914 年第二次印刷（初版 1909）｜来源 URL：https://archive.org/details/simplejewelleryp00rath",
+ "pages": 332,
+ "chars": 372831,
+ "chars_per_page": 1123,
+ "ocr_f1": 0.948,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer (papers) / IA official OCR (books) by word-set F1",
+ "source_file": "14.pdf",
+ "kind": "book",
+ "ingested": "2026-12-01"
+}

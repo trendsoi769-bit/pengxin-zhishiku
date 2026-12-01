@@ -1,0 +1,16 @@
+{
+ "seq": 519,
+ "title": "Four Hundred Years of Children's Costume from the Great Masters, 1400-1800",
+ "title_cn": "儿童服饰四百年：从名画考据童装与戏装图式",
+ "authors": "珀西·麦克夸德（Percy Macquoid，1852—1925）",
+ "source": "Internet Archive 公有领域扫描本，1925 年重印（初版 1923）｜来源 URL：https://archive.org/details/fourhundredyears00macq",
+ "pages": 174,
+ "chars": 96877,
+ "chars_per_page": 557,
+ "ocr_f1": 0.865,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer (papers) / IA official OCR (books) by word-set F1",
+ "source_file": "15.pdf",
+ "kind": "book",
+ "ingested": "2026-12-01"
+}

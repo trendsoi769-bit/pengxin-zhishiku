@@ -1,0 +1,16 @@
+{
+ "seq": 520,
+ "title": "Costume & Fashion: Volume Two, Senlac to Bosworth 1066-1485",
+ "title_cn": "服饰与时尚第二卷：森拉克到博斯沃思的中世纪断代图志",
+ "authors": "赫伯特·诺里斯（Herbert Norris，1880—1950）",
+ "source": "Internet Archive 公有领域扫描本，1927｜来源 URL：https://archive.org/details/costumefashio02norr",
+ "pages": 574,
+ "chars": 1083876,
+ "chars_per_page": 1888,
+ "ocr_f1": 0.888,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer (papers) / IA official OCR (books) by word-set F1",
+ "source_file": "16.pdf",
+ "kind": "book",
+ "ingested": "2026-12-01"
+}

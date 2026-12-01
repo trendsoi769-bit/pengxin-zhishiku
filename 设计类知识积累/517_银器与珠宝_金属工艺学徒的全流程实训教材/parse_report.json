@@ -1,0 +1,16 @@
+{
+ "seq": 517,
+ "title": "Silverwork and Jewellery: A Text-Book for Students and Workers in Metal",
+ "title_cn": "银器与珠宝：金属工艺学徒的全流程实训教材",
+ "authors": "亨利·威尔逊（Henry Wilson，1864—1934）",
+ "source": "Internet Archive 公有领域扫描本，1912 年第二版（初版 1903）｜来源 URL：https://archive.org/details/silverworkjewell00wils",
+ "pages": 538,
+ "chars": 396928,
+ "chars_per_page": 738,
+ "ocr_f1": 0.933,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer (papers) / IA official OCR (books) by word-set F1",
+ "source_file": "13.pdf",
+ "kind": "book",
+ "ingested": "2026-12-01"
+}
