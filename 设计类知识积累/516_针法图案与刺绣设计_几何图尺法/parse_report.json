@@ -1,0 +1,16 @@
+{
+ "seq": 516,
+ "title": "Stitch Patterns & Design for Embroidery",
+ "title_cn": "针法图案与刺绣设计：几何图尺法",
+ "authors": "Anne Brandon-Jones（安妮·布兰登-琼斯，活跃于1920年代，另有《简明刺绣针法图案》）",
+ "source": "Internet Archive 公有领域扫描本，1929｜https://archive.org/details/stitchpatterns00bran",
+ "pages": 56,
+ "chars": 44709,
+ "chars_per_page": 798,
+ "ocr_f1": 0.935,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer (papers) / IA official OCR (books) by word-set F1",
+ "source_file": "12.pdf",
+ "kind": "book",
+ "ingested": "2026-12-01"
+}

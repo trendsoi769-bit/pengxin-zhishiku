@@ -1,0 +1,16 @@
+{
+ "seq": 515,
+ "title": "Cane Basket Work: A Practical Manual on Weaving Useful and Fancy Baskets",
+ "title_cn": "藤篮工艺实用手册：从篮底到篮口",
+ "authors": "Annie Firth（安妮·弗斯，活跃于1890—1900年代，伦敦斯特里汉姆）",
+ "source": "Internet Archive 公有领域扫描本，1901｜https://archive.org/details/canebasketworka00firtgoog",
+ "pages": 145,
+ "chars": 152052,
+ "chars_per_page": 1049,
+ "ocr_f1": 0.743,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer (papers) / IA official OCR (books) by word-set F1",
+ "source_file": "11.pdf",
+ "kind": "book",
+ "ingested": "2026-12-01"
+}

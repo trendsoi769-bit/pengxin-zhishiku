@@ -1,0 +1,16 @@
+{
+ "seq": 514,
+ "title": "The History and Principles of Weaving by Hand and by Power",
+ "title_cn": "织造的历史与原理：从手织机到动力织机",
+ "authors": "Alfred Barlow（阿尔弗雷德·巴洛，活跃于1870年代，工程期刊《Engineering》撰稿人）",
+ "source": "Internet Archive 公有领域扫描本，1878｜https://archive.org/details/historyandprinc00barlgoog",
+ "pages": 467,
+ "chars": 890728,
+ "chars_per_page": 1907,
+ "ocr_f1": 0.926,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer (papers) / IA official OCR (books) by word-set F1",
+ "source_file": "10.pdf",
+ "kind": "book",
+ "ingested": "2026-12-01"
+}
