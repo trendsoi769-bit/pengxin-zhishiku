@@ -14,11 +14,11 @@
 
 | 分类 | 序号 | 数量 |
 |---|---|---|
-| 设计经典著作（19 世纪—20 世纪初，公有领域） | 01—04、08—10、12—17、32—38、60—61、81—84、97—104、117—124、141—144、445—456、465—504 | 98 |
+| 设计经典著作（19 世纪—20 世纪初，公有领域） | 01—04、08—10、12—17、32—38、60—61、81—84、97—104、117—124、141—144、445—456、465—524 | 118 |
 | 设计史与设计研究论文（开放获取） | 05—07、11、18—31、39—59、62—80、85—96、105—116、125—140、145—204、205—224、225—244、245—264、265—284、285—304、305—324、325—344、345—364、365—384、385—404、405—424、425—444、457—464 | 406 |
-| **合计** | 01—504 | **504** |
+| **合计** | 01—524 | **524** |
 
-- 已有 PDF 源文件的条目：**499 / 504**（除 04、35、39—41 外全部齐备；04 卢斯《装饰与罪恶》因现代译本版权不收录 PDF，35《两条道路》取得扫描件仅 21 页且缺正文、待换源，39—41 为 2025 年新刊论文）；01、02、08—10、32、34、36—38 的公有领域扫描本已于 2026-11-08 补入 original.pdf，其余早期条目以「全文文本 + 分章正文」形式留存，与 PDF 版并行
+- 已有 PDF 源文件的条目：**519 / 524**（除 04、35、39—41 外全部齐备；04 卢斯《装饰与罪恶》因现代译本版权不收录 PDF，35《两条道路》取得扫描件仅 21 页且缺正文、待换源，39—41 为 2025 年新刊论文）；01、02、08—10、32、34、36—38 的公有领域扫描本已于 2026-11-08 补入 original.pdf，其余早期条目以「全文文本 + 分章正文」形式留存，与 PDF 版并行
 
 ## 二、文献清单（按序号）
 
@@ -528,6 +528,26 @@
 | 502 | 旧家具之书：从旧橡木到帝国式的鉴藏指南 | The Old Furniture Book | N.哈德森·摩尔 | Internet Archive 公有领域扫描本，1903｜来源 URL：https://archive.org/details/oldfurniturebook0000nhud_e8u6 | ✅ | ✅ |
 | 503 | 服饰之史：从埃及到裁剪纸样的服装结构史 | A History of Costume | 卡尔·克勒原著，艾玛·冯·西哈尔特编订 | Internet Archive 公有领域扫描本，1928（克勒原著约成于 1870 年代前）｜来源 URL：https://archive.org/details/historyofcost00khle | ✅ | ✅ |
 | 504 | 装饰字母谱：自古至今的书写图版与罗马字母解析 | The Book of Ornamental Alphabets, Ancient and Modern, from the Eighth to the Nineteenth Century; with Numerals | 弗里曼·盖奇·德拉莫特 | Internet Archive 公有领域扫描本，1859（第二版）｜来源 URL：https://archive.org/details/bookornamentala00delagoog | ✅ | ✅ |
+| 505 | 戏剧的艺术：克雷论剧场统一与超级傀儡 | ON THE ART OF THE THEATRE | Edward Gordon Craig | Internet Archive 公有领域扫描本，1925（初版 1911）｜https://archive.org/details/onartoftheatre00crai_0 | ✅ | ✅ |
+| 506 | 剧院建造论：小剧场舞台的规划与设备 | ON BUILDING A THEATRE: STAGE CONSTRUCTION AND EQUIPMENT FOR SMALL THEATRES, SCHOOLS AND COMMUNITY BUILDINGS | Irving Pichel | Internet Archive 公有领域扫描本，1920｜https://archive.org/details/onbuildingathea00pichgoog | ✅ | ✅ |
+| 507 | 便士玩具之书：克雷的木玩具诗画集 | Gordon Craig's BOOK OF PENNY TOYS | Edward Gordon Craig | Internet Archive 公有领域扫描本，1899｜https://archive.org/details/gordoncraigsbook00crai | ✅ | ✅ |
+| 508 | 海报的艺术：起源、演变与目的 | THE ART OF THE POSTER: ITS ORIGIN, EVOLUTION & PURPOSE | E. McKnight Kauffer | Internet Archive 公有领域扫描本，1924｜https://archive.org/details/artofposteritsor0000emck | ✅ | ✅ |
+| 509 | 虚构与象征生物：英国纹章中的神异造像图志 | Fictitious & Symbolic Creatures in Art, with Special Reference to Their Use in British Heraldry | John Vinycomb | Internet Archive 公有领域扫描本，1906｜https://archive.org/details/fictitioussymbo00vinygoog | ✅ | ✅ |
+| 510 | 纹章古今：从盾牌到王家纹章的纹章学全编 | Heraldry: Ancient and Modern (Including Boutell's Heraldry, Edited and Revised, with Additions) | Samuel T. Aveling | Internet Archive 公有领域扫描本，1891｜https://archive.org/details/heraldryancientm0000stav | ✅ | ✅ |
+| 511 | 纹章解说：合法取得与正确使用纹章的指南 | Heraldry Explained | Arthur Charles Fox-Davies | Internet Archive 公有领域扫描本，1907｜https://archive.org/details/heraldryexplaine00foxd | ✅ | ✅ |
+| 512 | 锤揲金属工艺：面向学校与业余者的薄板课程 | Repoussé Metalwork: A Scheme of Sheet Metalwork for Schools and Amateurs | Arthur Cawdron Horth | Internet Archive 公有领域扫描本，1905｜https://archive.org/details/repoussmetalwork00hort | ✅ | ✅ |
+| 513 | 刺绣的艺术：针法体系与设计要义 | Art in Needlework: A Book About Embroidery | Lewis F. Day与 Mary Buckle | Internet Archive 公有领域扫描本，1900｜https://archive.org/details/artinneedleworkb0000lewi | ✅ | ✅ |
+| 514 | 织造的历史与原理：从手织机到动力织机 | The History and Principles of Weaving by Hand and by Power | Alfred Barlow | Internet Archive 公有领域扫描本，1878｜https://archive.org/details/historyandprinc00barlgoog | ✅ | ✅ |
+| 515 | 藤篮工艺实用手册：从篮底到篮口 | Cane Basket Work: A Practical Manual on Weaving Useful and Fancy Baskets | Annie Firth | Internet Archive 公有领域扫描本，1901｜https://archive.org/details/canebasketworka00firtgoog | ✅ | ✅ |
+| 516 | 针法图案与刺绣设计：几何图尺法 | Stitch Patterns & Design for Embroidery | Anne Brandon-Jones | Internet Archive 公有领域扫描本，1929｜https://archive.org/details/stitchpatterns00bran | ✅ | ✅ |
+| 517 | 银器与珠宝：金属工艺学徒的全流程实训教材 | Silverwork and Jewellery: A Text-Book for Students and Workers in Metal | 亨利·威尔逊 | Internet Archive 公有领域扫描本，1912 年第二版（初版 1903）｜来源 URL：https://archive.org/details/silverworkjewell00wils | ✅ | ✅ |
+| 518 | 简明珠宝：以线材单元生长出设计的入门手册 | Simple Jewellery: A Practical Handbook Dealing with Certain Elementary Methods of Design and Construction | R. Ll. B. 拉思伯恩 | Internet Archive 公有领域扫描本，1914 年第二次印刷（初版 1909）｜来源 URL：https://archive.org/details/simplejewelleryp00rath | ✅ | ✅ |
+| 519 | 儿童服饰四百年：从名画考据童装与戏装图式 | Four Hundred Years of Children's Costume from the Great Masters, 1400-1800 | 珀西·麦克夸德 | Internet Archive 公有领域扫描本，1925 年重印（初版 1923）｜来源 URL：https://archive.org/details/fourhundredyears00macq | ✅ | ✅ |
+| 520 | 服饰与时尚第二卷：森拉克到博斯沃思的中世纪断代图志 | Costume & Fashion: Volume Two, Senlac to Bosworth 1066-1485 | 赫伯特·诺里斯 | Internet Archive 公有领域扫描本，1927｜来源 URL：https://archive.org/details/costumefashio02norr | ✅ | ✅ |
+| 521 | 摄影的故事：从日光绘画到照相艺术的发明史 | The Story of Photography | Alfred T. Story | Internet Archive 公有领域扫描本，1904｜https://archive.org/details/storyofphotograp0000alfr | ✅ | ✅ |
+| 522 | 艺术摄影入门：纯摄影的理论与技法问答 | The ABC of Artistic Photography in Theory and Practice | A. J. Anderson | Internet Archive 公有领域扫描本，1917（1910 年初版，本书为第三版）｜https://archive.org/details/cihm_97151 | ✅ | ✅ |
+| 523 | 美的照明：一家电气公司的住宅灯具选用指南 | Beautiful Lighting | E.R. Beers Electric Co. | Internet Archive 公有领域扫描本，1941｜https://archive.org/details/beautifullightin00erbe_0 | ✅ | ✅ |
+| 524 | 藏书票丛话：一位收藏家的书票随笔 | Ex Libris: Essays of a Collector | Charles Dexter Allen | Internet Archive 公有领域扫描本，1896｜https://archive.org/details/exlibrisessaysa02allegoog | ✅ | ✅ |
 
 ## 三、待补与后续
 
@@ -568,3 +588,4 @@
 | 2026-11-28 | 20 项 | 第二十二轮流水线（445—464）：8 篇 International Journal of Design 开放获取论文＋12 部 Internet Archive 公有领域典籍，主题成组——A 装饰与图案设计经典 4 部（迈耶《装饰手册》、戴《纹样及其应用》、莫里斯《印刷的技艺》、哈密尔顿《绘画基础分科教程》）；B 住宅·家具·建筑经典 4 部（莫斯《日本住宅及其周边》、斯波福德《家具上的艺术装饰》、谢拉顿《橱柜匠与家具师制图册》附录卷、韦尔《美国柱式教程》下卷）；C 绘画·色彩·园林与制图传统 4 部（罗斯金《现代画家》一、二卷合卷、杰基尔《花园配色方案》、《园林设计随笔》（1772）、《透视绘画艺术》）；D 体验·共识·情感与社交情境 4 篇（宠物犬行为特质提升车内互动情感体验、零售环境顾客体验整体框架、认知结构模型获取消费者共识、SnowGlobe 社会联结支持设计）；E 情境·产业·灵感资源与设计模拟 4 篇（捕捉场景意图与偏好的交互智能、实时 3D 游戏引擎的计算机模拟用户场景、灯具设计师眼中的供应商网站、英格兰西北部设计驱动户外贸易的路径依赖基础）。全程使用 MinerU API v4 云端 VLM 高精度解析（model_version=vlm、is_ocr=true，强制 OCR）；超 200 页扫描本按 ≤195 页分卷提交后合并，20/20 全部成功；词集 F1 互校：论文对 PDF 文本层、典籍对 IA 官方 OCR；引文逐字回查通过；入库前自检通过（464 目录无缺号、四件齐备、11 章节完整） |
 | 2026-11-29 | 20 项 | 第二十五轮流水线（465—484）：20 部 Internet Archive 公有领域设计/装饰/建筑/工艺/美学典籍，主题成组——A 装饰纹样与图案理论 4 部（克雷恩《装饰书籍插画》、罗斯金《费索莱法则》、克雷恩《装饰艺术的主张》、费舍尔《金属珐琅工艺》）；B 建筑理论与建筑史 4 部（罗斯金《建筑与绘画讲座》、钱伯斯《民用建筑装饰论》、哈姆林《建筑史教程》、塔尔梅奇《美国建筑故事》）；C 园林·室内·工艺 4 部（伍德与伯班克《室内装饰的艺术》、布洛姆菲尔德《英国的规则式花园》、雷普顿《景观造园的艺术》、赖特《漫画的艺术》）；D 工艺技术·印刷·蚀刻 4 部（哈默顿《蚀刻与蚀刻家》、普洛默《英语印刷简史》、罗杰斯《木雕艺术》、罗斯金《永恒的欢乐》）；E 美学·色彩·服饰·建筑诗学 4 部（桑塔亚那《美感论》、艾伦《花卉的色彩》、莱斯特《历代服饰》、拉特《建筑的诗学》）。全程使用 MinerU API v4 云端 VLM 高精度解析（model_version=vlm、is_ocr=true，强制 OCR）；超 200 页扫描本按 ≤190 页分卷提交后合并，38 个分卷全部成功（20/20）；词集 F1 互校典籍对 IA 官方 OCR，均值 0.919；引文逐字回查通过；入库前自检通过（484 目录无缺号、四件齐备、11 章节完整） |
 | 2026-11-30 | 20 项 | 第二十六轮流水线（485—504）：20 部 Internet Archive 公有领域设计/装饰/工艺/收藏典籍，主题成组——A 陶瓷·珐琅·锡器收藏经典 4 部（海登《旧瓷闲话》、穆尔《旧瓷之书》、兰道《珐琅与珐琅工艺》、马塞《旧锡器闲话》）；B 珠宝·金属工艺·埃及装饰 4 部（达文波特《珠宝》、伯吉斯《旧铜器与黄铜闲话》、皮特里《埃及装饰艺术》、奥基《旧银器与旧谢菲尔德镀银器》）；C 纺织·蕾丝·织造·印度工艺 4 部（达文波特《英国刺绣书籍装帧》、洛斯《旧蕾丝与针线闲话》、托德《手工织布》、伯德伍德《印度工业艺术》）；D 版画·插画·日本浮世绘 4 部（彭内尔《现代插画》、林顿《木刻大师》、弗莱彻《木版印刷》、比尼恩《日本彩色版画》）；E 家居·家具·服饰·字母装饰 4 部（瓦尼《我们的家居及其装饰》、穆尔《旧家具之书》、克勒《服饰史》、德拉莫特《古今装饰字母》）。全程使用 MinerU API v4 云端 VLM 高精度解析（model_version=vlm、is_ocr=true，强制 OCR）；超 200 页扫描本按 ≤190 页分卷提交后合并，43 个分卷全部成功（20/20）；词集 F1 互校典籍对 IA 官方 OCR，均值 0.830（低分项为图版密集书，RapidOCR 抽页复核确认内容完整）；引文逐字回查通过；入库前自检通过（504 目录无缺号、四件齐备、11 章节完整） |
+| 2026-12-01 | 20 项 | 第二十七轮流水线（505—524）：20 部 Internet Archive 公有领域设计典籍，主题成组——A 舞台与戏剧设计 4 部（克雷《戏剧的艺术》、皮切尔《剧院建造》、克雷《便士玩具书》、考弗《海报的艺术》）；B 纹章与象征 4 部（温康姆《艺术中的虚构与象征生物》、阿夫林《纹章古今》、福克斯-戴维斯《纹章解说》、霍思《浮雕金属工艺》）；C 刺绣与织造 4 部（戴&巴克尔《刺绣艺术》、巴洛《手工与动力织造史》、弗思《藤篮工艺》、布兰登-琼斯《刺绣针法图案与设计》）；D 珠宝与服饰 4 部（威尔逊《银器与珠宝教材》、拉斯伯恩《简明珠宝手册》、麦夸伊德《儿童服饰四百年》、诺里斯《服饰与时尚·卷二》）；E 摄影·照明·藏书票 4 部（斯托里《摄影的故事》、安德森《艺术摄影ABC》、比尔斯《美丽照明》、艾伦《藏书票：收藏家随笔》）。全程使用 MinerU API v4 云端 VLM 高精度解析（model_version=vlm、is_ocr=true，强制 OCR）；超 200 页扫描本按 ≤190 页分卷提交后合并，37 个分卷全部成功（20/20）；词集 F1 互校典籍对 IA 官方 OCR，均值 0.890；引文逐字回查通过；入库前自检通过（524 目录无缺号、四件齐备、11 章节完整） |
