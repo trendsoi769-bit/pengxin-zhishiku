@@ -1,0 +1,16 @@
+{
+ "seq": 512,
+ "title": "Repoussé Metalwork: A Scheme of Sheet Metalwork for Schools and Amateurs",
+ "title_cn": "锤揲金属工艺：面向学校与业余者的薄板课程",
+ "authors": "Arthur Cawdron Horth（阿瑟·考德伦·霍思）（1874— ，格林尼治罗安学校工艺科主任、伦敦郡议会夜校金属工艺讲师）",
+ "source": "Internet Archive 公有领域扫描本，1905｜https://archive.org/details/repoussmetalwork00hort",
+ "pages": 156,
+ "chars": 96438,
+ "chars_per_page": 618,
+ "ocr_f1": 0.902,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer (papers) / IA official OCR (books) by word-set F1",
+ "source_file": "08.pdf",
+ "kind": "book",
+ "ingested": "2026-12-01"
+}

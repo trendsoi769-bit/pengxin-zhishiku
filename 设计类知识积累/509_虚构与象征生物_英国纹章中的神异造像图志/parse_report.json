@@ -1,0 +1,16 @@
+{
+ "seq": 509,
+ "title": "Fictitious & Symbolic Creatures in Art, with Special Reference to Their Use in British Heraldry",
+ "title_cn": "虚构与象征生物：英国纹章中的神异造像图志",
+ "authors": "John Vinycomb（约翰·维尼科姆）（活跃于19世纪末至20世纪初，爱尔兰皇家学会与爱尔兰古物学会会员）",
+ "source": "Internet Archive 公有领域扫描本，1906｜https://archive.org/details/fictitioussymbo00vinygoog",
+ "pages": 301,
+ "chars": 322923,
+ "chars_per_page": 1073,
+ "ocr_f1": 0.926,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer (papers) / IA official OCR (books) by word-set F1",
+ "source_file": "05.pdf",
+ "kind": "book",
+ "ingested": "2026-12-01"
+}

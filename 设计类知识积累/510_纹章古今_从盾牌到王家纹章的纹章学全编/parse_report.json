@@ -1,0 +1,16 @@
+{
+ "seq": 510,
+ "title": "Heraldry: Ancient and Modern (Including Boutell's Heraldry, Edited and Revised, with Additions)",
+ "title_cn": "纹章古今：从盾牌到王家纹章的纹章学全编",
+ "authors": "Samuel T. Aveling（撒缪尔·T·阿夫林）（活跃于19世纪后半叶，罗切斯特）",
+ "source": "Internet Archive 公有领域扫描本，1891｜https://archive.org/details/heraldryancientm0000stav",
+ "pages": 456,
+ "chars": 566913,
+ "chars_per_page": 1243,
+ "ocr_f1": 0.919,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer (papers) / IA official OCR (books) by word-set F1",
+ "source_file": "06.pdf",
+ "kind": "book",
+ "ingested": "2026-12-01"
+}

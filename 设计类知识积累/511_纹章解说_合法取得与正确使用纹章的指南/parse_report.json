@@ -1,0 +1,16 @@
+{
+ "seq": 511,
+ "title": "Heraldry Explained",
+ "title_cn": "纹章解说：合法取得与正确使用纹章的指南",
+ "authors": "Arthur Charles Fox-Davies（阿瑟·查尔斯·福克斯-戴维斯）（1871—1928，林肯律师学院出庭律师）",
+ "source": "Internet Archive 公有领域扫描本，1907｜https://archive.org/details/heraldryexplaine00foxd",
+ "pages": 164,
+ "chars": 169438,
+ "chars_per_page": 1033,
+ "ocr_f1": 0.947,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer (papers) / IA official OCR (books) by word-set F1",
+ "source_file": "07.pdf",
+ "kind": "book",
+ "ingested": "2026-12-01"
+}
