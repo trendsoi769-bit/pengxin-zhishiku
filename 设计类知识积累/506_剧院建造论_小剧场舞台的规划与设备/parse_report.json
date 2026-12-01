@@ -1,0 +1,16 @@
+{
+ "seq": 506,
+ "title": "ON BUILDING A THEATRE: STAGE CONSTRUCTION AND EQUIPMENT FOR SMALL THEATRES, SCHOOLS AND COMMUNITY BUILDINGS",
+ "title_cn": "剧院建造论：小剧场舞台的规划与设备",
+ "authors": "Irving Pichel（欧文·皮切尔）（活跃期 20 世纪初）",
+ "source": "Internet Archive 公有领域扫描本，1920｜https://archive.org/details/onbuildingathea00pichgoog",
+ "pages": 189,
+ "chars": 128225,
+ "chars_per_page": 678,
+ "ocr_f1": 0.927,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer (papers) / IA official OCR (books) by word-set F1",
+ "source_file": "02.pdf",
+ "kind": "book",
+ "ingested": "2026-12-01"
+}

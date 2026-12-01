@@ -1,0 +1,16 @@
+{
+ "seq": 507,
+ "title": "Gordon Craig's BOOK OF PENNY TOYS",
+ "title_cn": "便士玩具之书：克雷的木玩具诗画集",
+ "authors": "Edward Gordon Craig（爱德华·戈登·克雷）（1872—1966）",
+ "source": "Internet Archive 公有领域扫描本，1899｜https://archive.org/details/gordoncraigsbook00crai",
+ "pages": 54,
+ "chars": 8243,
+ "chars_per_page": 153,
+ "ocr_f1": 0.577,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer (papers) / IA official OCR (books) by word-set F1",
+ "source_file": "03.pdf",
+ "kind": "book",
+ "ingested": "2026-12-01"
+}

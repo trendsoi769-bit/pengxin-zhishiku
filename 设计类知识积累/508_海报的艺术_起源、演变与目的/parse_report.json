@@ -1,0 +1,16 @@
+{
+ "seq": 508,
+ "title": "THE ART OF THE POSTER: ITS ORIGIN, EVOLUTION & PURPOSE",
+ "title_cn": "海报的艺术：起源、演变与目的",
+ "authors": "E. McKnight Kauffer（E·麦克奈特·考弗）（活跃期 20 世纪前期）",
+ "source": "Internet Archive 公有领域扫描本，1924｜https://archive.org/details/artofposteritsor0000emck",
+ "pages": 302,
+ "chars": 146477,
+ "chars_per_page": 485,
+ "ocr_f1": 0.811,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer (papers) / IA official OCR (books) by word-set F1",
+ "source_file": "04.pdf",
+ "kind": "book",
+ "ingested": "2026-12-01"
+}

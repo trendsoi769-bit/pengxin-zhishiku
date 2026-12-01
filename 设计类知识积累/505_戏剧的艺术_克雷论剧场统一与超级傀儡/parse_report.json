@@ -1,0 +1,16 @@
+{
+ "seq": 505,
+ "title": "ON THE ART OF THE THEATRE",
+ "title_cn": "戏剧的艺术：克雷论剧场统一与超级傀儡",
+ "authors": "Edward Gordon Craig（爱德华·戈登·克雷）（1872—1966）",
+ "source": "Internet Archive 公有领域扫描本，1925（初版 1911）｜https://archive.org/details/onartoftheatre00crai_0",
+ "pages": 392,
+ "chars": 429040,
+ "chars_per_page": 1094,
+ "ocr_f1": 0.957,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs PyMuPDF text layer (papers) / IA official OCR (books) by word-set F1",
+ "source_file": "01.pdf",
+ "kind": "book",
+ "ingested": "2026-12-01"
+}
