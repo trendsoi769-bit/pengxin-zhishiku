@@ -1,0 +1,16 @@
+{
+ "seq": 553,
+ "title": "Robert Adam & his brothers : their lives, work & influence on English architecture, decoration and landscape",
+ "title_cn": "罗伯特·亚当兄弟：生平、作品及其对英国建筑、装饰与景观的影响",
+ "authors": "斯沃布里克（John Swarbrick，1879—，英国建筑史家）",
+ "source": "Internet Archive 公有领域扫描本，1915｜https://archive.org/details/robertadamhisbr00swar",
+ "pages": 384,
+ "chars": 460745,
+ "chars_per_page": 1200,
+ "ocr_f1": 0.898,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs IA official OCR by word-set F1",
+ "source_file": "19.pdf",
+ "kind": "book",
+ "ingested": "2026-12-04"
+}

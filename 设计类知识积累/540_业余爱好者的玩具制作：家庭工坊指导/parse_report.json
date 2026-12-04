@@ -1,0 +1,16 @@
+{
+ "seq": 540,
+ "title": "Toy making for amateurs : being instructions for the home workshop",
+ "title_cn": "业余爱好者的玩具制作：家庭工坊指导",
+ "authors": "卢金（James Lukin，19世纪末英国玩具制作著作家）",
+ "source": "Internet Archive 公有领域扫描本，1889｜https://archive.org/details/toymakingforamat00luki",
+ "pages": 306,
+ "chars": 621165,
+ "chars_per_page": 2030,
+ "ocr_f1": 0.906,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs IA official OCR by word-set F1",
+ "source_file": "06.pdf",
+ "kind": "book",
+ "ingested": "2026-12-04"
+}

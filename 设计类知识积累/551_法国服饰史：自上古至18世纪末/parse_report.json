@@ -1,0 +1,16 @@
+{
+ "seq": 551,
+ "title": "Histoire du costume en France depuis les temps les plus reculés jusqu'à la fin du XVIIIe siècle",
+ "title_cn": "法国服饰史：自上古至18世纪末",
+ "authors": "基谢拉（J. E. J. Quicherat，1814—1882，法国考古学家与服饰史家）",
+ "source": "Internet Archive 公有领域扫描本，1877｜https://archive.org/details/histoireducostu00goog",
+ "pages": 702,
+ "chars": 1317450,
+ "chars_per_page": 1877,
+ "ocr_f1": 0.855,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs IA official OCR by word-set F1",
+ "source_file": "17.pdf",
+ "kind": "book",
+ "ingested": "2026-12-04"
+}

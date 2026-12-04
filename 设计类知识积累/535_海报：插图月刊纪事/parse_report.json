@@ -1,0 +1,16 @@
+{
+ "seq": 535,
+ "title": "The poster : an illustrated monthly chronicle",
+ "title_cn": "海报：插图月刊纪事",
+ "authors": "麦克利（Hugh MacLeay，编）（生平不详，活跃于19世纪末伦敦）",
+ "source": "Internet Archive 公有领域扫描本，1898｜https://archive.org/details/posterillustrate5262unse",
+ "pages": 230,
+ "chars": 408102,
+ "chars_per_page": 1774,
+ "ocr_f1": 0.901,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs IA official OCR by word-set F1",
+ "source_file": "01.pdf",
+ "kind": "book",
+ "ingested": "2026-12-04"
+}

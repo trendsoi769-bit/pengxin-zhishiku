@@ -1,0 +1,16 @@
+{
+ "seq": 536,
+ "title": "The whole art of marbling as applied to paper, bookedges, etc.",
+ "title_cn": "大理石纹饰大全：纸张、书口及装帧上的应用",
+ "authors": "伍尔诺（C. W. Woolnough）与贝尔（George Bell）（生平不详，19世纪末英国装帧工匠）",
+ "source": "Internet Archive 公有领域扫描本，1881｜https://archive.org/details/wholeartofmarbli00wool",
+ "pages": 172,
+ "chars": 105698,
+ "chars_per_page": 615,
+ "ocr_f1": 0.934,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs IA official OCR by word-set F1",
+ "source_file": "02.pdf",
+ "kind": "book",
+ "ingested": "2026-12-04"
+}

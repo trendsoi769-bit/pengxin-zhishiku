@@ -1,0 +1,16 @@
+{
+ "seq": 537,
+ "title": "Art metalwork with inexpensive equipment",
+ "title_cn": "低成本设备下的金属工艺",
+ "authors": "佩恩（Arthur F. Payne，布拉德利理工学院手工艺术前副教授，题名页署名）",
+ "source": "Internet Archive 公有领域扫描本，1929｜https://archive.org/details/artmetalworkwith0000unse",
+ "pages": 184,
+ "chars": 231941,
+ "chars_per_page": 1261,
+ "ocr_f1": 0.888,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs IA official OCR by word-set F1",
+ "source_file": "03.pdf",
+ "kind": "book",
+ "ingested": "2026-12-04"
+}

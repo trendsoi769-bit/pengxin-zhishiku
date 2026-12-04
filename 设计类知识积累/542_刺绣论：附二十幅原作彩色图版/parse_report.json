@@ -1,0 +1,16 @@
+{
+ "seq": 542,
+ "title": "A treatise on embroidery; with twenty color illustrations from original models",
+ "title_cn": "刺绣论：附二十幅原作彩色图版",
+ "authors": "赫明韦丝绸公司（Heminway, M., & Sons Silk Co.，美国纺织企业，19世纪末）",
+ "source": "Internet Archive 公有领域扫描本，1907｜https://archive.org/details/treatiseonembroi00hemi",
+ "pages": 156,
+ "chars": 173680,
+ "chars_per_page": 1113,
+ "ocr_f1": 0.837,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs IA official OCR by word-set F1",
+ "source_file": "08.pdf",
+ "kind": "book",
+ "ingested": "2026-12-04"
+}

@@ -1,0 +1,16 @@
+{
+ "seq": 545,
+ "title": "Basketry Weaving and Design: Reed Weaving, the Use of Wood Beads, Reed and Raffia Basketry, etc.",
+ "title_cn": "篮筐编织与设计：藤条、木珠、灯芯草与拉菲亚草编织",
+ "authors": "兰（Edwin Lang，20世纪初美国手工艺著作家）",
+ "source": "Internet Archive 公有领域扫描本，1925｜https://archive.org/details/basketryweavingd0000edwi",
+ "pages": 192,
+ "chars": 127523,
+ "chars_per_page": 664,
+ "ocr_f1": 0.945,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs IA official OCR by word-set F1",
+ "source_file": "11.pdf",
+ "kind": "book",
+ "ingested": "2026-12-04"
+}
