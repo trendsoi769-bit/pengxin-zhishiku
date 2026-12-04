@@ -1,0 +1,8 @@
+# CHAPTER XI.
+
+> 来源：Project Gutenberg #12694 ｜ 解析：高精度原生文本直读 ｜ 知识元 ch26
+
+CHAPTER XI.
+
+
+EFFECTS OF THE FAILURE ON MYSELF--REMOVAL TO WATERBURY AND ANSONIA--

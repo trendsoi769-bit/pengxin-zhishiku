@@ -1,0 +1,8 @@
+# MY OLD FRIEND
+
+> 来源：Project Gutenberg #44603 ｜ 解析：高精度原生文本直读 ｜ 知识元 ch09
+
+MY OLD FRIEND
+    FREDERIC ARUP
+    I DEDICATE THIS VOLUME
+    IN MEMORY OF A HAPPY LABOUR

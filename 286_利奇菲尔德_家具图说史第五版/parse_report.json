@@ -1,0 +1,23 @@
+{
+  "book": "家具图说史（第五版）（Illustrated History of Furniture, fifth ed.）",
+  "gutenberg_id": 60369,
+  "batch": 28,
+  "index": 286,
+  "theme": "建筑与室内",
+  "requested_mode": "VLM高精度解析 + OCR强制开启",
+  "actual_mode": "born-digital原生文本高精度直读",
+  "vlm": {
+    "requested": true,
+    "executed": false,
+    "reason": "源文件为原生数字文本，无扫描图像页；本机未配置VLM文档解析接口，未对文本层做重渲染以避免失真"
+  },
+  "ocr": {
+    "requested": true,
+    "executed": false,
+    "reason": "源文件无扫描页，且本机未安装Tesseract；OCR对原生文本层无增益"
+  },
+  "integrity": "START/END标记校验通过",
+  "chapter_units": 60,
+  "characters": 576133,
+  "human_verification": "待抽检：章节锚点、核心观点、原文摘录"
+}

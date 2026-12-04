@@ -1,0 +1,7 @@
+# FRANCIS JOHN HENRY JENKINSON
+
+> 来源：Project Gutenberg #73310 ｜ 解析：高精度原生文本直读 ｜ 知识元 ch02
+
+FRANCIS JOHN HENRY JENKINSON
+
+                    IN REMEMBRANCE OF MUCH KINDNESS

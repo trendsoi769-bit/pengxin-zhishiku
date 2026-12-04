@@ -1,0 +1,12 @@
+# WORKS EXECUTED IN STAINED GLASS
+
+> 来源：Project Gutenberg #68515 ｜ 解析：高精度原生文本直读 ｜ 知识元 ch01
+
+WORKS EXECUTED IN STAINED GLASS
+
+BY T. WILLEMENT, F.S.A.
+
+
+
+
+[Illustration: DESIGNED & EXECUTED BY T. WILLEMENT, F.S.A.

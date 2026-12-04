@@ -1,0 +1,8 @@
+# CHAPTER V
+
+> 来源：Project Gutenberg #44603 ｜ 解析：高精度原生文本直读 ｜ 知识元 ch40
+
+CHAPTER V
+
+THE BIBLE-BOX, THE CRADLE, THE SPINNING-WHEEL, AND THE
+BACON-CUPBOARD

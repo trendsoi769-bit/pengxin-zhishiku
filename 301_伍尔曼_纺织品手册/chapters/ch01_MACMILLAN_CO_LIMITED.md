@@ -1,0 +1,17 @@
+# MACMILLAN & CO., LIMITED
+
+> 来源：Project Gutenberg #79838 ｜ 解析：高精度原生文本直读 ｜ 知识元 ch01
+
+MACMILLAN & CO., LIMITED
+  LONDON · BOMBAY · CALCUTTA
+  MELBOURNE
+
+  THE MACMILLAN CO. OF CANADA, LTD.
+  TORONTO
+
+[Illustration]
+
+
+
+
+  TEXTILES

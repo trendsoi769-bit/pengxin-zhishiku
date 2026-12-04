@@ -1,0 +1,8 @@
+# CHAPTER IV.
+
+> 来源：Project Gutenberg #12694 ｜ 解析：高精度原生文本直读 ｜ 知识元 ch18
+
+CHAPTER IV.
+
+
+THE BRONZE LOOKING GLASS CLOCK.--CHURCH AT BRISTOL.--PANIC OF 1837.--

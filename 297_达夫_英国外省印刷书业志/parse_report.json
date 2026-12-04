@@ -1,0 +1,23 @@
+{
+  "book": "1557年前英国外省印刷商、书商与装订商（The English Provincial Printers, Stationers and Bookbinders to 1557）",
+  "gutenberg_id": 73493,
+  "batch": 28,
+  "index": 297,
+  "theme": "印刷与书籍",
+  "requested_mode": "VLM高精度解析 + OCR强制开启",
+  "actual_mode": "born-digital原生文本高精度直读",
+  "vlm": {
+    "requested": true,
+    "executed": false,
+    "reason": "源文件为原生数字文本，无扫描图像页；本机未配置VLM文档解析接口，未对文本层做重渲染以避免失真"
+  },
+  "ocr": {
+    "requested": true,
+    "executed": false,
+    "reason": "源文件无扫描页，且本机未安装Tesseract；OCR对原生文本层无增益"
+  },
+  "integrity": "START/END标记校验通过",
+  "chapter_units": 9,
+  "characters": 254024,
+  "human_verification": "待抽检：章节锚点、核心观点、原文摘录"
+}
