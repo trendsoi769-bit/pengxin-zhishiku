@@ -1,0 +1,44 @@
+{
+ "schema": "design-history-kb/parse_report/v1",
+ "seq": 582,
+ "dir": "582_昂普尔比_纺织设计",
+ "title_zh": "纺织设计",
+ "title_original": "Textile Design",
+ "creator": "Fenwick Umpleby；American School of Correspondence",
+ "publisher": "Chicago: American School of Correspondence, 1909",
+ "year": null,
+ "subject_category": "纺织服饰",
+ "source_nature": "一手（函授教材）",
+ "provenance": "Internet Archive: textiledesignwor00amer",
+ "parse": {
+  "engine": "PyMuPDF layout-aware word-level reconstruction v6",
+  "engine_note": "词级重建（页眉页脚剔除 + block/line 归行 + y 中心聚行 + 字号对齐），非 VLM 视觉模型解析",
+  "ocr": "扫描件自带 OCR 文本层",
+  "source_md_chars": 349642,
+  "chapter_units": 80,
+  "pdf_size_mb": 17.8
+ },
+ "copyright": "Public Domain",
+ "registered": "本轮入库",
+ "analysis_report": "分析报告.md",
+ "sections": [
+  "文献信息",
+  "一句话定位",
+  "文本结构",
+  "主要内容与论证链",
+  "核心观点",
+  "知识点清单",
+  "方法",
+  "对设计实践启示",
+  "原文摘录",
+  "与库内文献的关系",
+  "局限与延伸"
+ ],
+ "analysis": {
+  "report_chars": 15365,
+  "quote_lines": 20,
+  "citation_check": "三段式（空白归一→软连字符合并→仅保留可逐字命中片段）",
+  "verification_note": true,
+  "template_sections": 11
+ }
+}

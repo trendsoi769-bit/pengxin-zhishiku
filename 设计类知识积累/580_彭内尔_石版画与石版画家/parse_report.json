@@ -1,0 +1,44 @@
+{
+ "schema": "design-history-kb/parse_report/v1",
+ "seq": 580,
+ "dir": "580_彭内尔_石版画与石版画家",
+ "title_zh": "石版画与石版画家",
+ "title_original": "Lithography and Lithographers",
+ "creator": "Elizabeth Robins Pennell（1855–1936）；Joseph Pennell（1857–1926）",
+ "publisher": "London: T. Fisher Unwin, 1915",
+ "year": null,
+ "subject_category": "印刷与书籍",
+ "source_nature": "一手（工艺史专著）",
+ "provenance": "Internet Archive: lithographylitho00penn",
+ "parse": {
+  "engine": "PyMuPDF layout-aware word-level reconstruction v6",
+  "engine_note": "词级重建（页眉页脚剔除 + block/line 归行 + y 中心聚行 + 字号对齐），非 VLM 视觉模型解析",
+  "ocr": "扫描件自带 OCR 文本层",
+  "source_md_chars": 440271,
+  "chapter_units": 237,
+  "pdf_size_mb": 20.8
+ },
+ "copyright": "Public Domain",
+ "registered": "本轮入库",
+ "analysis_report": "分析报告.md",
+ "sections": [
+  "文献信息",
+  "一句话定位",
+  "文本结构",
+  "主要内容与论证链",
+  "核心观点",
+  "知识点清单",
+  "方法",
+  "对设计实践启示",
+  "原文摘录",
+  "与库内文献的关系",
+  "局限与延伸"
+ ],
+ "analysis": {
+  "report_chars": 7623,
+  "quote_lines": 13,
+  "citation_check": "三段式（空白归一→软连字符合并→仅保留可逐字命中片段）",
+  "verification_note": true,
+  "template_sections": 11
+ }
+}

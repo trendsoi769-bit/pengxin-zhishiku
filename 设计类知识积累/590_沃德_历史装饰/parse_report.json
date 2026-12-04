@@ -1,0 +1,44 @@
+{
+ "schema": "design-history-kb/parse_report/v1",
+ "seq": 590,
+ "dir": "590_沃德_历史装饰",
+ "title_zh": "历史装饰",
+ "title_original": "Historic Ornament",
+ "creator": "James Ward（1851–1924）",
+ "publisher": "London: Chapman and Hall, 1897",
+ "year": null,
+ "subject_category": "工艺美术通论",
+ "source_nature": "一手（通史专著）",
+ "provenance": "Internet Archive（卷上，386 幅插图）",
+ "parse": {
+  "engine": "PyMuPDF layout-aware word-level reconstruction v6",
+  "engine_note": "词级重建（页眉页脚剔除 + block/line 归行 + y 中心聚行 + 字号对齐），非 VLM 视觉模型解析",
+  "ocr": "扫描件自带 OCR 文本层",
+  "source_md_chars": 362828,
+  "chapter_units": 29,
+  "pdf_size_mb": 30.2
+ },
+ "copyright": "Public Domain",
+ "registered": "本轮入库",
+ "analysis_report": "分析报告.md",
+ "sections": [
+  "文献信息",
+  "一句话定位",
+  "文本结构",
+  "主要内容与论证链",
+  "核心观点",
+  "知识点清单",
+  "方法",
+  "对设计实践启示",
+  "原文摘录",
+  "与库内文献的关系",
+  "局限与延伸"
+ ],
+ "analysis": {
+  "report_chars": 14553,
+  "quote_lines": 14,
+  "citation_check": "三段式（空白归一→软连字符合并→仅保留可逐字命中片段）",
+  "verification_note": true,
+  "template_sections": 11
+ }
+}

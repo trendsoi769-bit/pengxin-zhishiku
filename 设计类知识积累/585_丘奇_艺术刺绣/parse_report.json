@@ -1,0 +1,44 @@
+{
+ "schema": "design-history-kb/parse_report/v1",
+ "seq": 585,
+ "dir": "585_丘奇_艺术刺绣",
+ "title_zh": "艺术刺绣",
+ "title_original": "Artistic Embroidery",
+ "creator": "Ella Rodman Church（1831–）",
+ "publisher": "New York, 1888",
+ "year": null,
+ "subject_category": "纺织服饰",
+ "source_nature": "一手（教程）",
+ "provenance": "Internet Archive: artisticembroide01chur",
+ "parse": {
+  "engine": "PyMuPDF layout-aware word-level reconstruction v6",
+  "engine_note": "词级重建（页眉页脚剔除 + block/line 归行 + y 中心聚行 + 字号对齐），非 VLM 视觉模型解析",
+  "ocr": "扫描件自带 OCR 文本层",
+  "source_md_chars": 179958,
+  "chapter_units": 65,
+  "pdf_size_mb": 7.3
+ },
+ "copyright": "Public Domain",
+ "registered": "本轮入库",
+ "analysis_report": "分析报告.md",
+ "sections": [
+  "文献信息",
+  "一句话定位",
+  "文本结构",
+  "主要内容与论证链",
+  "核心观点",
+  "知识点清单",
+  "方法",
+  "对设计实践启示",
+  "原文摘录",
+  "与库内文献的关系",
+  "局限与延伸"
+ ],
+ "analysis": {
+  "report_chars": 9964,
+  "quote_lines": 7,
+  "citation_check": "三段式（空白归一→软连字符合并→仅保留可逐字命中片段）",
+  "verification_note": true,
+  "template_sections": 11
+ }
+}

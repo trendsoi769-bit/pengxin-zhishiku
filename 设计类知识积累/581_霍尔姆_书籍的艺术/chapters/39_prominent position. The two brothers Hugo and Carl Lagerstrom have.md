@@ -1,0 +1,43 @@
+# prominent position. The two brothers Hugo and Carl Lagerstrom have
+
+printed by tour different firms, an achievement which could not have
+been accomplished ten years earlier. Jff This general survey of the art of
+the book during the last decades would be incomplete if it did not mention a printing firm which, through its good typography, now occupies a
+prominent position. The two brothers Hugo and Carl Lagerstrom have
+bestowed a great deal of labour on trying to attain a higher level in printing. They learnt their trade in Germany,England,and France,andworked
+for some              in Stockholm, the other in        years—one                       Copenhagen—before
+they founded the Lagerstr5m Brothers printing firm in 1903.  They
+have also taken a prominent part in the arts and crafts movement generally. They started a paper called tht Nordisk Boktryckarkonst{^oTt\icvn
+Art of Printing), and founded two societies, one of which is the abovementioned" Michaelisgillet." Dr. IsakCollijn,adistinguishedlibrarian,
+first book Lagerstrom Brothers printedwas the third founder. M The
+was a kind of typographical prospectus. Among the eight volumes by
+August Strindberg there  is a chemical work called " Antibarbarus,"
+This book was decorated by a young artist, Artur Sjogren, who  is a
+book-decorator with a profound knowledge of old Swedish typography.
+The book was printed in a small choice edition on hand-made paper, and
+four pages are shown here (pp. 249 to 252).  Since then Lagerstrom
+Brothers have published numerous  large  and  small
+books,always for a more limited public, but  at a price       FORTAALET ELLER INGANG:
+which only slightly exceeds           EENBOOK/ALLMENNELIGHEFFTER THEPRACTICAGAMBLEELLEROCH VIJSEVXDERthe  ordinary  book-prices.                      ALBERTI,DOM/ STADZEALKINDl,VARANDESHALI, OCHAhRPTOLOMEIIPrA AHRLAR.
+Their productions  express              ""^ etahittvistochsantordsprAk
+the same ideas of compro-                             Vansom somallmeentvamarsayes;een annanDhet ArfdreenfodhOlyckan
+mise that theEnglishMcdici                                ochfore Skadanar een gladhfSr Snochden godhkommer.tlendeTher>vAl
+vard/ at man henne fOrkiumar. Effter thet
+alia Practjkor och^Prophetier/ icke alle-Society is striving for.Jff The
+nast are skrilTne aff then Helge Andes uppenbarelse/ uthan
+aff ISng HimmelenaLopp/bibliophile public in Sweden                 och andre/ hvilket een pan eendels
+alT Planeternes och andra Stiemors besk&delse/ och een part
+afr Himmelens                                                                                                          Tlckn och                                                                                                       afT Iftng Ffirfahrentieet/                                                                                 eendelsleans towards the old books,
+are uthdragne                                                                                                          och begnindade/Are                                                               minga Omstandigheeter
+stajte/ at                                                                                                                                                                                                        i varcket                                                                                                           Lycko                                                                                                           v^ dher                                                                                      forordnat                                                                                                                                            aff om                                                                                    och                                                                                   therandwould not support a real                                                                                                                             framfOre                                                                                                                              tilfaremie                                                                                                                        eUer                                                                                         och Ovader                                                                                   Vader                                                                           om/                                                                        och olycko
+undervijste/                                                                                                                       akuUe                                                                                             Budhskap                                                                medh goda tjender och sann                                                                              &tharistocratic book - business                                                                                                           altjjdhom                                                                                                  Lycko och Olycko                                                                                                   och                                                                     v^madevarda/ochsastadze
+alzmachtige                                                                                                               gode Gudh.                                                                                                       at                                                                                           och                                                                                                              troo den                                                                                                fruchta                                                                               fSrorsakaa
+tilbOrligit/on  new  lines  and  with                                                                                                                              ja                                                                                                                 OhiisteUgh Karleek                                                                                                                    och                                                                                                               ratt                                                                                     och                                                                                                              iSfi ar thet
+gladeligh                                                                                                                            sigh/                                                                                                                        och                                                                                       Pljcht                                                                                      ock sa medh                                                                                                                                    at man                                                                                        fordrar thet
+Prophetler/                                                                                                                                                eller                                                                                                               Praktiker                                                                                                                                 aliamodern aims.  Lagerstrom                                                                            anammar                                                              medh Tacksayelse
+Brothers,  however,  have               somdrom/arebadegenomkonstrljkethen H. AndanaturligetillkennaStiemokikare/giifne/jemvaloch atrandreanprinted some of the most
+beautiful  Swedish  books,
+with and without decoration  : a couple of historical
+memoirs from the time of   PAGE FROM "BONDE-PRACTICA."   INITIAL LETTER  BY LEON
+Charles XII ; a series ofsmall       WELAMSON.   PRINTED BY BRODERNA-LAQERSTROM
+24s
