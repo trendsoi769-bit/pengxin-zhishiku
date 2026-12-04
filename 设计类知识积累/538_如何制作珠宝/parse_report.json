@@ -1,0 +1,16 @@
+{
+ "seq": 538,
+ "title": "How to make jewelry",
+ "title_cn": "如何制作珠宝",
+ "authors": "奥弗顿（George S. Overton，1870—，美国金工与珠宝工艺著作家）",
+ "source": "Internet Archive 公有领域扫描本，1914｜https://archive.org/details/howtomakejewelry00over",
+ "pages": 248,
+ "chars": 398170,
+ "chars_per_page": 1606,
+ "ocr_f1": 0.956,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs IA official OCR by word-set F1",
+ "source_file": "05.pdf",
+ "kind": "book",
+ "ingested": "2026-12-04"
+}

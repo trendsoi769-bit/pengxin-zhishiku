@@ -1,0 +1,16 @@
+{
+ "seq": 547,
+ "title": "Theory of silk weaving; a treatise on the construction and weaving of textiles",
+ "title_cn": "丝绸织造理论：织物结构与织造论述",
+ "authors": "沃尔芬斯伯格（Arnold Wolfensberger，19世纪末瑞士纺织技术教育家）",
+ "source": "Internet Archive 公有领域扫描本，1896｜https://archive.org/details/theoryofsilkweav00wolf",
+ "pages": 112,
+ "chars": 53472,
+ "chars_per_page": 477,
+ "ocr_f1": 0.762,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs IA official OCR by word-set F1",
+ "source_file": "14.pdf",
+ "kind": "book",
+ "ingested": "2026-12-04"
+}

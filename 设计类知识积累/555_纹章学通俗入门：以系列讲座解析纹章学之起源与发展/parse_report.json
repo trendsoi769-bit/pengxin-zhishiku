@@ -1,0 +1,16 @@
+{
+ "seq": 555,
+ "title": "A Familiar Introduction to Heraldry: Explaining in a Series of Lectures the Origin and Development of the Science",
+ "title_cn": "纹章学通俗入门：以系列讲座解析纹章学之起源与发展",
+ "authors": "巴林顿（Archibald Barrington，19世纪英国纹章著作家）",
+ "source": "Internet Archive 公有领域扫描本，1848｜https://archive.org/details/afamiliarintrod00barrgoog",
+ "pages": 293,
+ "chars": 417477,
+ "chars_per_page": 1425,
+ "ocr_f1": 0.932,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs IA official OCR by word-set F1",
+ "source_file": "22.pdf",
+ "kind": "book",
+ "ingested": "2026-12-04"
+}

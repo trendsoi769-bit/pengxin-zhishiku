@@ -1,0 +1,16 @@
+{
+ "seq": 548,
+ "title": "The hand-book of dress-making: Including Correct Rules for Cutting Out",
+ "title_cn": "裁缝手册：含正确裁剪规则",
+ "authors": "豪厄尔（Mary J. Howell，19世纪美国家政教育著作家）",
+ "source": "Internet Archive 公有领域扫描本，1845｜https://archive.org/details/handbookdressma00howegoog",
+ "pages": 109,
+ "chars": 75539,
+ "chars_per_page": 693,
+ "ocr_f1": 0.954,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs IA official OCR by word-set F1",
+ "source_file": "15.pdf",
+ "kind": "book",
+ "ingested": "2026-12-04"
+}

@@ -8,17 +8,17 @@
 >
 > 入库原则：**先查重、再入库、一文献一目录**；PDF 与解析全文、分析报告三者同目录，便于对照复核。
 >
-> 模板统一进度：**506 / 559** 条目已具备 11 节标准模板（2026-11-13 为 85—104 补入「原文摘录」「与库内文献的关系」「局限与延伸」，80 条引文逐字回查通过；105—144 先后完成结构规范化，原「延伸与关联」改为「与库内文献的关系」、「局限与可商榷之处」独立为「局限与延伸」、「解析与来源」降为附录）；2026-11-15 重写 62—80、84 薄占位稿与 01—17、81—83 五节条目；2026-11-16 重写 18—37 共 20 个五节格式条目（含 6 部典籍 32—37）；2026-11-25 重写 42—61 共 20 个五节格式条目（含 2 部典籍 60—61），均改写为完整 11 节分析；仅 39—41 共 3 项仍为五节格式（均为 2025 年新刊论文、解析文本仅摘要，待开放全文后重写；38 号已于 2026-11-29 重写为标准 11 节）。
+> 模板统一进度：**505 / 558** 条目已具备 11 节标准模板（2026-11-13 为 85—104 补入「原文摘录」「与库内文献的关系」「局限与延伸」，80 条引文逐字回查通过；105—144 先后完成结构规范化，原「延伸与关联」改为「与库内文献的关系」、「局限与可商榷之处」独立为「局限与延伸」、「解析与来源」降为附录）；2026-11-15 重写 62—80、84 薄占位稿与 01—17、81—83 五节条目；2026-11-16 重写 18—37 共 20 个五节格式条目（含 6 部典籍 32—37）；2026-11-25 重写 42—61 共 20 个五节格式条目（含 2 部典籍 60—61），均改写为完整 11 节分析；仅 39—41 共 3 项仍为五节格式（均为 2025 年新刊论文、解析文本仅摘要，待开放全文后重写；38 号已于 2026-11-29 重写为标准 11 节）。
 
 ## 一、总览
 
 | 分类 | 序号 | 数量 |
 |---|---|---|
-| 设计经典著作（19 世纪—20 世纪初，公有领域） | 01—04、08—10、12—17、32—38、60—61、81—84、97—104、117—124、141—144、445—456、465—559 | 153 |
+| 设计经典著作（19 世纪—20 世纪初，公有领域） | 01—04、08—10、12—17、32—38、60—61、81—84、97—104、117—124、141—144、445—456、465—558 | 152 |
 | 设计史与设计研究论文（开放获取） | 05—07、11、18—31、39—59、62—80、85—96、105—116、125—140、145—204、205—224、225—244、245—264、265—284、285—304、305—324、325—344、345—364、365—384、385—404、405—424、425—444、457—464 | 406 |
-| **合计** | 01—559 | **559** |
+| **合计** | 01—558 | **558** |
 
-- 已有 PDF 源文件的条目：**544 / 559**（除 04、35、39—41 外全部齐备；04 卢斯《装饰与罪恶》因现代译本版权不收录 PDF，35《两条道路》取得扫描件仅 21 页且缺正文、待换源，39—41 为 2025 年新刊论文）；01、02、08—10、32、34、36—38 的公有领域扫描本已于 2026-11-08 补入 original.pdf，其余早期条目以「全文文本 + 分章正文」形式留存，与 PDF 版并行
+- 已有 PDF 源文件的条目：**543 / 558**（除 04、35、39—41 外全部齐备；04 卢斯《装饰与罪恶》因现代译本版权不收录 PDF，35《两条道路》取得扫描件仅 21 页且缺正文、待换源，39—41 为 2025 年新刊论文）；01、02、08—10、32、34、36—38 的公有领域扫描本已于 2026-11-08 补入 original.pdf，其余早期条目以「全文文本 + 分章正文」形式留存，与 PDF 版并行
 
 ## 二、文献清单（按序号）
 
@@ -561,28 +561,27 @@
 | 535 | 海报：插图月刊纪事 | The poster : an illustrated monthly chronicle | 麦克利（Hugh MacLeay，编）（生平不详，活跃于19世纪末伦敦） | Internet Archive 公有领域扫描本，1898—1900（IA 著录 1898）｜https://archive.org/details/posterillustrate5262unse | ✅ | ✅ |
 | 536 | 大理石纹饰大全：纸张、书口及装帧上的应用 | The whole art of marbling as applied to paper, bookedges, etc. | 伍尔诺（C. W. Woolnough）与贝尔（George Bell）（生平不详，19世纪末英国装帧工匠） | Internet Archive 公有领域扫描本，1881｜https://archive.org/details/wholeartofmarbli00wool | ✅ | ✅ |
 | 537 | 低成本设备下的金属工艺 | Art metalwork with inexpensive equipment | 佩恩（Arthur F. Payne） | Internet Archive 公有领域扫描本，1929｜https://archive.org/details/artmetalworkwith0000unse | ✅ | ✅ |
-| 538 | 锤揲金属工艺：学校与工匠的钣金方案 | Repoussé metalwork : a scheme of sheet metalwork for schools and craft workers | 霍思（Arthur C. Horth，1874—1946，英国工艺教育家） | Internet Archive 公有领域扫描本，1905｜https://archive.org/details/repoussmetalwork00hort | ✅ | ✅ |
-| 539 | 如何制作珠宝 | How to make jewelry | 奥弗顿（George S. Overton，1870—，美国金工与珠宝工艺著作家） | Internet Archive 公有领域扫描本，1914｜https://archive.org/details/howtomakejewelry00over | ✅ | ✅ |
-| 540 | 业余爱好者的玩具制作：家庭工坊指导 | Toy making for amateurs : being instructions for the home workshop | 卢金（James Lukin，19世纪末英国玩具制作著作家） | Internet Archive 公有领域扫描本，1889｜https://archive.org/details/toymakingforamat00luki | ✅ | ✅ |
-| 541 | 男孩工坊的工艺训练玩具 | Manual training toys for the boy's workshop | 摩尔（Harris W. Moore，美国手工训练教育家，生卒不详） | Internet Archive 公有领域扫描本，1919｜https://archive.org/details/cu31924003590035 | ✅ | ✅ |
-| 542 | 刺绣论：附二十幅原作彩色图版 | A treatise on embroidery; with twenty color illustrations from original models | 赫明韦丝绸公司（Heminway, M., & Sons Silk Co.，美国纺织企业，19世纪末） | Internet Archive 公有领域扫描本，1907｜https://archive.org/details/treatiseonembroi00hemi | ✅ | ✅ |
-| 543 | 刺绣与装饰针法 | Embroidery and decorative stitches | 美国家政艺术学院妇女会（Woman's Institute of Domestic Arts and Sciences，20世纪初） | Internet Archive 公有领域扫描本，1916｜https://archive.org/details/CAT31314744 | ✅ | ✅ |
-| 544 | 教会刺绣：古今考 | Church Embroidery: Ancient And Modern | 多尔比（Anastasia Marice Dolby，—1873，英国教会刺绣史家） | Internet Archive 公有领域扫描本，1867｜https://archive.org/details/ChurchEmbroideryAncientAndModern | ✅ | ✅ |
-| 545 | 篮筐编织与设计：藤条、木珠、灯芯草与拉菲亚草编织 | Basketry Weaving and Design: Reed Weaving, the Use of Wood Beads, Reed and Raffia Basketry, etc. | 兰（Edwin Lang，20世纪初美国手工艺著作家） | Internet Archive 公有领域扫描本，1925｜https://archive.org/details/basketryweavingd0000edwi | ✅ | ✅ |
-| 546 | 丝、棉、麻、毛等纤维织物史 | The history of silk, cotton, linen, wool, and other fibrous substances | 吉尔罗伊（Clinton G. Gilroy，19世纪美国纺织史著者） | Internet Archive 公有领域扫描本，1853｜https://archive.org/details/historyofsilkcot00gilr | ✅ | ✅ |
-| 547 | 南印度地毯织造业专论 | Monograph on the carpet weaving industry of Southern India | 哈里斯（Henry T. Harris，20世纪初英属印度殖民行政官员与工艺调查员） | Internet Archive 公有领域扫描本，1908｜https://archive.org/details/monographoncarpe00harrrich | ✅ | ✅ |
-| 548 | 丝绸织造理论：织物结构与织造论述 | Theory of silk weaving; a treatise on the construction and weaving of textiles | 沃尔芬斯伯格（Arnold Wolfensberger，19世纪末瑞士纺织技术教育家） | Internet Archive 公有领域扫描本，1896｜https://archive.org/details/theoryofsilkweav00wolf | ✅ | ✅ |
-| 549 | 裁缝手册：含正确裁剪规则 | The hand-book of dress-making: Including Correct Rules for Cutting Out | 豪厄尔（Mary J. Howell，19世纪美国家政教育著作家） | Internet Archive 公有领域扫描本，1845｜https://archive.org/details/handbookdressma00howegoog | ✅ | ✅ |
-| 550 | 古代民族服饰 | Costume des anciens peuples | 巴尔东（M. Dandre Bardon，19世纪法国服饰史家） | Internet Archive 公有领域扫描本，1872｜https://archive.org/details/costumedesancien0000unse_l9b3 | ✅ | ✅ |
-| 551 | 法国服饰史：自上古至18世纪末 | Histoire du costume en France depuis les temps les plus reculés jusqu'à la fin du XVIIIe siècle | 基谢拉（J. E. J. Quicherat，1814—1882，法国考古学家与服饰史家） | Internet Archive 公有领域扫描本，1877｜https://archive.org/details/histoireducostu00goog | ✅ | ✅ |
-| 552 | 古老的韦克菲尔德剧院 | The old Wakefield theatre | 塞尼尔（William Senior）与戈兹伯勒（George Hildred Goldsbrough，（1846—1924）），英国剧场史家 | Internet Archive 公有领域扫描本，1894｜https://archive.org/details/oldwakefieldthea00seniuoft | ✅ | ✅ |
-| 553 | 罗伯特·亚当兄弟：生平、作品及其对英国建筑、装饰与景观的影响 | Robert Adam & his brothers : their lives, work & influence on English architecture, decoration and landscape | 斯沃布里克（John Swarbrick，1879—，英国建筑史家） | Internet Archive 公有领域扫描本，1915｜https://archive.org/details/robertadamhisbr00swar | ✅ | ✅ |
-| 554 | 苏格兰纹章学：兼论《苏格兰纹章法》 | Heraldry in Scotland : including a recension of 'The law of arms in Scotland' | 史蒂文森（J. H. Stevenson，1855—1939，苏格兰纹章史家） | Internet Archive 公有领域扫描本，1914｜https://archive.org/details/heraldryinscotla01stev | ✅ | ✅ |
-| 555 | 道格拉斯家族纹章：兼及家族男性成员考 | The heraldry of the Douglases; with notes on all the males of the family | 约翰斯顿（G. Harvey Johnston，1860—1925，苏格兰谱系与纹章学家） | Internet Archive 公有领域扫描本，1907｜https://archive.org/details/heraldryofdougla00john_0 | ✅ | ✅ |
-| 556 | 纹章学通俗入门：以系列讲座解析纹章学之起源与发展 | A Familiar Introduction to Heraldry: Explaining in a Series of Lectures the Origin and Development of the Science | 巴林顿（Archibald Barrington，19世纪英国纹章著作家） | Internet Archive 公有领域扫描本，1848｜https://archive.org/details/afamiliarintrod00barrgoog | ✅ | ✅ |
-| 557 | 教会装饰与服饰术语汇编 | A glossary of ecclesiastical ornament and costume, compiled from various authorities | 普金（Augustus Welby Northmore Pugin，1812—1852，英国哥特复兴建筑师与教会装饰理论家） | Internet Archive 公有领域扫描本，1868｜https://archive.org/details/cu31924020490383 | ✅ | ✅ |
-| 558 | 英国历史时期家具术语汇编 | A glossary of English furniture of the historic periods | 彭德雷尔-布罗德赫斯特（J. Penderel-Brodhurst，1859—1934，英国家具史与装饰艺术著作家） | Internet Archive 公有领域扫描本，1925｜https://archive.org/details/glossaryofenglis00pend_0 | ✅ | ✅ |
-| 559 | 装饰与服饰中的艺术 | Art in ornament and dress | 布朗（Charles Blanc，1813—1882，法国艺术批评家与艺术史家） | Internet Archive 公有领域扫描本，1877｜https://archive.org/details/artinornamentdre00blan | ✅ | ✅ |
+| 538 | 如何制作珠宝 | How to make jewelry | 奥弗顿（George S. Overton，1870—，美国金工与珠宝工艺著作家） | Internet Archive 公有领域扫描本，1914｜https://archive.org/details/howtomakejewelry00over | ✅ | ✅ |
+| 539 | 业余爱好者的玩具制作：家庭工坊指导 | Toy making for amateurs : being instructions for the home workshop | 卢金（James Lukin，19世纪末英国玩具制作著作家） | Internet Archive 公有领域扫描本，1889｜https://archive.org/details/toymakingforamat00luki | ✅ | ✅ |
+| 540 | 男孩工坊的工艺训练玩具 | Manual training toys for the boy's workshop | 摩尔（Harris W. Moore，美国手工训练教育家，生卒不详） | Internet Archive 公有领域扫描本，1919｜https://archive.org/details/cu31924003590035 | ✅ | ✅ |
+| 541 | 刺绣论：附二十幅原作彩色图版 | A treatise on embroidery; with twenty color illustrations from original models | 赫明韦丝绸公司（Heminway, M., & Sons Silk Co.，美国纺织企业，19世纪末） | Internet Archive 公有领域扫描本，1907｜https://archive.org/details/treatiseonembroi00hemi | ✅ | ✅ |
+| 542 | 刺绣与装饰针法 | Embroidery and decorative stitches | 美国家政艺术学院妇女会（Woman's Institute of Domestic Arts and Sciences，20世纪初） | Internet Archive 公有领域扫描本，1916｜https://archive.org/details/CAT31314744 | ✅ | ✅ |
+| 543 | 教会刺绣：古今考 | Church Embroidery: Ancient And Modern | 多尔比（Anastasia Marice Dolby，—1873，英国教会刺绣史家） | Internet Archive 公有领域扫描本，1867｜https://archive.org/details/ChurchEmbroideryAncientAndModern | ✅ | ✅ |
+| 544 | 篮筐编织与设计：藤条、木珠、灯芯草与拉菲亚草编织 | Basketry Weaving and Design: Reed Weaving, the Use of Wood Beads, Reed and Raffia Basketry, etc. | 兰（Edwin Lang，20世纪初美国手工艺著作家） | Internet Archive 公有领域扫描本，1925｜https://archive.org/details/basketryweavingd0000edwi | ✅ | ✅ |
+| 545 | 丝、棉、麻、毛等纤维织物史 | The history of silk, cotton, linen, wool, and other fibrous substances | 吉尔罗伊（Clinton G. Gilroy，19世纪美国纺织史著者） | Internet Archive 公有领域扫描本，1853｜https://archive.org/details/historyofsilkcot00gilr | ✅ | ✅ |
+| 546 | 南印度地毯织造业专论 | Monograph on the carpet weaving industry of Southern India | 哈里斯（Henry T. Harris，20世纪初英属印度殖民行政官员与工艺调查员） | Internet Archive 公有领域扫描本，1908｜https://archive.org/details/monographoncarpe00harrrich | ✅ | ✅ |
+| 547 | 丝绸织造理论：织物结构与织造论述 | Theory of silk weaving; a treatise on the construction and weaving of textiles | 沃尔芬斯伯格（Arnold Wolfensberger，19世纪末瑞士纺织技术教育家） | Internet Archive 公有领域扫描本，1896｜https://archive.org/details/theoryofsilkweav00wolf | ✅ | ✅ |
+| 548 | 裁缝手册：含正确裁剪规则 | The hand-book of dress-making: Including Correct Rules for Cutting Out | 豪厄尔（Mary J. Howell，19世纪美国家政教育著作家） | Internet Archive 公有领域扫描本，1845｜https://archive.org/details/handbookdressma00howegoog | ✅ | ✅ |
+| 549 | 古代民族服饰 | Costume des anciens peuples | 巴尔东（M. Dandre Bardon，19世纪法国服饰史家） | Internet Archive 公有领域扫描本，1872｜https://archive.org/details/costumedesancien0000unse_l9b3 | ✅ | ✅ |
+| 550 | 法国服饰史：自上古至18世纪末 | Histoire du costume en France depuis les temps les plus reculés jusqu'à la fin du XVIIIe siècle | 基谢拉（J. E. J. Quicherat，1814—1882，法国考古学家与服饰史家） | Internet Archive 公有领域扫描本，1877｜https://archive.org/details/histoireducostu00goog | ✅ | ✅ |
+| 551 | 古老的韦克菲尔德剧院 | The old Wakefield theatre | 塞尼尔（William Senior）与戈兹伯勒（George Hildred Goldsbrough，（1846—1924）），英国剧场史家 | Internet Archive 公有领域扫描本，1894｜https://archive.org/details/oldwakefieldthea00seniuoft | ✅ | ✅ |
+| 552 | 罗伯特·亚当兄弟：生平、作品及其对英国建筑、装饰与景观的影响 | Robert Adam & his brothers : their lives, work & influence on English architecture, decoration and landscape | 斯沃布里克（John Swarbrick，1879—，英国建筑史家） | Internet Archive 公有领域扫描本，1915｜https://archive.org/details/robertadamhisbr00swar | ✅ | ✅ |
+| 553 | 苏格兰纹章学：兼论《苏格兰纹章法》 | Heraldry in Scotland : including a recension of 'The law of arms in Scotland' | 史蒂文森（J. H. Stevenson，1855—1939，苏格兰纹章史家） | Internet Archive 公有领域扫描本，1914｜https://archive.org/details/heraldryinscotla01stev | ✅ | ✅ |
+| 554 | 道格拉斯家族纹章：兼及家族男性成员考 | The heraldry of the Douglases; with notes on all the males of the family | 约翰斯顿（G. Harvey Johnston，1860—1925，苏格兰谱系与纹章学家） | Internet Archive 公有领域扫描本，1907｜https://archive.org/details/heraldryofdougla00john_0 | ✅ | ✅ |
+| 555 | 纹章学通俗入门：以系列讲座解析纹章学之起源与发展 | A Familiar Introduction to Heraldry: Explaining in a Series of Lectures the Origin and Development of the Science | 巴林顿（Archibald Barrington，19世纪英国纹章著作家） | Internet Archive 公有领域扫描本，1848｜https://archive.org/details/afamiliarintrod00barrgoog | ✅ | ✅ |
+| 556 | 教会装饰与服饰术语汇编 | A glossary of ecclesiastical ornament and costume, compiled from various authorities | 普金（Augustus Welby Northmore Pugin，1812—1852，英国哥特复兴建筑师与教会装饰理论家） | Internet Archive 公有领域扫描本，1868｜https://archive.org/details/cu31924020490383 | ✅ | ✅ |
+| 557 | 英国历史时期家具术语汇编 | A glossary of English furniture of the historic periods | 彭德雷尔-布罗德赫斯特（J. Penderel-Brodhurst，1859—1934，英国家具史与装饰艺术著作家） | Internet Archive 公有领域扫描本，1925｜https://archive.org/details/glossaryofenglis00pend_0 | ✅ | ✅ |
+| 558 | 装饰与服饰中的艺术 | Art in ornament and dress | 布朗（Charles Blanc，1813—1882，法国艺术批评家与艺术史家） | Internet Archive 公有领域扫描本，1877｜https://archive.org/details/artinornamentdre00blan | ✅ | ✅ |
 
 ## 三、待补与后续
 
@@ -591,16 +590,16 @@
 - **第三批（2026-11-06）**：62—80 为 IJDesign Vol.17—20 各期开放获取论文，81—84 为 Internet Archive 公版典籍（莱瑟比 1892、戴 1892、伊斯特莱克 1872、普金 1836），均含分析报告＋解析全文＋PDF。
 - **主题聚类建议**：可持续与材料（18、23、26、29、57、58）、体验与情绪（20、22、24、25、44、54）、社会与公共（21、27、31、42、46、47、59）、智能与交互（19、28、43、48、55、56）、方法与过程（30、51、52）、感官与具身（50、53）、装饰与纹样谱系（10、32—34、61）。
 - **联读建议（新增链，2026-12-04）**：
-  - 印刷与海报链：508《海报的艺术》→ 535《海报：插图月刊纪事》→ 478《英语印刷简史》→ 100《石版印刷术的发明》——从单幅海报批评走向期刊化媒体观察，再回溯印刷技术底座。
+  - 印刷与海报链：508《海报的艺术》→ 535《海报：插图月刊纪事》→ 478《英语印刷简史》→ 124《早期插图本》——从单幅海报批评走向期刊化媒体观察，再回溯印刷技术与插图文化底座。
   - 装饰技法链：536《大理石纹饰大全》→ 504《装饰字母谱》→ 61《历史装饰纹样手册》——装帧表面处理的工艺谱系。
-  - 金属工艺链：538《锤揲金属工艺》→ 512《浮雕金属工艺》→ 539《如何制作珠宝》→ 537《低成本设备下的金属工艺》→ 489《珠宝》——从钣金成形到首饰制作的教学序列，兼与收藏鉴定类（492、490）对照。
-  - 手工训练链：540《业余爱好者的玩具制作》→ 541《男孩工坊的工艺训练玩具》→ 507《便士玩具书》→ 479《木雕艺术》——19世纪末至一战后「做中学」的业余工坊教育谱系。
-  - 纺织·刺绣链：542《刺绣论》→ 543《刺绣与装饰针法》→ 544《教会刺绣》→ 513/112《刺绣艺术》→ 516《刺绣针法图案》→ 493《刺绣装帧》——从针法教程、宗教服饰到书衣装帧的刺绣知识网络。
-  - 纤维与织造链：546《丝棉麻毛纤维织物史》→ 548《丝绸织造理论》→ 117《提花机解析》→ 514《织造史》→ 547《南印度地毯织造业专论》→ 113《东方地毯》——纤维原料、组织结构、机械与地域产业四个层面互补。
-  - 服饰史链：550《古代民族服饰》→ 551《法国服饰史》→ 483《历代服饰》→ 503《服饰之史》→ 519《儿童服饰四百年》——法文一手研究（550、551）与后出通史（483、503）构成「一手阐释—后世转述」对读关系。
-  - 纹章链：554《苏格兰纹章学》→ 555《道格拉斯家族纹章》→ 556《纹章学通俗入门》→ 511《纹章解说》→ 510《纹章古今》——理论、断代族谱、入门与图解四个层次。
-  - 家具与室内链：558《英国历史时期家具术语汇编》→ 502《旧家具之书》→ 107《旧时家具》→ 473《室内装饰的艺术》——术语工具书与鉴藏指南互证。
-  - 装饰理论链：559《装饰与服饰中的艺术》（布朗）→ 481《美感论》→ 129《工业艺术设计》→ 32《装饰设计原理》——19世纪装饰美学的法国—英国—工业设计传播线。
+  - 金属工艺链：512《锤揲金属工艺》→ 537《低成本设备下的金属工艺》→ 538《如何制作珠宝》→ 489《珠宝闲话》——从钣金成形到首饰制作的教学序列，兼与收藏鉴定类（492、490）对照。
+  - 手工训练链：539《业余爱好者的玩具制作》→ 540《男孩工坊的工艺训练玩具》→ 507《便士玩具之书》→ 479《木雕艺术》——19世纪末至一战后「做中学」的业余工坊教育谱系。
+  - 纺织·刺绣链：541《刺绣论》→ 542《刺绣与装饰针法》→ 543《教会刺绣》→ 513《刺绣的艺术》→ 516《针法图案与刺绣设计》→ 493《刺绣装帧》——从针法教程、宗教服饰到书衣装帧的刺绣知识网络。
+  - 纤维与织造链：545《丝棉麻毛纤维织物史》→ 547《丝绸织造理论》→ 514《织造的历史与原理》→ 495《手工织机》→ 546《南印度地毯织造业专论》→ 494《旧蕾丝与针绣闲话》——纤维原料、组织结构、机械与地域产业四个层面互补。
+  - 服饰史链：549《古代民族服饰》→ 550《法国服饰史》→ 483《历代服饰》→ 503《服饰之史》→ 519《儿童服饰四百年》——法文一手研究（549、550）与后出通史（483、503）构成「一手阐释—后世转述」对读关系。
+  - 纹章链：553《苏格兰纹章学》→ 554《道格拉斯家族纹章》→ 555《纹章学通俗入门》→ 511《纹章解说》→ 510《纹章古今》——理论、断代族谱、入门与图解四个层次。
+  - 家具与室内链：557《英国历史时期家具术语汇编》→ 502《旧家具之书》→ 473《室内装饰的艺术》→ 501《家居装典》——术语工具书与鉴藏指南互证。
+  - 装饰理论链：558《装饰与服饰中的艺术》（布朗）→ 481《美感论》→ 32《装饰设计原理》→ 37《艺术的希望与恐惧》——19世纪装饰美学的法国—英国传播线及其手工运动落点。
 - **查重规则**：新增文献前，先在第二节表格按"原文题名 + 作者"检索；同题不同版本按"版本注记"追加，不新建目录。
 
 ## 四、入库记录
@@ -636,4 +635,4 @@
 | 2026-11-30 | 20 项 | 第二十六轮流水线（485—504）：20 部 Internet Archive 公有领域设计/装饰/工艺/收藏典籍，主题成组——A 陶瓷·珐琅·锡器收藏经典 4 部（海登《旧瓷闲话》、穆尔《旧瓷之书》、兰道《珐琅与珐琅工艺》、马塞《旧锡器闲话》）；B 珠宝·金属工艺·埃及装饰 4 部（达文波特《珠宝》、伯吉斯《旧铜器与黄铜闲话》、皮特里《埃及装饰艺术》、奥基《旧银器与旧谢菲尔德镀银器》）；C 纺织·蕾丝·织造·印度工艺 4 部（达文波特《英国刺绣书籍装帧》、洛斯《旧蕾丝与针线闲话》、托德《手工织布》、伯德伍德《印度工业艺术》）；D 版画·插画·日本浮世绘 4 部（彭内尔《现代插画》、林顿《木刻大师》、弗莱彻《木版印刷》、比尼恩《日本彩色版画》）；E 家居·家具·服饰·字母装饰 4 部（瓦尼《我们的家居及其装饰》、穆尔《旧家具之书》、克勒《服饰史》、德拉莫特《古今装饰字母》）。全程使用 MinerU API v4 云端 VLM 高精度解析（model_version=vlm、is_ocr=true，强制 OCR）；超 200 页扫描本按 ≤190 页分卷提交后合并，43 个分卷全部成功（20/20）；词集 F1 互校典籍对 IA 官方 OCR，均值 0.830（低分项为图版密集书，RapidOCR 抽页复核确认内容完整）；引文逐字回查通过；入库前自检通过（504 目录无缺号、四件齐备、11 章节完整） |
 | 2026-12-01 | 20 项 | 第二十七轮流水线（505—524）：20 部 Internet Archive 公有领域设计典籍，主题成组——A 舞台与戏剧设计 4 部（克雷《戏剧的艺术》、皮切尔《剧院建造》、克雷《便士玩具书》、考弗《海报的艺术》）；B 纹章与象征 4 部（温康姆《艺术中的虚构与象征生物》、阿夫林《纹章古今》、福克斯-戴维斯《纹章解说》、霍思《浮雕金属工艺》）；C 刺绣与织造 4 部（戴&巴克尔《刺绣艺术》、巴洛《手工与动力织造史》、弗思《藤篮工艺》、布兰登-琼斯《刺绣针法图案与设计》）；D 珠宝与服饰 4 部（威尔逊《银器与珠宝教材》、拉斯伯恩《简明珠宝手册》、麦夸伊德《儿童服饰四百年》、诺里斯《服饰与时尚·卷二》）；E 摄影·照明·藏书票 4 部（斯托里《摄影的故事》、安德森《艺术摄影ABC》、比尔斯《美丽照明》、艾伦《藏书票：收藏家随笔》）。全程使用 MinerU API v4 云端 VLM 高精度解析（model_version=vlm、is_ocr=true，强制 OCR）；超 200 页扫描本按 ≤190 页分卷提交后合并，37 个分卷全部成功（20/20）；词集 F1 互校典籍对 IA 官方 OCR，均值 0.890；引文逐字回查通过；入库前自检通过（524 目录无缺号、四件齐备、11 章节完整） |
 | 2026-12-01 | 10 项 | 平行流水线入库重整（525—534）：并行推送的 10 部 Project Gutenberg 公有领域设计典籍原编号 242—251，与库内 242—251（IJDesign 论文）编号冲突且置于仓库根部，本轮统一迁入「设计类知识积累/」并重编号为 525—534——克拉克《提琴与旧提琴制作家》、菲尔德《印第安篮编的艺术与传奇》、诺森德《园林装饰》、通格《园林设计之书》、史密斯《手套古往今来》、布朗《布景绘画与舞台效果的秘密》、皮切尔《建造剧场》（与 506 同书异源：IA 扫描 VLM 解析 vs PG 电子文本）、麦高恩《欧陆舞台技巧》、刘易斯《哈里发的设计》、菲克斯《霍皮设计中的羽毛符号》。均以章节切分全文本形式入库（无 PDF） |
-| 2026-12-04 | 25 项 | 第二十八轮流水线（535—559）：25 部 Internet Archive 公有领域设计典籍，主题成组——A 海报与印刷 2 部（麦克利编《海报：插图月刊纪事》、伍尔诺《大理石纹饰大全》）；B 金属与珠宝 3 部（佩恩《低成本设备下的金属工艺》、霍思《锤揲金属工艺》、奥弗顿《如何制作珠宝》）；C 玩具与手工训练 2 部（卢金《业余爱好者的玩具制作》、摩尔《男孩工坊的工艺训练玩具》）；D 纺织与服饰 10 部（赫明韦《刺绣论》、家政艺术学院《刺绣与装饰针法》、多尔比《教会刺绣：古今考》、兰《篮筐编织与设计》、吉尔罗伊《丝棉麻毛纤维织物史》、哈里斯《南印度地毯织造业专论》、沃尔芬斯伯格《丝绸织造理论》、豪厄尔《裁缝手册》、巴尔东《古代民族服饰》（法文）、基谢拉《法国服饰史》（法文））；E 舞台与建筑 2 部（塞尼尔《古老的韦克菲尔德剧院》、斯沃布里克《罗伯特·亚当兄弟》）；F 纹章与象征 4 部（史蒂文森《苏格兰纹章学》、约翰斯顿《道格拉斯家族纹章》、巴林顿《纹章学通俗入门》、普金《教会装饰与服饰术语汇编》）；G 家具与室内 2 部（彭德雷尔-布罗德赫斯特《英国历史时期家具术语汇编》、布朗《装饰与服饰中的艺术》）。全程使用 MinerU API v4 云端 VLM 高精度解析（model_version=vlm、is_ocr=true，强制 OCR）；超 200 页扫描本按 ≤115 页分卷提交后合并，44 个分卷全部成功（25/25）；词集 F1 互校典籍对 IA 官方 OCR，均值 0.904（549、556 两书 IA OCR 仅含声明页，VLM 全文完整、互校以 VLM 全文为准）；105 条引文经 Grep 逐字回查全部通过；537 作者按题名页由「未署」更正为 Arthur F. Payne；入库前自检通过（559 目录无缺号、四件齐备、11 章节完整） |
+| 2026-12-04 | 24 项 | 第二十八轮流水线（535—558）：24 部 Internet Archive 公有领域设计典籍，主题成组——A 海报与印刷 2 部（麦克利编《海报：插图月刊纪事》、伍尔诺《大理石纹饰大全》）；B 金属与珠宝 2 部（佩恩《低成本设备下的金属工艺》、奥弗顿《如何制作珠宝》）；C 玩具与手工训练 2 部（卢金《业余爱好者的玩具制作》、摩尔《男孩工坊的工艺训练玩具》）；D 纺织与服饰 10 部（赫明韦《刺绣论》、家政艺术学院《刺绣与装饰针法》、多尔比《教会刺绣：古今考》、兰《篮筐编织与设计》、吉尔罗伊《丝棉麻毛纤维织物史》、哈里斯《南印度地毯织造业专论》、沃尔芬斯伯格《丝绸织造理论》、豪厄尔《裁缝手册》、巴尔东《古代民族服饰》（法文）、基谢拉《法国服饰史》（法文））；E 舞台与建筑 2 部（塞尼尔《古老的韦克菲尔德剧院》、斯沃布里克《罗伯特·亚当兄弟》）；F 纹章与象征 4 部（史蒂文森《苏格兰纹章学》、约翰斯顿《道格拉斯家族纹章》、巴林顿《纹章学通俗入门》、普金《教会装饰与服饰术语汇编》）；G 家具与室内 2 部（彭德雷尔-布罗德赫斯特《英国历史时期家具术语汇编》、布朗《装饰与服饰中的艺术》）。全程使用 MinerU API v4 云端 VLM 高精度解析（model_version=vlm、is_ocr=true，强制 OCR）；超 200 页扫描本按 ≤115 页分卷提交后合并，43 个分卷全部成功（24/24）；词集 F1 互校典籍对 IA 官方 OCR，均值 0.904（538、556 两书 IA OCR 仅含声明页，VLM 全文完整、互校以 VLM 全文为准）；105 条引文经 Grep 逐字回查全部通过；537 作者按题名页由「未署」更正为 Arthur F. Payne；入库前自检通过；入库自检发现 538 与 512 为同一 IA 扫描源（repoussmetalwork00hort）重复，按「一文献一目录」原则剔除并将 539—559 顺延重编号为 538—558；自检通过（558 目录无缺号、四件齐备、11 章节完整） |

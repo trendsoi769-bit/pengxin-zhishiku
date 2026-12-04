@@ -1,0 +1,16 @@
+{
+ "seq": 551,
+ "title": "The old Wakefield theatre",
+ "title_cn": "古老的韦克菲尔德剧院",
+ "authors": "塞尼尔（William Senior）与戈兹伯勒（George Hildred Goldsbrough，（1846—1924）），英国剧场史家",
+ "source": "Internet Archive 公有领域扫描本，1894｜https://archive.org/details/oldwakefieldthea00seniuoft",
+ "pages": 170,
+ "chars": 149308,
+ "chars_per_page": 878,
+ "ocr_f1": 0.965,
+ "extract": "MinerU API v4 VLM (model_version=vlm, is_ocr=true)",
+ "ocr_engine": "MinerU VLM OCR (forced); cross-checked vs IA official OCR by word-set F1",
+ "source_file": "18.pdf",
+ "kind": "book",
+ "ingested": "2026-12-04"
+}
