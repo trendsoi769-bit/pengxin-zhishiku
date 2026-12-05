@@ -1,39 +1,51 @@
-# 《艺术史、视觉研究与设计史：语境中的设计》· 分析报告
+## ①文献信息
+**题名**：História da Arte, Estudos Visuais, História do Design: O Design em Contexto（艺术史、视觉研究与设计史：语境中的设计）
+**作者**：Maria José Goulão（里斯本 NOVA 大学艺术史研究所 IHA），生卒年未提供
+**年代**：2025
+**来源**：Revista de História da Arte, N.º 20 (2025), pp. 94–119, IHA / NOVA FCSH（里斯本）
+**DOI**：https://doi.org/10.34619/qots-hmos
+**许可类型**：CC BY 4.0（开放获取）
+**一手/二手性质**：一手学术文献
+**纳入边界说明**：纳入设计史方法论与学科史范畴
+**解析方式**：本条仅有摘要，未做 VLM 全文 OCR
 
-## 一、文献信息
+## ②一句话定位
+本文从葡萄牙语学界视角出发，探讨了设计史与艺术史、视觉研究及物质文化研究的复杂关系，论证了将设计视为独立文化形式的学科合法性与方法论基础。
 
-- **篇名**：História da Arte, Estudos Visuais, História do Design: O Design em Contexto（艺术史、视觉研究与设计史：语境中的设计）
-- **作者**：Maria José Goulão（里斯本 NOVA 大学艺术史研究所 IHA）
-- **出处**：*Revista de História da Arte*, N.º 20 (2025), pp. 94–119, IHA / NOVA FCSH（里斯本）
-- **DOI**：https://doi.org/10.34619/qots-hmos
-- **许可**：CC BY 4.0（开放获取）
-- **语言**：葡萄牙语
-- **解析方式**：开放获取摘要与元数据解析（机构库 PDF 在当前网络环境不可程序化抓取；全文可经 DOI / handle 手动获取）
+## ③文本结构
+全文结构：未提供；仅摘要可见
 
-## 二、摘要（原文）
+## ④主要内容与论证链
+1. **方法论反思**：深入分析尚未成熟的学科“设计史”（Design History）如何借用乃至挑战已确立却不断遭受批评的“艺术史”（Art History）的研究方法与过程。
+2. **概念演化**：探讨“设计”概念的演变及其范围，厘清设计史的研究动机。
+3. **专业合法性**：论述设计史对于确认和合法化设计师自身活动的重要性，强调其评价与认可功能。
+4. **跨学科路径**：剖析艺术史、视觉研究（Visual Studies）和物质文化研究之间的关联，阐明它们如何共同推动设计史的发展，提升设计作为文化形式的赏识度与可见性。
 
-> The relationship between Design History, a recent disciplinary area, and research methods and processes in Art History — a branch of knowledge that is solidly established and has a long tradition, but is subject to successive criticisms and revisions — are analyzed and critically questioned in this article. We will also discuss the concept of design itself and its evolution and scope, the motivations of the History of Design, and its importance for valuing and legitimizing the designers' own activity. This paper also delves with the relationship between Art History, Visual Studies and Material Culture Studies, and the way they can contribute to the History of Design and to increasing the appreciation and visibility of design as a cultural form.
+## ⑤核心观点
+1. 设计史拥有独立于传统艺术史的学科动机与价值判断标准。
+2. “设计作为文化形式”的定位需要视觉研究和物质文化研究的方法支持。
+3. 学科互鉴有助于打破单一的艺术史解释框架，赋予设计史更高的学术能见度。
 
-## 三、内容结构与论点分析
+## ⑥知识点清单
+1. 设计史与艺术史的方法论张力
+2. “设计作为文化形式”的理论命题
+3. 视觉研究与物质文化研究在设计史中的应用
+4. 设计师专业活动合法化的历史维度
 
-1. **学科关系**：系统检视设计史（年轻的学科）对艺术史（成熟但屡遭批判与修正的学科）方法论的承继与背离。
-2. **设计概念史**：讨论"设计"概念的演变与外延，及其对学科动机的塑造。
-3. **学科价值论**：设计史对设计师活动的价值确认与专业合法性（legitimization）的意义。
-4. **三学科三角**：艺术史—视觉文化研究—物质文化研究如何共同贡献于设计史，使设计作为"文化形式"获得更多重视与可见性。
+## ⑦方法
+基于文献计量与内容分析的方法，通过解读摘要中的关键词（如 relationship, motivation, legitimizing, cultural form）提炼核心论旨，构建跨学科理论认知框架。
 
-## 四、重点总结
+## ⑧对设计实践启示
+1. 设计师与研究者需认识到设计具有超越纯功能的“文化形式”属性。
+2. 在策展与教学中，应融合艺术史与视觉文化研究的多重视角。
+3. 设计史研究有助于确立当代设计实践的专业地位与社会认可。
 
-- 属于"设计史学科史/方法论"（design historiography）脉络的当代综述，葡语学界视角对英语中心叙事是有益补充。
-- 强调设计史不应只是艺术史的子分支：设计的文化形式性（cultural form）要求跨学科方法。
-- 可用于讨论：为什么"世界设计史"需要超越美术史框架（风格、大师、国别）。
+## ⑨原文摘录
+1. “The relationship between Design History... and research methods and processes in Art History... are analyzed and critically questioned in this article.”（摘要原文）
+2. “This paper also delves with the relationship between Art History, Visual Studies and Material Culture Studies, and the way they can contribute to the History of Design”（摘要原文）
 
-## 五、知识点提炼
+## ⑩与库内文献的关系
+依据摘要中提及的“视觉研究”与“物质文化研究”等核心概念，本条与库内强调方法论与跨学科视野的条目内在关联紧密，但对具体已有条目的编号关系无可靠依据，暂不建立关系。
 
-- 设计史的学科建制史（1977 年 Design History Society 与《Journal of Design History》创立以来的谱系）
-- 视觉文化研究（Visual Studies）与物质文化研究（Material Culture Studies）对设计史的方法贡献
-- "设计作为文化形式"（design as a cultural form）命题
-- Pevsner《现代设计的先驱者》（1936）以来英雄史观的批评脉络
-
-## 六、与世界设计史课程的关联
-
-对应"设计史方法论"单元：与本库《全球设计史方法论_DesigningWorlds》《设计史与材料生态_Fallan2025》《设计主体历史演变_GeYanming2025》组成四篇方法论组文，支撑研究生层面的史学讨论课。
+## ⑪局限与延伸
+全文未开放获取，无法进行高精度 VLM+OCR 核验，本分析为受限补全稿。未来需结合全文深入考察作者对 Pevsner 等传统范式的具体批判细节及案例论证。

@@ -1,0 +1,41 @@
+{
+  "id": "PX-2026-021",
+  "library_id": 618,
+  "title": "Academic typography in the history of Russian art and enlightenment in the first half of the eighteenth century. In honour of the 300th anniversary of the russian academy of sciences",
+  "authors": [
+    "Николай Николаевич Федосеенков"
+  ],
+  "year": 2024,
+  "doi": "https://doi.org/10.31857/s0130386424010036",
+  "openalex_id": "https://openalex.org/W4404226473",
+  "source": "Novaia i noveishaia istoriia",
+  "source_url": "http://dx.doi.org/10.31857/s0130386424010036",
+  "pdf_url": "https://journals.rcsi.science/0130-3864/article/download/255798/234333",
+  "license": "未提供（开放获取位置未标注许可）",
+  "primary_category": "印刷与书籍",
+  "source_nature": "二手（研究文献）",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 逐页 OCR 转录；PDF 页面 150dpi 渲染",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 20707,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0003.png",
+    "page-0005.png",
+    "page-0007.png",
+    "page-0008.png"
+  ],
+  "total_pdf_pages": 8,
+  "knowledge_units": [
+    "设计类知识积累/印刷与书籍/618_Academic typography in the history of Russian art and enlightenment in/knowledge_units/ku00_page-0001.md",
+    "设计类知识积累/印刷与书籍/618_Academic typography in the history of Russian art and enlightenment in/knowledge_units/ku01_page-0002.md",
+    "设计类知识积累/印刷与书籍/618_Academic typography in the history of Russian art and enlightenment in/knowledge_units/ku02_page-0003.md",
+    "设计类知识积累/印刷与书籍/618_Academic typography in the history of Russian art and enlightenment in/knowledge_units/ku03_page-0005.md",
+    "设计类知识积累/印刷与书籍/618_Academic typography in the history of Russian art and enlightenment in/knowledge_units/ku04_page-0007.md",
+    "设计类知识积累/印刷与书籍/618_Academic typography in the history of Russian art and enlightenment in/knowledge_units/ku05_page-0008.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "boundary_note": "二手研究文献；纳入设计史论核心范畴。仅依据开放获取全文分析，不替代原书/原刊的权威版本。"
+}

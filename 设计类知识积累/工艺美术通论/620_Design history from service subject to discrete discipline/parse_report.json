@@ -1,0 +1,42 @@
+{
+  "id": "PX-2026-023",
+  "library_id": 620,
+  "title": "Design history: from service subject to discrete discipline",
+  "authors": [
+    "Grace Lees‐Maffei",
+    "D. J. Huppatz"
+  ],
+  "year": 2014,
+  "doi": "https://doi.org/10.5151/design-icdhs-007",
+  "openalex_id": "https://openalex.org/W2243630916",
+  "source": "University of Hertfordshire Research Archive (University of Hertfordshire)",
+  "source_url": "http://hdl.handle.net/2299/9154",
+  "pdf_url": "https://uhra.herts.ac.uk/id/eprint/13567/1/904732.pdf",
+  "license": "未提供（开放获取位置未标注许可）",
+  "primary_category": "工艺美术通论",
+  "source_nature": "二手（研究文献）",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 逐页 OCR 转录；PDF 页面 150dpi 渲染",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 22808,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0003.png",
+    "page-0004.png",
+    "page-0005.png",
+    "page-0006.png"
+  ],
+  "total_pdf_pages": 6,
+  "knowledge_units": [
+    "设计类知识积累/工艺美术通论/620_Design history from service subject to discrete discipline/knowledge_units/ku00_page-0001.md",
+    "设计类知识积累/工艺美术通论/620_Design history from service subject to discrete discipline/knowledge_units/ku01_page-0002.md",
+    "设计类知识积累/工艺美术通论/620_Design history from service subject to discrete discipline/knowledge_units/ku02_page-0003.md",
+    "设计类知识积累/工艺美术通论/620_Design history from service subject to discrete discipline/knowledge_units/ku03_page-0004.md",
+    "设计类知识积累/工艺美术通论/620_Design history from service subject to discrete discipline/knowledge_units/ku04_page-0005.md",
+    "设计类知识积累/工艺美术通论/620_Design history from service subject to discrete discipline/knowledge_units/ku05_page-0006.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "boundary_note": "二手研究文献；纳入设计史论核心范畴。仅依据开放获取全文分析，不替代原书/原刊的权威版本。"
+}

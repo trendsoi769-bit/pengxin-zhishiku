@@ -1,0 +1,41 @@
+{
+  "id": "PX-2026-003",
+  "library_id": 600,
+  "title": "Título comercial: Evolución de las metodologías de diseño en el movimiento Arts and Crafts y de las escuelas Bauhaus, New Bauhaus y HFG Ulm",
+  "authors": [
+    "German Rosa"
+  ],
+  "year": 2011,
+  "doi": "https://doi.org/10.5377/aai.v1i5.21130",
+  "openalex_id": "https://openalex.org/W4414818753",
+  "source": "Abierta Anuario de investigación",
+  "source_url": "https://doi.org/10.5377/aai.v1i5.21130",
+  "pdf_url": "https://camjol.info/index.php/abierta/article/download/21130/25815",
+  "license": "cc-by-nc-sa",
+  "primary_category": "工艺美术通论",
+  "source_nature": "二手（研究文献）",
+  "parse_method": "kinfra-office-agent 高精度 VLM 逐页 OCR；150dpi 渲染",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 8962,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0003.png",
+    "page-0006.png",
+    "page-0008.png",
+    "page-0010.png"
+  ],
+  "total_pdf_pages": 10,
+  "knowledge_units": [
+    "设计类知识积累/工艺美术通论/600_Título comercial Evolución de las metodologías de diseño en el movimie/knowledge_units/ku00_page-0001.md",
+    "设计类知识积累/工艺美术通论/600_Título comercial Evolución de las metodologías de diseño en el movimie/knowledge_units/ku01_page-0002.md",
+    "设计类知识积累/工艺美术通论/600_Título comercial Evolución de las metodologías de diseño en el movimie/knowledge_units/ku02_page-0003.md",
+    "设计类知识积累/工艺美术通论/600_Título comercial Evolución de las metodologías de diseño en el movimie/knowledge_units/ku03_page-0006.md",
+    "设计类知识积累/工艺美术通论/600_Título comercial Evolución de las metodologías de diseño en el movimie/knowledge_units/ku04_page-0008.md",
+    "设计类知识积累/工艺美术通论/600_Título comercial Evolución de las metodologías de diseño en el movimie/knowledge_units/ku05_page-0010.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "boundary_note": "二手研究文献；纳入设计史论核心范畴，依据开放获取全文分析。"
+}

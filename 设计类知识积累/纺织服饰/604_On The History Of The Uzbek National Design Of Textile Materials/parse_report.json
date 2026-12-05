@@ -1,0 +1,39 @@
+{
+  "id": "PX-2026-007",
+  "library_id": 604,
+  "title": "On The History Of The Uzbek National Design Of Textile Materials",
+  "authors": [
+    "Alieva Mehrinoz"
+  ],
+  "year": 2018,
+  "doi": "https://doi.org/10.5281/zenodo.1167867",
+  "openalex_id": "https://openalex.org/W2788899884",
+  "source": "Anglisticum Journal",
+  "source_url": "https://www.anglisticum.org.mk/index.php/IJLLIS/article/view/1619",
+  "pdf_url": "https://www.anglisticum.org.mk/index.php/IJLLIS/article/download/1619/2099",
+  "license": "未提供（开放获取位置未标注许可）",
+  "primary_category": "纺织服饰",
+  "source_nature": "二手（研究文献）",
+  "parse_method": "kinfra-office-agent 高精度 VLM 逐页 OCR；150dpi 渲染",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 15963,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0003.png",
+    "page-0004.png",
+    "page-0005.png"
+  ],
+  "total_pdf_pages": 5,
+  "knowledge_units": [
+    "设计类知识积累/纺织服饰/604_On The History Of The Uzbek National Design Of Textile Materials/knowledge_units/ku00_page-0001.md",
+    "设计类知识积累/纺织服饰/604_On The History Of The Uzbek National Design Of Textile Materials/knowledge_units/ku01_page-0002.md",
+    "设计类知识积累/纺织服饰/604_On The History Of The Uzbek National Design Of Textile Materials/knowledge_units/ku02_page-0003.md",
+    "设计类知识积累/纺织服饰/604_On The History Of The Uzbek National Design Of Textile Materials/knowledge_units/ku03_page-0004.md",
+    "设计类知识积累/纺织服饰/604_On The History Of The Uzbek National Design Of Textile Materials/knowledge_units/ku04_page-0005.md"
+  ],
+  "knowledge_unit_count": 5,
+  "headings_ok": true,
+  "boundary_note": "二手研究文献；纳入设计史论核心范畴，依据开放获取全文分析。"
+}

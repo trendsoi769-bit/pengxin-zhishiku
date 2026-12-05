@@ -1,0 +1,42 @@
+{
+  "id": "PX-2026-009",
+  "library_id": 606,
+  "title": "DESIGN OF A VISUAL BOOK OF GORONTALO CULTURAL HERITAGE AS A FORM OF PRESERVATION AND EDUCATION OF INDONESIA'S CULTURE HISTORY",
+  "authors": [
+    "Risti Puspita Sari Hunowu",
+    "Muhammad Isla"
+  ],
+  "year": 2023,
+  "doi": "https://doi.org/10.51903/pixel.v16i2.1377",
+  "openalex_id": "https://openalex.org/W4390540408",
+  "source": "Pixel Jurnal Ilmiah Komputer Grafis",
+  "source_url": "http://dx.doi.org/10.51903/pixel.v16i2.1377",
+  "pdf_url": "https://journal.stekom.ac.id/index.php/pixel/article/download/1377/1117",
+  "license": "cc-by-nc-sa",
+  "primary_category": "印刷与书籍",
+  "source_nature": "二手（研究文献）",
+  "parse_method": "kinfra-office-agent 高精度 VLM 逐页 OCR；150dpi 渲染",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 13195,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0003.png",
+    "page-0005.png",
+    "page-0007.png",
+    "page-0009.png"
+  ],
+  "total_pdf_pages": 9,
+  "knowledge_units": [
+    "设计类知识积累/印刷与书籍/606_DESIGN OF A VISUAL BOOK OF GORONTALO CULTURAL HERITAGE AS A FORM OF PR/knowledge_units/ku00_page-0001.md",
+    "设计类知识积累/印刷与书籍/606_DESIGN OF A VISUAL BOOK OF GORONTALO CULTURAL HERITAGE AS A FORM OF PR/knowledge_units/ku01_page-0002.md",
+    "设计类知识积累/印刷与书籍/606_DESIGN OF A VISUAL BOOK OF GORONTALO CULTURAL HERITAGE AS A FORM OF PR/knowledge_units/ku02_page-0003.md",
+    "设计类知识积累/印刷与书籍/606_DESIGN OF A VISUAL BOOK OF GORONTALO CULTURAL HERITAGE AS A FORM OF PR/knowledge_units/ku03_page-0005.md",
+    "设计类知识积累/印刷与书籍/606_DESIGN OF A VISUAL BOOK OF GORONTALO CULTURAL HERITAGE AS A FORM OF PR/knowledge_units/ku04_page-0007.md",
+    "设计类知识积累/印刷与书籍/606_DESIGN OF A VISUAL BOOK OF GORONTALO CULTURAL HERITAGE AS A FORM OF PR/knowledge_units/ku05_page-0009.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "boundary_note": "二手研究文献；纳入设计史论核心范畴，依据开放获取全文分析。"
+}

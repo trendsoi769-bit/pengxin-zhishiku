@@ -1,0 +1,39 @@
+{
+  "id": "PX-2026-004",
+  "library_id": 601,
+  "title": "Design frontiers: territories, concepts, technologies [=ICDHS 2012 - 8th Conference of the International Committee for Design History & Design Studies]",
+  "authors": [],
+  "year": 2014,
+  "doi": "https://doi.org/10.5151/design-icdhs-proceedings",
+  "openalex_id": "https://openalex.org/W4231304749",
+  "source": "Blucher Design Proceedings",
+  "source_url": "https://doi.org/10.5151/design-icdhs-proceedings",
+  "pdf_url": "https://www.proceedings.blucher.com.br/download-pdf/211/8543",
+  "license": "未提供（开放获取位置未标注许可）",
+  "primary_category": "工艺美术通论",
+  "source_nature": "未提供",
+  "parse_method": "kinfra-office-agent 高精度 VLM 逐页 OCR；150dpi 渲染",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 8310,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0003.png",
+    "page-0004.png",
+    "page-0005.png",
+    "page-0006.png"
+  ],
+  "total_pdf_pages": 6,
+  "knowledge_units": [
+    "设计类知识积累/工艺美术通论/601_Design frontiers territories, concepts, technologies [=ICDHS 2012 - 8t/knowledge_units/ku00_page-0001.md",
+    "设计类知识积累/工艺美术通论/601_Design frontiers territories, concepts, technologies [=ICDHS 2012 - 8t/knowledge_units/ku01_page-0002.md",
+    "设计类知识积累/工艺美术通论/601_Design frontiers territories, concepts, technologies [=ICDHS 2012 - 8t/knowledge_units/ku02_page-0003.md",
+    "设计类知识积累/工艺美术通论/601_Design frontiers territories, concepts, technologies [=ICDHS 2012 - 8t/knowledge_units/ku03_page-0004.md",
+    "设计类知识积累/工艺美术通论/601_Design frontiers territories, concepts, technologies [=ICDHS 2012 - 8t/knowledge_units/ku04_page-0005.md",
+    "设计类知识积累/工艺美术通论/601_Design frontiers territories, concepts, technologies [=ICDHS 2012 - 8t/knowledge_units/ku05_page-0006.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "boundary_note": "二手研究文献；纳入设计史论核心范畴，依据开放获取全文分析。"
+}

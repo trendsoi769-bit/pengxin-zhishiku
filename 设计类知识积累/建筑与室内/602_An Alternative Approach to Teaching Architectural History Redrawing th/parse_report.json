@@ -1,0 +1,42 @@
+{
+  "id": "PX-2026-005",
+  "library_id": 602,
+  "title": "An Alternative Approach to Teaching Architectural History: Redrawing the Pedagogical Boundaries between Architectural History and Design Studio with Flexible and Blended Methods",
+  "authors": [
+    "Renata Jadrešin Milić",
+    "Catherine Mitchel"
+  ],
+  "year": 2021,
+  "doi": "https://doi.org/10.12838/fam/issn2039-0491/n0-2021/821",
+  "openalex_id": "https://openalex.org/W4225930570",
+  "source": "FAMagazine Ricerche e progetti sull architettura e la città",
+  "source_url": "http://dx.doi.org/10.12838/fam/issn2039-0491/n0-2021/821",
+  "pdf_url": "https://famagazine.it/index.php/famagazine/article/download/821/1943",
+  "license": "cc-by-nc-sa",
+  "primary_category": "建筑与室内",
+  "source_nature": "二手（研究文献）",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 逐页 OCR 转录；PDF 页面 150dpi 渲染",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 21229,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0003.png",
+    "page-0004.png",
+    "page-0005.png",
+    "page-0006.png"
+  ],
+  "total_pdf_pages": 6,
+  "knowledge_units": [
+    "设计类知识积累/建筑与室内/602_An Alternative Approach to Teaching Architectural History Redrawing th/knowledge_units/ku00_page-0001.md",
+    "设计类知识积累/建筑与室内/602_An Alternative Approach to Teaching Architectural History Redrawing th/knowledge_units/ku01_page-0002.md",
+    "设计类知识积累/建筑与室内/602_An Alternative Approach to Teaching Architectural History Redrawing th/knowledge_units/ku02_page-0003.md",
+    "设计类知识积累/建筑与室内/602_An Alternative Approach to Teaching Architectural History Redrawing th/knowledge_units/ku03_page-0004.md",
+    "设计类知识积累/建筑与室内/602_An Alternative Approach to Teaching Architectural History Redrawing th/knowledge_units/ku04_page-0005.md",
+    "设计类知识积累/建筑与室内/602_An Alternative Approach to Teaching Architectural History Redrawing th/knowledge_units/ku05_page-0006.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "boundary_note": "二手研究文献；纳入设计史论核心范畴。仅依据开放获取全文分析，不替代原书/原刊的权威版本。"
+}

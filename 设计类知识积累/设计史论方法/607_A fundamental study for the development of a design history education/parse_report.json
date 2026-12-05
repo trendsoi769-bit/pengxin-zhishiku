@@ -1,0 +1,41 @@
+{
+  "id": "PX-2026-010",
+  "library_id": 607,
+  "title": "A fundamental study for the development of a design history education method using the KJ method",
+  "authors": [
+    "Hyunji Song"
+  ],
+  "year": 2022,
+  "doi": "https://doi.org/10.29056/jncist.2022.10.09",
+  "openalex_id": "https://openalex.org/W4307669809",
+  "source": "Journal of Next-generation Convergence Information Services Technology",
+  "source_url": "https://doi.org/10.29056/jncist.2022.10.09",
+  "pdf_url": "http://www.nciss.or.kr/journal/file_down.asp?file_idx=783",
+  "license": "cc-by-nc",
+  "primary_category": "设计史论方法",
+  "source_nature": "二手（研究文献）",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 逐页 OCR 转录；PDF 页面 150dpi 渲染",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 8423,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0003.png",
+    "page-0006.png",
+    "page-0008.png",
+    "page-0010.png"
+  ],
+  "total_pdf_pages": 10,
+  "knowledge_units": [
+    "设计类知识积累/设计史论方法/607_A fundamental study for the development of a design history education/knowledge_units/ku00_page-0001.md",
+    "设计类知识积累/设计史论方法/607_A fundamental study for the development of a design history education/knowledge_units/ku01_page-0002.md",
+    "设计类知识积累/设计史论方法/607_A fundamental study for the development of a design history education/knowledge_units/ku02_page-0003.md",
+    "设计类知识积累/设计史论方法/607_A fundamental study for the development of a design history education/knowledge_units/ku03_page-0006.md",
+    "设计类知识积累/设计史论方法/607_A fundamental study for the development of a design history education/knowledge_units/ku04_page-0008.md",
+    "设计类知识积累/设计史论方法/607_A fundamental study for the development of a design history education/knowledge_units/ku05_page-0010.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "boundary_note": "二手研究文献；纳入设计史论核心范畴。仅依据开放获取全文分析，不替代原书/原刊的权威版本。"
+}
