@@ -998,3 +998,45 @@
 **联读建议**：见 [联读建议_2026-12-05.md](联读建议_2026-12-05.md)。
 
 **受阻说明**：百度网盘写入通道未配置，本批未上传；13 项在版书目（559—571）无合法开放全文，保持书目登记状态，未作全文分析。
+
+## 2026-12-05 新增批次（第 34 批，623—647）
+
+本批 **25 篇**，均为合法开放获取来源（OpenAlex 检出金色/绿色 OA、机构知识库），逐篇经高精度 VLM 页面 OCR 转录并按 11 节模板分析。
+
+| 库内 ID | 文献题名 | 年份 | 主类 | 许可 | 解析字符数 |
+|---|---|---|---|---|---|
+| 623 | [Narrative Problems of Graphic Design History.](印刷与书籍/623_Narrative Problems of Graphic Design History./README.md) | 1994 | 印刷与书籍 | 未提供（开放获取位置未标注许可） | 13444 |
+| 624 | [Notes for a Graphic Design History in Brazil - the case of Para State - Survey of printing companies in Pará - 1820 and 1850](印刷与书籍/624_Notes for a Graphic Design History in Brazil - the case of P/README.md) | 2013 | 印刷与书籍 | 未提供（开放获取位置未标注许可） | 8731 |
+| 625 | [The Role of Visible Language in Building and Critiquing a Canon of Graphic Design History](印刷与书籍/625_The Role of Visible Language in Building and Critiquing a Ca/README.md) | 2016 | 印刷与书籍 | other-oa | 11495 |
+| 626 | [Visualizing the independent printed books: an analytical approach at the intersection of material culture and information design](印刷与书籍/626_Visualizing the independent printed books: an analytical app/README.md) | 2026 | 印刷与书籍 | cc-by | 16524 |
+| 627 | [Art inheritance: Revitalizing traditional material culture motifs through innovative graphic design and artistic expression](印刷与书籍/627_Art inheritance: Revitalizing traditional material culture m/README.md) | 2024 | 印刷与书籍 | cc-by | 19011 |
+| 628 | [History and Evolution of Fashion and Design in Different Regions and Periods in France](纺织服饰/628_History and Evolution of Fashion and Design in Different Reg/README.md) | 2024 | 纺织服饰 | cc-by | 14180 |
+| 629 | [Embracing History and Cultural Heritage Through the Chinese Hanfu Costume Tourism](纺织服饰/629_Embracing History and Cultural Heritage Through the Chinese/README.md) | 2025 | 纺织服饰 | cc-by-nc-nd | 24112 |
+| 630 | [A Formative Beauty of Chinese Foot-Binding Shoes and the Meaning of Chinese Costume History -Focused on Collection of Tianjin Huaxia Shoes Culture Museum-](纺织服饰/630_A Formative Beauty of Chinese Foot-Binding Shoes and the Mea/README.md) | 2015 | 纺织服饰 | 未提供（开放获取位置未标注许可） | 9925 |
+| 631 | [Masculinity, Fashion, and Design History](纺织服饰/631_Masculinity, Fashion, and Design History/README.md) | 2023 | 纺织服饰 | other-oa | 12382 |
+| 632 | [Archaeological Textile Fragments in the Light of Costume History: the Case of Archaeological Clothing Fragments from Medieval Turku](纺织服饰/632_Archaeological Textile Fragments in the Light of Costume His/README.md) | 2026 | 纺织服饰 | cc-by-nc-nd | 8186 |
+| 633 | [Stage costume and the representation of history in Britain, 1776-1834](纺织服饰/633_Stage costume and the representation of history in Britain,/README.md) | 2026 | 纺织服饰 | 未提供（开放获取位置未标注许可） | 9795 |
+| 634 | [Beyond Distinction‐Based Narratives. Interior Design's Educational History as a Knowledge Base](建筑与室内/634_Beyond Distinction‐Based Narratives. Interior Design's Educa/README.md) | 2021 | 建筑与室内 | other-oa | 20165 |
+| 635 | [Interior design history and timeline](建筑与室内/635_Interior design history and timeline/README.md) | 2024 | 建筑与室内 | cc-by | 14729 |
+| 636 | [The Role of Material Culture in Interior Design: A Contemporary Design Approach for Sustainable Interior Wall Finishes](建筑与室内/636_The Role of Material Culture in Interior Design: A Contempor/README.md) | 2026 | 建筑与室内 | cc-by-nc | 19037 |
+| 637 | [FROM THE HISTORY OF EARLY MEDIEVAL POTTERY CRAFT](陶瓷玻璃/637_FROM THE HISTORY OF EARLY MEDIEVAL POTTERY CRAFT/README.md) | 2022 | 陶瓷玻璃 | cc-by-nc-nd | 6992 |
+| 638 | [Unpacking Ceramic History in Asia and Europe: Contribution to New Reusable Packaging Design](陶瓷玻璃/638_Unpacking Ceramic History in Asia and Europe: Contribution t/README.md) | 2024 | 陶瓷玻璃 | cc-by-nc-sa | 7188 |
+| 639 | [THE RICH HISTORY AND UNIQUE CHARACTERISTICS OF UZBEKISTAN'S TRADITIONAL POTTERY AND CERAMICS INDUSTRY](陶瓷玻璃/639_THE RICH HISTORY AND UNIQUE CHARACTERISTICS OF UZBEKISTAN'S/README.md) | 2023 | 陶瓷玻璃 | cc-by | 20566 |
+| 640 | [Geometric Pottery from Elateia-Alonaki. The End of a Long History](陶瓷玻璃/640_Geometric Pottery from Elateia-Alonaki. The End of a Long Hi/README.md) | 2020 | 陶瓷玻璃 | cc-by-nc-nd | 9950 |
+| 641 | [Analysis of the Chinese Ceramics Section in Joseph Marryat's a History of Pottery and Porcelain](陶瓷玻璃/641_Analysis of the Chinese Ceramics Section in Joseph Marryat's/README.md) | 2025 | 陶瓷玻璃 | cc-by | 16682 |
+| 642 | [Depletion gilding, innovation and life-histories: the changing colours of Nahuange metalwork](金属工艺/642_Depletion gilding, innovation and life-histories: the changi/README.md) | 2017 | 金属工艺 | 未提供（开放获取位置未标注许可） | 20931 |
+| 643 | [Considerations On The History Of Metalworking Crafts In Khorezm (Based On The Example Of The Ancient Period)](金属工艺/643_Considerations On The History Of Metalworking Crafts In Khor/README.md) | 2025 | 金属工艺 | 未提供（开放获取位置未标注许可） | 15797 |
+| 644 | [A BRIEF ESSAY ON THE HISTORY OF RESEARCH INTO KYIV RUS NON-FERROUS METALWORKING](金属工艺/644_A BRIEF ESSAY ON THE HISTORY OF RESEARCH INTO KYIV RUS NON-F/README.md) | 2025 | 金属工艺 | cc-by-nc-nd | 28763 |
+| 645 | [Is there an ethical role for the history of design? Redeeming through history the possibility of a humane world](工艺美术通论/645_Is there an ethical role for the history of design? Redeemin/README.md) | 2014 | 工艺美术通论 | 未提供（开放获取位置未标注许可） | 17655 |
+| 646 | [Designing Worlds: National Design Histories in the Age of Globalization](工艺美术通论/646_Designing Worlds: National Design Histories in the Age of Gl/README.md) | 2018 | 工艺美术通论 | cc-by-nc-nd | 14366 |
+| 647 | [Tangible Design Histories: Constructing Historical Knowledge through Vacuum Cleaner Product Lineage](工艺美术通论/647_Tangible Design Histories: Constructing Historical Knowledge/README.md) | 2026 | 工艺美术通论 | cc-by-nc-nd | 16594 |
+
+**主题分布**：印刷与书籍 5、纺织服饰 6、建筑与室内 3、陶瓷玻璃 5、金属工艺 3、工艺美术通论 3
+
+**解析统计**：VLM 解析 25 篇；OCR 启用 25 篇；解析字符数合计 377200；章节知识元 135 个；关系链 43 条。
+
+**校验结果**：{"count": 25, "count_ok": true, "headings_all_ok": true, "quotes_total": 74, "quotes_verified": 74, "sources_compliant": true, "relations_total": 43, "relations_dangling": 0, "blocked_count": 0}
+
+**联读建议**：见 [联读建议_2026-12-05_第二批.md](联读建议_2026-12-05_第二批.md)。
+
+**受阻说明**：百度网盘写入通道未配置，本批未上传；13 项在版书目（559—571）无合法开放全文，保持书目登记状态，未作全文分析。

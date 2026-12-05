@@ -1,0 +1,40 @@
+{
+  "id": "630",
+  "library_id": 630,
+  "title": "A Formative Beauty of Chinese Foot-Binding Shoes and the Meaning of Chinese Costume History -Focused on Collection of Tianjin Huaxia Shoes Culture Museum-",
+  "authors": [
+    "Rui Xu",
+    "Soo-Jeong Bae"
+  ],
+  "year": 2015,
+  "doi": "https://doi.org/10.12940/jfb.2015.19.4.57",
+  "openalex_id": "https://openalex.org/W2393649561",
+  "source": "Fashion business",
+  "source_url": "https://doi.org/10.12940/jfb.2015.19.4.57",
+  "pdf_url": "https://koreascience.or.kr/article/JAKO201530261998370.pdf",
+  "license": "未提供（开放获取位置未标注许可）",
+  "primary_category": "纺织服饰",
+  "source_nature": "二手（研究文献）",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 逐页 OCR 转录；PDF 页面 150dpi 渲染",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 9925,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0003.png",
+    "page-0004.png",
+    "page-0005.png"
+  ],
+  "total_pdf_pages": 5,
+  "knowledge_units": [
+    "设计类知识积累/纺织服饰/630_A Formative Beauty of Chinese Foot-Binding Shoes and the Meaning of Ch/knowledge_units/ku00_page-0001.md",
+    "设计类知识积累/纺织服饰/630_A Formative Beauty of Chinese Foot-Binding Shoes and the Meaning of Ch/knowledge_units/ku01_page-0002.md",
+    "设计类知识积累/纺织服饰/630_A Formative Beauty of Chinese Foot-Binding Shoes and the Meaning of Ch/knowledge_units/ku02_page-0003.md",
+    "设计类知识积累/纺织服饰/630_A Formative Beauty of Chinese Foot-Binding Shoes and the Meaning of Ch/knowledge_units/ku03_page-0004.md",
+    "设计类知识积累/纺织服饰/630_A Formative Beauty of Chinese Foot-Binding Shoes and the Meaning of Ch/knowledge_units/ku04_page-0005.md"
+  ],
+  "knowledge_unit_count": 5,
+  "headings_ok": true,
+  "boundary_note": "二手研究文献；纳入设计史论核心范畴。仅依据开放获取全文分析；缺失字段标注「未提供」。"
+}

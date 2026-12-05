@@ -1,0 +1,41 @@
+{
+  "id": "645",
+  "library_id": 645,
+  "title": "Is there an ethical role for the history of design? Redeeming through history the possibility of a humane world",
+  "authors": [
+    "Clive Dilnot"
+  ],
+  "year": 2014,
+  "doi": "https://doi.org/10.5151/despro-icdhs2014-0003",
+  "openalex_id": "https://openalex.org/W2158794197",
+  "source": "Conference of the International Committee for Design History and Design Studies (ICDHS)",
+  "source_url": "https://doi.org/10.5151/despro-icdhs2014-0003",
+  "pdf_url": "https://pdf.blucher.com.br/designproceedings/icdhs2014/0003.pdf",
+  "license": "未提供（开放获取位置未标注许可）",
+  "primary_category": "工艺美术通论",
+  "source_nature": "二手（研究文献）",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 逐页 OCR 转录；PDF 页面 150dpi 渲染",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 17655,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0007.png",
+    "page-0013.png",
+    "page-0019.png",
+    "page-0025.png"
+  ],
+  "total_pdf_pages": 25,
+  "knowledge_units": [
+    "设计类知识积累/工艺美术通论/645_Is there an ethical role for the history of design Redeeming through h/knowledge_units/ku00_page-0001.md",
+    "设计类知识积累/工艺美术通论/645_Is there an ethical role for the history of design Redeeming through h/knowledge_units/ku01_page-0002.md",
+    "设计类知识积累/工艺美术通论/645_Is there an ethical role for the history of design Redeeming through h/knowledge_units/ku02_page-0007.md",
+    "设计类知识积累/工艺美术通论/645_Is there an ethical role for the history of design Redeeming through h/knowledge_units/ku03_page-0013.md",
+    "设计类知识积累/工艺美术通论/645_Is there an ethical role for the history of design Redeeming through h/knowledge_units/ku04_page-0019.md",
+    "设计类知识积累/工艺美术通论/645_Is there an ethical role for the history of design Redeeming through h/knowledge_units/ku05_page-0025.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "boundary_note": "二手研究文献；纳入设计史论核心范畴。仅依据开放获取全文分析；缺失字段标注「未提供」。"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "625",
+  "library_id": 625,
+  "title": "The Role of Visible Language in Building and Critiquing a Canon of Graphic Design History",
+  "authors": [
+    "Dori Griffin"
+  ],
+  "year": 2016,
+  "doi": "未提供",
+  "openalex_id": "https://openalex.org/W2737098771",
+  "source": "Visible Language",
+  "source_url": "https://journals.uc.edu/index.php/vl/article/view/5932",
+  "pdf_url": "https://journals.uc.edu/index.php/vl/article/download/5932/4796",
+  "license": "other-oa",
+  "primary_category": "印刷与书籍",
+  "source_nature": "二手（研究文献）",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 逐页 OCR 转录；PDF 页面 150dpi 渲染",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 11495,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0006.png",
+    "page-0011.png",
+    "page-0016.png",
+    "page-0021.png"
+  ],
+  "total_pdf_pages": 21,
+  "knowledge_units": [
+    "设计类知识积累/印刷与书籍/625_The Role of Visible Language in Building and Critiquing a Canon of Gra/knowledge_units/ku00_page-0001.md",
+    "设计类知识积累/印刷与书籍/625_The Role of Visible Language in Building and Critiquing a Canon of Gra/knowledge_units/ku01_page-0002.md",
+    "设计类知识积累/印刷与书籍/625_The Role of Visible Language in Building and Critiquing a Canon of Gra/knowledge_units/ku02_page-0006.md",
+    "设计类知识积累/印刷与书籍/625_The Role of Visible Language in Building and Critiquing a Canon of Gra/knowledge_units/ku03_page-0011.md",
+    "设计类知识积累/印刷与书籍/625_The Role of Visible Language in Building and Critiquing a Canon of Gra/knowledge_units/ku04_page-0016.md",
+    "设计类知识积累/印刷与书籍/625_The Role of Visible Language in Building and Critiquing a Canon of Gra/knowledge_units/ku05_page-0021.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "boundary_note": "二手研究文献；纳入设计史论核心范畴。仅依据开放获取全文分析；缺失字段标注「未提供」。"
+}

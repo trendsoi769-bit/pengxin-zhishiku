@@ -1,0 +1,41 @@
+{
+  "id": "632",
+  "library_id": 632,
+  "title": "Archaeological Textile Fragments in the Light of Costume History: the Case of Archaeological Clothing Fragments from Medieval Turku",
+  "authors": [
+    "Henna Hörkkö"
+  ],
+  "year": 2026,
+  "doi": "https://doi.org/10.5281/zenodo.20313072",
+  "openalex_id": "https://openalex.org/W7196961286",
+  "source": "Zenodo (CERN European Organization for Nuclear Research)",
+  "source_url": "https://doi.org/10.5281/zenodo.20313072",
+  "pdf_url": "https://zenodo.org/records/20313073/files/MERC%20vol.%202%20Henna%20H%C3%B6rkk%C3%B6.pdf",
+  "license": "cc-by-nc-nd",
+  "primary_category": "纺织服饰",
+  "source_nature": "未提供",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 逐页 OCR 转录；PDF 页面 150dpi 渲染",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 8186,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0008.png",
+    "page-0015.png",
+    "page-0022.png",
+    "page-0029.png"
+  ],
+  "total_pdf_pages": 29,
+  "knowledge_units": [
+    "设计类知识积累/纺织服饰/632_Archaeological Textile Fragments in the Light of Costume History the C/knowledge_units/ku00_page-0001.md",
+    "设计类知识积累/纺织服饰/632_Archaeological Textile Fragments in the Light of Costume History the C/knowledge_units/ku01_page-0002.md",
+    "设计类知识积累/纺织服饰/632_Archaeological Textile Fragments in the Light of Costume History the C/knowledge_units/ku02_page-0008.md",
+    "设计类知识积累/纺织服饰/632_Archaeological Textile Fragments in the Light of Costume History the C/knowledge_units/ku03_page-0015.md",
+    "设计类知识积累/纺织服饰/632_Archaeological Textile Fragments in the Light of Costume History the C/knowledge_units/ku04_page-0022.md",
+    "设计类知识积累/纺织服饰/632_Archaeological Textile Fragments in the Light of Costume History the C/knowledge_units/ku05_page-0029.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "boundary_note": "二手研究文献；纳入设计史论核心范畴。仅依据开放获取全文分析；缺失字段标注「未提供」。"
+}

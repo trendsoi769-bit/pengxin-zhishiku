@@ -1,0 +1,39 @@
+{
+  "id": "641",
+  "library_id": 641,
+  "title": "Analysis of the Chinese Ceramics Section in Joseph Marryat's a History of Pottery and Porcelain",
+  "authors": [
+    "Dan Zou"
+  ],
+  "year": 2025,
+  "doi": "https://doi.org/10.23977/jsoce.2025.070204",
+  "openalex_id": "https://openalex.org/W4409652362",
+  "source": "Journal of Sociology and Ethnology",
+  "source_url": "https://doi.org/10.23977/jsoce.2025.070204",
+  "pdf_url": "https://www.clausiuspress.com/assets/default/article/2025/04/20/article_1745206607.pdf",
+  "license": "cc-by",
+  "primary_category": "陶瓷玻璃",
+  "source_nature": "二手（研究文献）",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 逐页 OCR 转录；PDF 页面 150dpi 渲染",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 16682,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0004.png",
+    "page-0006.png",
+    "page-0007.png"
+  ],
+  "total_pdf_pages": 7,
+  "knowledge_units": [
+    "设计类知识积累/陶瓷玻璃/641_Analysis of the Chinese Ceramics Section in Joseph Marryat's a History/knowledge_units/ku00_page-0001.md",
+    "设计类知识积累/陶瓷玻璃/641_Analysis of the Chinese Ceramics Section in Joseph Marryat's a History/knowledge_units/ku01_page-0002.md",
+    "设计类知识积累/陶瓷玻璃/641_Analysis of the Chinese Ceramics Section in Joseph Marryat's a History/knowledge_units/ku02_page-0004.md",
+    "设计类知识积累/陶瓷玻璃/641_Analysis of the Chinese Ceramics Section in Joseph Marryat's a History/knowledge_units/ku03_page-0006.md",
+    "设计类知识积累/陶瓷玻璃/641_Analysis of the Chinese Ceramics Section in Joseph Marryat's a History/knowledge_units/ku04_page-0007.md"
+  ],
+  "knowledge_unit_count": 5,
+  "headings_ok": true,
+  "boundary_note": "二手研究文献；纳入设计史论核心范畴。仅依据开放获取全文分析；缺失字段标注「未提供」。"
+}

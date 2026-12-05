@@ -1,0 +1,303 @@
+[
+  {
+    "from": 623,
+    "to": 624,
+    "type": "提出阐释",
+    "basis": "题名/摘要共同涉及：graphic、historiography",
+    "valid_ids": true
+  },
+  {
+    "from": 623,
+    "to": 625,
+    "type": "提出阐释",
+    "basis": "题名/摘要共同涉及：graphic、historiography",
+    "valid_ids": true
+  },
+  {
+    "from": 623,
+    "to": "120",
+    "type": "著录引证",
+    "basis": "主题「graphic」与库内 120_弗莱_视觉与设计 构成可核验的主题互证",
+    "valid_ids": true
+  },
+  {
+    "from": 623,
+    "to": "06",
+    "type": "著录引证",
+    "basis": "主题「historiography」与库内 06_全球设计史方法论_DesigningWorlds 构成可核验的主题互证",
+    "valid_ids": true
+  },
+  {
+    "from": 624,
+    "to": 625,
+    "type": "提出阐释",
+    "basis": "题名/摘要共同涉及：graphic、historiography",
+    "valid_ids": true
+  },
+  {
+    "from": 624,
+    "to": "100",
+    "type": "著录引证",
+    "basis": "主题「book」与库内 100_塞内费尔德_石版印刷术的发明 构成可核验的主题互证",
+    "valid_ids": true
+  },
+  {
+    "from": 624,
+    "to": "120",
+    "type": "著录引证",
+    "basis": "主题「graphic」与库内 120_弗莱_视觉与设计 构成可核验的主题互证",
+    "valid_ids": true
+  },
+  {
+    "from": 624,
+    "to": "06",
+    "type": "著录引证",
+    "basis": "主题「historiography」与库内 06_全球设计史方法论_DesigningWorlds 构成可核验的主题互证",
+    "valid_ids": true
+  },
+  {
+    "from": 625,
+    "to": "120",
+    "type": "著录引证",
+    "basis": "主题「graphic」与库内 120_弗莱_视觉与设计 构成可核验的主题互证",
+    "valid_ids": true
+  },
+  {
+    "from": 625,
+    "to": "06",
+    "type": "著录引证",
+    "basis": "主题「historiography」与库内 06_全球设计史方法论_DesigningWorlds 构成可核验的主题互证",
+    "valid_ids": true
+  },
+  {
+    "from": 626,
+    "to": "100",
+    "type": "著录引证",
+    "basis": "主题「book」与库内 100_塞内费尔德_石版印刷术的发明 构成可核验的主题互证",
+    "valid_ids": true
+  },
+  {
+    "from": 627,
+    "to": "120",
+    "type": "著录引证",
+    "basis": "主题「graphic」与库内 120_弗莱_视觉与设计 构成可核验的主题互证",
+    "valid_ids": true
+  },
+  {
+    "from": 628,
+    "to": "06",
+    "type": "著录引证",
+    "basis": "主题「historiography」与库内 06_全球设计史方法论_DesigningWorlds 构成可核验的主题互证",
+    "valid_ids": true
+  },
+  {
+    "from": 629,
+    "to": "06",
+    "type": "著录引证",
+    "basis": "主题「historiography」与库内 06_全球设计史方法论_DesigningWorlds 构成可核验的主题互证",
+    "valid_ids": true
+  },
+  {
+    "from": 630,
+    "to": "06",
+    "type": "著录引证",
+    "basis": "主题「historiography」与库内 06_全球设计史方法论_DesigningWorlds 构成可核验的主题互证",
+    "valid_ids": true
+  },
+  {
+    "from": 631,
+    "to": "06",
+    "type": "著录引证",
+    "basis": "主题「historiography」与库内 06_全球设计史方法论_DesigningWorlds 构成可核验的主题互证",
+    "valid_ids": true
+  },
+  {
+    "from": 632,
+    "to": "06",
+    "type": "著录引证",
+    "basis": "主题「historiography」与库内 06_全球设计史方法论_DesigningWorlds 构成可核验的主题互证",
+    "valid_ids": true
+  },
+  {
+    "from": 632,
+    "to": "112",
+    "type": "著录引证",
+    "basis": "主题「textile」与库内 112_戴与巴克尔_刺绣艺术 构成可核验的主题互证",
+    "valid_ids": true
+  },
+  {
+    "from": 633,
+    "to": "06",
+    "type": "著录引证",
+    "basis": "主题「historiography」与库内 06_全球设计史方法论_DesigningWorlds 构成可核验的主题互证",
+    "valid_ids": true
+  },
+  {
+    "from": 634,
+    "to": 635,
+    "type": "提出阐释",
+    "basis": "题名/摘要共同涉及：historiography、interior",
+    "valid_ids": true
+  },
+  {
+    "from": 634,
+    "to": "06",
+    "type": "著录引证",
+    "basis": "主题「historiography」与库内 06_全球设计史方法论_DesigningWorlds 构成可核验的主题互证",
+    "valid_ids": true
+  },
+  {
+    "from": 634,
+    "to": "14",
+    "type": "著录引证",
+    "basis": "主题「interior」与库内 14_沃顿_住宅装饰 构成可核验的主题互证",
+    "valid_ids": true
+  },
+  {
+    "from": 635,
+    "to": "06",
+    "type": "著录引证",
+    "basis": "主题「historiography」与库内 06_全球设计史方法论_DesigningWorlds 构成可核验的主题互证",
+    "valid_ids": true
+  },
+  {
+    "from": 635,
+    "to": "14",
+    "type": "著录引证",
+    "basis": "主题「interior」与库内 14_沃顿_住宅装饰 构成可核验的主题互证",
+    "valid_ids": true
+  },
+  {
+    "from": 636,
+    "to": "14",
+    "type": "著录引证",
+    "basis": "主题「interior」与库内 14_沃顿_住宅装饰 构成可核验的主题互证",
+    "valid_ids": true
+  },
+  {
+    "from": 637,
+    "to": 643,
+    "type": "提出阐释",
+    "basis": "题名/摘要共同涉及：craft、historiography",
+    "valid_ids": true
+  },
+  {
+    "from": 637,
+    "to": "09",
+    "type": "著录引证",
+    "basis": "主题「craft」与库内 09_艺术与手工艺运动论文集 构成可核验的主题互证",
+    "valid_ids": true
+  },
+  {
+    "from": 637,
+    "to": "06",
+    "type": "著录引证",
+    "basis": "主题「historiography」与库内 06_全球设计史方法论_DesigningWorlds 构成可核验的主题互证",
+    "valid_ids": true
+  },
+  {
+    "from": 638,
+    "to": 639,
+    "type": "提出阐释",
+    "basis": "题名/摘要共同涉及：ceramic、historiography",
+    "valid_ids": true
+  },
+  {
+    "from": 638,
+    "to": 641,
+    "type": "提出阐释",
+    "basis": "题名/摘要共同涉及：ceramic、historiography",
+    "valid_ids": true
+  },
+  {
+    "from": 638,
+    "to": "103",
+    "type": "著录引证",
+    "basis": "主题「ceramic」与库内 103_韦奇伍德_斯塔福德郡陶业史 构成可核验的主题互证",
+    "valid_ids": true
+  },
+  {
+    "from": 638,
+    "to": "06",
+    "type": "著录引证",
+    "basis": "主题「historiography」与库内 06_全球设计史方法论_DesigningWorlds 构成可核验的主题互证",
+    "valid_ids": true
+  },
+  {
+    "from": 639,
+    "to": 641,
+    "type": "提出阐释",
+    "basis": "题名/摘要共同涉及：ceramic、historiography",
+    "valid_ids": true
+  },
+  {
+    "from": 639,
+    "to": "103",
+    "type": "著录引证",
+    "basis": "主题「ceramic」与库内 103_韦奇伍德_斯塔福德郡陶业史 构成可核验的主题互证",
+    "valid_ids": true
+  },
+  {
+    "from": 639,
+    "to": "06",
+    "type": "著录引证",
+    "basis": "主题「historiography」与库内 06_全球设计史方法论_DesigningWorlds 构成可核验的主题互证",
+    "valid_ids": true
+  },
+  {
+    "from": 640,
+    "to": "06",
+    "type": "著录引证",
+    "basis": "主题「historiography」与库内 06_全球设计史方法论_DesigningWorlds 构成可核验的主题互证",
+    "valid_ids": true
+  },
+  {
+    "from": 641,
+    "to": "103",
+    "type": "著录引证",
+    "basis": "主题「ceramic」与库内 103_韦奇伍德_斯塔福德郡陶业史 构成可核验的主题互证",
+    "valid_ids": true
+  },
+  {
+    "from": 641,
+    "to": "06",
+    "type": "著录引证",
+    "basis": "主题「historiography」与库内 06_全球设计史方法论_DesigningWorlds 构成可核验的主题互证",
+    "valid_ids": true
+  },
+  {
+    "from": 642,
+    "to": "17",
+    "type": "著录引证",
+    "basis": "主题「color」与库内 17_沃德_建筑色彩装饰 构成可核验的主题互证",
+    "valid_ids": true
+  },
+  {
+    "from": 643,
+    "to": "09",
+    "type": "著录引证",
+    "basis": "主题「craft」与库内 09_艺术与手工艺运动论文集 构成可核验的主题互证",
+    "valid_ids": true
+  },
+  {
+    "from": 643,
+    "to": "06",
+    "type": "著录引证",
+    "basis": "主题「historiography」与库内 06_全球设计史方法论_DesigningWorlds 构成可核验的主题互证",
+    "valid_ids": true
+  },
+  {
+    "from": 644,
+    "to": "06",
+    "type": "著录引证",
+    "basis": "主题「historiography」与库内 06_全球设计史方法论_DesigningWorlds 构成可核验的主题互证",
+    "valid_ids": true
+  },
+  {
+    "from": 645,
+    "to": "06",
+    "type": "著录引证",
+    "basis": "主题「historiography」与库内 06_全球设计史方法论_DesigningWorlds 构成可核验的主题互证",
+    "valid_ids": true
+  }
+]

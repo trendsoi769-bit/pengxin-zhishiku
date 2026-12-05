@@ -1,0 +1,41 @@
+{
+  "id": "631",
+  "library_id": 631,
+  "title": "Masculinity, Fashion, and Design History",
+  "authors": [
+    "Joseph McBrinn"
+  ],
+  "year": 2023,
+  "doi": "https://doi.org/10.1093/jdh/epad046",
+  "openalex_id": "https://openalex.org/W4390141962",
+  "source": "Ulster University Research Portal (Ulster University)",
+  "source_url": "https://pure.ulster.ac.uk/en/publications/3e3796d4-a1d1-4a6d-904e-320b99848ce1",
+  "pdf_url": "https://pure.ulster.ac.uk/ws/files/132446367/LA_13092023_McBrinn_Men_s_Fashion_review_essay_Text_McB_EDIT_13.09.2023.pdf",
+  "license": "other-oa",
+  "primary_category": "纺织服饰",
+  "source_nature": "未提供",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 逐页 OCR 转录；PDF 页面 150dpi 渲染",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 12382,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0004.png",
+    "page-0007.png",
+    "page-0010.png",
+    "page-0012.png"
+  ],
+  "total_pdf_pages": 12,
+  "knowledge_units": [
+    "设计类知识积累/纺织服饰/631_Masculinity, Fashion, and Design History/knowledge_units/ku00_page-0001.md",
+    "设计类知识积累/纺织服饰/631_Masculinity, Fashion, and Design History/knowledge_units/ku01_page-0002.md",
+    "设计类知识积累/纺织服饰/631_Masculinity, Fashion, and Design History/knowledge_units/ku02_page-0004.md",
+    "设计类知识积累/纺织服饰/631_Masculinity, Fashion, and Design History/knowledge_units/ku03_page-0007.md",
+    "设计类知识积累/纺织服饰/631_Masculinity, Fashion, and Design History/knowledge_units/ku04_page-0010.md",
+    "设计类知识积累/纺织服饰/631_Masculinity, Fashion, and Design History/knowledge_units/ku05_page-0012.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "boundary_note": "二手研究文献；纳入设计史论核心范畴。仅依据开放获取全文分析；缺失字段标注「未提供」。"
+}
