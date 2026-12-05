@@ -914,3 +914,45 @@
 **联读建议**：见 [联读建议_2026-12-05.md](联读建议_2026-12-05.md)。
 
 **受阻说明**：百度网盘写入通道未配置，本批未上传；13 项在版书目（559—571）无合法开放全文，保持书目登记状态，未作全文分析。
+
+## 2026-12-05 新增批次（第 33 批，598—622）
+
+本批 **25 篇**，均为合法开放获取来源（OpenAlex 检出金色/绿色 OA、机构知识库），逐篇经高精度 VLM 页面 OCR 转录并按 11 节模板分析。
+
+| 库内 ID | 文献题名 | 年份 | 主类 | 许可 | 解析字符数 |
+|---|---|---|---|---|---|
+| 598 | [On graphic memory as a strategy for design history](印刷与书籍/598_On graphic memory as a strategy for design history/README.md) | 2014 | 印刷与书籍 | other-oa | 20664 |
+| 599 | [Messy History vs. Neat History: Toward an Expanded View of Women in Graphic Design.](印刷与书籍/599_Messy History vs. Neat History: Toward an Expanded View of W/README.md) | 1994 | 印刷与书籍 | 未提供（开放获取位置未标注许可） | 13392 |
+| 600 | [Título comercial: Evolución de las metodologías de diseño en el movimiento Arts and Crafts y de las escuelas Bauhaus, New Bauhaus y HFG Ulm](工艺美术通论/600_Título comercial: Evolución de las metodologías de diseño en/README.md) | 2011 | 工艺美术通论 | cc-by-nc-sa | 8962 |
+| 601 | [Design frontiers: territories, concepts, technologies [=ICDHS 2012 - 8th Conference of the International Committee for Design History & Design Studies]](工艺美术通论/601_Design frontiers: territories, concepts, technologies [=ICDH/README.md) | 2014 | 工艺美术通论 | 未提供（开放获取位置未标注许可） | 8310 |
+| 602 | [An Alternative Approach to Teaching Architectural History: Redrawing the Pedagogical Boundaries between Architectural History and Design Studio with Flexible and Blended Methods](建筑与室内/602_An Alternative Approach to Teaching Architectural History: R/README.md) | 2021 | 建筑与室内 | cc-by-nc-sa | 21229 |
+| 603 | [HISTORY OF DEVELOPMENT AND VALUE OF ECOLOGICAL DESIGN IN THE MODERN TEXTILE INDUSTRY](纺织服饰/603_HISTORY OF DEVELOPMENT AND VALUE OF ECOLOGICAL DESIGN IN THE/README.md) | 2025 | 纺织服饰 | 未提供（开放获取位置未标注许可） | 20169 |
+| 604 | [On The History Of The Uzbek National Design Of Textile Materials](纺织服饰/604_On The History Of The Uzbek National Design Of Textile Mater/README.md) | 2018 | 纺织服饰 | 未提供（开放获取位置未标注许可） | 15963 |
+| 605 | [History of the Armenian typography on the Former Polish Lands](印刷与书籍/605_History of the Armenian typography on the Former Polish Land/README.md) | 2026 | 印刷与书籍 | 未提供（开放获取位置未标注许可） | 23006 |
+| 606 | [DESIGN OF A VISUAL BOOK OF GORONTALO CULTURAL HERITAGE AS A FORM OF PRESERVATION AND EDUCATION OF INDONESIA'S CULTURE HISTORY](印刷与书籍/606_DESIGN OF A VISUAL BOOK OF GORONTALO CULTURAL HERITAGE AS A/README.md) | 2023 | 印刷与书籍 | cc-by-nc-sa | 13195 |
+| 607 | [A fundamental study for the development of a design history education method using the KJ method](设计史论方法/607_A fundamental study for the development of a design history/README.md) | 2022 | 设计史论方法 | cc-by-nc | 8423 |
+| 608 | [Urban transformations: a history of design ideas](建筑与室内/608_Urban transformations: a history of design ideas/README.md) | 2000 | 建筑与室内 | 未提供（开放获取位置未标注许可） | 24184 |
+| 609 | [Design theory: history, state of the art and advancements](设计史论方法/609_Design theory: history, state of the art and advancements/README.md) | 2013 | 设计史论方法 | 未提供（开放获取位置未标注许可） | 24377 |
+| 610 | [Introduction: Professionalization as a Focus in Interior Design History](建筑与室内/610_Introduction: Professionalization as a Focus in Interior Des/README.md) | 2008 | 建筑与室内 | 未提供（开放获取位置未标注许可） | 17935 |
+| 611 | [Design history of China's gated cities and neighbourhoods: Prototype and evolution](纺织服饰/611_Design history of China's gated cities and neighbourhoods: P/README.md) | 2009 | 纺织服饰 | 未提供（开放获取位置未标注许可） | 8783 |
+| 612 | [A New History of Temporal Typography: Towards Fluid Letterforms](纺织服饰/612_A New History of Temporal Typography: Towards Fluid Letterfo/README.md) | 2013 | 纺织服饰 | cc-by-nc-nd | 9516 |
+| 613 | [Creative movement "Arts and Crafts" and its contribution to the development of design](工艺美术通论/613_Creative movement "Arts and Crafts" and its contribution to/README.md) | 2020 | 工艺美术通论 | cc-by | 14346 |
+| 614 | [African Wax Print Fabric Design and Production History of Akosombo Textiles Limited in Ghana](印刷与书籍/614_African Wax Print Fabric Design and Production History of Ak/README.md) | 2025 | 印刷与书籍 | other-oa | 13059 |
+| 615 | [Designer of the Canon: A Case Study of Swiss Graphic Design Historiography and Tastemaking](印刷与书籍/615_Designer of the Canon: A Case Study of Swiss Graphic Design/README.md) | 2014 | 印刷与书籍 | 未提供（开放获取位置未标注许可） | 18180 |
+| 616 | [Book Design as Tegel Information Media and Its History in Indonesia](印刷与书籍/616_Book Design as Tegel Information Media and Its History in In/README.md) | 2023 | 印刷与书籍 | 未提供（开放获取位置未标注许可） | 13799 |
+| 617 | [Textile design: print of life in the history of art](印刷与书籍/617_Textile design: print of life in the history of art/README.md) | 2023 | 印刷与书籍 | cc-by-nc | 16541 |
+| 618 | [Academic typography in the history of Russian art and enlightenment in the first half of the eighteenth century. In honour of the 300th anniversary of the russian academy of sciences](印刷与书籍/618_Academic typography in the history of Russian art and enligh/README.md) | 2024 | 印刷与书籍 | 未提供（开放获取位置未标注许可） | 20707 |
+| 619 | [Coloured Lives of Plastic: A History of Colour in Plastic Furniture Design](建筑与室内/619_Coloured Lives of Plastic: A History of Colour in Plastic Fu/README.md) | 2025 | 建筑与室内 | cc-by | 14830 |
+| 620 | [Design history: from service subject to discrete discipline](工艺美术通论/620_Design history: from service subject to discrete discipline/README.md) | 2014 | 工艺美术通论 | 未提供（开放获取位置未标注许可） | 22808 |
+| 621 | [Toward a horizontal historiography of design. Interiors as mediated sites of knowledge](建筑与室内/621_Toward a horizontal historiography of design. Interiors as m/README.md) | 2026 | 建筑与室内 | cc-by-nc-nd | 5613 |
+| 622 | [HISTORIOGRAPHY OF SCIENTIFIC RESEARCH PROBLEMS IN FURNITURE DESIGN IN THE PAN-EUROPEAN CONTEXT AND IN UKRAINE AT THE CURRENT STAGE OF DEVELOPMENT](建筑与室内/622_HISTORIOGRAPHY OF SCIENTIFIC RESEARCH PROBLEMS IN FURNITURE/README.md) | 2026 | 建筑与室内 | cc-by | 25259 |
+
+**主题分布**：印刷与书籍 9、工艺美术通论 4、建筑与室内 6、纺织服饰 4、设计史论方法 2
+
+**解析统计**：VLM 解析 25 篇；OCR 启用 25 篇；解析字符数合计 403250；章节知识元 136 个；关系链 63 条。
+
+**校验结果**：{"count": 25, "count_ok": true, "headings_all_ok": true, "quotes_total": 54, "quotes_verified": 54, "sources_compliant": true, "relations_total": 63, "relations_dangling": 0, "blocked_count": 0}
+
+**联读建议**：见 [联读建议_2026-12-05.md](联读建议_2026-12-05.md)。
+
+**受阻说明**：百度网盘写入通道未配置，本批未上传；13 项在版书目（559—571）无合法开放全文，保持书目登记状态，未作全文分析。
