@@ -1,0 +1,79 @@
+{
+  "id": "659",
+  "library_id": 659,
+  "title": "Ganja’s clay memory: the history and present of the art of pottery",
+  "title_zh_work": "甘贾的泥土记忆：制陶艺术的历史与当下",
+  "authors": [
+    "A.M. Aliskandarova"
+  ],
+  "author_lifespan": "未提供",
+  "year": 2026,
+  "doi": "https://doi.org/10.59849/3006-1342.2026.3.163",
+  "openalex_id": "https://openalex.org/W7241980491",
+  "source": "Xəbərlər məcmuəsi.",
+  "source_url": "https://doi.org/10.59849/3006-1342.2026.3.163",
+  "pdf_url": "https://doi.org/10.59849/3006-1342.2026.3.163",
+  "license": "未提供（开放获取位置未标注许可）",
+  "version": "publishedVersion",
+  "work_type": "article",
+  "primary_category": "陶瓷玻璃",
+  "secondary_category": "工艺美术通论",
+  "source_nature": "二手（研究文献）",
+  "boundary_note": "核心设计史论主题（陶瓷玻璃）；开放获取研究文献，非泛视觉文化、纯美术鉴赏或书评材料。",
+  "verification": "OpenAlex https://openalex.org/W7241980491；DOI https://doi.org/10.59849/3006-1342.2026.3.163；front-8-pages-text: ganja,memory,present,pottery",
+  "pdf_title_check": "front-8-pages-text",
+  "local_source_file": "candidate_pdfs_v3/106_Ganja’s clay memory the history and present of the art of pottery.pdf",
+  "renamed_pdf": "Ganja’s clay memory the history and present of the art of pottery.pdf",
+  "pdf_bytes": 587971,
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 逐页 OCR 转录；OCR 覆盖 5/5 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 16370,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0003.png",
+    "page-0004.png",
+    "page-0005.png"
+  ],
+  "total_pdf_pages": 5,
+  "knowledge_units": [
+    "设计类知识积累/陶瓷玻璃/659_Ganja’s clay memory the history and present of the art of po/knowledge_units/ku00_page-0001.md",
+    "设计类知识积累/陶瓷玻璃/659_Ganja’s clay memory the history and present of the art of po/knowledge_units/ku01_page-0002.md",
+    "设计类知识积累/陶瓷玻璃/659_Ganja’s clay memory the history and present of the art of po/knowledge_units/ku02_page-0003.md",
+    "设计类知识积累/陶瓷玻璃/659_Ganja’s clay memory the history and present of the art of po/knowledge_units/ku03_page-0004.md",
+    "设计类知识积累/陶瓷玻璃/659_Ganja’s clay memory the history and present of the art of po/knowledge_units/ku04_page-0005.md"
+  ],
+  "knowledge_unit_count": 5,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 659,
+      "to_id": 1,
+      "type": "提出阐释",
+      "basis": "1. 5: 中国近现代设计_陶瓷与国家形象，依据：同属陶瓷文化遗产与现代转型的社会性功能研究。"
+    },
+    {
+      "from_id": 659,
+      "to_id": 5,
+      "type": "提出阐释",
+      "basis": "1. 5: 中国近现代设计_陶瓷与国家形象，依据：同属陶瓷文化遗产与现代转型的社会性功能研究。"
+    },
+    {
+      "from_id": 659,
+      "to_id": 2,
+      "type": "提出阐释",
+      "basis": "2. 31: 扬_陶瓷艺术，依据：研究对象均为陶瓷遗产及艺术传统。"
+    },
+    {
+      "from_id": 659,
+      "to_id": 31,
+      "type": "提出阐释",
+      "basis": "2. 31: 扬_陶瓷艺术，依据：研究对象均为陶瓷遗产及艺术传统。"
+    }
+  ],
+  "relation_count": 4
+}

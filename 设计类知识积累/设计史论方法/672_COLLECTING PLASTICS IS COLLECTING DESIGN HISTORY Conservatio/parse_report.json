@@ -1,0 +1,73 @@
+{
+  "id": "672",
+  "library_id": 672,
+  "title": "COLLECTING PLASTICS IS COLLECTING DESIGN HISTORY: Conservation Practices in Museums",
+  "title_zh_work": "收藏塑料即收藏设计史：博物馆中的保存实践",
+  "authors": [
+    "Zsuzsanna Böröcz"
+  ],
+  "author_lifespan": "未提供",
+  "year": 2022,
+  "doi": "https://doi.org/10.52200/docomomo.66.02",
+  "openalex_id": "https://openalex.org/W4319975952",
+  "source": "docomomo journal",
+  "source_url": "http://dx.doi.org/10.52200/docomomo.66.02",
+  "pdf_url": "https://docomomojournal.com/index.php/journal/article/download/530/433",
+  "license": "cc-by",
+  "version": "publishedVersion",
+  "work_type": "article",
+  "primary_category": "设计史论方法",
+  "secondary_category": "工业设计与产品",
+  "source_nature": "二手（研究文献）",
+  "boundary_note": "核心设计史论主题（设计史论方法）；开放获取研究文献，非泛视觉文化、纯美术鉴赏或书评材料。",
+  "verification": "OpenAlex https://openalex.org/W4319975952；DOI https://doi.org/10.52200/docomomo.66.02；front-8-pages-text: collecting,plastics,collecting,conservation,practices,museums",
+  "pdf_title_check": "front-8-pages-text",
+  "local_source_file": "sources_run2/COLLECTING PLASTICS IS COLLECTING DESIGN HISTORY Conservation Practices in Museums.pdf",
+  "renamed_pdf": "COLLECTING PLASTICS IS COLLECTING DESIGN HISTORY Conservation Practices in Museums.pdf",
+  "pdf_bytes": 1123020,
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 逐页 OCR 转录；OCR 覆盖 8/8 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 34636,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0003.png",
+    "page-0004.png",
+    "page-0005.png",
+    "page-0006.png",
+    "page-0007.png",
+    "page-0008.png"
+  ],
+  "total_pdf_pages": 8,
+  "knowledge_units": [
+    "设计类知识积累/设计史论方法/672_COLLECTING PLASTICS IS COLLECTING DESIGN HISTORY Conservatio/knowledge_units/ku00_page-0001.md",
+    "设计类知识积累/设计史论方法/672_COLLECTING PLASTICS IS COLLECTING DESIGN HISTORY Conservatio/knowledge_units/ku01_page-0002.md",
+    "设计类知识积累/设计史论方法/672_COLLECTING PLASTICS IS COLLECTING DESIGN HISTORY Conservatio/knowledge_units/ku02_page-0003.md",
+    "设计类知识积累/设计史论方法/672_COLLECTING PLASTICS IS COLLECTING DESIGN HISTORY Conservatio/knowledge_units/ku03_page-0004.md",
+    "设计类知识积累/设计史论方法/672_COLLECTING PLASTICS IS COLLECTING DESIGN HISTORY Conservatio/knowledge_units/ku04_page-0005.md",
+    "设计类知识积累/设计史论方法/672_COLLECTING PLASTICS IS COLLECTING DESIGN HISTORY Conservatio/knowledge_units/ku05_page-0006.md",
+    "设计类知识积累/设计史论方法/672_COLLECTING PLASTICS IS COLLECTING DESIGN HISTORY Conservatio/knowledge_units/ku06_page-0007.md",
+    "设计类知识积累/设计史论方法/672_COLLECTING PLASTICS IS COLLECTING DESIGN HISTORY Conservatio/knowledge_units/ku07_page-0008.md"
+  ],
+  "knowledge_unit_count": 8,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 672,
+      "to_id": 646,
+      "type": "提出阐释",
+      "basis": "文献646《Designing Worlds National Design Histories in the Age of Glo》：主题依据：设计史与博物馆。"
+    },
+    {
+      "from_id": 672,
+      "to_id": 647,
+      "type": "提出阐释",
+      "basis": "文献647《Tangible Design Histories Constructing Historical Knowledge》：主题依据：设计史研究与实物传承。"
+    }
+  ],
+  "relation_count": 2
+}

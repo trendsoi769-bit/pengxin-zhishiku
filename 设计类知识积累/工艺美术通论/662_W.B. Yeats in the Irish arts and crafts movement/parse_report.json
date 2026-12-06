@@ -1,0 +1,69 @@
+{
+  "id": "662",
+  "library_id": 662,
+  "title": "W.B. Yeats in the Irish arts and crafts movement",
+  "title_zh_work": "叶芝与爱尔兰工艺美术运动",
+  "authors": [
+    "優季 高橋"
+  ],
+  "author_lifespan": "未提供",
+  "year": 2016,
+  "doi": "https://doi.org/10.34321/19784",
+  "openalex_id": "https://openalex.org/W7144210435",
+  "source": "Institutional Repositories DataBase (IRDB)",
+  "source_url": "https://opac.agulin.aoyama.ac.jp/iwjs0011opc/TF01303975",
+  "pdf_url": "https://opac.agulin.aoyama.ac.jp/iwjs0011opc/bdyview.do?bodyid=TF01303975&elmid=Body&fname=49085.pdf",
+  "license": "未提供（开放获取位置未标注许可）",
+  "version": "publishedVersion",
+  "work_type": "dissertation",
+  "primary_category": "工艺美术通论",
+  "secondary_category": "纺织服饰",
+  "source_nature": "二手（研究文献）",
+  "boundary_note": "核心设计史论主题（工艺美术通论）；开放获取研究文献，非泛视觉文化、纯美术鉴赏或书评材料。",
+  "verification": "OpenAlex https://openalex.org/W7144210435；DOI https://doi.org/10.34321/19784；front-8-pages-text: yeats,irish,crafts,movement",
+  "pdf_title_check": "front-8-pages-text",
+  "local_source_file": "candidate_pdfs_v3/066_W.B. Yeats in the Irish arts and crafts movement.pdf",
+  "renamed_pdf": "W.B. Yeats in the Irish arts and crafts movement.pdf",
+  "pdf_bytes": 714807,
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 逐页 OCR 转录；OCR 覆盖 9/9 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 10010,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0003.png",
+    "page-0004.png",
+    "page-0005.png",
+    "page-0006.png",
+    "page-0007.png",
+    "page-0008.png",
+    "page-0009.png"
+  ],
+  "total_pdf_pages": 9,
+  "knowledge_units": [
+    "设计类知识积累/工艺美术通论/662_W.B. Yeats in the Irish arts and crafts movement/knowledge_units/ku00_page-0001.md",
+    "设计类知识积累/工艺美术通论/662_W.B. Yeats in the Irish arts and crafts movement/knowledge_units/ku01_page-0002.md",
+    "设计类知识积累/工艺美术通论/662_W.B. Yeats in the Irish arts and crafts movement/knowledge_units/ku02_page-0003.md",
+    "设计类知识积累/工艺美术通论/662_W.B. Yeats in the Irish arts and crafts movement/knowledge_units/ku03_page-0004.md",
+    "设计类知识积累/工艺美术通论/662_W.B. Yeats in the Irish arts and crafts movement/knowledge_units/ku04_page-0005.md",
+    "设计类知识积累/工艺美术通论/662_W.B. Yeats in the Irish arts and crafts movement/knowledge_units/ku05_page-0006.md",
+    "设计类知识积累/工艺美术通论/662_W.B. Yeats in the Irish arts and crafts movement/knowledge_units/ku06_page-0007.md",
+    "设计类知识积累/工艺美术通论/662_W.B. Yeats in the Irish arts and crafts movement/knowledge_units/ku07_page-0008.md",
+    "设计类知识积累/工艺美术通论/662_W.B. Yeats in the Irish arts and crafts movement/knowledge_units/ku08_page-0009.md"
+  ],
+  "knowledge_unit_count": 9,
+  "headings_ok": true,
+  "quotes_total": 1,
+  "quotes_verified": 1,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 662,
+      "to_id": 1,
+      "type": "提出阐释",
+      "basis": "参考关系：{\"type\":\"semantic_similarity\",\"confidence\":1.0},{\"label\":\"参考关系\",\"type\":\"semantic_similarity\",\"confidence\":1.0}"
+    }
+  ],
+  "relation_count": 1
+}

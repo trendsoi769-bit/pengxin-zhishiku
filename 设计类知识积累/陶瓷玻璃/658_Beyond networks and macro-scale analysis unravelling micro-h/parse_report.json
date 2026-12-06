@@ -1,0 +1,81 @@
+{
+  "id": "658",
+  "library_id": 658,
+  "title": "Beyond networks and macro-scale analysis: unravelling micro-histories of pottery at Early Bronze Age Samos, Greece through an integrated methodology",
+  "title_zh_work": "超越网络与宏观分析：陶器微观史的展开",
+  "authors": [
+    "Sergios Menelaou"
+  ],
+  "author_lifespan": "未提供",
+  "year": 2020,
+  "doi": "https://doi.org/10.17234/metarh.2019.4",
+  "openalex_id": "https://openalex.org/W3016758373",
+  "source": "Proceedings from the Scientific Conference Methodology and Archaeometry",
+  "source_url": "https://doi.org/10.17234/metarh.2019.4",
+  "pdf_url": "https://openbooks.ffzg.unizg.hr/index.php/FFpress/catalog/download/49/69/2864-1",
+  "license": "cc-by-nc-nd",
+  "version": "publishedVersion",
+  "work_type": "conference-paper",
+  "primary_category": "陶瓷玻璃",
+  "secondary_category": "设计史论方法",
+  "source_nature": "二手（研究文献）",
+  "boundary_note": "核心设计史论主题（陶瓷玻璃）；开放获取研究文献，非泛视觉文化、纯美术鉴赏或书评材料。",
+  "verification": "OpenAlex https://openalex.org/W3016758373；DOI https://doi.org/10.17234/metarh.2019.4；front-8-pages-text: beyond,networks,macro,scale,unravelling,micro",
+  "pdf_title_check": "front-8-pages-text",
+  "local_source_file": "candidate_pdfs_v3/045_Beyond networks and macro-scale analysis unravelling micro-histories of pottery at Early Bronze Age.pdf",
+  "renamed_pdf": "Beyond networks and macro-scale analysis unravelling micro-histories of pottery at Early B.pdf",
+  "pdf_bytes": 4371649,
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 逐页 OCR 转录；OCR 覆盖 9/17 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 35010,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0003.png",
+    "page-0008.png",
+    "page-0010.png",
+    "page-0012.png",
+    "page-0015.png",
+    "page-0016.png",
+    "page-0017.png"
+  ],
+  "total_pdf_pages": 17,
+  "knowledge_units": [
+    "设计类知识积累/陶瓷玻璃/658_Beyond networks and macro-scale analysis unravelling micro-h/knowledge_units/ku00_page-0001.md",
+    "设计类知识积累/陶瓷玻璃/658_Beyond networks and macro-scale analysis unravelling micro-h/knowledge_units/ku01_page-0002.md",
+    "设计类知识积累/陶瓷玻璃/658_Beyond networks and macro-scale analysis unravelling micro-h/knowledge_units/ku02_page-0003.md",
+    "设计类知识积累/陶瓷玻璃/658_Beyond networks and macro-scale analysis unravelling micro-h/knowledge_units/ku03_page-0008.md",
+    "设计类知识积累/陶瓷玻璃/658_Beyond networks and macro-scale analysis unravelling micro-h/knowledge_units/ku04_page-0010.md",
+    "设计类知识积累/陶瓷玻璃/658_Beyond networks and macro-scale analysis unravelling micro-h/knowledge_units/ku05_page-0012.md",
+    "设计类知识积累/陶瓷玻璃/658_Beyond networks and macro-scale analysis unravelling micro-h/knowledge_units/ku06_page-0015.md",
+    "设计类知识积累/陶瓷玻璃/658_Beyond networks and macro-scale analysis unravelling micro-h/knowledge_units/ku07_page-0016.md",
+    "设计类知识积累/陶瓷玻璃/658_Beyond networks and macro-scale analysis unravelling micro-h/knowledge_units/ku08_page-0017.md"
+  ],
+  "knowledge_unit_count": 9,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 658,
+      "to_id": 84,
+      "type": "提出阐释",
+      "basis": "与ID 84（里希特吉泽拉_雅典陶器工艺）建立关系，皆涉及古代陶器工艺之微观分析。"
+    },
+    {
+      "from_id": 658,
+      "to_id": 123,
+      "type": "提出阐释",
+      "basis": "与ID 123（沃尔特斯_古代陶器史卷二）建立联系，同样聚焦于文明起源期陶器背景。"
+    },
+    {
+      "from_id": 658,
+      "to_id": 239,
+      "type": "提出阐释",
+      "basis": "与ID 239（皮尔_埃及装饰艺术）建立联系，均关注传统工艺作为设计理念之应用。"
+    }
+  ],
+  "relation_count": 3
+}

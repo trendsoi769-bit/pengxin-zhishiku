@@ -1,0 +1,57 @@
+{
+  "id": "648",
+  "library_id": 648,
+  "title": "Digital Approaches to Paleography and Book History: Some Challenges, Present and Future",
+  "title_zh_work": "古文字学与书籍史的数字方法：当下挑战与未来",
+  "authors": [
+    "Peter A. Stokes"
+  ],
+  "author_lifespan": "未提供",
+  "year": 2015,
+  "doi": "https://doi.org/10.3389/fdigh.2015.00005",
+  "openalex_id": "https://openalex.org/W2178665133",
+  "source": "Frontiers in Digital Humanities",
+  "source_url": "https://doi.org/10.3389/fdigh.2015.00005",
+  "pdf_url": "https://www.frontiersin.org/articles/10.3389/fdigh.2015.00005/pdf",
+  "license": "cc-by",
+  "version": "publishedVersion",
+  "work_type": "article",
+  "primary_category": "印刷与书籍",
+  "secondary_category": "设计史论方法",
+  "source_nature": "二手（研究文献）",
+  "boundary_note": "核心设计史论主题（印刷与书籍）；开放获取研究文献，非泛视觉文化、纯美术鉴赏或书评材料。",
+  "verification": "OpenAlex https://openalex.org/W2178665133；DOI https://doi.org/10.3389/fdigh.2015.00005；front-8-pages-text: digital,approaches,paleography,challenges,present,future",
+  "pdf_title_check": "front-8-pages-text",
+  "local_source_file": "sources_v5/Digital Approaches to Paleography and Book History Some Challenges, Present and Future.pdf",
+  "renamed_pdf": "Digital Approaches to Paleography and Book History Some Challenges, Present and Future.pdf",
+  "pdf_bytes": 94163,
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 逐页 OCR 转录；OCR 覆盖 3/3 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 18989,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0003.png"
+  ],
+  "total_pdf_pages": 3,
+  "knowledge_units": [
+    "设计类知识积累/印刷与书籍/648_Digital Approaches to Paleography and Book History Some Chal/knowledge_units/ku00_page-0001.md",
+    "设计类知识积累/印刷与书籍/648_Digital Approaches to Paleography and Book History Some Chal/knowledge_units/ku01_page-0002.md",
+    "设计类知识积累/印刷与书籍/648_Digital Approaches to Paleography and Book History Some Chal/knowledge_units/ku02_page-0003.md"
+  ],
+  "knowledge_unit_count": 3,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 648,
+      "to_id": 647,
+      "type": "提出阐释",
+      "basis": "与库内文献647(Tangible Design Histories Constructing Historical Knowledge)存在主题关系，均关注数字技术与物证/书籍历史的结合；其他无可靠依据，暂不建立关系。"
+    }
+  ],
+  "relation_count": 1
+}

@@ -1,0 +1,99 @@
+{
+  "id": "664",
+  "library_id": 664,
+  "title": "The Arts and Crafts Movement at St. Thomas's Anglican Church, Toronto, 1892-1942",
+  "title_zh_work": "多伦多圣托马斯圣公会教堂的工艺美术运动（1892—1942）",
+  "authors": [
+    "Carl Benn"
+  ],
+  "author_lifespan": "未提供",
+  "year": 2026,
+  "doi": "https://doi.org/10.32920/32984960",
+  "openalex_id": "https://openalex.org/W7168244051",
+  "source": "未提供",
+  "source_url": "https://doi.org/10.32920/32984960",
+  "pdf_url": "https://torontomu.scholaris.ca/bitstreams/d2aca240-1785-45c5-8c4d-7c6fc02beca1/download",
+  "license": "cc-by",
+  "version": "submittedVersion",
+  "work_type": "other",
+  "primary_category": "工艺美术通论",
+  "secondary_category": "建筑与室内",
+  "source_nature": "二手（研究文献）",
+  "boundary_note": "核心设计史论主题（工艺美术通论）；开放获取研究文献，非泛视觉文化、纯美术鉴赏或书评材料。",
+  "verification": "OpenAlex https://openalex.org/W7168244051；DOI https://doi.org/10.32920/32984960；front-8-pages-text: crafts,movement,thomas,anglican,church,toronto",
+  "pdf_title_check": "front-8-pages-text",
+  "local_source_file": "candidate_pdfs_v3/116_The Arts and Crafts Movement at St. Thomas's Anglican Church, Toronto, 1892-1942.pdf",
+  "renamed_pdf": "The Arts and Crafts Movement at St. Thomas's Anglican Church, Toronto, 1892-1942.pdf",
+  "pdf_bytes": 6681799,
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 逐页 OCR 转录；OCR 覆盖 9/65 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 14235,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0003.png",
+    "page-0028.png",
+    "page-0038.png",
+    "page-0047.png",
+    "page-0056.png",
+    "page-0064.png",
+    "page-0065.png"
+  ],
+  "total_pdf_pages": 65,
+  "knowledge_units": [
+    "设计类知识积累/工艺美术通论/664_The Arts and Crafts Movement at St. Thomas's Anglican Church/knowledge_units/ku00_page-0001.md",
+    "设计类知识积累/工艺美术通论/664_The Arts and Crafts Movement at St. Thomas's Anglican Church/knowledge_units/ku01_page-0002.md",
+    "设计类知识积累/工艺美术通论/664_The Arts and Crafts Movement at St. Thomas's Anglican Church/knowledge_units/ku02_page-0003.md",
+    "设计类知识积累/工艺美术通论/664_The Arts and Crafts Movement at St. Thomas's Anglican Church/knowledge_units/ku03_page-0028.md",
+    "设计类知识积累/工艺美术通论/664_The Arts and Crafts Movement at St. Thomas's Anglican Church/knowledge_units/ku04_page-0038.md",
+    "设计类知识积累/工艺美术通论/664_The Arts and Crafts Movement at St. Thomas's Anglican Church/knowledge_units/ku05_page-0047.md",
+    "设计类知识积累/工艺美术通论/664_The Arts and Crafts Movement at St. Thomas's Anglican Church/knowledge_units/ku06_page-0056.md",
+    "设计类知识积累/工艺美术通论/664_The Arts and Crafts Movement at St. Thomas's Anglican Church/knowledge_units/ku07_page-0064.md",
+    "设计类知识积累/工艺美术通论/664_The Arts and Crafts Movement at St. Thomas's Anglican Church/knowledge_units/ku08_page-0065.md"
+  ],
+  "knowledge_unit_count": 9,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 664,
+      "to_id": 1,
+      "type": "提出阐释",
+      "basis": "1. **9** 艺术与手工艺运动论文集 [可信]。该文献广泛综述了包括了关于圣托马斯圣公会教堂的相关艺术流派理念在内的实证案例；这与威廉·莫里斯等大师在包豪斯之前的作品主张形成了对应脉络，正与“艺术与设计”等主题紧密相连。"
+    },
+    {
+      "from_id": 664,
+      "to_id": 9,
+      "type": "提出阐释",
+      "basis": "1. **9** 艺术与手工艺运动论文集 [可信]。该文献广泛综述了包括了关于圣托马斯圣公会教堂的相关艺术流派理念在内的实证案例；这与威廉·莫里斯等大师在包豪斯之前的作品主张形成了对应脉络，正与“艺术与设计”等主题紧密相连。"
+    },
+    {
+      "from_id": 664,
+      "to_id": 2,
+      "type": "批评回应",
+      "basis": "2. **18** 莫里斯_变化的征兆 [可信]。作者参考或提及了威廉·莫里斯的一些艺术主张及其对工业化生产负面的批判，印证了工艺美术运动崇尚自然衍生秩序之美与恢复人工劳动原貌的设计苛求。"
+    },
+    {
+      "from_id": 664,
+      "to_id": 18,
+      "type": "批评回应",
+      "basis": "2. **18** 莫里斯_变化的征兆 [可信]。作者参考或提及了威廉·莫里斯的一些艺术主张及其对工业化生产负面的批判，印证了工艺美术运动崇尚自然衍生秩序之美与恢复人工劳动原貌的设计苛求。"
+    },
+    {
+      "from_id": 664,
+      "to_id": 3,
+      "type": "提出阐释",
+      "basis": "3. **82** 芬恩_设计与传统 [可信]。书中展示宗教团体的工艺美术手工艺品与社会间的深刻关联，包含建筑细节应用如传承之金饰盒带以及信仰异域风格杂糅的内容，具备跨文化探讨价值。"
+    },
+    {
+      "from_id": 664,
+      "to_id": 82,
+      "type": "提出阐释",
+      "basis": "3. **82** 芬恩_设计与传统 [可信]。书中展示宗教团体的工艺美术手工艺品与社会间的深刻关联，包含建筑细节应用如传承之金饰盒带以及信仰异域风格杂糅的内容，具备跨文化探讨价值。"
+    }
+  ],
+  "relation_count": 6
+}

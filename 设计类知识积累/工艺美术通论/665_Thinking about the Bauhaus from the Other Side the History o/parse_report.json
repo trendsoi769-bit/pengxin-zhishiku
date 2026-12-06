@@ -1,0 +1,69 @@
+{
+  "id": "665",
+  "library_id": 665,
+  "title": "Thinking about the Bauhaus from the Other Side: the History of the Bauhaus Kolloquium in Communist Germany",
+  "title_zh_work": "从另一侧思考包豪斯：包豪斯骨灰龛的历史",
+  "authors": [
+    "Rixt Hoekstra"
+  ],
+  "author_lifespan": "未提供",
+  "year": 2013,
+  "doi": "https://doi.org/10.54508/sita.1.09",
+  "openalex_id": "https://openalex.org/W4312226111",
+  "source": "sITA",
+  "source_url": "https://doi.org/10.54508/sita.1.09",
+  "pdf_url": "https://sita-uauim-ro.s3.eu-west-2.amazonaws.com/6_sITA_Hoekstra.pdf",
+  "license": "未提供（开放获取位置未标注许可）",
+  "version": "publishedVersion",
+  "work_type": "article",
+  "primary_category": "工艺美术通论",
+  "secondary_category": "设计史论方法",
+  "source_nature": "二手（研究文献）",
+  "boundary_note": "核心设计史论主题（工艺美术通论）；开放获取研究文献，非泛视觉文化、纯美术鉴赏或书评材料。",
+  "verification": "OpenAlex https://openalex.org/W4312226111；DOI https://doi.org/10.54508/sita.1.09；front-8-pages-text: bauhaus,other,bauhaus,kolloquium,communist,germany",
+  "pdf_title_check": "front-8-pages-text",
+  "local_source_file": "candidate_pdfs_v3/095_Thinking about the Bauhaus from the Other Side the History of the Bauhaus Kolloquium in Communist Ge.pdf",
+  "renamed_pdf": "Thinking about the Bauhaus from the Other Side the History of the Bauhaus Kolloquium in Co.pdf",
+  "pdf_bytes": 892850,
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 逐页 OCR 转录；OCR 覆盖 9/15 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 35661,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0003.png",
+    "page-0007.png",
+    "page-0009.png",
+    "page-0011.png",
+    "page-0013.png",
+    "page-0014.png",
+    "page-0015.png"
+  ],
+  "total_pdf_pages": 15,
+  "knowledge_units": [
+    "设计类知识积累/工艺美术通论/665_Thinking about the Bauhaus from the Other Side the History o/knowledge_units/ku00_page-0001.md",
+    "设计类知识积累/工艺美术通论/665_Thinking about the Bauhaus from the Other Side the History o/knowledge_units/ku01_page-0002.md",
+    "设计类知识积累/工艺美术通论/665_Thinking about the Bauhaus from the Other Side the History o/knowledge_units/ku02_page-0003.md",
+    "设计类知识积累/工艺美术通论/665_Thinking about the Bauhaus from the Other Side the History o/knowledge_units/ku03_page-0007.md",
+    "设计类知识积累/工艺美术通论/665_Thinking about the Bauhaus from the Other Side the History o/knowledge_units/ku04_page-0009.md",
+    "设计类知识积累/工艺美术通论/665_Thinking about the Bauhaus from the Other Side the History o/knowledge_units/ku05_page-0011.md",
+    "设计类知识积累/工艺美术通论/665_Thinking about the Bauhaus from the Other Side the History o/knowledge_units/ku06_page-0013.md",
+    "设计类知识积累/工艺美术通论/665_Thinking about the Bauhaus from the Other Side the History o/knowledge_units/ku07_page-0014.md",
+    "设计类知识积累/工艺美术通论/665_Thinking about the Bauhaus from the Other Side the History o/knowledge_units/ku08_page-0015.md"
+  ],
+  "knowledge_unit_count": 9,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 665,
+      "to_id": 167,
+      "type": "批评回应",
+      "basis": "与ID 167（里亚尼奥_西班牙的工业艺术）建立关系，依据为同属工业设计史与消费文化批判。"
+    }
+  ],
+  "relation_count": 1
+}

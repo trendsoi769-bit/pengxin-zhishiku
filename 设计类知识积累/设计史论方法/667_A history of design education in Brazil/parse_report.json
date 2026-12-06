@@ -1,0 +1,76 @@
+{
+  "id": "667",
+  "library_id": 667,
+  "title": "A history of design education in Brazil",
+  "title_zh_work": "巴西设计教育史",
+  "authors": [
+    "Júlio César Tamer Okabayashi",
+    "Maria Cecília Loschiavo dos Santos"
+  ],
+  "author_lifespan": "未提供",
+  "year": 2022,
+  "doi": "https://doi.org/10.4324/9781003285175-19",
+  "openalex_id": "https://openalex.org/W4310853520",
+  "source": "Routledge eBooks",
+  "source_url": "https://doi.org/10.4324/9781003285175-19",
+  "pdf_url": "https://api.taylorfrancis.com/content/chapters/oa-edit/download?identifierName=doi&identifierValue=10.4324/9781003285175-19&type=chapterpdf",
+  "license": "cc-by-nc-nd",
+  "version": "publishedVersion",
+  "work_type": "book-chapter",
+  "primary_category": "设计史论方法",
+  "secondary_category": "工艺美术通论",
+  "source_nature": "二手（研究文献）",
+  "boundary_note": "核心设计史论主题（设计史论方法）；开放获取研究文献，非泛视觉文化、纯美术鉴赏或书评材料。",
+  "verification": "OpenAlex https://openalex.org/W4310853520；DOI https://doi.org/10.4324/9781003285175-19；front-8-pages-text: education,brazil",
+  "pdf_title_check": "front-8-pages-text",
+  "local_source_file": "candidate_pdfs_v3/044_A history of design education in Brazil.pdf",
+  "renamed_pdf": "A history of design education in Brazil.pdf",
+  "pdf_bytes": 79967,
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 逐页 OCR 转录；OCR 覆盖 6/6 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 21806,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0003.png",
+    "page-0004.png",
+    "page-0005.png",
+    "page-0006.png"
+  ],
+  "total_pdf_pages": 6,
+  "knowledge_units": [
+    "设计类知识积累/设计史论方法/667_A history of design education in Brazil/knowledge_units/ku00_page-0001.md",
+    "设计类知识积累/设计史论方法/667_A history of design education in Brazil/knowledge_units/ku01_page-0002.md",
+    "设计类知识积累/设计史论方法/667_A history of design education in Brazil/knowledge_units/ku02_page-0003.md",
+    "设计类知识积累/设计史论方法/667_A history of design education in Brazil/knowledge_units/ku03_page-0004.md",
+    "设计类知识积累/设计史论方法/667_A history of design education in Brazil/knowledge_units/ku04_page-0005.md",
+    "设计类知识积累/设计史论方法/667_A history of design education in Brazil/knowledge_units/ku05_page-0006.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 667,
+      "to_id": 646,
+      "type": "著录引证",
+      "basis": "646: 引用了Escobar关于发展话语与设计意识形态的论述。"
+    },
+    {
+      "from_id": 667,
+      "to_id": 11,
+      "type": "提出阐释",
+      "basis": "11: 与“用与教”转向中的去殖民化和多元文化视角形成对话。"
+    },
+    {
+      "from_id": 667,
+      "to_id": 7,
+      "type": "批评回应",
+      "basis": "7: 通过批判包豪斯和乌尔姆模式的单向移植，与包豪斯遗产研究形成互补。"
+    }
+  ],
+  "relation_count": 3
+}

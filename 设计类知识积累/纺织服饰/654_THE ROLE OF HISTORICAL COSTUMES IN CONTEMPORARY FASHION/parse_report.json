@@ -1,0 +1,96 @@
+{
+  "id": "654",
+  "library_id": 654,
+  "title": "THE ROLE OF HISTORICAL COSTUMES IN CONTEMPORARY FASHION",
+  "title_zh_work": "当代时装中的历史服饰角色",
+  "authors": [
+    "Zokirova Laylo",
+    "Uzoqova Kamola"
+  ],
+  "author_lifespan": "未提供",
+  "year": 2026,
+  "doi": "https://doi.org/10.5281/zenodo.23463172",
+  "openalex_id": "https://openalex.org/W7222916107",
+  "source": "Zenodo (CERN European Organization for Nuclear Research)",
+  "source_url": "https://doi.org/10.5281/zenodo.23463172",
+  "pdf_url": "https://zenodo.org/records/23463173/files/3-9.pdf",
+  "license": "cc-by",
+  "version": "未提供",
+  "work_type": "article",
+  "primary_category": "纺织服饰",
+  "secondary_category": "工艺美术通论",
+  "source_nature": "二手（研究文献）",
+  "boundary_note": "核心设计史论主题（纺织服饰）；开放获取研究文献，非泛视觉文化、纯美术鉴赏或书评材料。",
+  "verification": "OpenAlex https://openalex.org/W7222916107；DOI https://doi.org/10.5281/zenodo.23463172；front-8-pages-text: costumes,contemporary,fashion",
+  "pdf_title_check": "front-8-pages-text",
+  "local_source_file": "sources_v5/THE ROLE OF HISTORICAL COSTUMES IN CONTEMPORARY FASHION.pdf",
+  "renamed_pdf": "THE ROLE OF HISTORICAL COSTUMES IN CONTEMPORARY FASHION.pdf",
+  "pdf_bytes": 248445,
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 逐页 OCR 转录；OCR 覆盖 7/7 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 12306,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0003.png",
+    "page-0004.png",
+    "page-0005.png",
+    "page-0006.png",
+    "page-0007.png"
+  ],
+  "total_pdf_pages": 7,
+  "knowledge_units": [
+    "设计类知识积累/纺织服饰/654_THE ROLE OF HISTORICAL COSTUMES IN CONTEMPORARY FASHION/knowledge_units/ku00_page-0001.md",
+    "设计类知识积累/纺织服饰/654_THE ROLE OF HISTORICAL COSTUMES IN CONTEMPORARY FASHION/knowledge_units/ku01_page-0002.md",
+    "设计类知识积累/纺织服饰/654_THE ROLE OF HISTORICAL COSTUMES IN CONTEMPORARY FASHION/knowledge_units/ku02_page-0003.md",
+    "设计类知识积累/纺织服饰/654_THE ROLE OF HISTORICAL COSTUMES IN CONTEMPORARY FASHION/knowledge_units/ku03_page-0004.md",
+    "设计类知识积累/纺织服饰/654_THE ROLE OF HISTORICAL COSTUMES IN CONTEMPORARY FASHION/knowledge_units/ku04_page-0005.md",
+    "设计类知识积累/纺织服饰/654_THE ROLE OF HISTORICAL COSTUMES IN CONTEMPORARY FASHION/knowledge_units/ku05_page-0006.md",
+    "设计类知识积累/纺织服饰/654_THE ROLE OF HISTORICAL COSTUMES IN CONTEMPORARY FASHION/knowledge_units/ku06_page-0007.md"
+  ],
+  "knowledge_unit_count": 7,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 654,
+      "to_id": 252,
+      "type": "提出阐释",
+      "basis": "252: 波特_墨西哥民间艺术与工艺概览 (无可靠依据，暂不建立关系)"
+    },
+    {
+      "from_id": 654,
+      "to_id": 452,
+      "type": "提出阐释",
+      "basis": "452: 戴与巴克尔_刺绣艺术 (无可靠依据，暂不建立关系)"
+    },
+    {
+      "from_id": 654,
+      "to_id": 472,
+      "type": "提出阐释",
+      "basis": "472: 鉴别_刺绣艺术 (无可靠依据，暂不建立关系)"
+    },
+    {
+      "from_id": 654,
+      "to_id": 533,
+      "type": "提出阐释",
+      "basis": "533: 巴罗迪埃_服饰史 (无可靠依据，暂不建立关系)"
+    },
+    {
+      "from_id": 654,
+      "to_id": 585,
+      "type": "提出阐释",
+      "basis": "585: 费西_实用住宅装饰 (无可靠依据，暂不建立关系)"
+    },
+    {
+      "from_id": 654,
+      "to_id": 628,
+      "type": "提出阐释",
+      "basis": "628: History and Evolution of Fashion and Design in Different Regions (无可靠依据，暂不建立关系)"
+    }
+  ],
+  "relation_count": 6
+}

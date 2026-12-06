@@ -1,0 +1,89 @@
+{
+  "id": "657",
+  "library_id": 657,
+  "title": "Recycling Agricultural Waste as a Part of Interior Design and Architectural History in Egypt",
+  "title_zh_work": "农业废弃物再利用于室内设计与建筑史（埃及）",
+  "authors": [
+    "Ayah Salem Eldeeb"
+  ],
+  "author_lifespan": "未提供",
+  "year": 2017,
+  "doi": "https://doi.org/10.21625/archive.v1i1.116",
+  "openalex_id": "https://openalex.org/W2772624686",
+  "source": "ARCHive-SR",
+  "source_url": "https://doi.org/10.21625/archive.v1i1.116",
+  "pdf_url": "https://press.ierek.com/index.php/ARChive/article/download/116/44",
+  "license": "cc-by",
+  "version": "publishedVersion",
+  "work_type": "article",
+  "primary_category": "建筑与室内",
+  "secondary_category": "陶瓷玻璃",
+  "source_nature": "二手（研究文献）",
+  "boundary_note": "核心设计史论主题（建筑与室内）；开放获取研究文献，非泛视觉文化、纯美术鉴赏或书评材料。",
+  "verification": "OpenAlex https://openalex.org/W2772624686；DOI https://doi.org/10.21625/archive.v1i1.116；front-8-pages-text: recycling,agricultural,waste,interior,architectural,egypt",
+  "pdf_title_check": "front-8-pages-text",
+  "local_source_file": "candidate_pdfs_v3/015_Recycling Agricultural Waste as a Part of Interior Design and Architectural History in Egypt.pdf",
+  "renamed_pdf": "Recycling Agricultural Waste as a Part of Interior Design and Architectural History in Egy.pdf",
+  "pdf_bytes": 1679259,
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 逐页 OCR 转录；OCR 覆盖 7/7 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 19463,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0003.png",
+    "page-0004.png",
+    "page-0005.png",
+    "page-0006.png",
+    "page-0007.png"
+  ],
+  "total_pdf_pages": 7,
+  "knowledge_units": [
+    "设计类知识积累/建筑与室内/657_Recycling Agricultural Waste as a Part of Interior Design an/knowledge_units/ku00_page-0001.md",
+    "设计类知识积累/建筑与室内/657_Recycling Agricultural Waste as a Part of Interior Design an/knowledge_units/ku01_page-0002.md",
+    "设计类知识积累/建筑与室内/657_Recycling Agricultural Waste as a Part of Interior Design an/knowledge_units/ku02_page-0003.md",
+    "设计类知识积累/建筑与室内/657_Recycling Agricultural Waste as a Part of Interior Design an/knowledge_units/ku03_page-0004.md",
+    "设计类知识积累/建筑与室内/657_Recycling Agricultural Waste as a Part of Interior Design an/knowledge_units/ku04_page-0005.md",
+    "设计类知识积累/建筑与室内/657_Recycling Agricultural Waste as a Part of Interior Design an/knowledge_units/ku05_page-0006.md",
+    "设计类知识积累/建筑与室内/657_Recycling Agricultural Waste as a Part of Interior Design an/knowledge_units/ku06_page-0007.md"
+  ],
+  "knowledge_unit_count": 7,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 657,
+      "to_id": 116,
+      "type": "提出阐释",
+      "basis": "**116**: 埃文斯_古代青铜器具 -> 关系：同属材料考古与再利用范畴；依据：都关注古代材料的现代解读与利用探索。"
+    },
+    {
+      "from_id": 657,
+      "to_id": 136,
+      "type": "提出阐释",
+      "basis": "**136**: 纽伯里_圣甲虫埃及印章研究 -> 关系：同属埃及研究与地域性材料；依据：都聚焦埃及文化与自然资源。"
+    },
+    {
+      "from_id": 657,
+      "to_id": 242,
+      "type": "提出阐释",
+      "basis": "**242**: 创新金字塔_产品设计领域创新现象的分类 -> 关系：研究背景相似；依据：都涉及通过材料创新推动产品设计。"
+    },
+    {
+      "from_id": 657,
+      "to_id": 491,
+      "type": "提出阐释",
+      "basis": "**491**: 埃及装饰艺术_佩特里的纹样源流五讲 -> 关系：同属埃及装饰文化研究；依据：都深入探讨埃及历史上的装饰材料与工艺。"
+    },
+    {
+      "from_id": 657,
+      "to_id": 646,
+      "type": "提出阐释",
+      "basis": "**646**: Designing Worlds National Design Histories in the Age of Globalisation -> 关系：主题相关；依据：都从全球视野下的本土材料历史与可持续发展角度探讨设计。"
+    }
+  ],
+  "relation_count": 5
+}

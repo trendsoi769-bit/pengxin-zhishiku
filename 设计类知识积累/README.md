@@ -1040,3 +1040,60 @@
 **联读建议**：见 [联读建议_2026-12-05_第二批.md](联读建议_2026-12-05_第二批.md)。
 
 **受阻说明**：百度网盘写入通道未配置，本批未上传；13 项在版书目（559—571）无合法开放全文，保持书目登记状态，未作全文分析。
+
+## 2026-12-06 新增批次（第 35 批，648—672）
+
+本批 **25 篇**，均为合法开放获取来源（OpenAlex 检出的金色／绿色 OA、DOAJ 期刊、机构知识库；严禁影子图书馆）。逐篇经**高精度 VLM 逐页 OCR**（PyMuPDF 150dpi 渲染 + kinfra-office-agent 转录），按 11 节标准模板分析，并逐篇登记来源 URL、DOI／OpenAlex ID 与许可类型。
+
+| 库内 ID | 文献题名 | 年份 | 主类 | 许可 | 解析字符数 |
+|---|---|---|---|---|---|
+| 648 | [Digital Approaches to Paleography and Book History: Some Challenge](%E5%8D%B0%E5%88%B7%E4%B8%8E%E4%B9%A6%E7%B1%8D/648_Digital%20Approaches%20to%20Paleography%20and%20Book%20History%20Some%20Chal/README.md) | 2015 | 印刷与书籍 | cc-by | 18989 |
+| 649 | [William Bolts and his contributory role in the history of printing](%E5%8D%B0%E5%88%B7%E4%B8%8E%E4%B9%A6%E7%B1%8D/649_William%20Bolts%20and%20his%20contributory%20role%20in%20the%20history%20of%20pr/README.md) | 2026 | 印刷与书籍 | cc-by | 19149 |
+| 650 | [Diseño, rotulación y tipografía comercial en Zaragoza (1880-1889):](%E5%8D%B0%E5%88%B7%E4%B8%8E%E4%B9%A6%E7%B1%8D/650_Dise%C3%B1o%2C%20rotulaci%C3%B3n%20y%20tipograf%C3%ADa%20comercial%20en%20Zaragoza%20%281880-/README.md) | 2021 | 印刷与书籍 | cc-by | 33700 |
+| 651 | [MUVAP (2001- 2016): museo virtual que documenta la historia de la ](%E5%8D%B0%E5%88%B7%E4%B8%8E%E4%B9%A6%E7%B1%8D/651_MUVAP%20%282001-%202016%29%20museo%20virtual%20que%20documenta%20la%20historia%20d/README.md) | 2017 | 印刷与书籍 | cc-by | 29032 |
+| 652 | [Experiencing the History of Typography Learning and Creativity at ](%E5%8D%B0%E5%88%B7%E4%B8%8E%E4%B9%A6%E7%B1%8D/652_Experiencing%20the%20History%20of%20Typography%20Learning%20and%20Creativi/README.md) | 2025 | 印刷与书籍 | cc-by | 18708 |
+| 653 | [The Application of Chinese Traditional Cultural Graphic Elements i](%E5%8D%B0%E5%88%B7%E4%B8%8E%E4%B9%A6%E7%B1%8D/653_The%20Application%20of%20Chinese%20Traditional%20Cultural%20Graphic%20Elem/README.md) | 2023 | 印刷与书籍 | cc-by | 30926 |
+| 654 | [THE ROLE OF HISTORICAL COSTUMES IN CONTEMPORARY FASHION](%E7%BA%BA%E7%BB%87%E6%9C%8D%E9%A5%B0/654_THE%20ROLE%20OF%20HISTORICAL%20COSTUMES%20IN%20CONTEMPORARY%20FASHION/README.md) | 2026 | 纺织服饰 | cc-by | 12306 |
+| 655 | [Crafting Illusions: Fashion as a Means of Decoding Social and Cult](%E7%BA%BA%E7%BB%87%E6%9C%8D%E9%A5%B0/655_Crafting%20Illusions%20Fashion%20as%20a%20Means%20of%20Decoding%20Social%20and/README.md) | 2019 | 纺织服饰 | cc-by | 9729 |
+| 656 | [An Overview of the Furniture Design Education and the Furniture In](%E5%BB%BA%E7%AD%91%E4%B8%8E%E5%AE%A4%E5%86%85/656_An%20Overview%20of%20the%20Furniture%20Design%20Education%20and%20the%20Furnit/README.md) | 2005 | 建筑与室内 | cc-by | 28171 |
+| 657 | [Recycling Agricultural Waste as a Part of Interior Design and Arch](%E5%BB%BA%E7%AD%91%E4%B8%8E%E5%AE%A4%E5%86%85/657_Recycling%20Agricultural%20Waste%20as%20a%20Part%20of%20Interior%20Design%20an/README.md) | 2017 | 建筑与室内 | cc-by | 19463 |
+| 658 | [Beyond networks and macro-scale analysis: unravelling micro-histor](%E9%99%B6%E7%93%B7%E7%8E%BB%E7%92%83/658_Beyond%20networks%20and%20macro-scale%20analysis%20unravelling%20micro-h/README.md) | 2020 | 陶瓷玻璃 | cc-by-nc-nd | 35010 |
+| 659 | [Ganja’s clay memory: the history and present of the art of pottery](%E9%99%B6%E7%93%B7%E7%8E%BB%E7%92%83/659_Ganja%E2%80%99s%20clay%20memory%20the%20history%20and%20present%20of%20the%20art%20of%20po/README.md) | 2026 | 陶瓷玻璃 | 未提供（开放获取位置未标注许可） | 16370 |
+| 660 | [THE HISTORY OF CERAMIC DECORATIONS APPLIED TO CULTURAL HERITAGE OB](%E9%99%B6%E7%93%B7%E7%8E%BB%E7%92%83/660_THE%20HISTORY%20OF%20CERAMIC%20DECORATIONS%20APPLIED%20TO%20CULTURAL%20HERIT/README.md) | 2023 | 陶瓷玻璃 | cc-by | 17906 |
+| 661 | [The Impact of Religion, Science, Economy and Politics on Seljuq Dy](%E9%87%91%E5%B1%9E%E5%B7%A5%E8%89%BA/661_The%20Impact%20of%20Religion%2C%20Science%2C%20Economy%20and%20Politics%20on%20Sel/README.md) | 2016 | 金属工艺 | cc-by | 26059 |
+| 662 | [W.B. Yeats in the Irish arts and crafts movement](%E5%B7%A5%E8%89%BA%E7%BE%8E%E6%9C%AF%E9%80%9A%E8%AE%BA/662_W.B.%20Yeats%20in%20the%20Irish%20arts%20and%20crafts%20movement/README.md) | 2016 | 工艺美术通论 | 未提供（开放获取位置未标注许可） | 10010 |
+| 663 | [A socioeconomic essay on Mingei movement with some reference to th](%E5%B7%A5%E8%89%BA%E7%BE%8E%E6%9C%AF%E9%80%9A%E8%AE%BA/663_A%20socioeconomic%20essay%20on%20Mingei%20movement%20with%20some%20reference/README.md) | 2010 | 工艺美术通论 | 未提供（开放获取位置未标注许可） | 30097 |
+| 664 | [The Arts and Crafts Movement at St. Thomas's Anglican Church, Toro](%E5%B7%A5%E8%89%BA%E7%BE%8E%E6%9C%AF%E9%80%9A%E8%AE%BA/664_The%20Arts%20and%20Crafts%20Movement%20at%20St.%20Thomas%27s%20Anglican%20Church/README.md) | 2026 | 工艺美术通论 | cc-by | 14235 |
+| 665 | [Thinking about the Bauhaus from the Other Side: the History of the](%E5%B7%A5%E8%89%BA%E7%BE%8E%E6%9C%AF%E9%80%9A%E8%AE%BA/665_Thinking%20about%20the%20Bauhaus%20from%20the%20Other%20Side%20the%20History%20o/README.md) | 2013 | 工艺美术通论 | 未提供（开放获取位置未标注许可） | 35661 |
+| 666 | [“You will see the logic of the design of this”: From Historiograph](%E8%AE%BE%E8%AE%A1%E5%8F%B2%E8%AE%BA%E6%96%B9%E6%B3%95/666_%E2%80%9CYou%20will%20see%20the%20logic%20of%20the%20design%20of%20this%E2%80%9D%20From%20Historio/README.md) | 2013 | 设计史论方法 | cc-by-nc-nd | 18113 |
+| 667 | [A history of design education in Brazil](%E8%AE%BE%E8%AE%A1%E5%8F%B2%E8%AE%BA%E6%96%B9%E6%B3%95/667_A%20history%20of%20design%20education%20in%20Brazil/README.md) | 2022 | 设计史论方法 | cc-by-nc-nd | 21806 |
+| 668 | [Rethinking Art, Design, and Cultural History for the Indonesian De](%E5%B7%A5%E8%89%BA%E7%BE%8E%E6%9C%AF%E9%80%9A%E8%AE%BA/668_Rethinking%20Art%2C%20Design%2C%20and%20Cultural%20History%20for%20the%20Indones/README.md) | 2019 | 工艺美术通论 | cc-by-sa | 55953 |
+| 669 | [Conjunto Metodológico para Pesquisa em História do Design a partir](%E8%AE%BE%E8%AE%A1%E5%8F%B2%E8%AE%BA%E6%96%B9%E6%B3%95/669_Conjunto%20Metodol%C3%B3gico%20para%20Pesquisa%20em%20Hist%C3%B3ria%20do%20Design%20a/README.md) | 2016 | 设计史论方法 | cc-by | 20040 |
+| 670 | [Teaching Design History through Plural Narratives. A Conversation ](%E8%AE%BE%E8%AE%A1%E5%8F%B2%E8%AE%BA%E6%96%B9%E6%B3%95/670_Teaching%20Design%20History%20through%20Plural%20Narratives.%20A%20Convers/README.md) | 2026 | 设计史论方法 | cc-by-nc-nd | 12991 |
+| 671 | [‘Closer from a distance’: Auras of Factory Records in Design, Plac](%E8%AE%BE%E8%AE%A1%E5%8F%B2%E8%AE%BA%E6%96%B9%E6%B3%95/671_%E2%80%98Closer%20from%20a%20distance%E2%80%99%20Auras%20of%20Factory%20Records%20in%20Design%2C/README.md) | 2015 | 设计史论方法 | 未提供（开放获取位置未标注许可） | 13717 |
+| 672 | [COLLECTING PLASTICS IS COLLECTING DESIGN HISTORY: Conservation Pra](%E8%AE%BE%E8%AE%A1%E5%8F%B2%E8%AE%BA%E6%96%B9%E6%B3%95/672_COLLECTING%20PLASTICS%20IS%20COLLECTING%20DESIGN%20HISTORY%20Conservatio/README.md) | 2022 | 设计史论方法 | cc-by | 34636 |
+
+**主题分布**：印刷与书籍 6、纺织服饰 2、建筑与室内 2、陶瓷玻璃 3、金属工艺 1、工艺美术通论 5、设计史论方法 6
+
+**解析统计**：VLM 解析 25 篇；OCR 启用 25 篇；解析字符数合计 582,777；章节／页知识元 191 个；关系链 61 条。
+
+**投放前检查**：{"count": 25, "count_ok": true, "headings_all_ok": true, "placeholder_free": true, "quotes_total": 73, "quotes_verified": 73, "sources_compliant": true, "relations_total": 61, "relations_dangling": 0, "all_pass": true}
+
+**联读建议**：见 [联读建议_2026-12-06.md](联读建议_2026-12-06.md)。
+
+**受阻说明**：
+1. 百度网盘「彭昕知识库」上传**受阻**：本机 `~/.config/bdpan/config.json` 中 access_token / refresh_token 均为空，无可用凭证与写入通道；本批全部产物仅留存本地工作区与本 GitHub 仓库，未声称上传。
+2. 本轮新下载**部分受阻**：GitHub 仓库经全局 git 代理不可达（改用环境变量代理后 `git fetch` 成功、仓库为最新）；开放获取站点 www.mdpi.com、zenodo.org、journals.uc.edu、www.tandfonline.com 返回 403，journals.openedition.org 直连超时，OpenAlex 部分 best_oa_location 返回 404 或 HTML 落地页。本批 6 篇为本轮新下载，其余 19 篇复用本流水线历轮从同一合规 OA 来源已下载并核验的全文（均有 OpenAlex ID／DOI／来源 URL）。
+3. 4 篇无 DOI（653、656、660、671），5 篇开放获取位置未标注许可（659、662、663、665、671），均按「未提供」如实登记，未臆造许可。
+4. 存量 backlog 共 256 项（有 README 但无 parse_report），其中绝大多数为早期五节稿或在版书目、无合法全文；本轮 25 篇 VLM 配额全部用于新增，未对存量条目编造分析，列入后续批次优先对象。
+5. OCR 覆盖：每篇取封面／正文／末页等代表性页（≤10 页），非全页逐字转录；各篇 `parse_report.json` 已注明 OCR 页码与 PDF 总页数。
+
+## 累计统计（截至 2026-12-06）
+
+- 唯一库内 ID：**672**（最大 672）；`parse_report.json` 672 份
+- 解析字符数累计：**1,363,227**；VLM 解析 75 篇；OCR 启用 75 篇
+- 章节知识元累计：**462** 个
+- 已登记关系链累计：**167** 条（第 33 批 63、第 34 批 43、本批 61；`parse_report.json` 中仅本批写入 `relation_count` 字段）
+- 分类分布（带 `primary_category` 的条目）：未提供（早期条目未标注分类） 597、印刷与书籍 18、工艺美术通论 12、建筑与室内 11、纺织服饰 14、设计史论方法 8、金属工艺 4、陶瓷玻璃 8
+
+> 注：上方「一、总览」表格为第 32 批（截至 597）历史快照，与后续批次存在编号重叠与合计口径差异；**当前累计以本节为准**。根目录早期条目与主题目录存在 280 个重复数字 ID，统计按唯一 ID 口径去重。

@@ -1,0 +1,123 @@
+{
+  "id": "663",
+  "library_id": 663,
+  "title": "A socioeconomic essay on Mingei movement with some reference to the arts and crafts movement in UK",
+  "title_zh_work": "民艺运动的社会经济论稿（兼及工艺美术）",
+  "authors": [
+    "忠司 佐中"
+  ],
+  "author_lifespan": "未提供",
+  "year": 2010,
+  "doi": "https://doi.org/10.57456/hijigenki17-05",
+  "openalex_id": "https://openalex.org/W645528129",
+  "source": "Institutional Repositories DataBase (IRDB)",
+  "source_url": "https://hijiyama-u.repo.nii.ac.jp/records/666",
+  "pdf_url": "https://hijiyama-u.repo.nii.ac.jp/record/666/files/GendaiBunkaKiyo_1705_Sanaka.pdf",
+  "license": "未提供（开放获取位置未标注许可）",
+  "version": "acceptedVersion",
+  "work_type": "article",
+  "primary_category": "工艺美术通论",
+  "secondary_category": "陶瓷玻璃",
+  "source_nature": "二手（研究文献）",
+  "boundary_note": "核心设计史论主题（工艺美术通论）；开放获取研究文献，非泛视觉文化、纯美术鉴赏或书评材料。",
+  "verification": "OpenAlex https://openalex.org/W645528129；DOI https://doi.org/10.57456/hijigenki17-05；front-8-pages-text: socioeconomic,essay,mingei,movement,reference,crafts",
+  "pdf_title_check": "front-8-pages-text",
+  "local_source_file": "candidate_pdfs_v3/096_A socioeconomic essay on Mingei movement with some reference to the arts and crafts movement in UK.pdf",
+  "renamed_pdf": "A socioeconomic essay on Mingei movement with some reference to the arts and crafts moveme.pdf",
+  "pdf_bytes": 5956922,
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 逐页 OCR 转录；OCR 覆盖 9/16 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 30097,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0003.png",
+    "page-0007.png",
+    "page-0010.png",
+    "page-0012.png",
+    "page-0014.png",
+    "page-0015.png",
+    "page-0016.png"
+  ],
+  "total_pdf_pages": 16,
+  "knowledge_units": [
+    "设计类知识积累/工艺美术通论/663_A socioeconomic essay on Mingei movement with some reference/knowledge_units/ku00_page-0001.md",
+    "设计类知识积累/工艺美术通论/663_A socioeconomic essay on Mingei movement with some reference/knowledge_units/ku01_page-0002.md",
+    "设计类知识积累/工艺美术通论/663_A socioeconomic essay on Mingei movement with some reference/knowledge_units/ku02_page-0003.md",
+    "设计类知识积累/工艺美术通论/663_A socioeconomic essay on Mingei movement with some reference/knowledge_units/ku03_page-0007.md",
+    "设计类知识积累/工艺美术通论/663_A socioeconomic essay on Mingei movement with some reference/knowledge_units/ku04_page-0010.md",
+    "设计类知识积累/工艺美术通论/663_A socioeconomic essay on Mingei movement with some reference/knowledge_units/ku05_page-0012.md",
+    "设计类知识积累/工艺美术通论/663_A socioeconomic essay on Mingei movement with some reference/knowledge_units/ku06_page-0014.md",
+    "设计类知识积累/工艺美术通论/663_A socioeconomic essay on Mingei movement with some reference/knowledge_units/ku07_page-0015.md",
+    "设计类知识积累/工艺美术通论/663_A socioeconomic essay on Mingei movement with some reference/knowledge_units/ku08_page-0016.md"
+  ],
+  "knowledge_unit_count": 9,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 663,
+      "to_id": 1,
+      "type": "提出阐释",
+      "basis": "1. **9: 艺术与手工艺运动论文集**：KR阅读确认。都探讨面向西方工艺美术运动及日本民艺运动，两者有重叠主题。"
+    },
+    {
+      "from_id": 663,
+      "to_id": 9,
+      "type": "提出阐释",
+      "basis": "1. **9: 艺术与手工艺运动论文集**：KR阅读确认。都探讨面向西方工艺美术运动及日本民艺运动，两者有重叠主题。"
+    },
+    {
+      "from_id": 663,
+      "to_id": 2,
+      "type": "提出阐释",
+      "basis": "2. **82: 芬恩_设计与传统**：KR阅读确认。讨论设计与工业之间的问题以及设计师与传统的关系。"
+    },
+    {
+      "from_id": 663,
+      "to_id": 82,
+      "type": "提出阐释",
+      "basis": "2. **82: 芬恩_设计与传统**：KR阅读确认。讨论设计与工业之间的问题以及设计师与传统的关系。"
+    },
+    {
+      "from_id": 663,
+      "to_id": 3,
+      "type": "提出阐释",
+      "basis": "3. **613: Creative movement Arts and Crafts and its contribution to th**：KR阅读确认。标题显示都与crangarts and crafts movement-li了直接的文献关系。"
+    },
+    {
+      "from_id": 663,
+      "to_id": 613,
+      "type": "提出阐释",
+      "basis": "3. **613: Creative movement Arts and Crafts and its contribution to th**：KR阅读确认。标题显示都与crangarts and crafts movement-li了直接的文献关系。"
+    },
+    {
+      "from_id": 663,
+      "to_id": 2,
+      "type": "著录引证",
+      "basis": "4. **18: 莫里斯_变化的征兆**：虽然有出自千户克子对口述（同向论文的引用）使用莫里斯“变化的征兆”就是这种向对的浩园沙里夫“信与爱国心如柯林斯和验唇”。钦佩因为柳宗悦和里斯穆斯之间的关系论点对存在这种写作多的证论心{2kR196}"
+    },
+    {
+      "from_id": 663,
+      "to_id": 4,
+      "type": "著录引证",
+      "basis": "4. **18: 莫里斯_变化的征兆**：虽然有出自千户克子对口述（同向论文的引用）使用莫里斯“变化的征兆”就是这种向对的浩园沙里夫“信与爱国心如柯林斯和验唇”。钦佩因为柳宗悦和里斯穆斯之间的关系论点对存在这种写作多的证论心{2kR196}"
+    },
+    {
+      "from_id": 663,
+      "to_id": 18,
+      "type": "著录引证",
+      "basis": "4. **18: 莫里斯_变化的征兆**：虽然有出自千户克子对口述（同向论文的引用）使用莫里斯“变化的征兆”就是这种向对的浩园沙里夫“信与爱国心如柯林斯和验唇”。钦佩因为柳宗悦和里斯穆斯之间的关系论点对存在这种写作多的证论心{2kR196}"
+    },
+    {
+      "from_id": 663,
+      "to_id": 196,
+      "type": "著录引证",
+      "basis": "4. **18: 莫里斯_变化的征兆**：虽然有出自千户克子对口述（同向论文的引用）使用莫里斯“变化的征兆”就是这种向对的浩园沙里夫“信与爱国心如柯林斯和验唇”。钦佩因为柳宗悦和里斯穆斯之间的关系论点对存在这种写作多的证论心{2kR196}"
+    }
+  ],
+  "relation_count": 10
+}

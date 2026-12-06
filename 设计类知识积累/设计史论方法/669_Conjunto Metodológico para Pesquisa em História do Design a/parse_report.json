@@ -1,0 +1,95 @@
+{
+  "id": "669",
+  "library_id": 669,
+  "title": "Conjunto Metodológico para Pesquisa em História do Design a partir de Materiais Impressos | Methodological Procedures for Design History Research from the analysis of printed materials",
+  "title_zh_work": "从物质材料出发的设计史研究方法论体系",
+  "authors": [
+    "Letícia Pedruzzi Fonseca",
+    "Adriana Pereira Campos",
+    "Daniel Dutra Gomes"
+  ],
+  "author_lifespan": "未提供",
+  "year": 2016,
+  "doi": "https://doi.org/10.51358/id.v13i2.481",
+  "openalex_id": "https://openalex.org/W2610234066",
+  "source": "InfoDesign - Revista Brasileira de Design da Informação",
+  "source_url": "https://doi.org/10.51358/id.v13i2.481",
+  "pdf_url": "https://www.infodesign.org.br/infodesign/article/download/481/285",
+  "license": "cc-by",
+  "version": "publishedVersion",
+  "work_type": "article",
+  "primary_category": "设计史论方法",
+  "secondary_category": "工艺美术通论",
+  "source_nature": "二手（研究文献）",
+  "boundary_note": "核心设计史论主题（设计史论方法）；开放获取研究文献，非泛视觉文化、纯美术鉴赏或书评材料。",
+  "verification": "OpenAlex https://openalex.org/W2610234066；DOI https://doi.org/10.51358/id.v13i2.481；front-8-pages-text: conjunto,metodol,pesquisa,partir,materiais,impressos",
+  "pdf_title_check": "front-8-pages-text",
+  "local_source_file": "candidate_pdfs_v4/Conjunto Metodológico para Pesquisa em História do Design a partir de Materiais Impressos Metho.pdf",
+  "renamed_pdf": "Conjunto Metodológico para Pesquisa em História do Design a partir de Materiais Impressos.pdf",
+  "pdf_bytes": 1277399,
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 逐页 OCR 转录；OCR 覆盖 9/19 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 20040,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0003.png",
+    "page-0009.png",
+    "page-0011.png",
+    "page-0014.png",
+    "page-0016.png",
+    "page-0018.png",
+    "page-0019.png"
+  ],
+  "total_pdf_pages": 19,
+  "knowledge_units": [
+    "设计类知识积累/设计史论方法/669_Conjunto Metodológico para Pesquisa em História do Design a/knowledge_units/ku00_page-0001.md",
+    "设计类知识积累/设计史论方法/669_Conjunto Metodológico para Pesquisa em História do Design a/knowledge_units/ku01_page-0002.md",
+    "设计类知识积累/设计史论方法/669_Conjunto Metodológico para Pesquisa em História do Design a/knowledge_units/ku02_page-0003.md",
+    "设计类知识积累/设计史论方法/669_Conjunto Metodológico para Pesquisa em História do Design a/knowledge_units/ku03_page-0009.md",
+    "设计类知识积累/设计史论方法/669_Conjunto Metodológico para Pesquisa em História do Design a/knowledge_units/ku04_page-0011.md",
+    "设计类知识积累/设计史论方法/669_Conjunto Metodológico para Pesquisa em História do Design a/knowledge_units/ku05_page-0014.md",
+    "设计类知识积累/设计史论方法/669_Conjunto Metodológico para Pesquisa em História do Design a/knowledge_units/ku06_page-0016.md",
+    "设计类知识积累/设计史论方法/669_Conjunto Metodológico para Pesquisa em História do Design a/knowledge_units/ku07_page-0018.md",
+    "设计类知识积累/设计史论方法/669_Conjunto Metodológico para Pesquisa em História do Design a/knowledge_units/ku08_page-0019.md"
+  ],
+  "knowledge_unit_count": 9,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 669,
+      "to_id": 646,
+      "type": "提出阐释",
+      "basis": "646: \"Designing Worlds National Design Histories in the Age of Globalized Commodities\" (Kruse, 2010)——该文献提出的系统性研究包括对印刷品档案的研究，本文则从信息设计的角度强化档案的劳动和呈现学习方法。"
+    },
+    {
+      "from_id": 669,
+      "to_id": 2,
+      "type": "提出阐释",
+      "basis": "669: \"https://doi.org/10.51358/id.v13i2.481\"——无可靠依据，暂不建立关系。"
+    },
+    {
+      "from_id": 669,
+      "to_id": 10,
+      "type": "提出阐释",
+      "basis": "669: \"https://doi.org/10.51358/id.v13i2.481\"——无可靠依据，暂不建立关系。"
+    },
+    {
+      "from_id": 669,
+      "to_id": 13,
+      "type": "提出阐释",
+      "basis": "669: \"https://doi.org/10.51358/id.v13i2.481\"——无可靠依据，暂不建立关系。"
+    },
+    {
+      "from_id": 669,
+      "to_id": 481,
+      "type": "提出阐释",
+      "basis": "669: \"https://doi.org/10.51358/id.v13i2.481\"——无可靠依据，暂不建立关系。"
+    }
+  ],
+  "relation_count": 5
+}

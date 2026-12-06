@@ -1,0 +1,65 @@
+{
+  "id": "655",
+  "library_id": 655,
+  "title": "Crafting Illusions: Fashion as a Means of Decoding Social and Cultural History in Interwar Bucharest",
+  "title_zh_work": "作为社会文化史解码路径的时装：制造幻觉",
+  "authors": [
+    "Sonia-Doris Andraș"
+  ],
+  "author_lifespan": "未提供",
+  "year": 2019,
+  "doi": "https://doi.org/10.5281/zenodo.20203348",
+  "openalex_id": "https://openalex.org/W7161339659",
+  "source": "Anuarul Institutului de Cercetări Socio-Umane \"Gheorghe Şincai\" Târgu Mureş.",
+  "source_url": "https://doi.org/10.5281/zenodo.20203348",
+  "pdf_url": "https://zenodo.org/records/20203349/files/Crafting_Illusions_Fashion_as_a_Means_of.pdf",
+  "license": "cc-by",
+  "version": "未提供",
+  "work_type": "article",
+  "primary_category": "纺织服饰",
+  "secondary_category": "设计史论方法",
+  "source_nature": "二手（研究文献）",
+  "boundary_note": "核心设计史论主题（纺织服饰）；开放获取研究文献，非泛视觉文化、纯美术鉴赏或书评材料。",
+  "verification": "OpenAlex https://openalex.org/W7161339659；DOI https://doi.org/10.5281/zenodo.20203348；front-8-pages-text: crafting,illusions,fashion,means,decoding,social",
+  "pdf_title_check": "front-8-pages-text",
+  "local_source_file": "sources_v5/Crafting Illusions Fashion as a Means of Decoding Social and Cultural History in Interwar Bucharest.pdf",
+  "renamed_pdf": "Crafting Illusions Fashion as a Means of Decoding Social and Cultural History in Interwar.pdf",
+  "pdf_bytes": 186016,
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 逐页 OCR 转录；OCR 覆盖 4/4 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 9729,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0003.png",
+    "page-0004.png"
+  ],
+  "total_pdf_pages": 4,
+  "knowledge_units": [
+    "设计类知识积累/纺织服饰/655_Crafting Illusions Fashion as a Means of Decoding Social and/knowledge_units/ku00_page-0001.md",
+    "设计类知识积累/纺织服饰/655_Crafting Illusions Fashion as a Means of Decoding Social and/knowledge_units/ku01_page-0002.md",
+    "设计类知识积累/纺织服饰/655_Crafting Illusions Fashion as a Means of Decoding Social and/knowledge_units/ku02_page-0003.md",
+    "设计类知识积累/纺织服饰/655_Crafting Illusions Fashion as a Means of Decoding Social and/knowledge_units/ku03_page-0004.md"
+  ],
+  "knowledge_unit_count": 4,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 655,
+      "to_id": 1,
+      "type": "提出阐释",
+      "basis": "置信度：1.0"
+    },
+    {
+      "from_id": 655,
+      "to_id": 1,
+      "type": "提出阐释",
+      "basis": "置信度：1.0"
+    }
+  ],
+  "relation_count": 2
+}

@@ -1,0 +1,81 @@
+{
+  "id": "649",
+  "library_id": 649,
+  "title": "William Bolts and his contributory role in the history of printing and publication of newspapers in Bengal, as well as in India",
+  "title_zh_work": "威廉·博尔茨及其对印刷与出版史的贡献",
+  "authors": [
+    "Biplab Kumar Chandra , Ms. Monamie Mukherjee, Moutusi Paul",
+    "Monamie Mukherjee",
+    "Moutusi Paul"
+  ],
+  "author_lifespan": "未提供",
+  "year": 2026,
+  "doi": "https://doi.org/10.5281/zenodo.18647751",
+  "openalex_id": "https://openalex.org/W7128949563",
+  "source": "International Journal of Mechanics",
+  "source_url": "https://doi.org/10.5281/zenodo.18647751",
+  "pdf_url": "https://zenodo.org/records/18647752/files/IJMI4006067.pdf",
+  "license": "cc-by",
+  "version": "未提供",
+  "work_type": "article",
+  "primary_category": "印刷与书籍",
+  "secondary_category": "工艺美术通论",
+  "source_nature": "二手（研究文献）",
+  "boundary_note": "核心设计史论主题（印刷与书籍）；开放获取研究文献，非泛视觉文化、纯美术鉴赏或书评材料。",
+  "verification": "OpenAlex https://openalex.org/W7128949563；DOI https://doi.org/10.5281/zenodo.18647751；front-8-pages-text: william,bolts,contributory,printing,publication,newspapers",
+  "pdf_title_check": "front-8-pages-text",
+  "local_source_file": "sources_v5/William Bolts and his contributory role in the history of printing and publication of newspapers in Bengal, as.pdf",
+  "renamed_pdf": "William Bolts and his contributory role in the history of printing and publication of news.pdf",
+  "pdf_bytes": 83110,
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 逐页 OCR 转录；OCR 覆盖 5/5 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 19149,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0003.png",
+    "page-0004.png",
+    "page-0005.png"
+  ],
+  "total_pdf_pages": 5,
+  "knowledge_units": [
+    "设计类知识积累/印刷与书籍/649_William Bolts and his contributory role in the history of pr/knowledge_units/ku00_page-0001.md",
+    "设计类知识积累/印刷与书籍/649_William Bolts and his contributory role in the history of pr/knowledge_units/ku01_page-0002.md",
+    "设计类知识积累/印刷与书籍/649_William Bolts and his contributory role in the history of pr/knowledge_units/ku02_page-0003.md",
+    "设计类知识积累/印刷与书籍/649_William Bolts and his contributory role in the history of pr/knowledge_units/ku03_page-0004.md",
+    "设计类知识积累/印刷与书籍/649_William Bolts and his contributory role in the history of pr/knowledge_units/ku04_page-0005.md"
+  ],
+  "knowledge_unit_count": 5,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 649,
+      "to_id": 125,
+      "type": "提出阐释",
+      "basis": "参考 125 (达文波特_书的历史与发展): 性质相符，均涉及印刷与报业发展史的记载。"
+    },
+    {
+      "from_id": 649,
+      "to_id": 185,
+      "type": "提出阐释",
+      "basis": "参考 185 (普洛默_英国印刷简史) 及 265 (汉密尔顿_英国印刷简史): 涉及英国及殖民地印刷史上的早期探索与政治压力背景。"
+    },
+    {
+      "from_id": 649,
+      "to_id": 265,
+      "type": "提出阐释",
+      "basis": "参考 185 (普洛默_英国印刷简史) 及 265 (汉密尔顿_英国印刷简史): 涉及英国及殖民地印刷史上的早期探索与政治压力背景。"
+    },
+    {
+      "from_id": 649,
+      "to_id": 598,
+      "type": "提出阐释",
+      "basis": "参考 598 (On graphic memory as a strategy for design history): 涉及设计史方法论，本文通过历史叙事构建视觉传播的史实。"
+    }
+  ],
+  "relation_count": 4
+}
