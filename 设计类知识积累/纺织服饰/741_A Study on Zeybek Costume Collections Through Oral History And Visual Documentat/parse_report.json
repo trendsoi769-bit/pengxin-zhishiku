@@ -1,0 +1,72 @@
+{
+  "openalex_id": "https://openalex.org/W7240889520",
+  "doi": null,
+  "title": "A Study on Zeybek Costume Collections Through Oral History And Visual Documentation Methods: The Case of Abdurrahim Karademir",
+  "year": 2025,
+  "authors": [
+    "NAİLE RENGİN OYMAN",
+    "Mehmet Ege Han Karaer",
+    "Muazzez Çetiner"
+  ],
+  "pdf_url": "https://avesis.sdu.edu.tr/publication/details/68a84549-c955-48be-927c-38404c9fb04b/oai/document.pdf",
+  "landing_page_url": "https://avesis.sdu.edu.tr/publication/details/68a84549-c955-48be-927c-38404c9fb04b/oai",
+  "source": "Süleyman Demirel Üniversitesi - AVESIS",
+  "license": "cc-by",
+  "license_verified": "cc-by",
+  "version": "submittedVersion",
+  "work_type": "conference-paper",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v6\\A Study on Zeybek Costume Collections Through Oral History And Visual Documentation Methods The Case of A.pdf",
+  "used_url": "this-run-download",
+  "pdf_bytes": 1513801,
+  "primary_category": "纺织服饰",
+  "source_nature": "二手（研究文献）",
+  "boundary_note": "设计史论核心范畴（以产品/工业设计史为主）；开放获取研究文献，非泛视觉文化、纯美术鉴赏与盗版来源。",
+  "verification": "OpenAlex https://openalex.org/W7240889520；DOI 未提供；Süleyman Demirel Üniversitesi - AVESIS",
+  "id": "741",
+  "library_id": 741,
+  "title_zh_work": "通过口述史与视觉记录方法研究Zeybek服装收藏：以Abdurrahim Karademir为例",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "A Study on Zeybek Costume Collections Through Oral History And Visual Documentat.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/65 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 8342,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0022.png",
+    "page-0044.png",
+    "page-0064.png",
+    "page-0065.png"
+  ],
+  "total_pdf_pages": 65,
+  "knowledge_units": [
+    "纺织服饰/741_A Study on Zeybek Costume Collections Through Oral History And Visual Documentat/knowledge_units/ku00_page-0001.md",
+    "纺织服饰/741_A Study on Zeybek Costume Collections Through Oral History And Visual Documentat/knowledge_units/ku01_page-0002.md",
+    "纺织服饰/741_A Study on Zeybek Costume Collections Through Oral History And Visual Documentat/knowledge_units/ku02_page-0022.md",
+    "纺织服饰/741_A Study on Zeybek Costume Collections Through Oral History And Visual Documentat/knowledge_units/ku03_page-0044.md",
+    "纺织服饰/741_A Study on Zeybek Costume Collections Through Oral History And Visual Documentat/knowledge_units/ku04_page-0064.md",
+    "纺织服饰/741_A Study on Zeybek Costume Collections Through Oral History And Visual Documentat/knowledge_units/ku05_page-0065.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 741,
+      "to_id": 484,
+      "type": "提出阐释",
+      "basis": "分析稿⑩节建立的主题关系，指向库内有效 ID 484；依据见该节题名说明。"
+    },
+    {
+      "from_id": 741,
+      "to_id": 485,
+      "type": "提出阐释",
+      "basis": "分析稿⑩节建立的主题关系，指向库内有效 ID 485；依据见该节题名说明。"
+    }
+  ],
+  "relation_count": 2,
+  "secondary_category": "设计史论方法"
+}

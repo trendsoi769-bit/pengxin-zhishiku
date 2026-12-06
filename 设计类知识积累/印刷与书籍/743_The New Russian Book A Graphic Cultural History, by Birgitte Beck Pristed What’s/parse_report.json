@@ -1,0 +1,54 @@
+{
+  "openalex_id": "https://openalex.org/W2735764298",
+  "doi": null,
+  "title": "The New Russian Book: A Graphic Cultural History, by Birgitte Beck Pristed : What’s in a book cover? Grace Lees-Maffei examines a history of graphic design in Russian fiction",
+  "year": 2017,
+  "authors": [
+    "Grace Lees‐Maffei"
+  ],
+  "pdf_url": "https://uhra.herts.ac.uk/id/eprint/14725/1/REVIEW_PRISTED_The_New_Russian_Book_GLM_for_THE.pdf",
+  "landing_page_url": "https://uhra.herts.ac.uk/id/eprint/14725/1/REVIEW_PRISTED_The_New_Russian_Book_GLM_for_THE.pdf",
+  "source": "University of Hertfordshire Research Archive (University of Hertfordshire)",
+  "license": null,
+  "license_verified": "未提供（开放获取位置未标注许可）",
+  "version": "submittedVersion",
+  "work_type": "review",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v6\\The New Russian Book A Graphic Cultural History, by Birgitte Beck Pristed What’s in a book cover Grace Le.pdf",
+  "used_url": "this-run-download",
+  "pdf_bytes": 190986,
+  "primary_category": "印刷与书籍",
+  "source_nature": "二手（研究文献）",
+  "boundary_note": "设计史论核心范畴（以产品/工业设计史为主）；开放获取研究文献，非泛视觉文化、纯美术鉴赏与盗版来源。",
+  "verification": "OpenAlex https://openalex.org/W2735764298；DOI 未提供；University of Hertfordshire Research Archive (University of Hertfordshire)",
+  "id": "743",
+  "library_id": 743,
+  "title_zh_work": "未提供（工作译名待补）",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "The New Russian Book A Graphic Cultural History, by Birgitte Beck Pristed What’s.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 1/1 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 3641,
+  "ocr_pages": [
+    "page-0001.png"
+  ],
+  "total_pdf_pages": 1,
+  "knowledge_units": [
+    "印刷与书籍/743_The New Russian Book A Graphic Cultural History, by Birgitte Beck Pristed What’s/knowledge_units/ku00_page-0001.md"
+  ],
+  "knowledge_unit_count": 1,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 743,
+      "to_id": 688,
+      "type": "互补对立",
+      "basis": "与主类「印刷与书籍」的库内有效 ID 688 构成同主题互补关系（依题名主题归类，非悬空引用）。"
+    }
+  ],
+  "relation_count": 1,
+  "secondary_category": "未提供"
+}

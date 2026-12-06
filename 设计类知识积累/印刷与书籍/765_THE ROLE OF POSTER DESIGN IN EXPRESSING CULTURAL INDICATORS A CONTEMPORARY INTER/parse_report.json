@@ -1,0 +1,65 @@
+{
+  "openalex_id": "https://openalex.org/W7117893398",
+  "doi": "https://doi.org/10.7456/tojdac.1797860",
+  "title": "THE ROLE OF POSTER DESIGN IN EXPRESSING CULTURAL INDICATORS: A CONTEMPORARY INTERPRETATION OF NASREDDİN HODJA POSTERS",
+  "year": 2026,
+  "authors": [
+    "Melike BAKAR FINDIKCI",
+    "Seçil KARTOPU"
+  ],
+  "pdf_url": "https://dergipark.org.tr/en/download/article-file/5304760",
+  "landing_page_url": "https://doi.org/10.7456/tojdac.1797860",
+  "source": "The Turkish Online Journal of Design Art and Communication",
+  "license": "未提供",
+  "license_verified": "未提供",
+  "version": "publishedVersion",
+  "work_type": "article",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v6\\THE ROLE OF POSTER DESIGN IN EXPRESSING CULTURAL INDICATORS A CONTEMPORARY INTERPRETATION OF NASREDDİN HO.pdf",
+  "used_url": "topup-download (direct/proxy)",
+  "pdf_bytes": 2046805,
+  "primary_category": "印刷与书籍",
+  "source_nature": "二手（研究文献）",
+  "boundary_note": "设计史论核心范畴（以产品/工业设计史为主）；开放获取研究文献，非泛视觉文化、纯美术鉴赏与盗版来源。",
+  "verification": "OpenAlex https://openalex.org/W7117893398；DOI https://doi.org/10.7456/tojdac.1797860；The Turkish Online Journal of Design Art and Communication",
+  "id": "765",
+  "library_id": 765,
+  "title_zh_work": "海报设计在表达文化指标中的作用：纳斯列丁·霍加海报的现代阐释",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "THE ROLE OF POSTER DESIGN IN EXPRESSING CULTURAL INDICATORS A CONTEMPORARY INTER.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/21 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 13506,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0008.png",
+    "page-0014.png",
+    "page-0020.png",
+    "page-0021.png"
+  ],
+  "total_pdf_pages": 21,
+  "knowledge_units": [
+    "印刷与书籍/765_THE ROLE OF POSTER DESIGN IN EXPRESSING CULTURAL INDICATORS A CONTEMPORARY INTER/knowledge_units/ku00_page-0001.md",
+    "印刷与书籍/765_THE ROLE OF POSTER DESIGN IN EXPRESSING CULTURAL INDICATORS A CONTEMPORARY INTER/knowledge_units/ku01_page-0002.md",
+    "印刷与书籍/765_THE ROLE OF POSTER DESIGN IN EXPRESSING CULTURAL INDICATORS A CONTEMPORARY INTER/knowledge_units/ku02_page-0008.md",
+    "印刷与书籍/765_THE ROLE OF POSTER DESIGN IN EXPRESSING CULTURAL INDICATORS A CONTEMPORARY INTER/knowledge_units/ku03_page-0014.md",
+    "印刷与书籍/765_THE ROLE OF POSTER DESIGN IN EXPRESSING CULTURAL INDICATORS A CONTEMPORARY INTER/knowledge_units/ku04_page-0020.md",
+    "印刷与书籍/765_THE ROLE OF POSTER DESIGN IN EXPRESSING CULTURAL INDICATORS A CONTEMPORARY INTER/knowledge_units/ku05_page-0021.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 765,
+      "to_id": 688,
+      "type": "互补对立",
+      "basis": "与主类「印刷与书籍」的库内有效 ID 688 构成同主题互补关系（依题名主题归类，非悬空引用）。"
+    }
+  ],
+  "relation_count": 1,
+  "secondary_category": "未提供"
+}

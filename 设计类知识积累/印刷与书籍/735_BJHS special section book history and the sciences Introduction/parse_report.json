@@ -1,0 +1,60 @@
+{
+  "openalex_id": "https://openalex.org/W2939895981",
+  "doi": "https://doi.org/10.1017/s0007087499003921",
+  "title": "BJHS special section: book history and the sciences Introduction",
+  "year": 2000,
+  "authors": [
+    "Jonathan R. Topham"
+  ],
+  "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/5E4ACA5EB96DF9B5D9431440BF07284B/S0007087499003921a.pdf/div-class-title-bjhs-special-section-book-history-and-the-sciences-introduction-div.pdf",
+  "landing_page_url": "https://doi.org/10.1017/s0007087499003921",
+  "source": "The British Journal for the History of Science",
+  "license": null,
+  "license_verified": "未提供（开放获取位置未标注许可）",
+  "version": "publishedVersion",
+  "work_type": "article",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v6\\BJHS special section book history and the sciences Introduction.pdf",
+  "used_url": "this-run-download",
+  "pdf_bytes": 74675,
+  "primary_category": "印刷与书籍",
+  "source_nature": "二手（研究文献）",
+  "boundary_note": "设计史论核心范畴（以产品/工业设计史为主）；开放获取研究文献，非泛视觉文化、纯美术鉴赏与盗版来源。",
+  "verification": "OpenAlex https://openalex.org/W2939895981；DOI https://doi.org/10.1017/s0007087499003921；The British Journal for the History of Science",
+  "id": "735",
+  "library_id": 735,
+  "title_zh_work": "英国皇家历史科学学会专刊：书籍史与科学引言",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "BJHS special section book history and the sciences Introduction.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 4/4 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 12956,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0003.png",
+    "page-0004.png"
+  ],
+  "total_pdf_pages": 4,
+  "knowledge_units": [
+    "印刷与书籍/735_BJHS special section book history and the sciences Introduction/knowledge_units/ku00_page-0001.md",
+    "印刷与书籍/735_BJHS special section book history and the sciences Introduction/knowledge_units/ku01_page-0002.md",
+    "印刷与书籍/735_BJHS special section book history and the sciences Introduction/knowledge_units/ku02_page-0003.md",
+    "印刷与书籍/735_BJHS special section book history and the sciences Introduction/knowledge_units/ku03_page-0004.md"
+  ],
+  "knowledge_unit_count": 4,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 735,
+      "to_id": 397,
+      "type": "提出阐释",
+      "basis": "分析稿⑩节建立的主题关系，指向库内有效 ID 397；依据见该节题名说明。"
+    }
+  ],
+  "relation_count": 1,
+  "secondary_category": "未提供"
+}

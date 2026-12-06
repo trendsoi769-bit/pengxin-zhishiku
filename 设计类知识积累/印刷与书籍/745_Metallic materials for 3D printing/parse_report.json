@@ -1,0 +1,66 @@
+{
+  "openalex_id": "https://openalex.org/W2530365816",
+  "doi": "https://doi.org/10.1557/mrs.2016.217",
+  "title": "Metallic materials for 3D printing",
+  "year": 2016,
+  "authors": [
+    "Suman Das",
+    "David L. Bourell",
+    "S. S. Babu"
+  ],
+  "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/FC30A7754F9B7ACD9D929F614257B970/S0883769416002177a.pdf/div-class-title-metallic-materials-for-3d-printing-div.pdf",
+  "landing_page_url": "https://doi.org/10.1557/mrs.2016.217",
+  "source": "MRS Bulletin",
+  "license": "未提供",
+  "license_verified": "未提供",
+  "version": "publishedVersion",
+  "work_type": "article",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v6\\Metallic materials for 3D printing.pdf",
+  "used_url": "topup-download (direct/proxy)",
+  "pdf_bytes": 1537706,
+  "primary_category": "印刷与书籍",
+  "source_nature": "二手（研究文献）",
+  "boundary_note": "设计史论核心范畴（以产品/工业设计史为主）；开放获取研究文献，非泛视觉文化、纯美术鉴赏与盗版来源。",
+  "verification": "OpenAlex https://openalex.org/W2530365816；DOI https://doi.org/10.1557/mrs.2016.217；MRS Bulletin",
+  "id": "745",
+  "library_id": 745,
+  "title_zh_work": "3D打印金属材料",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "Metallic materials for 3D printing.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/13 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 22179,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0005.png",
+    "page-0009.png",
+    "page-0012.png",
+    "page-0013.png"
+  ],
+  "total_pdf_pages": 13,
+  "knowledge_units": [
+    "印刷与书籍/745_Metallic materials for 3D printing/knowledge_units/ku00_page-0001.md",
+    "印刷与书籍/745_Metallic materials for 3D printing/knowledge_units/ku01_page-0002.md",
+    "印刷与书籍/745_Metallic materials for 3D printing/knowledge_units/ku02_page-0005.md",
+    "印刷与书籍/745_Metallic materials for 3D printing/knowledge_units/ku03_page-0009.md",
+    "印刷与书籍/745_Metallic materials for 3D printing/knowledge_units/ku04_page-0012.md",
+    "印刷与书籍/745_Metallic materials for 3D printing/knowledge_units/ku05_page-0013.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 745,
+      "to_id": 688,
+      "type": "互补对立",
+      "basis": "与主类「印刷与书籍」的库内有效 ID 688 构成同主题互补关系（依题名主题归类，非悬空引用）。"
+    }
+  ],
+  "relation_count": 1,
+  "secondary_category": "未提供"
+}

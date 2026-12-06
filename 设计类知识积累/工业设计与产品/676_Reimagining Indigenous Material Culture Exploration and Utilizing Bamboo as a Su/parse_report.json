@@ -1,0 +1,65 @@
+{
+  "openalex_id": "https://openalex.org/W4413611978",
+  "doi": "https://doi.org/10.48048/ajac.2025.287056",
+  "title": "Reimagining Indigenous Material Culture: Exploration and Utilizing Bamboo as a Sustainable Approach in Contemporary Costume Design – A Case Study on Marik Empang Beadwork",
+  "year": 2025,
+  "authors": [
+    "Kelrreey Chee Qian Hwui",
+    "Marzie Hatef Jalil"
+  ],
+  "pdf_url": "https://so06.tci-thaijo.org/index.php/cjwu/article/download/287056/190655",
+  "landing_page_url": "https://doi.org/10.48048/ajac.2025.287056",
+  "source": "Asian Journal of Arts and Culture",
+  "license": "cc-by-nc-nd",
+  "license_verified": "cc-by-nc-nd",
+  "version": "publishedVersion",
+  "work_type": "article",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v6\\Reimagining Indigenous Material Culture Exploration and Utilizing Bamboo as a Sustainable Approach in Con.pdf",
+  "used_url": "this-run-download",
+  "pdf_bytes": 1545789,
+  "primary_category": "工业设计与产品",
+  "source_nature": "二手（研究文献）",
+  "boundary_note": "设计史论核心范畴（以产品/工业设计史为主）；开放获取研究文献，非泛视觉文化、纯美术鉴赏与盗版来源。",
+  "verification": "OpenAlex https://openalex.org/W4413611978；DOI https://doi.org/10.48048/ajac.2025.287056；Asian Journal of Arts and Culture",
+  "id": "676",
+  "library_id": 676,
+  "title_zh_work": "重构土著物质文化：利用竹子作为当代服装设计可持续方法的探索——以Marik Empang珠饰为例",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "Reimagining Indigenous Material Culture Exploration and Utilizing Bamboo as a Su.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/14 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 24810,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0005.png",
+    "page-0010.png",
+    "page-0013.png",
+    "page-0014.png"
+  ],
+  "total_pdf_pages": 14,
+  "knowledge_units": [
+    "工业设计与产品/676_Reimagining Indigenous Material Culture Exploration and Utilizing Bamboo as a Su/knowledge_units/ku00_page-0001.md",
+    "工业设计与产品/676_Reimagining Indigenous Material Culture Exploration and Utilizing Bamboo as a Su/knowledge_units/ku01_page-0002.md",
+    "工业设计与产品/676_Reimagining Indigenous Material Culture Exploration and Utilizing Bamboo as a Su/knowledge_units/ku02_page-0005.md",
+    "工业设计与产品/676_Reimagining Indigenous Material Culture Exploration and Utilizing Bamboo as a Su/knowledge_units/ku03_page-0010.md",
+    "工业设计与产品/676_Reimagining Indigenous Material Culture Exploration and Utilizing Bamboo as a Su/knowledge_units/ku04_page-0013.md",
+    "工业设计与产品/676_Reimagining Indigenous Material Culture Exploration and Utilizing Bamboo as a Su/knowledge_units/ku05_page-0014.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 676,
+      "to_id": 772,
+      "type": "提出阐释",
+      "basis": "分析稿⑩节建立的主题关系，指向库内有效 ID 772；依据见该节题名说明。"
+    }
+  ],
+  "relation_count": 1,
+  "secondary_category": "纺织服饰"
+}

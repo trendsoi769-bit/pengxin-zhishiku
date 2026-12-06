@@ -1,0 +1,67 @@
+{
+  "openalex_id": "https://openalex.org/W2118804455",
+  "doi": "https://doi.org/10.58459/rptel.2010.597-122",
+  "title": "A CONSTRAINT-BASED FURNITURE DESIGN CRITIC",
+  "year": 2010,
+  "authors": [
+    "Yeonjoo Oh",
+    "Mark D. Gross",
+    "Suguru Ishizaki",
+    "Ellen Yi–Luen"
+  ],
+  "pdf_url": "https://rptel.apsce.net/index.php/RPTEL/article/download/2010-05006/267",
+  "landing_page_url": "https://doi.org/10.58459/rptel.2010.597-122",
+  "source": "Research and Practice in Technology Enhanced Learning",
+  "license": "cc-by-nc-nd",
+  "license_verified": "cc-by-nc-nd",
+  "version": "publishedVersion",
+  "work_type": "article",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v6\\A CONSTRAINT-BASED FURNITURE DESIGN CRITIC.pdf",
+  "used_url": "this-run-download",
+  "pdf_bytes": 2030682,
+  "primary_category": "工业设计与产品",
+  "source_nature": "二手（研究文献）",
+  "boundary_note": "设计史论核心范畴（以产品/工业设计史为主）；开放获取研究文献，非泛视觉文化、纯美术鉴赏与盗版来源。",
+  "verification": "OpenAlex https://openalex.org/W2118804455；DOI https://doi.org/10.58459/rptel.2010.597-122；Research and Practice in Technology Enhanced Learning",
+  "id": "681",
+  "library_id": 681,
+  "title_zh_work": "基于约束的家具设计评判机",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "A CONSTRAINT-BASED FURNITURE DESIGN CRITIC.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/26 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 17997,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0009.png",
+    "page-0018.png",
+    "page-0025.png",
+    "page-0026.png"
+  ],
+  "total_pdf_pages": 26,
+  "knowledge_units": [
+    "工业设计与产品/681_A CONSTRAINT-BASED FURNITURE DESIGN CRITIC/knowledge_units/ku00_page-0001.md",
+    "工业设计与产品/681_A CONSTRAINT-BASED FURNITURE DESIGN CRITIC/knowledge_units/ku01_page-0002.md",
+    "工业设计与产品/681_A CONSTRAINT-BASED FURNITURE DESIGN CRITIC/knowledge_units/ku02_page-0009.md",
+    "工业设计与产品/681_A CONSTRAINT-BASED FURNITURE DESIGN CRITIC/knowledge_units/ku03_page-0018.md",
+    "工业设计与产品/681_A CONSTRAINT-BASED FURNITURE DESIGN CRITIC/knowledge_units/ku04_page-0025.md",
+    "工业设计与产品/681_A CONSTRAINT-BASED FURNITURE DESIGN CRITIC/knowledge_units/ku05_page-0026.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 681,
+      "to_id": 673,
+      "type": "互补对立",
+      "basis": "与主类「工业设计与产品」的库内有效 ID 673 构成同主题互补关系（依题名主题归类，非悬空引用）。"
+    }
+  ],
+  "relation_count": 1,
+  "secondary_category": "未提供"
+}

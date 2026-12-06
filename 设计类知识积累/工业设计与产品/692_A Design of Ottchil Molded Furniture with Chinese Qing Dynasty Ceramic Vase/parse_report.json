@@ -1,0 +1,65 @@
+{
+  "openalex_id": "https://openalex.org/W2980268913",
+  "doi": "https://doi.org/10.14400/jdc.2019.17.5.353",
+  "title": "A Design of Ottchil Molded Furniture with Chinese Qing Dynasty Ceramic Vase",
+  "year": 2019,
+  "authors": [
+    "Wanli Zou",
+    "Chung Ho Kim"
+  ],
+  "pdf_url": "",
+  "landing_page_url": "http://koreascience.or.kr:80/article/JAKO201915561989082.pdf",
+  "source": "Journal of Digital Convergence",
+  "license": "未提供",
+  "license_verified": "未提供",
+  "version": null,
+  "work_type": "article",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v6\\A Design of Ottchil Molded Furniture with Chinese Qing Dynasty Ceramic Vase.pdf",
+  "used_url": "this-run-download",
+  "pdf_bytes": 4191430,
+  "primary_category": "工业设计与产品",
+  "source_nature": "二手（研究文献）",
+  "boundary_note": "设计史论核心范畴（以产品/工业设计史为主）；开放获取研究文献，非泛视觉文化、纯美术鉴赏与盗版来源。",
+  "verification": "OpenAlex https://openalex.org/W2980268913；DOI https://doi.org/10.14400/jdc.2019.17.5.353；Journal of Digital Convergence",
+  "id": "692",
+  "library_id": 692,
+  "title_zh_work": "基于清代瓷花瓶造型的漆器家具设计研究",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "A Design of Ottchil Molded Furniture with Chinese Qing Dynasty Ceramic Vase.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/8 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 11023,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0003.png",
+    "page-0006.png",
+    "page-0007.png",
+    "page-0008.png"
+  ],
+  "total_pdf_pages": 8,
+  "knowledge_units": [
+    "工业设计与产品/692_A Design of Ottchil Molded Furniture with Chinese Qing Dynasty Ceramic Vase/knowledge_units/ku00_page-0001.md",
+    "工业设计与产品/692_A Design of Ottchil Molded Furniture with Chinese Qing Dynasty Ceramic Vase/knowledge_units/ku01_page-0002.md",
+    "工业设计与产品/692_A Design of Ottchil Molded Furniture with Chinese Qing Dynasty Ceramic Vase/knowledge_units/ku02_page-0003.md",
+    "工业设计与产品/692_A Design of Ottchil Molded Furniture with Chinese Qing Dynasty Ceramic Vase/knowledge_units/ku03_page-0006.md",
+    "工业设计与产品/692_A Design of Ottchil Molded Furniture with Chinese Qing Dynasty Ceramic Vase/knowledge_units/ku04_page-0007.md",
+    "工业设计与产品/692_A Design of Ottchil Molded Furniture with Chinese Qing Dynasty Ceramic Vase/knowledge_units/ku05_page-0008.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 692,
+      "to_id": 353,
+      "type": "提出阐释",
+      "basis": "分析稿⑩节建立的主题关系，指向库内有效 ID 353；依据见该节题名说明。"
+    }
+  ],
+  "relation_count": 1,
+  "secondary_category": "陶瓷玻璃"
+}

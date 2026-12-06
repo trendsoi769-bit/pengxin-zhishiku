@@ -1,0 +1,66 @@
+{
+  "openalex_id": "https://openalex.org/W2948828971",
+  "doi": null,
+  "title": "'Laughs and Legends', or the Furniture That Glows?: Television As History",
+  "year": 2007,
+  "authors": [
+    "John Hartley",
+    "Joshua Green",
+    "Jean Burgess"
+  ],
+  "pdf_url": "https://eprints.qut.edu.au/12640/1/12640.pdf",
+  "landing_page_url": "http://purl.org/au-research/grants/arc/FF0561981",
+  "source": "QUT ePrints (Queensland University of Technology)",
+  "license": "未提供",
+  "license_verified": "未提供",
+  "version": "submittedVersion",
+  "work_type": "article",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v6\\'Laughs and Legends', or the Furniture That Glows Television As History.pdf",
+  "used_url": "this-run-download",
+  "pdf_bytes": 231363,
+  "primary_category": "工业设计与产品",
+  "source_nature": "二手（研究文献）",
+  "boundary_note": "设计史论核心范畴（以产品/工业设计史为主）；开放获取研究文献，非泛视觉文化、纯美术鉴赏与盗版来源。",
+  "verification": "OpenAlex https://openalex.org/W2948828971；DOI 未提供；QUT ePrints (Queensland University of Technology)",
+  "id": "716",
+  "library_id": 716,
+  "title_zh_work": "笑声与传奇，或发光的家具？作为历史的电视",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "'Laughs and Legends', or the Furniture That Glows Television As History.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/29 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 11013,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0010.png",
+    "page-0020.png",
+    "page-0028.png",
+    "page-0029.png"
+  ],
+  "total_pdf_pages": 29,
+  "knowledge_units": [
+    "工业设计与产品/716_'Laughs and Legends', or the Furniture That Glows Television As History/knowledge_units/ku00_page-0001.md",
+    "工业设计与产品/716_'Laughs and Legends', or the Furniture That Glows Television As History/knowledge_units/ku01_page-0002.md",
+    "工业设计与产品/716_'Laughs and Legends', or the Furniture That Glows Television As History/knowledge_units/ku02_page-0010.md",
+    "工业设计与产品/716_'Laughs and Legends', or the Furniture That Glows Television As History/knowledge_units/ku03_page-0020.md",
+    "工业设计与产品/716_'Laughs and Legends', or the Furniture That Glows Television As History/knowledge_units/ku04_page-0028.md",
+    "工业设计与产品/716_'Laughs and Legends', or the Furniture That Glows Television As History/knowledge_units/ku05_page-0029.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 716,
+      "to_id": 772,
+      "type": "提出阐释",
+      "basis": "分析稿⑩节建立的主题关系，指向库内有效 ID 772；依据见该节题名说明。"
+    }
+  ],
+  "relation_count": 1,
+  "secondary_category": "未提供"
+}

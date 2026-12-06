@@ -1,0 +1,64 @@
+{
+  "openalex_id": "https://openalex.org/W4415597630",
+  "doi": "https://doi.org/10.32328/turkjforsci.1776485",
+  "title": "THE IMPACT OF URBAN HISTORY ON URBAN IDENTITY THROUGH URBAN FURNITURE ELEMENTS: THE CASE STUDY OF SAMSUN",
+  "year": 2025,
+  "authors": [
+    "Sinem Kızılaslan"
+  ],
+  "pdf_url": "https://dergipark.org.tr/en/download/article-file/5206277",
+  "landing_page_url": "https://doi.org/10.32328/turkjforsci.1776485",
+  "source": "TURKISH JOURNAL OF FOREST SCIENCE",
+  "license": "未提供",
+  "license_verified": "未提供",
+  "version": "publishedVersion",
+  "work_type": "article",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v6\\THE IMPACT OF URBAN HISTORY ON URBAN IDENTITY THROUGH URBAN FURNITURE ELEMENTS THE CASE STUDY OF SAMSUN.pdf",
+  "used_url": "this-run-download",
+  "pdf_bytes": 1699152,
+  "primary_category": "工业设计与产品",
+  "source_nature": "二手（研究文献）",
+  "boundary_note": "设计史论核心范畴（以产品/工业设计史为主）；开放获取研究文献，非泛视觉文化、纯美术鉴赏与盗版来源。",
+  "verification": "OpenAlex https://openalex.org/W4415597630；DOI https://doi.org/10.32328/turkjforsci.1776485；TURKISH JOURNAL OF FOREST SCIENCE",
+  "id": "712",
+  "library_id": 712,
+  "title_zh_work": "城市家具元素对中国城市认同的影响：以萨姆松为例",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "THE IMPACT OF URBAN HISTORY ON URBAN IDENTITY THROUGH URBAN FURNITURE ELEMENTS T.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/22 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 15971,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0008.png",
+    "page-0015.png",
+    "page-0021.png",
+    "page-0022.png"
+  ],
+  "total_pdf_pages": 22,
+  "knowledge_units": [
+    "工业设计与产品/712_THE IMPACT OF URBAN HISTORY ON URBAN IDENTITY THROUGH URBAN FURNITURE ELEMENTS T/knowledge_units/ku00_page-0001.md",
+    "工业设计与产品/712_THE IMPACT OF URBAN HISTORY ON URBAN IDENTITY THROUGH URBAN FURNITURE ELEMENTS T/knowledge_units/ku01_page-0002.md",
+    "工业设计与产品/712_THE IMPACT OF URBAN HISTORY ON URBAN IDENTITY THROUGH URBAN FURNITURE ELEMENTS T/knowledge_units/ku02_page-0008.md",
+    "工业设计与产品/712_THE IMPACT OF URBAN HISTORY ON URBAN IDENTITY THROUGH URBAN FURNITURE ELEMENTS T/knowledge_units/ku03_page-0015.md",
+    "工业设计与产品/712_THE IMPACT OF URBAN HISTORY ON URBAN IDENTITY THROUGH URBAN FURNITURE ELEMENTS T/knowledge_units/ku04_page-0021.md",
+    "工业设计与产品/712_THE IMPACT OF URBAN HISTORY ON URBAN IDENTITY THROUGH URBAN FURNITURE ELEMENTS T/knowledge_units/ku05_page-0022.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 712,
+      "to_id": 673,
+      "type": "互补对立",
+      "basis": "与主类「工业设计与产品」的库内有效 ID 673 构成同主题互补关系（依题名主题归类，非悬空引用）。"
+    }
+  ],
+  "relation_count": 1,
+  "secondary_category": "建筑与室内"
+}

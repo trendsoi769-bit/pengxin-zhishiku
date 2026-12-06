@@ -1,0 +1,65 @@
+{
+  "openalex_id": "https://openalex.org/W4386029790",
+  "doi": "https://doi.org/10.1007/s10551-023-05500-2",
+  "title": "Ethics, Tradition and Temporality in Craft Work: The Case of Japanese Mingei",
+  "year": 2023,
+  "authors": [
+    "Robin Holt",
+    "Yutaka Yamauchi"
+  ],
+  "pdf_url": "https://link.springer.com/content/pdf/10.1007/s10551-023-05500-2.pdf",
+  "landing_page_url": "https://doi.org/10.1007/s10551-023-05500-2",
+  "source": "Journal of Business Ethics",
+  "license": "cc-by",
+  "license_verified": "cc-by",
+  "version": "publishedVersion",
+  "work_type": "article",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v6\\Ethics, Tradition and Temporality in Craft Work The Case of Japanese Mingei.pdf",
+  "used_url": "topup-download (direct/proxy)",
+  "pdf_bytes": 1803718,
+  "primary_category": "工业设计与产品",
+  "source_nature": "二手（研究文献）",
+  "boundary_note": "设计史论核心范畴（以产品/工业设计史为主）；开放获取研究文献，非泛视觉文化、纯美术鉴赏与盗版来源。",
+  "verification": "OpenAlex https://openalex.org/W4386029790；DOI https://doi.org/10.1007/s10551-023-05500-2；Journal of Business Ethics",
+  "id": "750",
+  "library_id": 750,
+  "title_zh_work": "工艺工作中的伦理、传统与时态：以日本民艺为例",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "Ethics, Tradition and Temporality in Craft Work The Case of Japanese Mingei.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/17 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 35656,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0006.png",
+    "page-0012.png",
+    "page-0016.png",
+    "page-0017.png"
+  ],
+  "total_pdf_pages": 17,
+  "knowledge_units": [
+    "工业设计与产品/750_Ethics, Tradition and Temporality in Craft Work The Case of Japanese Mingei/knowledge_units/ku00_page-0001.md",
+    "工业设计与产品/750_Ethics, Tradition and Temporality in Craft Work The Case of Japanese Mingei/knowledge_units/ku01_page-0002.md",
+    "工业设计与产品/750_Ethics, Tradition and Temporality in Craft Work The Case of Japanese Mingei/knowledge_units/ku02_page-0006.md",
+    "工业设计与产品/750_Ethics, Tradition and Temporality in Craft Work The Case of Japanese Mingei/knowledge_units/ku03_page-0012.md",
+    "工业设计与产品/750_Ethics, Tradition and Temporality in Craft Work The Case of Japanese Mingei/knowledge_units/ku04_page-0016.md",
+    "工业设计与产品/750_Ethics, Tradition and Temporality in Craft Work The Case of Japanese Mingei/knowledge_units/ku05_page-0017.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 750,
+      "to_id": 673,
+      "type": "互补对立",
+      "basis": "与主类「工业设计与产品」的库内有效 ID 673 构成同主题互补关系（依题名主题归类，非悬空引用）。"
+    }
+  ],
+  "relation_count": 1,
+  "secondary_category": "未提供"
+}

@@ -1,0 +1,64 @@
+{
+  "openalex_id": "https://openalex.org/W3171139631",
+  "doi": "https://doi.org/10.33910/2687-1262-2021-3-1-14-23",
+  "title": "Material culture as a design and functional organoprojection",
+  "year": 2021,
+  "authors": [
+    "Илья Игоревич Докучаев"
+  ],
+  "pdf_url": "https://iik-journal.ru/index.php/main/article/download/66/45",
+  "landing_page_url": "https://doi.org/10.33910/2687-1262-2021-3-1-14-23",
+  "source": "Journal of Integrative Cultural Studies",
+  "license": "cc-by-nc",
+  "license_verified": "cc-by-nc",
+  "version": "publishedVersion",
+  "work_type": "article",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v6\\Material culture as a design and functional organoprojection.pdf",
+  "used_url": "this-run-download",
+  "pdf_bytes": 222499,
+  "primary_category": "工业设计与产品",
+  "source_nature": "二手（研究文献）",
+  "boundary_note": "设计史论核心范畴（以产品/工业设计史为主）；开放获取研究文献，非泛视觉文化、纯美术鉴赏与盗版来源。",
+  "verification": "OpenAlex https://openalex.org/W3171139631；DOI https://doi.org/10.33910/2687-1262-2021-3-1-14-23；Journal of Integrative Cultural Studies",
+  "id": "686",
+  "library_id": 686,
+  "title_zh_work": "作为设计和功能性好器官投射的 материальная культура（物质文化）",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "Material culture as a design and functional organoprojection.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/10 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 20060,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0004.png",
+    "page-0007.png",
+    "page-0009.png",
+    "page-0010.png"
+  ],
+  "total_pdf_pages": 10,
+  "knowledge_units": [
+    "工业设计与产品/686_Material culture as a design and functional organoprojection/knowledge_units/ku00_page-0001.md",
+    "工业设计与产品/686_Material culture as a design and functional organoprojection/knowledge_units/ku01_page-0002.md",
+    "工业设计与产品/686_Material culture as a design and functional organoprojection/knowledge_units/ku02_page-0004.md",
+    "工业设计与产品/686_Material culture as a design and functional organoprojection/knowledge_units/ku03_page-0007.md",
+    "工业设计与产品/686_Material culture as a design and functional organoprojection/knowledge_units/ku04_page-0009.md",
+    "工业设计与产品/686_Material culture as a design and functional organoprojection/knowledge_units/ku05_page-0010.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 686,
+      "to_id": 673,
+      "type": "互补对立",
+      "basis": "与主类「工业设计与产品」的库内有效 ID 673 构成同主题互补关系（依题名主题归类，非悬空引用）。"
+    }
+  ],
+  "relation_count": 1,
+  "secondary_category": "未提供"
+}

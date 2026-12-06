@@ -1,0 +1,64 @@
+{
+  "openalex_id": "https://openalex.org/W7203990563",
+  "doi": "https://doi.org/10.5281/zenodo.22054373",
+  "title": "Vintage Collections Museum (VCM): A Museum of Vintage Collections and Knowledge from Collectible Objects",
+  "year": 2026,
+  "authors": [
+    "LUNCHANAWAT NIMMAHNRATANAKUL"
+  ],
+  "pdf_url": "https://zenodo.org/records/22054822/files/Vintage%20Collections%20Museum.pdf",
+  "landing_page_url": "https://doi.org/10.5281/zenodo.22054373",
+  "source": "Zenodo (CERN European Organization for Nuclear Research)",
+  "license": "cc-by",
+  "license_verified": "cc-by",
+  "version": null,
+  "work_type": "article",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v6\\Vintage Collections Museum (VCM) A Museum of Vintage Collections and Knowledge from Collectible Objects.pdf",
+  "used_url": "topup-download (verified):https://zenodo.org/records/22054822/files/Vintage%20Collections%20Museum.pdf",
+  "pdf_bytes": 403971,
+  "primary_category": "工业设计与产品",
+  "source_nature": "二手（研究文献）",
+  "boundary_note": "设计史论核心范畴（以产品/工业设计史为主）；开放获取研究文献，非泛视觉文化、纯美术鉴赏与盗版来源。",
+  "verification": "OpenAlex https://openalex.org/W7203990563；DOI https://doi.org/10.5281/zenodo.22054373；Zenodo (CERN European Organization for Nuclear Research)",
+  "id": "742",
+  "library_id": 742,
+  "title_zh_work": "复古收藏博物馆（VCM）：基于收藏品的复古收藏与知识博物馆",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "Vintage Collections Museum (VCM) A Museum of Vintage Collections and Knowledge f.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/9 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 6309,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0004.png",
+    "page-0006.png",
+    "page-0008.png",
+    "page-0009.png"
+  ],
+  "total_pdf_pages": 9,
+  "knowledge_units": [
+    "工业设计与产品/742_Vintage Collections Museum (VCM) A Museum of Vintage Collections and Knowledge f/knowledge_units/ku00_page-0001.md",
+    "工业设计与产品/742_Vintage Collections Museum (VCM) A Museum of Vintage Collections and Knowledge f/knowledge_units/ku01_page-0002.md",
+    "工业设计与产品/742_Vintage Collections Museum (VCM) A Museum of Vintage Collections and Knowledge f/knowledge_units/ku02_page-0004.md",
+    "工业设计与产品/742_Vintage Collections Museum (VCM) A Museum of Vintage Collections and Knowledge f/knowledge_units/ku03_page-0006.md",
+    "工业设计与产品/742_Vintage Collections Museum (VCM) A Museum of Vintage Collections and Knowledge f/knowledge_units/ku04_page-0008.md",
+    "工业设计与产品/742_Vintage Collections Museum (VCM) A Museum of Vintage Collections and Knowledge f/knowledge_units/ku05_page-0009.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 2,
+  "quotes_verified": 2,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 742,
+      "to_id": 673,
+      "type": "互补对立",
+      "basis": "与主类「工业设计与产品」的库内有效 ID 673 构成同主题互补关系（依题名主题归类，非悬空引用）。"
+    }
+  ],
+  "relation_count": 1,
+  "secondary_category": "设计史论方法"
+}

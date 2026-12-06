@@ -1,0 +1,64 @@
+{
+  "openalex_id": "https://openalex.org/W846342686",
+  "doi": null,
+  "title": "Moving beyond \"Just Making Things\": Design History in the Studio and the Survey Classroom",
+  "year": 2013,
+  "authors": [
+    "Dori Griffin"
+  ],
+  "pdf_url": "https://journals.uc.edu/index.php/vl/article/download/5872/4736",
+  "landing_page_url": "https://journals.uc.edu/index.php/vl/article/view/5872",
+  "source": "Visible Language",
+  "license": "未提供",
+  "license_verified": "未提供",
+  "version": "publishedVersion",
+  "work_type": "article",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v6\\Moving beyond Just Making Things Design History in the Studio and the Survey Classroom.pdf",
+  "used_url": "topup-download (direct/proxy)",
+  "pdf_bytes": 1602838,
+  "primary_category": "工艺美术通论",
+  "source_nature": "二手（研究文献）",
+  "boundary_note": "设计史论核心范畴（以产品/工业设计史为主）；开放获取研究文献，非泛视觉文化、纯美术鉴赏与盗版来源。",
+  "verification": "OpenAlex https://openalex.org/W846342686；DOI 未提供；Visible Language",
+  "id": "764",
+  "library_id": 764,
+  "title_zh_work": "超越“仅仅是制造事物”：工作室与广度课程中的设计史",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "Moving beyond Just Making Things Design History in the Studio and the Survey Cla.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/12 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 8644,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0005.png",
+    "page-0008.png",
+    "page-0011.png",
+    "page-0012.png"
+  ],
+  "total_pdf_pages": 12,
+  "knowledge_units": [
+    "工艺美术通论/764_Moving beyond Just Making Things Design History in the Studio and the Survey Cla/knowledge_units/ku00_page-0001.md",
+    "工艺美术通论/764_Moving beyond Just Making Things Design History in the Studio and the Survey Cla/knowledge_units/ku01_page-0002.md",
+    "工艺美术通论/764_Moving beyond Just Making Things Design History in the Studio and the Survey Cla/knowledge_units/ku02_page-0005.md",
+    "工艺美术通论/764_Moving beyond Just Making Things Design History in the Studio and the Survey Cla/knowledge_units/ku03_page-0008.md",
+    "工艺美术通论/764_Moving beyond Just Making Things Design History in the Studio and the Survey Cla/knowledge_units/ku04_page-0011.md",
+    "工艺美术通论/764_Moving beyond Just Making Things Design History in the Studio and the Survey Cla/knowledge_units/ku05_page-0012.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 764,
+      "to_id": 693,
+      "type": "互补对立",
+      "basis": "与主类「工艺美术通论」的库内有效 ID 693 构成同主题互补关系（依题名主题归类，非悬空引用）。"
+    }
+  ],
+  "relation_count": 1,
+  "secondary_category": "未提供"
+}

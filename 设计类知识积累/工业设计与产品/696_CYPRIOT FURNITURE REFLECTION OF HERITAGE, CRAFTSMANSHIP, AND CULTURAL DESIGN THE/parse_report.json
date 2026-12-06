@@ -1,0 +1,64 @@
+{
+  "openalex_id": "https://openalex.org/W7117900840",
+  "doi": "https://doi.org/10.7456/tojdac.1798189",
+  "title": "CYPRIOT FURNITURE REFLECTION OF HERITAGE, CRAFTSMANSHIP, AND CULTURAL DESIGN: THE CASE STUDY OF ARKIN VISION FURNITURE",
+  "year": 2026,
+  "authors": [
+    "Burçin Saltık"
+  ],
+  "pdf_url": "https://dergipark.org.tr/en/download/article-file/5306263",
+  "landing_page_url": "https://doi.org/10.7456/tojdac.1798189",
+  "source": "The Turkish Online Journal of Design Art and Communication",
+  "license": "未提供",
+  "license_verified": "未提供",
+  "version": "publishedVersion",
+  "work_type": "article",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v6\\CYPRIOT FURNITURE REFLECTION OF HERITAGE, CRAFTSMANSHIP, AND CULTURAL DESIGN THE CASE STUDY OF ARKIN VISI.pdf",
+  "used_url": "this-run-download",
+  "pdf_bytes": 519967,
+  "primary_category": "工业设计与产品",
+  "source_nature": "二手（研究文献）",
+  "boundary_note": "设计史论核心范畴（以产品/工业设计史为主）；开放获取研究文献，非泛视觉文化、纯美术鉴赏与盗版来源。",
+  "verification": "OpenAlex https://openalex.org/W7117900840；DOI https://doi.org/10.7456/tojdac.1798189；The Turkish Online Journal of Design Art and Communication",
+  "id": "696",
+  "library_id": 696,
+  "title_zh_work": "塞浦路斯家具：遗产、工艺与文化设计的体现：Arkin Vision Furniture个案研究",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "CYPRIOT FURNITURE REFLECTION OF HERITAGE, CRAFTSMANSHIP, AND CULTURAL DESIGN THE.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/12 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 16816,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0005.png",
+    "page-0008.png",
+    "page-0011.png",
+    "page-0012.png"
+  ],
+  "total_pdf_pages": 12,
+  "knowledge_units": [
+    "工业设计与产品/696_CYPRIOT FURNITURE REFLECTION OF HERITAGE, CRAFTSMANSHIP, AND CULTURAL DESIGN THE/knowledge_units/ku00_page-0001.md",
+    "工业设计与产品/696_CYPRIOT FURNITURE REFLECTION OF HERITAGE, CRAFTSMANSHIP, AND CULTURAL DESIGN THE/knowledge_units/ku01_page-0002.md",
+    "工业设计与产品/696_CYPRIOT FURNITURE REFLECTION OF HERITAGE, CRAFTSMANSHIP, AND CULTURAL DESIGN THE/knowledge_units/ku02_page-0005.md",
+    "工业设计与产品/696_CYPRIOT FURNITURE REFLECTION OF HERITAGE, CRAFTSMANSHIP, AND CULTURAL DESIGN THE/knowledge_units/ku03_page-0008.md",
+    "工业设计与产品/696_CYPRIOT FURNITURE REFLECTION OF HERITAGE, CRAFTSMANSHIP, AND CULTURAL DESIGN THE/knowledge_units/ku04_page-0011.md",
+    "工业设计与产品/696_CYPRIOT FURNITURE REFLECTION OF HERITAGE, CRAFTSMANSHIP, AND CULTURAL DESIGN THE/knowledge_units/ku05_page-0012.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 696,
+      "to_id": 673,
+      "type": "互补对立",
+      "basis": "与主类「工业设计与产品」的库内有效 ID 673 构成同主题互补关系（依题名主题归类，非悬空引用）。"
+    }
+  ],
+  "relation_count": 1,
+  "secondary_category": "设计史论方法"
+}

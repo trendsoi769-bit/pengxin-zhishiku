@@ -1,0 +1,65 @@
+{
+  "openalex_id": "https://openalex.org/W2988405798",
+  "doi": "https://doi.org/10.5614/j.vad.2021.13.2.1",
+  "title": "Cultural Concept in Furniture Design: Perceptions, Issues and Challenges",
+  "year": 2021,
+  "authors": [
+    "Faridah Binti Sahari",
+    "Musdi Shanat"
+  ],
+  "pdf_url": "https://journals.itb.ac.id/index.php/jvad/article/download/11635/5597",
+  "landing_page_url": "https://doi.org/10.5614/j.vad.2021.13.2.1",
+  "source": "Journal of Visual Art and Design",
+  "license": "未提供",
+  "license_verified": "未提供",
+  "version": "publishedVersion",
+  "work_type": "article",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v6\\Cultural Concept in Furniture Design Perceptions, Issues and Challenges.pdf",
+  "used_url": "this-run-download",
+  "pdf_bytes": 700485,
+  "primary_category": "工业设计与产品",
+  "source_nature": "二手（研究文献）",
+  "boundary_note": "设计史论核心范畴（以产品/工业设计史为主）；开放获取研究文献，非泛视觉文化、纯美术鉴赏与盗版来源。",
+  "verification": "OpenAlex https://openalex.org/W2988405798；DOI https://doi.org/10.5614/j.vad.2021.13.2.1；Journal of Visual Art and Design",
+  "id": "679",
+  "library_id": 679,
+  "title_zh_work": "家具设计中的文化概念：感知、问题与挑战",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "Cultural Concept in Furniture Design Perceptions, Issues and Challenges.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/11 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 11163,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0004.png",
+    "page-0008.png",
+    "page-0010.png",
+    "page-0011.png"
+  ],
+  "total_pdf_pages": 11,
+  "knowledge_units": [
+    "工业设计与产品/679_Cultural Concept in Furniture Design Perceptions, Issues and Challenges/knowledge_units/ku00_page-0001.md",
+    "工业设计与产品/679_Cultural Concept in Furniture Design Perceptions, Issues and Challenges/knowledge_units/ku01_page-0002.md",
+    "工业设计与产品/679_Cultural Concept in Furniture Design Perceptions, Issues and Challenges/knowledge_units/ku02_page-0004.md",
+    "工业设计与产品/679_Cultural Concept in Furniture Design Perceptions, Issues and Challenges/knowledge_units/ku03_page-0008.md",
+    "工业设计与产品/679_Cultural Concept in Furniture Design Perceptions, Issues and Challenges/knowledge_units/ku04_page-0010.md",
+    "工业设计与产品/679_Cultural Concept in Furniture Design Perceptions, Issues and Challenges/knowledge_units/ku05_page-0011.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 679,
+      "to_id": 673,
+      "type": "互补对立",
+      "basis": "与主类「工业设计与产品」的库内有效 ID 673 构成同主题互补关系（依题名主题归类，非悬空引用）。"
+    }
+  ],
+  "relation_count": 1,
+  "secondary_category": "未提供"
+}

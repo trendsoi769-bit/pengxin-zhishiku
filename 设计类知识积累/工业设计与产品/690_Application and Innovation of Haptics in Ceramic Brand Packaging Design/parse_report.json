@@ -1,0 +1,58 @@
+{
+  "openalex_id": "https://openalex.org/W4388300581",
+  "doi": "https://doi.org/10.54097/hiaad.v4i2.13495",
+  "title": "Application and Innovation of Haptics in Ceramic Brand Packaging Design",
+  "year": 2023,
+  "authors": [
+    "Manyue Xi"
+  ],
+  "pdf_url": "https://drpress.org/ojs/index.php/hiaad/article/download/13495/13110",
+  "landing_page_url": "http://dx.doi.org/10.54097/hiaad.v4i2.13495",
+  "source": "Highlights in Art and Design",
+  "license": "cc-by",
+  "license_verified": "cc-by",
+  "version": "publishedVersion",
+  "work_type": "article",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v6\\Application and Innovation of Haptics in Ceramic Brand Packaging Design.pdf",
+  "used_url": "this-run-download",
+  "pdf_bytes": 501998,
+  "primary_category": "工业设计与产品",
+  "source_nature": "二手（研究文献）",
+  "boundary_note": "设计史论核心范畴（以产品/工业设计史为主）；开放获取研究文献，非泛视觉文化、纯美术鉴赏与盗版来源。",
+  "verification": "OpenAlex https://openalex.org/W4388300581；DOI https://doi.org/10.54097/hiaad.v4i2.13495；Highlights in Art and Design",
+  "id": "690",
+  "library_id": 690,
+  "title_zh_work": "触觉在陶瓷品牌包装设计中的应用与创新",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "Application and Innovation of Haptics in Ceramic Brand Packaging Design.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 3/3 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 14950,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0003.png"
+  ],
+  "total_pdf_pages": 3,
+  "knowledge_units": [
+    "工业设计与产品/690_Application and Innovation of Haptics in Ceramic Brand Packaging Design/knowledge_units/ku00_page-0001.md",
+    "工业设计与产品/690_Application and Innovation of Haptics in Ceramic Brand Packaging Design/knowledge_units/ku01_page-0002.md",
+    "工业设计与产品/690_Application and Innovation of Haptics in Ceramic Brand Packaging Design/knowledge_units/ku02_page-0003.md"
+  ],
+  "knowledge_unit_count": 3,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 690,
+      "to_id": 673,
+      "type": "互补对立",
+      "basis": "与主类「工业设计与产品」的库内有效 ID 673 构成同主题互补关系（依题名主题归类，非悬空引用）。"
+    }
+  ],
+  "relation_count": 1,
+  "secondary_category": "陶瓷玻璃"
+}

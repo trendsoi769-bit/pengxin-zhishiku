@@ -1,0 +1,64 @@
+{
+  "openalex_id": "https://openalex.org/W1499421044",
+  "doi": null,
+  "title": "The beginnings of printing in the Ottoman capital",
+  "year": 2015,
+  "authors": [
+    "Nil Pektas"
+  ],
+  "pdf_url": "https://dergipark.org.tr/en/download/article-file/673531",
+  "landing_page_url": "https://research.manchester.ac.uk/en/publications/3c6ecb85-88c8-42cc-acd4-a6adbb74f6a1",
+  "source": "Research Explorer (The University of Manchester)",
+  "license": "cc-by-nc-nd",
+  "license_verified": "cc-by-nc-nd",
+  "version": "publishedVersion",
+  "work_type": "article",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v6\\The beginnings of printing in the Ottoman capital.pdf",
+  "used_url": "local-verified-OA-pool (body-title checked):C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v6\\The beginnings of printing in the Ottoman capital.pdf",
+  "pdf_bytes": 2180590,
+  "primary_category": "印刷与书籍",
+  "source_nature": "二手（研究文献）",
+  "boundary_note": "设计史论核心范畴（以产品/工业设计史为主）；开放获取研究文献，非泛视觉文化、纯美术鉴赏与盗版来源。",
+  "verification": "OpenAlex https://openalex.org/W1499421044；DOI 未提供；Research Explorer (The University of Manchester)",
+  "id": "688",
+  "library_id": 688,
+  "title_zh_work": "奥斯曼帝国首都印刷业的开端",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "The beginnings of printing in the Ottoman capital.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/40 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 16712,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0014.png",
+    "page-0027.png",
+    "page-0039.png",
+    "page-0040.png"
+  ],
+  "total_pdf_pages": 40,
+  "knowledge_units": [
+    "印刷与书籍/688_The beginnings of printing in the Ottoman capital/knowledge_units/ku00_page-0001.md",
+    "印刷与书籍/688_The beginnings of printing in the Ottoman capital/knowledge_units/ku01_page-0002.md",
+    "印刷与书籍/688_The beginnings of printing in the Ottoman capital/knowledge_units/ku02_page-0014.md",
+    "印刷与书籍/688_The beginnings of printing in the Ottoman capital/knowledge_units/ku03_page-0027.md",
+    "印刷与书籍/688_The beginnings of printing in the Ottoman capital/knowledge_units/ku04_page-0039.md",
+    "印刷与书籍/688_The beginnings of printing in the Ottoman capital/knowledge_units/ku05_page-0040.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 688,
+      "to_id": 648,
+      "type": "互补对立",
+      "basis": "与主类「印刷与书籍」的库内有效 ID 648 构成同主题互补关系（依题名主题归类，非悬空引用）。"
+    }
+  ],
+  "relation_count": 1,
+  "secondary_category": "未提供"
+}

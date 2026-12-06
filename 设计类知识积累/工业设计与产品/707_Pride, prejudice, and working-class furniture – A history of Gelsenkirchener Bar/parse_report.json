@@ -1,0 +1,64 @@
+{
+  "openalex_id": "https://openalex.org/W4405653775",
+  "doi": "https://doi.org/10.1017/ssh.2024.36",
+  "title": "Pride, prejudice, and working-class furniture – A history of Gelsenkirchener Barock",
+  "year": 2024,
+  "authors": [
+    "Julia Wambach"
+  ],
+  "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/07B06A179BF550571BC39015DC2DB85E/S0145553224000361a.pdf/div-class-title-pride-prejudice-and-working-class-furniture-a-history-of-gelsenkirchener-barock-div.pdf",
+  "landing_page_url": "https://doi.org/10.1017/ssh.2024.36",
+  "source": "Social Science History",
+  "license": "cc-by",
+  "license_verified": "cc-by",
+  "version": "publishedVersion",
+  "work_type": "article",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v6\\Pride, prejudice, and working-class furniture – A history of Gelsenkirchener Barock.pdf",
+  "used_url": "this-run-download",
+  "pdf_bytes": 859433,
+  "primary_category": "工业设计与产品",
+  "source_nature": "二手（研究文献）",
+  "boundary_note": "设计史论核心范畴（以产品/工业设计史为主）；开放获取研究文献，非泛视觉文化、纯美术鉴赏与盗版来源。",
+  "verification": "OpenAlex https://openalex.org/W4405653775；DOI https://doi.org/10.1017/ssh.2024.36；Social Science History",
+  "id": "707",
+  "library_id": 707,
+  "title_zh_work": "自豪、偏见与工人阶级家具——格森基尔兴巴洛克风格史",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "Pride, prejudice, and working-class furniture – A history of Gelsenkirchener Bar.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/27 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 17416,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0010.png",
+    "page-0018.png",
+    "page-0026.png",
+    "page-0027.png"
+  ],
+  "total_pdf_pages": 27,
+  "knowledge_units": [
+    "工业设计与产品/707_Pride, prejudice, and working-class furniture – A history of Gelsenkirchener Bar/knowledge_units/ku00_page-0001.md",
+    "工业设计与产品/707_Pride, prejudice, and working-class furniture – A history of Gelsenkirchener Bar/knowledge_units/ku01_page-0002.md",
+    "工业设计与产品/707_Pride, prejudice, and working-class furniture – A history of Gelsenkirchener Bar/knowledge_units/ku02_page-0010.md",
+    "工业设计与产品/707_Pride, prejudice, and working-class furniture – A history of Gelsenkirchener Bar/knowledge_units/ku03_page-0018.md",
+    "工业设计与产品/707_Pride, prejudice, and working-class furniture – A history of Gelsenkirchener Bar/knowledge_units/ku04_page-0026.md",
+    "工业设计与产品/707_Pride, prejudice, and working-class furniture – A history of Gelsenkirchener Bar/knowledge_units/ku05_page-0027.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 707,
+      "to_id": 673,
+      "type": "互补对立",
+      "basis": "与主类「工业设计与产品」的库内有效 ID 673 构成同主题互补关系（依题名主题归类，非悬空引用）。"
+    }
+  ],
+  "relation_count": 1,
+  "secondary_category": "未提供"
+}

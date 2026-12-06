@@ -1,0 +1,66 @@
+{
+  "openalex_id": "https://openalex.org/W7222205959",
+  "doi": "https://doi.org/10.59528/ms.dh2026.1015a4",
+  "title": "Tangible Design Histories: Constructing Historical Knowledge through Vacuum Cleaner Product Lineage",
+  "year": 2026,
+  "authors": [
+    "Jonathan D. Burgess",
+    "Louise A. Dennis",
+    "Yaneidys Arencibia Coloma"
+  ],
+  "pdf_url": "https://journals.michelangelo-scholar.com/index.php/dh/article/download/88/89",
+  "landing_page_url": "https://doi.org/10.59528/ms.dh2026.1015a4",
+  "source": "Design History",
+  "license": "cc-by-nc-nd",
+  "license_verified": "cc-by-nc-nd",
+  "version": "publishedVersion",
+  "work_type": "article",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v6\\Tangible Design Histories Constructing Historical Knowledge through Vacuum Clean.pdf",
+  "used_url": "https://journals.michelangelo-scholar.com/index.php/dh/article/download/88/89",
+  "pdf_bytes": 10012643,
+  "primary_category": "工业设计与产品",
+  "source_nature": "二手（研究文献）",
+  "boundary_note": "以吸尘器产品线谱系为个案讨论设计史知识建构的二手研究，属设计史论核心范畴；纳入「工业设计与产品」主题（产品史／物质文化方法），剔除泛视觉文化与纯美术鉴赏材料。",
+  "verification": "PDF 前 5 页原生文本命中题名 token ['vacuum', 'design histor', 'product lineage', 'tangible']（共 4 项，命中 4 项）；PDF 共 29 页，非目录页，题名与正文一致。",
+  "id": "733",
+  "library_id": 733,
+  "title_zh_work": "具象设计史：通过吸尘器产品谱系建构历史知识",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "Tangible Design Histories Constructing Historical Knowledge through Vacuum Clean.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/29 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 19307,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0010.png",
+    "page-0020.png",
+    "page-0028.png",
+    "page-0029.png"
+  ],
+  "total_pdf_pages": 29,
+  "knowledge_units": [
+    "工业设计与产品/733_Tangible Design Histories Constructing Historical Knowledge through Vacuum Clean/knowledge_units/ku00_page-0001.md",
+    "工业设计与产品/733_Tangible Design Histories Constructing Historical Knowledge through Vacuum Clean/knowledge_units/ku01_page-0002.md",
+    "工业设计与产品/733_Tangible Design Histories Constructing Historical Knowledge through Vacuum Clean/knowledge_units/ku02_page-0010.md",
+    "工业设计与产品/733_Tangible Design Histories Constructing Historical Knowledge through Vacuum Clean/knowledge_units/ku03_page-0020.md",
+    "工业设计与产品/733_Tangible Design Histories Constructing Historical Knowledge through Vacuum Clean/knowledge_units/ku04_page-0028.md",
+    "工业设计与产品/733_Tangible Design Histories Constructing Historical Knowledge through Vacuum Clean/knowledge_units/ku05_page-0029.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 733,
+      "to_id": 673,
+      "type": "互补对立",
+      "basis": "与主类「工业设计与产品」的库内有效 ID 673 构成同主题互补关系（依题名主题归类，非悬空引用）。"
+    }
+  ],
+  "relation_count": 1,
+  "secondary_category": "未提供"
+}

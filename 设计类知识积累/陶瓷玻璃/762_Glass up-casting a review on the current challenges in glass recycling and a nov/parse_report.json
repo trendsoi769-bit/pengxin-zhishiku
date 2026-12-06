@@ -1,0 +1,77 @@
+{
+  "openalex_id": "https://openalex.org/W4310081346",
+  "doi": "https://doi.org/10.1007/s40940-022-00206-9",
+  "title": "Glass up-casting: a review on the current challenges in glass recycling and a novel approach for recycling “as-is” glass waste into volumetric glass components",
+  "year": 2022,
+  "authors": [
+    "Telesilla Bristogianni",
+    "Faidra Oikonomopoulou"
+  ],
+  "pdf_url": "https://link.springer.com/content/pdf/10.1007/s40940-022-00206-9.pdf",
+  "landing_page_url": "https://doi.org/10.1007/s40940-022-00206-9",
+  "source": "Glass Structures & Engineering",
+  "license": "cc-by",
+  "license_verified": "cc-by",
+  "version": "publishedVersion",
+  "work_type": "article",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v6\\Glass up-casting a review on the current challenges in glass recycling and a novel approach for recycling.pdf",
+  "used_url": "topup-download (direct/proxy)",
+  "pdf_bytes": 8427317,
+  "primary_category": "陶瓷玻璃",
+  "source_nature": "二手（研究文献）",
+  "boundary_note": "设计史论核心范畴（以产品/工业设计史为主）；开放获取研究文献，非泛视觉文化、纯美术鉴赏与盗版来源。",
+  "verification": "OpenAlex https://openalex.org/W4310081346；DOI https://doi.org/10.1007/s40940-022-00206-9；Glass Structures & Engineering",
+  "id": "762",
+  "library_id": 762,
+  "title_zh_work": "玻璃上铸法：玻璃回收现行挑战综述及将“原位”玻璃废料转化为体积玻璃部件的新方法",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "Glass up-casting a review on the current challenges in glass recycling and a nov.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/48 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 20125,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0017.png",
+    "page-0032.png",
+    "page-0047.png",
+    "page-0048.png"
+  ],
+  "total_pdf_pages": 48,
+  "knowledge_units": [
+    "陶瓷玻璃/762_Glass up-casting a review on the current challenges in glass recycling and a nov/knowledge_units/ku00_page-0001.md",
+    "陶瓷玻璃/762_Glass up-casting a review on the current challenges in glass recycling and a nov/knowledge_units/ku01_page-0002.md",
+    "陶瓷玻璃/762_Glass up-casting a review on the current challenges in glass recycling and a nov/knowledge_units/ku02_page-0017.md",
+    "陶瓷玻璃/762_Glass up-casting a review on the current challenges in glass recycling and a nov/knowledge_units/ku03_page-0032.md",
+    "陶瓷玻璃/762_Glass up-casting a review on the current challenges in glass recycling and a nov/knowledge_units/ku04_page-0047.md",
+    "陶瓷玻璃/762_Glass up-casting a review on the current challenges in glass recycling and a nov/knowledge_units/ku05_page-0048.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 762,
+      "to_id": 100,
+      "type": "提出阐释",
+      "basis": "分析稿⑩节建立的主题关系，指向库内有效 ID 100；依据见该节题名说明。"
+    },
+    {
+      "from_id": 762,
+      "to_id": 101,
+      "type": "提出阐释",
+      "basis": "分析稿⑩节建立的主题关系，指向库内有效 ID 101；依据见该节题名说明。"
+    },
+    {
+      "from_id": 762,
+      "to_id": 102,
+      "type": "提出阐释",
+      "basis": "分析稿⑩节建立的主题关系，指向库内有效 ID 102；依据见该节题名说明。"
+    }
+  ],
+  "relation_count": 3,
+  "secondary_category": "未提供"
+}

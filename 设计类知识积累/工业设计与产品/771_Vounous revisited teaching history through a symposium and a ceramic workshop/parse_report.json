@@ -1,0 +1,64 @@
+{
+  "openalex_id": "https://openalex.org/W2796323797",
+  "doi": "https://doi.org/10.15406/ahoaj.2018.02.00037",
+  "title": "Vounous revisited: teaching history through a symposium and a ceramic workshop",
+  "year": 2018,
+  "authors": [
+    "Netice Yıldız"
+  ],
+  "pdf_url": "https://medcraveonline.com/AHOAJ/AHOAJ-02-00037.pdf",
+  "landing_page_url": "https://doi.org/10.15406/ahoaj.2018.02.00037",
+  "source": "Arts & Humanities Open Access Journal",
+  "license": "cc-by-nc",
+  "license_verified": "cc-by-nc",
+  "version": "publishedVersion",
+  "work_type": "article",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v6\\Vounous revisited teaching history through a symposium and a ceramic workshop.pdf",
+  "used_url": "local-verified-OA-pool",
+  "pdf_bytes": 1611095,
+  "primary_category": "工业设计与产品",
+  "source_nature": "二手（研究文献）",
+  "boundary_note": "设计史论核心范畴（以产品/工业设计史为主）；开放获取研究文献，非泛视觉文化、纯美术鉴赏与盗版来源。",
+  "verification": "OpenAlex https://openalex.org/W2796323797；DOI https://doi.org/10.15406/ahoaj.2018.02.00037；Arts & Humanities Open Access Journal",
+  "id": "771",
+  "library_id": 771,
+  "title_zh_work": "重访乌诺斯：通过研讨会和陶瓷工作坊教授历史",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "Vounous revisited teaching history through a symposium and a ceramic workshop.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/13 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 32734,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0005.png",
+    "page-0009.png",
+    "page-0012.png",
+    "page-0013.png"
+  ],
+  "total_pdf_pages": 13,
+  "knowledge_units": [
+    "工业设计与产品/771_Vounous revisited teaching history through a symposium and a ceramic workshop/knowledge_units/ku00_page-0001.md",
+    "工业设计与产品/771_Vounous revisited teaching history through a symposium and a ceramic workshop/knowledge_units/ku01_page-0002.md",
+    "工业设计与产品/771_Vounous revisited teaching history through a symposium and a ceramic workshop/knowledge_units/ku02_page-0005.md",
+    "工业设计与产品/771_Vounous revisited teaching history through a symposium and a ceramic workshop/knowledge_units/ku03_page-0009.md",
+    "工业设计与产品/771_Vounous revisited teaching history through a symposium and a ceramic workshop/knowledge_units/ku04_page-0012.md",
+    "工业设计与产品/771_Vounous revisited teaching history through a symposium and a ceramic workshop/knowledge_units/ku05_page-0013.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 771,
+      "to_id": 673,
+      "type": "互补对立",
+      "basis": "与主类「工业设计与产品」的库内有效 ID 673 构成同主题互补关系（依题名主题归类，非悬空引用）。"
+    }
+  ],
+  "relation_count": 1,
+  "secondary_category": "陶瓷玻璃"
+}

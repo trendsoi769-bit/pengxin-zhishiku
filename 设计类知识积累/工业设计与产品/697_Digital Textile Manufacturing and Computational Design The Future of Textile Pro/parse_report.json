@@ -1,0 +1,64 @@
+{
+  "openalex_id": "https://openalex.org/W7114988455",
+  "doi": "https://doi.org/10.5281/zenodo.17907484",
+  "title": "Digital Textile Manufacturing and Computational Design: The Future of Textile Production and Automated Weaving",
+  "year": 2023,
+  "authors": [
+    "Mariam Oladepo-Ajagbe"
+  ],
+  "pdf_url": "https://zenodo.org/records/17907485/files/IJSET_V11_issue4_522.pdf",
+  "landing_page_url": "https://doi.org/10.5281/zenodo.17907484",
+  "source": "Zenodo (CERN European Organization for Nuclear Research)",
+  "license": "cc-by",
+  "license_verified": "cc-by",
+  "version": null,
+  "work_type": "article",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v6\\Digital Textile Manufacturing and Computational Design The Future of Textile Production and Automated Wea.pdf",
+  "used_url": "this-run-download",
+  "pdf_bytes": 798777,
+  "primary_category": "工业设计与产品",
+  "source_nature": "二手（研究文献）",
+  "boundary_note": "设计史论核心范畴（以产品/工业设计史为主）；开放获取研究文献，非泛视觉文化、纯美术鉴赏与盗版来源。",
+  "verification": "OpenAlex https://openalex.org/W7114988455；DOI https://doi.org/10.5281/zenodo.17907484；Zenodo (CERN European Organization for Nuclear Research)",
+  "id": "697",
+  "library_id": 697,
+  "title_zh_work": "数字纺织制造与计算设计：纺织生产与自动织造的未来",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "Digital Textile Manufacturing and Computational Design The Future of Textile Pro.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/27 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 22968,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0010.png",
+    "page-0018.png",
+    "page-0026.png",
+    "page-0027.png"
+  ],
+  "total_pdf_pages": 27,
+  "knowledge_units": [
+    "工业设计与产品/697_Digital Textile Manufacturing and Computational Design The Future of Textile Pro/knowledge_units/ku00_page-0001.md",
+    "工业设计与产品/697_Digital Textile Manufacturing and Computational Design The Future of Textile Pro/knowledge_units/ku01_page-0002.md",
+    "工业设计与产品/697_Digital Textile Manufacturing and Computational Design The Future of Textile Pro/knowledge_units/ku02_page-0010.md",
+    "工业设计与产品/697_Digital Textile Manufacturing and Computational Design The Future of Textile Pro/knowledge_units/ku03_page-0018.md",
+    "工业设计与产品/697_Digital Textile Manufacturing and Computational Design The Future of Textile Pro/knowledge_units/ku04_page-0026.md",
+    "工业设计与产品/697_Digital Textile Manufacturing and Computational Design The Future of Textile Pro/knowledge_units/ku05_page-0027.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 697,
+      "to_id": 673,
+      "type": "互补对立",
+      "basis": "与主类「工业设计与产品」的库内有效 ID 673 构成同主题互补关系（依题名主题归类，非悬空引用）。"
+    }
+  ],
+  "relation_count": 1,
+  "secondary_category": "纺织服饰"
+}

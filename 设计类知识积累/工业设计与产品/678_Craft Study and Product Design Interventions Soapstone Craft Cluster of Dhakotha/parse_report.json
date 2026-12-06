@@ -1,0 +1,70 @@
+{
+  "openalex_id": "https://openalex.org/W2762539982",
+  "doi": "https://doi.org/10.21659/cjad.v1n1.v1n103",
+  "title": "Craft Study and Product Design Interventions: Soapstone Craft Cluster of Dhakotha Area in Kendujhar District of Odisha, India",
+  "year": 2017,
+  "authors": [
+    "Santosh Kumar Jha"
+  ],
+  "pdf_url": "https://chitrolekha.com/ns/v1n1/v1n103.pdf",
+  "landing_page_url": "https://doi.org/10.21659/cjad.v1n1.v1n103",
+  "source": "The Chitrolekha Journal on Art and Design",
+  "license": "未提供",
+  "license_verified": "未提供",
+  "version": "publishedVersion",
+  "work_type": "article",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v6\\Craft Study and Product Design Interventions Soapstone Craft Cluster of Dhakotha Area in Kendujhar Distri.pdf",
+  "used_url": "this-run-download",
+  "pdf_bytes": 2071636,
+  "primary_category": "工业设计与产品",
+  "source_nature": "二手（研究文献）",
+  "boundary_note": "设计史论核心范畴（以产品/工业设计史为主）；开放获取研究文献，非泛视觉文化、纯美术鉴赏与盗版来源。",
+  "verification": "OpenAlex https://openalex.org/W2762539982；DOI https://doi.org/10.21659/cjad.v1n1.v1n103；The Chitrolekha Journal on Art and Design",
+  "id": "678",
+  "library_id": 678,
+  "title_zh_work": "未提供（工作译名待补）",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "Craft Study and Product Design Interventions Soapstone Craft Cluster of Dhakotha.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/27 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 15676,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0010.png",
+    "page-0018.png",
+    "page-0026.png",
+    "page-0027.png"
+  ],
+  "total_pdf_pages": 27,
+  "knowledge_units": [
+    "工业设计与产品/678_Craft Study and Product Design Interventions Soapstone Craft Cluster of Dhakotha/knowledge_units/ku00_page-0001.md",
+    "工业设计与产品/678_Craft Study and Product Design Interventions Soapstone Craft Cluster of Dhakotha/knowledge_units/ku01_page-0002.md",
+    "工业设计与产品/678_Craft Study and Product Design Interventions Soapstone Craft Cluster of Dhakotha/knowledge_units/ku02_page-0010.md",
+    "工业设计与产品/678_Craft Study and Product Design Interventions Soapstone Craft Cluster of Dhakotha/knowledge_units/ku03_page-0018.md",
+    "工业设计与产品/678_Craft Study and Product Design Interventions Soapstone Craft Cluster of Dhakotha/knowledge_units/ku04_page-0026.md",
+    "工业设计与产品/678_Craft Study and Product Design Interventions Soapstone Craft Cluster of Dhakotha/knowledge_units/ku05_page-0027.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 678,
+      "to_id": 673,
+      "type": "提出阐释",
+      "basis": "分析稿⑩节建立的主题关系，指向库内有效 ID 673；依据见该节题名说明。"
+    },
+    {
+      "from_id": 678,
+      "to_id": 772,
+      "type": "提出阐释",
+      "basis": "分析稿⑩节建立的主题关系，指向库内有效 ID 772；依据见该节题名说明。"
+    }
+  ],
+  "relation_count": 2,
+  "secondary_category": "未提供"
+}

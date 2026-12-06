@@ -1,0 +1,64 @@
+{
+  "openalex_id": "https://openalex.org/W7120646650",
+  "doi": null,
+  "title": "Confluences between design and crafts Minas Gerais: mapping and analysis of craft production techniques as evocative support for material culture in Minas Gerais",
+  "year": 2023,
+  "authors": [
+    "Rafaela Nunes Mendonça"
+  ],
+  "pdf_url": "https://repositorio.unesp.br/server/api/core/bitstreams/5f5309db-f1ae-4316-9bab-30e22631789d/content",
+  "landing_page_url": "http://hdl.handle.net/11449/243477",
+  "source": "LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas)",
+  "license": "other-oa",
+  "license_verified": "other-oa",
+  "version": "publishedVersion",
+  "work_type": "dissertation",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v6\\Confluences between design and crafts Minas Gerais mapping and analysis of craft production techniques as.pdf",
+  "used_url": "this-run-download",
+  "pdf_bytes": 24139283,
+  "primary_category": "工业设计与产品",
+  "source_nature": "二手（研究文献）",
+  "boundary_note": "设计史论核心范畴（以产品/工业设计史为主）；开放获取研究文献，非泛视觉文化、纯美术鉴赏与盗版来源。",
+  "verification": "OpenAlex https://openalex.org/W7120646650；DOI 未提供；LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas)",
+  "id": "718",
+  "library_id": 718,
+  "title_zh_work": "设计与手工艺的交汇：米纳斯吉拉斯州手工业生产技术的映射与分析及其作为物质文化激发性支持的评估",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "Confluences between design and crafts Minas Gerais mapping and analysis of craft.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/216 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 8810,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0073.png",
+    "page-0144.png",
+    "page-0215.png",
+    "page-0216.png"
+  ],
+  "total_pdf_pages": 216,
+  "knowledge_units": [
+    "工业设计与产品/718_Confluences between design and crafts Minas Gerais mapping and analysis of craft/knowledge_units/ku00_page-0001.md",
+    "工业设计与产品/718_Confluences between design and crafts Minas Gerais mapping and analysis of craft/knowledge_units/ku01_page-0002.md",
+    "工业设计与产品/718_Confluences between design and crafts Minas Gerais mapping and analysis of craft/knowledge_units/ku02_page-0073.md",
+    "工业设计与产品/718_Confluences between design and crafts Minas Gerais mapping and analysis of craft/knowledge_units/ku03_page-0144.md",
+    "工业设计与产品/718_Confluences between design and crafts Minas Gerais mapping and analysis of craft/knowledge_units/ku04_page-0215.md",
+    "工业设计与产品/718_Confluences between design and crafts Minas Gerais mapping and analysis of craft/knowledge_units/ku05_page-0216.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 718,
+      "to_id": 673,
+      "type": "互补对立",
+      "basis": "与主类「工业设计与产品」的库内有效 ID 673 构成同主题互补关系（依题名主题归类，非悬空引用）。"
+    }
+  ],
+  "relation_count": 1,
+  "secondary_category": "未提供"
+}

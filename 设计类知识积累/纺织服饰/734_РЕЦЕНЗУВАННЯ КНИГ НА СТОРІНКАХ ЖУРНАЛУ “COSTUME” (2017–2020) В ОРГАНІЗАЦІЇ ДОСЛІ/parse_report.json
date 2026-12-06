@@ -1,0 +1,76 @@
+{
+  "openalex_id": "https://openalex.org/W7225987637",
+  "doi": "https://doi.org/10.32782/2307-7778/2026.2.8",
+  "title": "РЕЦЕНЗУВАННЯ КНИГ НА СТОРІНКАХ ЖУРНАЛУ “COSTUME” (2017–2020) В ОРГАНІЗАЦІЇ ДОСЛІДЖЕНЬ З ІСТОРІЇ КОСТЮМА",
+  "year": 2026,
+  "authors": [
+    "Антоніна Кізлова"
+  ],
+  "pdf_url": "https://journals.tnpu.ternopil.ua/index.php/history/article/download/3320/3075",
+  "landing_page_url": "https://doi.org/10.32782/2307-7778/2026.2.8",
+  "source": "Наукові записки Тернопільського національного педагогічного університету імені Володимира Гнатюка Серія Історія",
+  "license": "cc-by",
+  "license_verified": "cc-by",
+  "version": "publishedVersion",
+  "work_type": "article",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v6\\РЕЦЕНЗУВАННЯ КНИГ НА СТОРІНКАХ ЖУРНАЛУ “COSTUME” (2017–2020) В ОРГАНІЗАЦІЇ ДОСЛІДЖЕНЬ З ІСТОРІЇ КОСТЮМА.pdf",
+  "used_url": "this-run-download",
+  "pdf_bytes": 370782,
+  "primary_category": "纺织服饰",
+  "source_nature": "二手（研究文献）",
+  "boundary_note": "设计史论核心范畴（以产品/工业设计史为主）；开放获取研究文献，非泛视觉文化、纯美术鉴赏与盗版来源。",
+  "verification": "OpenAlex https://openalex.org/W7225987637；DOI https://doi.org/10.32782/2307-7778/2026.2.8；Наукові записки Тернопільського національного педагогічного університету імені Володимира Гнатюка Серія Історія",
+  "id": "734",
+  "library_id": 734,
+  "title_zh_work": "未提供（工作译名待补）",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "РЕЦЕНЗУВАННЯ КНИГ НА СТОРІНКАХ ЖУРНАЛУ “COSTUME” (2017–2020) В ОРГАНІЗАЦІЇ ДОСЛІ.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/16 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 20397,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0006.png",
+    "page-0011.png",
+    "page-0015.png",
+    "page-0016.png"
+  ],
+  "total_pdf_pages": 16,
+  "knowledge_units": [
+    "纺织服饰/734_РЕЦЕНЗУВАННЯ КНИГ НА СТОРІНКАХ ЖУРНАЛУ “COSTUME” (2017–2020) В ОРГАНІЗАЦІЇ ДОСЛІ/knowledge_units/ku00_page-0001.md",
+    "纺织服饰/734_РЕЦЕНЗУВАННЯ КНИГ НА СТОРІНКАХ ЖУРНАЛУ “COSTUME” (2017–2020) В ОРГАНІЗАЦІЇ ДОСЛІ/knowledge_units/ku01_page-0002.md",
+    "纺织服饰/734_РЕЦЕНЗУВАННЯ КНИГ НА СТОРІНКАХ ЖУРНАЛУ “COSTUME” (2017–2020) В ОРГАНІЗАЦІЇ ДОСЛІ/knowledge_units/ku02_page-0006.md",
+    "纺织服饰/734_РЕЦЕНЗУВАННЯ КНИГ НА СТОРІНКАХ ЖУРНАЛУ “COSTUME” (2017–2020) В ОРГАНІЗАЦІЇ ДОСЛІ/knowledge_units/ku03_page-0011.md",
+    "纺织服饰/734_РЕЦЕНЗУВАННЯ КНИГ НА СТОРІНКАХ ЖУРНАЛУ “COSTUME” (2017–2020) В ОРГАНІЗАЦІЇ ДОСЛІ/knowledge_units/ku04_page-0015.md",
+    "纺织服饰/734_РЕЦЕНЗУВАННЯ КНИГ НА СТОРІНКАХ ЖУРНАЛУ “COSTUME” (2017–2020) В ОРГАНІЗАЦІЇ ДОСЛІ/knowledge_units/ku05_page-0016.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 734,
+      "to_id": 119,
+      "type": "提出阐释",
+      "basis": "分析稿⑩节建立的主题关系，指向库内有效 ID 119；依据见该节题名说明。"
+    },
+    {
+      "from_id": 734,
+      "to_id": 124,
+      "type": "提出阐释",
+      "basis": "分析稿⑩节建立的主题关系，指向库内有效 ID 124；依据见该节题名说明。"
+    },
+    {
+      "from_id": 734,
+      "to_id": 246,
+      "type": "提出阐释",
+      "basis": "分析稿⑩节建立的主题关系，指向库内有效 ID 246；依据见该节题名说明。"
+    }
+  ],
+  "relation_count": 3,
+  "secondary_category": "未提供"
+}

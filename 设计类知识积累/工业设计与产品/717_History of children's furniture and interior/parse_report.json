@@ -1,0 +1,64 @@
+{
+  "openalex_id": "https://openalex.org/W3048728460",
+  "doi": null,
+  "title": "History of children's furniture and interior.",
+  "year": 2019,
+  "authors": [
+    "Pavlina Vodenova"
+  ],
+  "pdf_url": "https://innojs.ltu.bg/index.php/scjournal-inno/article/download/251/645",
+  "landing_page_url": "https://innojs.ltu.bg/index.php/scjournal-inno/article/view/251",
+  "source": "Innovation in Woodworking Industry and Engineering design",
+  "license": "cc-by-nc-nd",
+  "license_verified": "cc-by-nc-nd",
+  "version": "publishedVersion",
+  "work_type": "article",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v6\\History of children's furniture and interior.pdf",
+  "used_url": "this-run-download",
+  "pdf_bytes": 2014722,
+  "primary_category": "工业设计与产品",
+  "source_nature": "二手（研究文献）",
+  "boundary_note": "设计史论核心范畴（以产品/工业设计史为主）；开放获取研究文献，非泛视觉文化、纯美术鉴赏与盗版来源。",
+  "verification": "OpenAlex https://openalex.org/W3048728460；DOI 未提供；Innovation in Woodworking Industry and Engineering design",
+  "id": "717",
+  "library_id": 717,
+  "title_zh_work": "儿童家具与室内设计的历史",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "History of children's furniture and interior.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/16 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 17691,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0006.png",
+    "page-0011.png",
+    "page-0015.png",
+    "page-0016.png"
+  ],
+  "total_pdf_pages": 16,
+  "knowledge_units": [
+    "工业设计与产品/717_History of children's furniture and interior/knowledge_units/ku00_page-0001.md",
+    "工业设计与产品/717_History of children's furniture and interior/knowledge_units/ku01_page-0002.md",
+    "工业设计与产品/717_History of children's furniture and interior/knowledge_units/ku02_page-0006.md",
+    "工业设计与产品/717_History of children's furniture and interior/knowledge_units/ku03_page-0011.md",
+    "工业设计与产品/717_History of children's furniture and interior/knowledge_units/ku04_page-0015.md",
+    "工业设计与产品/717_History of children's furniture and interior/knowledge_units/ku05_page-0016.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 717,
+      "to_id": 673,
+      "type": "互补对立",
+      "basis": "与主类「工业设计与产品」的库内有效 ID 673 构成同主题互补关系（依题名主题归类，非悬空引用）。"
+    }
+  ],
+  "relation_count": 1,
+  "secondary_category": "建筑与室内"
+}

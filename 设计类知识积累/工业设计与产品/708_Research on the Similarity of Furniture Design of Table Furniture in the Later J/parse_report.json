@@ -1,0 +1,66 @@
+{
+  "openalex_id": "https://openalex.org/W3082185430",
+  "doi": "https://doi.org/10.5392/jkca.2020.20.08.522",
+  "title": "Research on the Similarity of Furniture Design of Table Furniture in the Later Joseon Dynasty and Ming-style Furniture",
+  "year": 2020,
+  "authors": [
+    "Yang Xiao",
+    "KieSu Kim",
+    "Yang Li"
+  ],
+  "pdf_url": "",
+  "landing_page_url": "http://koreascience.or.kr:80/article/JAKO202025465017296.pdf",
+  "source": "The Journal of the Korea Contents Association",
+  "license": "未提供",
+  "license_verified": "未提供",
+  "version": null,
+  "work_type": "article",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v6\\Research on the Similarity of Furniture Design of Table Furniture in the Later Joseon Dynasty and Ming-st.pdf",
+  "used_url": "this-run-download",
+  "pdf_bytes": 3034371,
+  "primary_category": "工业设计与产品",
+  "source_nature": "二手（研究文献）",
+  "boundary_note": "设计史论核心范畴（以产品/工业设计史为主）；开放获取研究文献，非泛视觉文化、纯美术鉴赏与盗版来源。",
+  "verification": "OpenAlex https://openalex.org/W3082185430；DOI https://doi.org/10.5392/jkca.2020.20.08.522；The Journal of the Korea Contents Association",
+  "id": "708",
+  "library_id": 708,
+  "title_zh_work": "朝鲜后期家具与明式家具桌类家具造型设计相似性研究",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "Research on the Similarity of Furniture Design of Table Furniture in the Later J.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/16 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 11613,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0006.png",
+    "page-0011.png",
+    "page-0015.png",
+    "page-0016.png"
+  ],
+  "total_pdf_pages": 16,
+  "knowledge_units": [
+    "工业设计与产品/708_Research on the Similarity of Furniture Design of Table Furniture in the Later J/knowledge_units/ku00_page-0001.md",
+    "工业设计与产品/708_Research on the Similarity of Furniture Design of Table Furniture in the Later J/knowledge_units/ku01_page-0002.md",
+    "工业设计与产品/708_Research on the Similarity of Furniture Design of Table Furniture in the Later J/knowledge_units/ku02_page-0006.md",
+    "工业设计与产品/708_Research on the Similarity of Furniture Design of Table Furniture in the Later J/knowledge_units/ku03_page-0011.md",
+    "工业设计与产品/708_Research on the Similarity of Furniture Design of Table Furniture in the Later J/knowledge_units/ku04_page-0015.md",
+    "工业设计与产品/708_Research on the Similarity of Furniture Design of Table Furniture in the Later J/knowledge_units/ku05_page-0016.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 708,
+      "to_id": 772,
+      "type": "提出阐释",
+      "basis": "分析稿⑩节建立的主题关系，指向库内有效 ID 772；依据见该节题名说明。"
+    }
+  ],
+  "relation_count": 1,
+  "secondary_category": "设计史论方法"
+}

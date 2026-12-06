@@ -1,0 +1,65 @@
+{
+  "openalex_id": "https://openalex.org/W4396927095",
+  "doi": "https://doi.org/10.35560/jcofarts1424",
+  "title": "The aesthetics of Mesopotamian furniture and its reflections in contemporary furniture design",
+  "year": 2024,
+  "authors": [
+    "Sumaya Abdul Wahab Muhammad",
+    "Lubna Asaad Abdel Razzaq"
+  ],
+  "pdf_url": "https://jcofarts.uobaghdad.edu.iq/index.php/jcofarts/article/download/1424/1056",
+  "landing_page_url": "http://dx.doi.org/10.35560/jcofarts1424",
+  "source": "Al-academy",
+  "license": "cc-by",
+  "license_verified": "cc-by",
+  "version": "publishedVersion",
+  "work_type": "article",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v6\\The aesthetics of Mesopotamian furniture and its reflections in contemporary furniture design.pdf",
+  "used_url": "this-run-download",
+  "pdf_bytes": 461299,
+  "primary_category": "工业设计与产品",
+  "source_nature": "二手（研究文献）",
+  "boundary_note": "设计史论核心范畴（以产品/工业设计史为主）；开放获取研究文献，非泛视觉文化、纯美术鉴赏与盗版来源。",
+  "verification": "OpenAlex https://openalex.org/W4396927095；DOI https://doi.org/10.35560/jcofarts1424；Al-academy",
+  "id": "711",
+  "library_id": 711,
+  "title_zh_work": "美索不达米亚家具的审美及其在现代家具设计中的反映",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "The aesthetics of Mesopotamian furniture and its reflections in contemporary fur.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/8 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 15916,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0003.png",
+    "page-0006.png",
+    "page-0007.png",
+    "page-0008.png"
+  ],
+  "total_pdf_pages": 8,
+  "knowledge_units": [
+    "工业设计与产品/711_The aesthetics of Mesopotamian furniture and its reflections in contemporary fur/knowledge_units/ku00_page-0001.md",
+    "工业设计与产品/711_The aesthetics of Mesopotamian furniture and its reflections in contemporary fur/knowledge_units/ku01_page-0002.md",
+    "工业设计与产品/711_The aesthetics of Mesopotamian furniture and its reflections in contemporary fur/knowledge_units/ku02_page-0003.md",
+    "工业设计与产品/711_The aesthetics of Mesopotamian furniture and its reflections in contemporary fur/knowledge_units/ku03_page-0006.md",
+    "工业设计与产品/711_The aesthetics of Mesopotamian furniture and its reflections in contemporary fur/knowledge_units/ku04_page-0007.md",
+    "工业设计与产品/711_The aesthetics of Mesopotamian furniture and its reflections in contemporary fur/knowledge_units/ku05_page-0008.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 711,
+      "to_id": 673,
+      "type": "互补对立",
+      "basis": "与主类「工业设计与产品」的库内有效 ID 673 构成同主题互补关系（依题名主题归类，非悬空引用）。"
+    }
+  ],
+  "relation_count": 1,
+  "secondary_category": "未提供"
+}

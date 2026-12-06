@@ -1,0 +1,79 @@
+{
+  "openalex_id": "https://openalex.org/W7125509364",
+  "doi": "https://doi.org/10.36074/grail-of-science.12.12.2025.086",
+  "title": "FEATURES OF MODERN FURNITURE, CONSTRUCTION AND FURNITURE DESIGN DEVELOPMENT",
+  "year": 2025,
+  "authors": [
+    "Anastasiia Suska",
+    "V. I. Diakonov",
+    "Olena Skrypnyk",
+    "Anna Opashniuk"
+  ],
+  "pdf_url": "https://archive.journal-grail.science/index.php/2710-3056/article/download/3432/3432",
+  "landing_page_url": "https://doi.org/10.36074/grail-of-science.12.12.2025.086",
+  "source": "ГРААЛЬ НАУКИ",
+  "license": "cc-by-sa",
+  "license_verified": "cc-by-sa",
+  "version": "publishedVersion",
+  "work_type": "article",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v6\\FEATURES OF MODERN FURNITURE, CONSTRUCTION AND FURNITURE DESIGN DEVELOPMENT.pdf",
+  "used_url": "this-run-download",
+  "pdf_bytes": 220587,
+  "primary_category": "工业设计与产品",
+  "source_nature": "二手（研究文献）",
+  "boundary_note": "设计史论核心范畴（以产品/工业设计史为主）；开放获取研究文献，非泛视觉文化、纯美术鉴赏与盗版来源。",
+  "verification": "OpenAlex https://openalex.org/W7125509364；DOI https://doi.org/10.36074/grail-of-science.12.12.2025.086；ГРААЛЬ НАУКИ",
+  "id": "699",
+  "library_id": 699,
+  "title_zh_work": "现代家具的特征、构造与家具设计的发展",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "FEATURES OF MODERN FURNITURE, CONSTRUCTION AND FURNITURE DESIGN DEVELOPMENT.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/8 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 9263,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0003.png",
+    "page-0006.png",
+    "page-0007.png",
+    "page-0008.png"
+  ],
+  "total_pdf_pages": 8,
+  "knowledge_units": [
+    "工业设计与产品/699_FEATURES OF MODERN FURNITURE, CONSTRUCTION AND FURNITURE DESIGN DEVELOPMENT/knowledge_units/ku00_page-0001.md",
+    "工业设计与产品/699_FEATURES OF MODERN FURNITURE, CONSTRUCTION AND FURNITURE DESIGN DEVELOPMENT/knowledge_units/ku01_page-0002.md",
+    "工业设计与产品/699_FEATURES OF MODERN FURNITURE, CONSTRUCTION AND FURNITURE DESIGN DEVELOPMENT/knowledge_units/ku02_page-0003.md",
+    "工业设计与产品/699_FEATURES OF MODERN FURNITURE, CONSTRUCTION AND FURNITURE DESIGN DEVELOPMENT/knowledge_units/ku03_page-0006.md",
+    "工业设计与产品/699_FEATURES OF MODERN FURNITURE, CONSTRUCTION AND FURNITURE DESIGN DEVELOPMENT/knowledge_units/ku04_page-0007.md",
+    "工业设计与产品/699_FEATURES OF MODERN FURNITURE, CONSTRUCTION AND FURNITURE DESIGN DEVELOPMENT/knowledge_units/ku05_page-0008.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 699,
+      "to_id": 304,
+      "type": "提出阐释",
+      "basis": "分析稿⑩节建立的主题关系，指向库内有效 ID 304；依据见该节题名说明。"
+    },
+    {
+      "from_id": 699,
+      "to_id": 301,
+      "type": "提出阐释",
+      "basis": "分析稿⑩节建立的主题关系，指向库内有效 ID 301；依据见该节题名说明。"
+    },
+    {
+      "from_id": 699,
+      "to_id": 323,
+      "type": "提出阐释",
+      "basis": "分析稿⑩节建立的主题关系，指向库内有效 ID 323；依据见该节题名说明。"
+    }
+  ],
+  "relation_count": 3,
+  "secondary_category": "未提供"
+}

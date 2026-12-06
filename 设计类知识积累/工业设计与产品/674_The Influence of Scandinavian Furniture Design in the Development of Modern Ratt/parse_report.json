@@ -1,0 +1,66 @@
+{
+  "openalex_id": "https://openalex.org/W2791830666",
+  "doi": "https://doi.org/10.18533/journal.v7i3.1350",
+  "title": "The Influence of Scandinavian Furniture Design in the Development of Modern Rattan Furniture in Indonesia",
+  "year": 2018,
+  "authors": [
+    "J. Jamaludin",
+    "Boyke Arief Taufik Firdaus",
+    "Anwar Subkiman"
+  ],
+  "pdf_url": "https://theartsjournal.org/index.php/site/article/download/1350/643",
+  "landing_page_url": "https://theartsjournal.org/index.php/site/article/view/1350",
+  "source": "Journal of Arts and Humanities",
+  "license": "cc-by",
+  "license_verified": "cc-by",
+  "version": "publishedVersion",
+  "work_type": "article",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v6\\The Influence of Scandinavian Furniture Design in the Development of Modern Rattan Furniture in Indonesia.pdf",
+  "used_url": "this-run-download",
+  "pdf_bytes": 405711,
+  "primary_category": "工业设计与产品",
+  "source_nature": "二手（研究文献）",
+  "boundary_note": "设计史论核心范畴（以产品/工业设计史为主）；开放获取研究文献，非泛视觉文化、纯美术鉴赏与盗版来源。",
+  "verification": "OpenAlex https://openalex.org/W2791830666；DOI https://doi.org/10.18533/journal.v7i3.1350；Journal of Arts and Humanities",
+  "id": "674",
+  "library_id": 674,
+  "title_zh_work": "斯堪的纳维亚家具设计对印尼现代藤制家具发展的影响",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "The Influence of Scandinavian Furniture Design in the Development of Modern Ratt.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/8 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 19277,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0003.png",
+    "page-0006.png",
+    "page-0007.png",
+    "page-0008.png"
+  ],
+  "total_pdf_pages": 8,
+  "knowledge_units": [
+    "工业设计与产品/674_The Influence of Scandinavian Furniture Design in the Development of Modern Ratt/knowledge_units/ku00_page-0001.md",
+    "工业设计与产品/674_The Influence of Scandinavian Furniture Design in the Development of Modern Ratt/knowledge_units/ku01_page-0002.md",
+    "工业设计与产品/674_The Influence of Scandinavian Furniture Design in the Development of Modern Ratt/knowledge_units/ku02_page-0003.md",
+    "工业设计与产品/674_The Influence of Scandinavian Furniture Design in the Development of Modern Ratt/knowledge_units/ku03_page-0006.md",
+    "工业设计与产品/674_The Influence of Scandinavian Furniture Design in the Development of Modern Ratt/knowledge_units/ku04_page-0007.md",
+    "工业设计与产品/674_The Influence of Scandinavian Furniture Design in the Development of Modern Ratt/knowledge_units/ku05_page-0008.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 674,
+      "to_id": 673,
+      "type": "互补对立",
+      "basis": "与主类「工业设计与产品」的库内有效 ID 673 构成同主题互补关系（依题名主题归类，非悬空引用）。"
+    }
+  ],
+  "relation_count": 1,
+  "secondary_category": "未提供"
+}

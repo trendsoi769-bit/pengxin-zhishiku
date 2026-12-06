@@ -1,0 +1,64 @@
+{
+  "openalex_id": "https://openalex.org/W3145180891",
+  "doi": null,
+  "title": "FURNITURE DESIGN AND INTERVAL PRODUCTION IN ART-CRAFT-INDUSTRY",
+  "year": 2021,
+  "authors": [
+    "Seçil Şatır"
+  ],
+  "pdf_url": "https://dergipark.org.tr/tr/download/article-file/1436853",
+  "landing_page_url": "https://dergipark.org.tr/tr/pub/wie/issue/60842/837416",
+  "source": "DergiPark",
+  "license": "未提供",
+  "license_verified": "未提供",
+  "version": "submittedVersion",
+  "work_type": "article",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v6\\FURNITURE DESIGN AND INTERVAL PRODUCTION IN ART-CRAFT-INDUSTRY.pdf",
+  "used_url": "this-run-download",
+  "pdf_bytes": 1823968,
+  "primary_category": "工业设计与产品",
+  "source_nature": "二手（研究文献）",
+  "boundary_note": "设计史论核心范畴（以产品/工业设计史为主）；开放获取研究文献，非泛视觉文化、纯美术鉴赏与盗版来源。",
+  "verification": "OpenAlex https://openalex.org/W3145180891；DOI 未提供；DergiPark",
+  "id": "719",
+  "library_id": 719,
+  "title_zh_work": "艺术-工艺-产业中的家具设计与间隔生产",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "FURNITURE DESIGN AND INTERVAL PRODUCTION IN ART-CRAFT-INDUSTRY.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/10 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 19670,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0004.png",
+    "page-0007.png",
+    "page-0009.png",
+    "page-0010.png"
+  ],
+  "total_pdf_pages": 10,
+  "knowledge_units": [
+    "工业设计与产品/719_FURNITURE DESIGN AND INTERVAL PRODUCTION IN ART-CRAFT-INDUSTRY/knowledge_units/ku00_page-0001.md",
+    "工业设计与产品/719_FURNITURE DESIGN AND INTERVAL PRODUCTION IN ART-CRAFT-INDUSTRY/knowledge_units/ku01_page-0002.md",
+    "工业设计与产品/719_FURNITURE DESIGN AND INTERVAL PRODUCTION IN ART-CRAFT-INDUSTRY/knowledge_units/ku02_page-0004.md",
+    "工业设计与产品/719_FURNITURE DESIGN AND INTERVAL PRODUCTION IN ART-CRAFT-INDUSTRY/knowledge_units/ku03_page-0007.md",
+    "工业设计与产品/719_FURNITURE DESIGN AND INTERVAL PRODUCTION IN ART-CRAFT-INDUSTRY/knowledge_units/ku04_page-0009.md",
+    "工业设计与产品/719_FURNITURE DESIGN AND INTERVAL PRODUCTION IN ART-CRAFT-INDUSTRY/knowledge_units/ku05_page-0010.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 719,
+      "to_id": 673,
+      "type": "互补对立",
+      "basis": "与主类「工业设计与产品」的库内有效 ID 673 构成同主题互补关系（依题名主题归类，非悬空引用）。"
+    }
+  ],
+  "relation_count": 1,
+  "secondary_category": "未提供"
+}

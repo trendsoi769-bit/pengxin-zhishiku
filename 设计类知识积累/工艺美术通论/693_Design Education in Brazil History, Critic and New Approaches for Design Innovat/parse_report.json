@@ -1,0 +1,76 @@
+{
+  "openalex_id": "https://openalex.org/W2611944381",
+  "doi": "https://doi.org/10.6092/polito/porto/2669934",
+  "title": "Design Education in Brazil: History, Critic and New Approaches for Design Innovation",
+  "year": 2017,
+  "authors": [
+    "Patrícia Santos Delgado"
+  ],
+  "pdf_url": "https://iris.polito.it/bitstream/11583/2669934/1/Patricia%20Delgado%20PhD%20Thesis.pdf",
+  "landing_page_url": "http://hdl.handle.net/11583/2669934",
+  "source": "PORTO@Iris",
+  "license": "cc-by",
+  "license_verified": "cc-by",
+  "version": "submittedVersion",
+  "work_type": "dissertation",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\candidate_pdfs_v3\\064_Design Education in Brazil History, Critic and New Approaches for Design Innovation.pdf",
+  "used_url": "local-verified-OA-pool (body-title checked):C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\candidate_pdfs_v3\\064_Design Education in Brazil History, Critic and New Approaches for Design Innovation.pdf",
+  "pdf_bytes": 8051955,
+  "primary_category": "工艺美术通论",
+  "source_nature": "二手（研究文献）",
+  "boundary_note": "设计史论核心范畴（以产品/工业设计史为主）；开放获取研究文献，非泛视觉文化、纯美术鉴赏与盗版来源。",
+  "verification": "OpenAlex https://openalex.org/W2611944381；DOI https://doi.org/10.6092/polito/porto/2669934；PORTO@Iris",
+  "id": "693",
+  "library_id": 693,
+  "title_zh_work": "巴西设计教育：历史、批判与设计创新的新途径",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "Design Education in Brazil History, Critic and New Approaches for Design Innovat.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/262 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 9368,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0088.png",
+    "page-0175.png",
+    "page-0261.png",
+    "page-0262.png"
+  ],
+  "total_pdf_pages": 262,
+  "knowledge_units": [
+    "工艺美术通论/693_Design Education in Brazil History, Critic and New Approaches for Design Innovat/knowledge_units/ku00_page-0001.md",
+    "工艺美术通论/693_Design Education in Brazil History, Critic and New Approaches for Design Innovat/knowledge_units/ku01_page-0002.md",
+    "工艺美术通论/693_Design Education in Brazil History, Critic and New Approaches for Design Innovat/knowledge_units/ku02_page-0088.md",
+    "工艺美术通论/693_Design Education in Brazil History, Critic and New Approaches for Design Innovat/knowledge_units/ku03_page-0175.md",
+    "工艺美术通论/693_Design Education in Brazil History, Critic and New Approaches for Design Innovat/knowledge_units/ku04_page-0261.md",
+    "工艺美术通论/693_Design Education in Brazil History, Critic and New Approaches for Design Innovat/knowledge_units/ku05_page-0262.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 693,
+      "to_id": 692,
+      "type": "提出阐释",
+      "basis": "分析稿⑩节建立的主题关系，指向库内有效 ID 692；依据见该节题名说明。"
+    },
+    {
+      "from_id": 693,
+      "to_id": 694,
+      "type": "提出阐释",
+      "basis": "分析稿⑩节建立的主题关系，指向库内有效 ID 694；依据见该节题名说明。"
+    },
+    {
+      "from_id": 693,
+      "to_id": 690,
+      "type": "提出阐释",
+      "basis": "分析稿⑩节建立的主题关系，指向库内有效 ID 690；依据见该节题名说明。"
+    }
+  ],
+  "relation_count": 3,
+  "secondary_category": "未提供"
+}

@@ -1,0 +1,64 @@
+{
+  "openalex_id": "https://openalex.org/W2157534450",
+  "doi": "https://doi.org/10.1017/s002085900200069x",
+  "title": "Political Identity and Worker Politics: Silk and Metalworkers in Lyon, France 1900–1914",
+  "year": 2002,
+  "authors": [
+    "Keith Mann"
+  ],
+  "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/8278110FAAC9CF098D3EA2B78D54602D/S002085900200069Xa.pdf/div-class-title-political-identity-and-worker-politics-silk-and-metalworkers-in-lyon-france-1900-1914-div.pdf",
+  "landing_page_url": "https://doi.org/10.1017/s002085900200069x",
+  "source": "International Review of Social History",
+  "license": "未提供",
+  "license_verified": "未提供",
+  "version": "publishedVersion",
+  "work_type": "article",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v6\\Political Identity and Worker Politics Silk and Metalworkers in Lyon, France 1900–1914.pdf",
+  "used_url": "topup-download (direct/proxy)",
+  "pdf_bytes": 493664,
+  "primary_category": "金属工艺",
+  "source_nature": "二手（研究文献）",
+  "boundary_note": "设计史论核心范畴（以产品/工业设计史为主）；开放获取研究文献，非泛视觉文化、纯美术鉴赏与盗版来源。",
+  "verification": "OpenAlex https://openalex.org/W2157534450；DOI https://doi.org/10.1017/s002085900200069x；International Review of Social History",
+  "id": "756",
+  "library_id": 756,
+  "title_zh_work": "政治身份与工人政治：1900–1914年法国里昂的蚕丝与金属工人",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "Political Identity and Worker Politics Silk and Metalworkers in Lyon, France 190.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/31 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 16731,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0011.png",
+    "page-0021.png",
+    "page-0030.png",
+    "page-0031.png"
+  ],
+  "total_pdf_pages": 31,
+  "knowledge_units": [
+    "金属工艺/756_Political Identity and Worker Politics Silk and Metalworkers in Lyon, France 190/knowledge_units/ku00_page-0001.md",
+    "金属工艺/756_Political Identity and Worker Politics Silk and Metalworkers in Lyon, France 190/knowledge_units/ku01_page-0002.md",
+    "金属工艺/756_Political Identity and Worker Politics Silk and Metalworkers in Lyon, France 190/knowledge_units/ku02_page-0011.md",
+    "金属工艺/756_Political Identity and Worker Politics Silk and Metalworkers in Lyon, France 190/knowledge_units/ku03_page-0021.md",
+    "金属工艺/756_Political Identity and Worker Politics Silk and Metalworkers in Lyon, France 190/knowledge_units/ku04_page-0030.md",
+    "金属工艺/756_Political Identity and Worker Politics Silk and Metalworkers in Lyon, France 190/knowledge_units/ku05_page-0031.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 756,
+      "to_id": 727,
+      "type": "互补对立",
+      "basis": "与主类「金属工艺」的库内有效 ID 727 构成同主题互补关系（依题名主题归类，非悬空引用）。"
+    }
+  ],
+  "relation_count": 1,
+  "secondary_category": "未提供"
+}

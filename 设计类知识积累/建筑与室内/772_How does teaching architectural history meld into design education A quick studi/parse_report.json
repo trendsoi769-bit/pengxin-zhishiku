@@ -1,0 +1,65 @@
+{
+  "openalex_id": "https://openalex.org/W3173231218",
+  "doi": "https://doi.org/10.51664/artium.858580",
+  "title": "How does teaching architectural history meld into design education? A quick studio",
+  "year": 2021,
+  "authors": [
+    "Uğur TUZTAŞI",
+    "Pınar Koç"
+  ],
+  "pdf_url": "http://artium.hku.edu.tr/en/download/article-file/1502800",
+  "landing_page_url": "https://doi.org/10.51664/artium.858580",
+  "source": "Artium",
+  "license": "未提供",
+  "license_verified": "未提供",
+  "version": "publishedVersion",
+  "work_type": "article",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v6\\How does teaching architectural history meld into design education A quick studio.pdf",
+  "used_url": "local-verified-OA-pool",
+  "pdf_bytes": 1514358,
+  "primary_category": "建筑与室内",
+  "source_nature": "二手（研究文献）",
+  "boundary_note": "设计史论核心范畴（以产品/工业设计史为主）；开放获取研究文献，非泛视觉文化、纯美术鉴赏与盗版来源。",
+  "verification": "OpenAlex https://openalex.org/W3173231218；DOI https://doi.org/10.51664/artium.858580；Artium",
+  "id": "772",
+  "library_id": 772,
+  "title_zh_work": "建筑史教学如何融入设计教育？一个快速工作室实验",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "How does teaching architectural history meld into design education A quick studi.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/11 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 25387,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0004.png",
+    "page-0008.png",
+    "page-0010.png",
+    "page-0011.png"
+  ],
+  "total_pdf_pages": 11,
+  "knowledge_units": [
+    "建筑与室内/772_How does teaching architectural history meld into design education A quick studi/knowledge_units/ku00_page-0001.md",
+    "建筑与室内/772_How does teaching architectural history meld into design education A quick studi/knowledge_units/ku01_page-0002.md",
+    "建筑与室内/772_How does teaching architectural history meld into design education A quick studi/knowledge_units/ku02_page-0004.md",
+    "建筑与室内/772_How does teaching architectural history meld into design education A quick studi/knowledge_units/ku03_page-0008.md",
+    "建筑与室内/772_How does teaching architectural history meld into design education A quick studi/knowledge_units/ku04_page-0010.md",
+    "建筑与室内/772_How does teaching architectural history meld into design education A quick studi/knowledge_units/ku05_page-0011.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 772,
+      "to_id": 726,
+      "type": "互补对立",
+      "basis": "与主类「建筑与室内」的库内有效 ID 726 构成同主题互补关系（依题名主题归类，非悬空引用）。"
+    }
+  ],
+  "relation_count": 1,
+  "secondary_category": "未提供"
+}

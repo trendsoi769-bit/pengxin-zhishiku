@@ -1,0 +1,78 @@
+{
+  "openalex_id": "https://openalex.org/W4200240484",
+  "doi": "https://doi.org/10.32461/2226-0285.2.2021.249244",
+  "title": "Furniture design development trends late XX – beginning XXI century",
+  "year": 2021,
+  "authors": [
+    "Valeriy Strilets",
+    "Mykola Lampeka",
+    "Vladimir Khizhinsky"
+  ],
+  "pdf_url": "https://journals.uran.ua/kis/article/download/249244/246516",
+  "landing_page_url": "https://doi.org/10.32461/2226-0285.2.2021.249244",
+  "source": "Almanac Culture and Contemporaneity",
+  "license": "cc-by",
+  "license_verified": "cc-by",
+  "version": "publishedVersion",
+  "work_type": "article",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v6\\Furniture design development trends late XX – beginning XXI century.pdf",
+  "used_url": "this-run-download",
+  "pdf_bytes": 454578,
+  "primary_category": "工业设计与产品",
+  "source_nature": "二手（研究文献）",
+  "boundary_note": "设计史论核心范畴（以产品/工业设计史为主）；开放获取研究文献，非泛视觉文化、纯美术鉴赏与盗版来源。",
+  "verification": "OpenAlex https://openalex.org/W4200240484；DOI https://doi.org/10.32461/2226-0285.2.2021.249244；Almanac Culture and Contemporaneity",
+  "id": "682",
+  "library_id": 682,
+  "title_zh_work": "20世纪末至21世纪初家具设计发展趋势",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "Furniture design development trends late XX – beginning XXI century.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/7 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 27766,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0003.png",
+    "page-0005.png",
+    "page-0006.png",
+    "page-0007.png"
+  ],
+  "total_pdf_pages": 7,
+  "knowledge_units": [
+    "工业设计与产品/682_Furniture design development trends late XX – beginning XXI century/knowledge_units/ku00_page-0001.md",
+    "工业设计与产品/682_Furniture design development trends late XX – beginning XXI century/knowledge_units/ku01_page-0002.md",
+    "工业设计与产品/682_Furniture design development trends late XX – beginning XXI century/knowledge_units/ku02_page-0003.md",
+    "工业设计与产品/682_Furniture design development trends late XX – beginning XXI century/knowledge_units/ku03_page-0005.md",
+    "工业设计与产品/682_Furniture design development trends late XX – beginning XXI century/knowledge_units/ku04_page-0006.md",
+    "工业设计与产品/682_Furniture design development trends late XX – beginning XXI century/knowledge_units/ku05_page-0007.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 682,
+      "to_id": 111,
+      "type": "提出阐释",
+      "basis": "分析稿⑩节建立的主题关系，指向库内有效 ID 111；依据见该节题名说明。"
+    },
+    {
+      "from_id": 682,
+      "to_id": 149,
+      "type": "提出阐释",
+      "basis": "分析稿⑩节建立的主题关系，指向库内有效 ID 149；依据见该节题名说明。"
+    },
+    {
+      "from_id": 682,
+      "to_id": 152,
+      "type": "提出阐释",
+      "basis": "分析稿⑩节建立的主题关系，指向库内有效 ID 152；依据见该节题名说明。"
+    }
+  ],
+  "relation_count": 3,
+  "secondary_category": "未提供"
+}

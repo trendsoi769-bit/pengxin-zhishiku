@@ -1,0 +1,68 @@
+{
+  "openalex_id": "https://openalex.org/W4313014094",
+  "doi": "https://doi.org/10.5505/itujfa.2022.92979",
+  "title": "An interdisciplinary urban furniture design model",
+  "year": 2022,
+  "authors": [
+    "H. Serdar Kaya",
+    "Meltem Erdem Kaya",
+    "Safiye Elif Serdar Yakut",
+    "Mine Çiçek",
+    "Ezgi Güler Tozluoğlu"
+  ],
+  "pdf_url": "https://www.az.itu.edu.tr/index.php/jfa/article/download/361/340/486",
+  "landing_page_url": "https://doi.org/10.5505/itujfa.2022.92979",
+  "source": "A/Z ITU journal of Faculty of Architecture",
+  "license": "未提供",
+  "license_verified": "未提供",
+  "version": "publishedVersion",
+  "work_type": "article",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v6\\An interdisciplinary urban furniture design model.pdf",
+  "used_url": "this-run-download",
+  "pdf_bytes": 4709720,
+  "primary_category": "工业设计与产品",
+  "source_nature": "二手（研究文献）",
+  "boundary_note": "设计史论核心范畴（以产品/工业设计史为主）；开放获取研究文献，非泛视觉文化、纯美术鉴赏与盗版来源。",
+  "verification": "OpenAlex https://openalex.org/W4313014094；DOI https://doi.org/10.5505/itujfa.2022.92979；A/Z ITU journal of Faculty of Architecture",
+  "id": "673",
+  "library_id": 673,
+  "title_zh_work": "一种跨学科的城市家具设计模型",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "An interdisciplinary urban furniture design model.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/20 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 19341,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0007.png",
+    "page-0014.png",
+    "page-0019.png",
+    "page-0020.png"
+  ],
+  "total_pdf_pages": 20,
+  "knowledge_units": [
+    "工业设计与产品/673_An interdisciplinary urban furniture design model/knowledge_units/ku00_page-0001.md",
+    "工业设计与产品/673_An interdisciplinary urban furniture design model/knowledge_units/ku01_page-0002.md",
+    "工业设计与产品/673_An interdisciplinary urban furniture design model/knowledge_units/ku02_page-0007.md",
+    "工业设计与产品/673_An interdisciplinary urban furniture design model/knowledge_units/ku03_page-0014.md",
+    "工业设计与产品/673_An interdisciplinary urban furniture design model/knowledge_units/ku04_page-0019.md",
+    "工业设计与产品/673_An interdisciplinary urban furniture design model/knowledge_units/ku05_page-0020.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 673,
+      "to_id": 648,
+      "type": "互补对立",
+      "basis": "与主类「工业设计与产品」的库内有效 ID 648 构成同主题互补关系（依题名主题归类，非悬空引用）。"
+    }
+  ],
+  "relation_count": 1,
+  "secondary_category": "建筑与室内"
+}

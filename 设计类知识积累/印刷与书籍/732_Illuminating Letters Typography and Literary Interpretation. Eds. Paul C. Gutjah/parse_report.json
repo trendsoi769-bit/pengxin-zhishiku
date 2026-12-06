@@ -1,0 +1,58 @@
+{
+  "openalex_id": "https://openalex.org/W2079332234",
+  "doi": "https://doi.org/10.5860/crl.63.5.474",
+  "title": "Illuminating Letters: Typography and Literary Interpretation. Eds. Paul C. Gutjahr and Megan L. Benton. Amherst, Mass.: Univ. of Massachusetts Pr. (Studies in Print Culture and the History of the Book), 2001. 198p. $34.95, alk. paper (ISBN 1558492887). LC 00-055178.",
+  "year": 2002,
+  "authors": [
+    "Cecile M. Jagodzinski"
+  ],
+  "pdf_url": "https://crl.acrl.org/index.php/crl/article/download/15557/17003",
+  "landing_page_url": "https://doi.org/10.5860/crl.63.5.474",
+  "source": "College & Research Libraries",
+  "license": "cc-by-nc",
+  "license_verified": "cc-by-nc",
+  "version": "publishedVersion",
+  "work_type": "book-review",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v6\\Illuminating Letters Typography and Literary Interpretation. Eds. Paul C. Gutjahr and Megan L. Benton. Am.pdf",
+  "used_url": "this-run-download",
+  "pdf_bytes": 23166,
+  "primary_category": "印刷与书籍",
+  "source_nature": "二手（研究文献）",
+  "boundary_note": "设计史论核心范畴（以产品/工业设计史为主）；开放获取研究文献，非泛视觉文化、纯美术鉴赏与盗版来源。",
+  "verification": "OpenAlex https://openalex.org/W2079332234；DOI https://doi.org/10.5860/crl.63.5.474；College & Research Libraries",
+  "id": "732",
+  "library_id": 732,
+  "title_zh_work": "照亮字母：排版与文学阐释》书评",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "Illuminating Letters Typography and Literary Interpretation. Eds. Paul C. Gutjah.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 3/3 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 12784,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0003.png"
+  ],
+  "total_pdf_pages": 3,
+  "knowledge_units": [
+    "印刷与书籍/732_Illuminating Letters Typography and Literary Interpretation. Eds. Paul C. Gutjah/knowledge_units/ku00_page-0001.md",
+    "印刷与书籍/732_Illuminating Letters Typography and Literary Interpretation. Eds. Paul C. Gutjah/knowledge_units/ku01_page-0002.md",
+    "印刷与书籍/732_Illuminating Letters Typography and Literary Interpretation. Eds. Paul C. Gutjah/knowledge_units/ku02_page-0003.md"
+  ],
+  "knowledge_unit_count": 3,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 732,
+      "to_id": 688,
+      "type": "互补对立",
+      "basis": "与主类「印刷与书籍」的库内有效 ID 688 构成同主题互补关系（依题名主题归类，非悬空引用）。"
+    }
+  ],
+  "relation_count": 1,
+  "secondary_category": "未提供"
+}

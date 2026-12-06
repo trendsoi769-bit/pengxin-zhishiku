@@ -1,0 +1,64 @@
+{
+  "openalex_id": "https://openalex.org/W4384158561",
+  "doi": "https://doi.org/10.30785/mbud.1286724",
+  "title": "Interpretation of Prior Design in Furniture Design",
+  "year": 2023,
+  "authors": [
+    "Funda KURAK AÇICI"
+  ],
+  "pdf_url": "https://dergipark.org.tr/en/download/article-file/3098909",
+  "landing_page_url": "https://doi.org/10.30785/mbud.1286724",
+  "source": "Mimarlık Bilimleri ve Uygulamaları Dergisi (MBUD)",
+  "license": "cc-by-nc-sa",
+  "license_verified": "cc-by-nc-sa",
+  "version": "publishedVersion",
+  "work_type": "article",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v6\\Interpretation of Prior Design in Furniture Design.pdf",
+  "used_url": "this-run-download",
+  "pdf_bytes": 1329004,
+  "primary_category": "工业设计与产品",
+  "source_nature": "二手（研究文献）",
+  "boundary_note": "设计史论核心范畴（以产品/工业设计史为主）；开放获取研究文献，非泛视觉文化、纯美术鉴赏与盗版来源。",
+  "verification": "OpenAlex https://openalex.org/W4384158561；DOI https://doi.org/10.30785/mbud.1286724；Mimarlık Bilimleri ve Uygulamaları Dergisi (MBUD)",
+  "id": "685",
+  "library_id": 685,
+  "title_zh_work": "家具设计中对先驱设计的解读",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "Interpretation of Prior Design in Furniture Design.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/14 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 19071,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0005.png",
+    "page-0010.png",
+    "page-0013.png",
+    "page-0014.png"
+  ],
+  "total_pdf_pages": 14,
+  "knowledge_units": [
+    "工业设计与产品/685_Interpretation of Prior Design in Furniture Design/knowledge_units/ku00_page-0001.md",
+    "工业设计与产品/685_Interpretation of Prior Design in Furniture Design/knowledge_units/ku01_page-0002.md",
+    "工业设计与产品/685_Interpretation of Prior Design in Furniture Design/knowledge_units/ku02_page-0005.md",
+    "工业设计与产品/685_Interpretation of Prior Design in Furniture Design/knowledge_units/ku03_page-0010.md",
+    "工业设计与产品/685_Interpretation of Prior Design in Furniture Design/knowledge_units/ku04_page-0013.md",
+    "工业设计与产品/685_Interpretation of Prior Design in Furniture Design/knowledge_units/ku05_page-0014.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 685,
+      "to_id": 673,
+      "type": "互补对立",
+      "basis": "与主类「工业设计与产品」的库内有效 ID 673 构成同主题互补关系（依题名主题归类，非悬空引用）。"
+    }
+  ],
+  "relation_count": 1,
+  "secondary_category": "未提供"
+}

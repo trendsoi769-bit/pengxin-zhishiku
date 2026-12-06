@@ -1,0 +1,66 @@
+{
+  "openalex_id": "https://openalex.org/W2296537290",
+  "doi": "https://doi.org/10.1007/s12520-016-0316-1",
+  "title": "Glass groups, glass supply and recycling in late Roman Carthage",
+  "year": 2016,
+  "authors": [
+    "Nadine Schibille",
+    "Allison Sterrett-Krause",
+    "Ian C. Freestone"
+  ],
+  "pdf_url": "https://link.springer.com/content/pdf/10.1007%2Fs12520-016-0316-1.pdf",
+  "landing_page_url": "https://doi.org/10.1007/s12520-016-0316-1",
+  "source": "Archaeological and Anthropological Sciences",
+  "license": "cc-by",
+  "license_verified": "cc-by",
+  "version": "publishedVersion",
+  "work_type": "article",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v6\\Glass groups, glass supply and recycling in late Roman Carthage.pdf",
+  "used_url": "topup-download (direct/proxy)",
+  "pdf_bytes": 1069376,
+  "primary_category": "陶瓷玻璃",
+  "source_nature": "二手（研究文献）",
+  "boundary_note": "设计史论核心范畴（以产品/工业设计史为主）；开放获取研究文献，非泛视觉文化、纯美术鉴赏与盗版来源。",
+  "verification": "OpenAlex https://openalex.org/W2296537290；DOI https://doi.org/10.1007/s12520-016-0316-1；Archaeological and Anthropological Sciences",
+  "id": "748",
+  "library_id": 748,
+  "title_zh_work": "晚期罗马迦太基的玻璃群组、玻璃供应与回收",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "Glass groups, glass supply and recycling in late Roman Carthage.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/19 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 31635,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0007.png",
+    "page-0013.png",
+    "page-0018.png",
+    "page-0019.png"
+  ],
+  "total_pdf_pages": 19,
+  "knowledge_units": [
+    "陶瓷玻璃/748_Glass groups, glass supply and recycling in late Roman Carthage/knowledge_units/ku00_page-0001.md",
+    "陶瓷玻璃/748_Glass groups, glass supply and recycling in late Roman Carthage/knowledge_units/ku01_page-0002.md",
+    "陶瓷玻璃/748_Glass groups, glass supply and recycling in late Roman Carthage/knowledge_units/ku02_page-0007.md",
+    "陶瓷玻璃/748_Glass groups, glass supply and recycling in late Roman Carthage/knowledge_units/ku03_page-0013.md",
+    "陶瓷玻璃/748_Glass groups, glass supply and recycling in late Roman Carthage/knowledge_units/ku04_page-0018.md",
+    "陶瓷玻璃/748_Glass groups, glass supply and recycling in late Roman Carthage/knowledge_units/ku05_page-0019.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 748,
+      "to_id": 772,
+      "type": "提出阐释",
+      "basis": "分析稿⑩节建立的主题关系，指向库内有效 ID 772；依据见该节题名说明。"
+    }
+  ],
+  "relation_count": 1,
+  "secondary_category": "未提供"
+}

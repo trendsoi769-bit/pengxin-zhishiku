@@ -1,0 +1,66 @@
+{
+  "openalex_id": "https://openalex.org/W7225111610",
+  "doi": "https://doi.org/10.32461/2226-3209.3.2026.378698",
+  "title": "Plastic Arts and Space Decoration in the Contemporary Paradigm of Training Decorative Artists",
+  "year": 2026,
+  "authors": [
+    "Iryna Lysenko-Tkachuk",
+    "Anatoliy Slipich",
+    "Yuliia Bohoslovska"
+  ],
+  "pdf_url": "https://journals.uran.ua/visnyknakkkim/article/download/378698/361040",
+  "landing_page_url": "https://doi.org/10.32461/2226-3209.3.2026.378698",
+  "source": "National Academy of Managerial Staff of Culture and Arts Herald",
+  "license": "cc-by",
+  "license_verified": "cc-by",
+  "version": "publishedVersion",
+  "work_type": "article",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v6\\Plastic Arts and Space Decoration in the Contemporary Paradigm of Training Decorative Artists.pdf",
+  "used_url": "this-run-download",
+  "pdf_bytes": 518508,
+  "primary_category": "工业设计与产品",
+  "source_nature": "二手（研究文献）",
+  "boundary_note": "设计史论核心范畴（以产品/工业设计史为主）；开放获取研究文献，非泛视觉文化、纯美术鉴赏与盗版来源。",
+  "verification": "OpenAlex https://openalex.org/W7225111610；DOI https://doi.org/10.32461/2226-3209.3.2026.378698；National Academy of Managerial Staff of Culture and Arts Herald",
+  "id": "706",
+  "library_id": 706,
+  "title_zh_work": "装饰艺术家当代训练范式中的造型艺术与空间装饰",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "Plastic Arts and Space Decoration in the Contemporary Paradigm of Training Decor.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/6 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 24427,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0003.png",
+    "page-0004.png",
+    "page-0005.png",
+    "page-0006.png"
+  ],
+  "total_pdf_pages": 6,
+  "knowledge_units": [
+    "工业设计与产品/706_Plastic Arts and Space Decoration in the Contemporary Paradigm of Training Decor/knowledge_units/ku00_page-0001.md",
+    "工业设计与产品/706_Plastic Arts and Space Decoration in the Contemporary Paradigm of Training Decor/knowledge_units/ku01_page-0002.md",
+    "工业设计与产品/706_Plastic Arts and Space Decoration in the Contemporary Paradigm of Training Decor/knowledge_units/ku02_page-0003.md",
+    "工业设计与产品/706_Plastic Arts and Space Decoration in the Contemporary Paradigm of Training Decor/knowledge_units/ku03_page-0004.md",
+    "工业设计与产品/706_Plastic Arts and Space Decoration in the Contemporary Paradigm of Training Decor/knowledge_units/ku04_page-0005.md",
+    "工业设计与产品/706_Plastic Arts and Space Decoration in the Contemporary Paradigm of Training Decor/knowledge_units/ku05_page-0006.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 706,
+      "to_id": 673,
+      "type": "互补对立",
+      "basis": "与主类「工业设计与产品」的库内有效 ID 673 构成同主题互补关系（依题名主题归类，非悬空引用）。"
+    }
+  ],
+  "relation_count": 1,
+  "secondary_category": "建筑与室内"
+}

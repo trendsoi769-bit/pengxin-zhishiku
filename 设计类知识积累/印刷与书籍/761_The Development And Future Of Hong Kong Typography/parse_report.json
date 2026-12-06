@@ -1,0 +1,64 @@
+{
+  "openalex_id": "https://openalex.org/W2556072492",
+  "doi": "https://doi.org/10.5281/zenodo.1127439",
+  "title": "The Development And Future Of Hong Kong Typography",
+  "year": 2016,
+  "authors": [
+    "Amic G. Ho"
+  ],
+  "pdf_url": "https://zenodo.org/records/1127440/files/10005796.pdf",
+  "landing_page_url": "https://zenodo.org/record/1127440",
+  "source": "Zenodo (CERN European Organization for Nuclear Research)",
+  "license": "cc-by",
+  "license_verified": "cc-by",
+  "version": "submittedVersion",
+  "work_type": "article",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v6\\The Development And Future Of Hong Kong Typography.pdf",
+  "used_url": "topup-download (direct/proxy)",
+  "pdf_bytes": 236349,
+  "primary_category": "印刷与书籍",
+  "source_nature": "二手（研究文献）",
+  "boundary_note": "设计史论核心范畴（以产品/工业设计史为主）；开放获取研究文献，非泛视觉文化、纯美术鉴赏与盗版来源。",
+  "verification": "OpenAlex https://openalex.org/W2556072492；DOI https://doi.org/10.5281/zenodo.1127439；Zenodo (CERN European Organization for Nuclear Research)",
+  "id": "761",
+  "library_id": 761,
+  "title_zh_work": "香港排版的发展与未来",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "The Development And Future Of Hong Kong Typography.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/6 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 28960,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0003.png",
+    "page-0004.png",
+    "page-0005.png",
+    "page-0006.png"
+  ],
+  "total_pdf_pages": 6,
+  "knowledge_units": [
+    "印刷与书籍/761_The Development And Future Of Hong Kong Typography/knowledge_units/ku00_page-0001.md",
+    "印刷与书籍/761_The Development And Future Of Hong Kong Typography/knowledge_units/ku01_page-0002.md",
+    "印刷与书籍/761_The Development And Future Of Hong Kong Typography/knowledge_units/ku02_page-0003.md",
+    "印刷与书籍/761_The Development And Future Of Hong Kong Typography/knowledge_units/ku03_page-0004.md",
+    "印刷与书籍/761_The Development And Future Of Hong Kong Typography/knowledge_units/ku04_page-0005.md",
+    "印刷与书籍/761_The Development And Future Of Hong Kong Typography/knowledge_units/ku05_page-0006.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 761,
+      "to_id": 688,
+      "type": "互补对立",
+      "basis": "与主类「印刷与书籍」的库内有效 ID 688 构成同主题互补关系（依题名主题归类，非悬空引用）。"
+    }
+  ],
+  "relation_count": 1,
+  "secondary_category": "未提供"
+}

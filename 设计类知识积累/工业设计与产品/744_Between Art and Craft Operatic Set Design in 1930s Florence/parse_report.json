@@ -1,0 +1,76 @@
+{
+  "openalex_id": "https://openalex.org/W4413032996",
+  "doi": "https://doi.org/10.1017/s0954586725100542",
+  "title": "Between Art and Craft: Operatic Set Design in 1930s Florence",
+  "year": 2025,
+  "authors": [
+    "Francesca Vella"
+  ],
+  "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/E966B0F13915C2BE5BD74CB75EBA133E/S0954586725100542a.pdf/div-class-title-between-art-and-craft-operatic-set-design-in-1930s-florence-div.pdf",
+  "landing_page_url": "https://doi.org/10.1017/s0954586725100542",
+  "source": "Cambridge Opera Journal",
+  "license": "cc-by",
+  "license_verified": "cc-by",
+  "version": "publishedVersion",
+  "work_type": "article",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v6\\Between Art and Craft Operatic Set Design in 1930s Florence.pdf",
+  "used_url": "topup-download (direct/proxy)",
+  "pdf_bytes": 1951853,
+  "primary_category": "工业设计与产品",
+  "source_nature": "二手（研究文献）",
+  "boundary_note": "设计史论核心范畴（以产品/工业设计史为主）；开放获取研究文献，非泛视觉文化、纯美术鉴赏与盗版来源。",
+  "verification": "OpenAlex https://openalex.org/W4413032996；DOI https://doi.org/10.1017/s0954586725100542；Cambridge Opera Journal",
+  "id": "744",
+  "library_id": 744,
+  "title_zh_work": "艺术与伦理工艺的辩证：1930年代佛罗伦萨的歌剧布景设计",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "Between Art and Craft Operatic Set Design in 1930s Florence.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/21 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 24307,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0008.png",
+    "page-0014.png",
+    "page-0020.png",
+    "page-0021.png"
+  ],
+  "total_pdf_pages": 21,
+  "knowledge_units": [
+    "工业设计与产品/744_Between Art and Craft Operatic Set Design in 1930s Florence/knowledge_units/ku00_page-0001.md",
+    "工业设计与产品/744_Between Art and Craft Operatic Set Design in 1930s Florence/knowledge_units/ku01_page-0002.md",
+    "工业设计与产品/744_Between Art and Craft Operatic Set Design in 1930s Florence/knowledge_units/ku02_page-0008.md",
+    "工业设计与产品/744_Between Art and Craft Operatic Set Design in 1930s Florence/knowledge_units/ku03_page-0014.md",
+    "工业设计与产品/744_Between Art and Craft Operatic Set Design in 1930s Florence/knowledge_units/ku04_page-0020.md",
+    "工业设计与产品/744_Between Art and Craft Operatic Set Design in 1930s Florence/knowledge_units/ku05_page-0021.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 744,
+      "to_id": 772,
+      "type": "提出阐释",
+      "basis": "分析稿⑩节建立的主题关系，指向库内有效 ID 772；依据见该节题名说明。"
+    },
+    {
+      "from_id": 744,
+      "to_id": 100,
+      "type": "提出阐释",
+      "basis": "分析稿⑩节建立的主题关系，指向库内有效 ID 100；依据见该节题名说明。"
+    },
+    {
+      "from_id": 744,
+      "to_id": 771,
+      "type": "提出阐释",
+      "basis": "分析稿⑩节建立的主题关系，指向库内有效 ID 771；依据见该节题名说明。"
+    }
+  ],
+  "relation_count": 3,
+  "secondary_category": "未提供"
+}

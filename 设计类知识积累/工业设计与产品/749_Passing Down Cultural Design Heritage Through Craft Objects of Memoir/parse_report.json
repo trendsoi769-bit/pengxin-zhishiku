@@ -1,0 +1,71 @@
+{
+  "openalex_id": "https://openalex.org/W2898906012",
+  "doi": "https://doi.org/10.29135/std.450637",
+  "title": "Passing Down Cultural Design Heritage Through Craft Objects of Memoir",
+  "year": 2018,
+  "authors": [
+    "Rezzan Hasoğlu",
+    "Selçuk Artut"
+  ],
+  "pdf_url": "https://dergipark.org.tr/en/download/article-file/564269",
+  "landing_page_url": "https://doi.org/10.29135/std.450637",
+  "source": "Sanat Tarihi Dergisi",
+  "license": "other-oa",
+  "license_verified": "other-oa",
+  "version": "publishedVersion",
+  "work_type": "article",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v6\\Passing Down Cultural Design Heritage Through Craft Objects of Memoir.pdf",
+  "used_url": "topup-download (direct/proxy)",
+  "pdf_bytes": 5730719,
+  "primary_category": "工业设计与产品",
+  "source_nature": "二手（研究文献）",
+  "boundary_note": "设计史论核心范畴（以产品/工业设计史为主）；开放获取研究文献，非泛视觉文化、纯美术鉴赏与盗版来源。",
+  "verification": "OpenAlex https://openalex.org/W2898906012；DOI https://doi.org/10.29135/std.450637；Sanat Tarihi Dergisi",
+  "id": "749",
+  "library_id": 749,
+  "title_zh_work": "通过回忆的工艺品传承文化旅游遗产",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "Passing Down Cultural Design Heritage Through Craft Objects of Memoir.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/16 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 14833,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0006.png",
+    "page-0011.png",
+    "page-0015.png",
+    "page-0016.png"
+  ],
+  "total_pdf_pages": 16,
+  "knowledge_units": [
+    "工业设计与产品/749_Passing Down Cultural Design Heritage Through Craft Objects of Memoir/knowledge_units/ku00_page-0001.md",
+    "工业设计与产品/749_Passing Down Cultural Design Heritage Through Craft Objects of Memoir/knowledge_units/ku01_page-0002.md",
+    "工业设计与产品/749_Passing Down Cultural Design Heritage Through Craft Objects of Memoir/knowledge_units/ku02_page-0006.md",
+    "工业设计与产品/749_Passing Down Cultural Design Heritage Through Craft Objects of Memoir/knowledge_units/ku03_page-0011.md",
+    "工业设计与产品/749_Passing Down Cultural Design Heritage Through Craft Objects of Memoir/knowledge_units/ku04_page-0015.md",
+    "工业设计与产品/749_Passing Down Cultural Design Heritage Through Craft Objects of Memoir/knowledge_units/ku05_page-0016.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 749,
+      "to_id": 440,
+      "type": "提出阐释",
+      "basis": "分析稿⑩节建立的主题关系，指向库内有效 ID 440；依据见该节题名说明。"
+    },
+    {
+      "from_id": 749,
+      "to_id": 772,
+      "type": "提出阐释",
+      "basis": "分析稿⑩节建立的主题关系，指向库内有效 ID 772；依据见该节题名说明。"
+    }
+  ],
+  "relation_count": 2,
+  "secondary_category": "设计史论方法"
+}
