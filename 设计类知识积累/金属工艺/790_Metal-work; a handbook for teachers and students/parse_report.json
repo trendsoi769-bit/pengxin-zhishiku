@@ -1,0 +1,67 @@
+{
+  "title": "Metal-work; a handbook for teachers and students",
+  "year": 1914,
+  "authors": [
+    "Adam, Hugh M. [from old catalog]",
+    "Evans, James Humphrey, [from old catalog] joint author"
+  ],
+  "openalex_id": null,
+  "doi": null,
+  "source": "Internet Archive 公版馆藏",
+  "license": "Public Domain（Internet Archive 公版馆藏）",
+  "license_verified": "Public Domain（Internet Archive 公版馆藏）",
+  "version": "公版原书扫描",
+  "work_type": "book",
+  "ia_identifier": "metalworkhandboo00adam",
+  "landing_page_url": "https://archive.org/details/metalworkhandboo00adam",
+  "pdf_url": "https://archive.org/download/metalworkhandboo00adam/metalworkhandboo00adam.pdf",
+  "used_url": "https://archive.org/download/metalworkhandboo00adam/metalworkhandboo00adam.pdf",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v7\\Metal-work; a handbook for teachers and students.pdf",
+  "pdf_bytes": 22272432,
+  "primary_category": "金属工艺",
+  "source_nature": "一手（公版原著）",
+  "boundary_note": "设计史论核心范畴（工艺手册/图录/原著）；Internet Archive 公版馆藏，非泛视觉文化、纯美术鉴赏与盗版来源。",
+  "verification": "Internet Archive 馆藏编号 metalworkhandboo00adam；公版；2010-04-19T14:50:05Z",
+  "query": "IA public-domain 金属工艺",
+  "id": "790",
+  "library_id": 790,
+  "title_zh_work": "金属工艺；教师与学生手册",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "Metal-work; a handbook for teachers and students.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/358 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 2646,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0120.png",
+    "page-0239.png",
+    "page-0357.png",
+    "page-0358.png"
+  ],
+  "total_pdf_pages": 358,
+  "knowledge_units": [
+    "金属工艺/790_Metal-work; a handbook for teachers and students/knowledge_units/ku00_page-0001.md",
+    "金属工艺/790_Metal-work; a handbook for teachers and students/knowledge_units/ku01_page-0002.md",
+    "金属工艺/790_Metal-work; a handbook for teachers and students/knowledge_units/ku02_page-0120.md",
+    "金属工艺/790_Metal-work; a handbook for teachers and students/knowledge_units/ku03_page-0239.md",
+    "金属工艺/790_Metal-work; a handbook for teachers and students/knowledge_units/ku04_page-0357.md",
+    "金属工艺/790_Metal-work; a handbook for teachers and students/knowledge_units/ku05_page-0358.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 790,
+      "to_id": 773,
+      "type": "互补对立",
+      "basis": "与主类「金属工艺」的库内有效 ID 773 构成同主题互补关系（依题名主题归类，非悬空引用）。"
+    }
+  ],
+  "relation_count": 1,
+  "secondary_category": "印刷与书籍"
+}

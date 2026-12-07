@@ -1221,3 +1221,49 @@
 4. 100 篇 VLM+OCR 解析全部成功，0 篇受阻，未使用纯文本降级。
 5. 缺失字段（DOI／许可／作者生卒）一律登记「未提供」，未臆造；OCR 为代表性页抽样（≤6 页／篇），非全页逐字，逐篇 `parse_report.json` 已注明覆盖页码与 PDF 总页数。
 6. 历史遗留 280 个重复数字 ID（根目录早期条目与主题子目录同号），统计一律按「唯一 ID」口径；建议 12 月 8 日汇总前单列编号治理。
+
+
+## 2026-12-07 批次（第 37 批 · 薄弱主题补齐 · ID 773—797）
+
+> 本批新增 **25 篇**合法开放获取设计史论文献，优先补齐金属工艺、陶瓷玻璃、纺织服饰、建筑与室内、设计史论方法等薄弱环节；全部经高精度 VLM+OCR 解析与 11 节分析。
+
+**主题分布**：金属工艺 6、陶瓷玻璃 5、纺织服饰 5、建筑与室内 4、设计史论方法 2、印刷与书籍 2、工艺美术通论 1
+
+**解析统计**：VLM 25 篇；OCR 25 篇；解析字符 148,828；知识元 143；关系链 31。
+**投放前检查**：16/16 项通过；摘录逐字命中 74/74；悬空引用 0。
+
+| ID | 题名（原文缩写） | 年份 | 主类 | 出处/许可 | 解析字符 |
+|---|---|---|---|---|---|
+| 773 | [Chefs-d'oeuvre of the industrial arts : pottery an](%E9%87%91%E5%B1%9E%E5%B7%A5%E8%89%BA/773_Chefs-d%27oeuvre%20of%20the%20industrial%20arts%20pottery%20and%20porcelain%2C%20glass%2C%20enamel%2C%20meta/README.md) | 1869 | 金属工艺 | 未提供 / Public Domain（Internet Archive 公版馆藏） | 3091 |
+| 774 | [Craftsman furnishings : furniture, leathers, metal](%E9%87%91%E5%B1%9E%E5%B7%A5%E8%89%BA/774_Craftsman%20furnishings%20furniture%2C%20leathers%2C%20metal-work%2C%20fabrics%20and%20needle-work%20m/README.md) | 1905 | 金属工艺 | 未提供 / Public Domain（Internet Archive 公版馆藏） | 1493 |
+| 775 | [Examples of ornamental metal work](%E9%87%91%E5%B1%9E%E5%B7%A5%E8%89%BA/775_Examples%20of%20ornamental%20metal%20work/README.md) | 1836 | 金属工艺 | 未提供 / Public Domain（Internet Archive 公版馆藏） | 599 |
+| 776 | [Iroquois silverwork](%E9%87%91%E5%B1%9E%E5%B7%A5%E8%89%BA/776_Iroquois%20silverwork/README.md) | 1908 | 金属工艺 | 未提供 / Public Domain（Internet Archive 公版馆藏） | 3209 |
+| 777 | [Metal-work and its artistic design](%E9%87%91%E5%B1%9E%E5%B7%A5%E8%89%BA/777_Metal-work%20and%20its%20artistic%20design/README.md) | 1852 | 金属工艺 | 未提供 / Public Domain（Internet Archive 公版馆藏） | 5870 |
+| 778 | [A manual of marks on pottery and porcelain; a dict](%E9%99%B6%E7%93%B7%E7%8E%BB%E7%92%83/778_A%20manual%20of%20marks%20on%20pottery%20and%20porcelain%3B%20a%20dictionary%20of%20easy%20reference/README.md) | 1894 | 陶瓷玻璃 | 未提供 / Public Domain（Internet Archive 公版馆藏） | 1276 |
+| 779 | [A history of costume](%E7%BA%BA%E7%BB%87%E6%9C%8D%E9%A5%B0/779_A%20history%20of%20costume/README.md) | 1930 | 纺织服饰 | 未提供 / Public Domain（Internet Archive 公版馆藏） | 3385 |
+| 780 | [Advanced textile design](%E7%BA%BA%E7%BB%87%E6%9C%8D%E9%A5%B0/780_Advanced%20textile%20design/README.md) | 1913 | 纺织服饰 | 未提供 / Public Domain（Internet Archive 公版馆藏） | 6488 |
+| 781 | [Costume design and illustration](%E7%BA%BA%E7%BB%87%E6%9C%8D%E9%A5%B0/781_Costume%20design%20and%20illustration/README.md) | 1918 | 纺织服饰 | 未提供 / Public Domain（Internet Archive 公版馆藏） | 2573 |
+| 782 | [Costume of prelates of the Catholic church, accord](%E7%BA%BA%E7%BB%87%E6%9C%8D%E9%A5%B0/782_Costume%20of%20prelates%20of%20the%20Catholic%20church%2C%20according%20to%20Roman%20etiquette/README.md) | 1909 | 纺织服饰 | 未提供 / Public Domain（Internet Archive 公版馆藏） | 2703 |
+| 783 | [Signs in time: an interpretive account of urban pl](%E5%BB%BA%E7%AD%91%E4%B8%8E%E5%AE%A4%E5%86%85/783_Signs%20in%20time%20an%20interpretive%20account%20of%20urban%20planning%20and%20design%2C%20the%20people%20a/README.md) | 2004 | 建筑与室内 | https://doi.org/10.18174/121602 / other-oa | 7466 |
+| 784 | [Kinetic Architecture: Concepts, History and Applic](%E5%BB%BA%E7%AD%91%E4%B8%8E%E5%AE%A4%E5%86%85/784_Kinetic%20Architecture%20Concepts%2C%20History%20and%20Applications/README.md) | 2018 | 建筑与室内 | https://doi.org/10.21275/art20181560 / cc-by | 16200 |
+| 785 | [Toward Postcolonial Openings: Rereading Sir Banist](%E5%BB%BA%E7%AD%91%E4%B8%8E%E5%AE%A4%E5%86%85/785_Toward%20Postcolonial%20Openings%20Rereading%20Sir%20Banister%20Fletcher%27s%20History%20of%20Archit/README.md) | 1998 | 建筑与室内 | https://doi.org/10.2307/3171235 / 未提供 | 19483 |
+| 786 | [Aspects of the architectural history of Kirkwall C](%E5%BB%BA%E7%AD%91%E4%B8%8E%E5%AE%A4%E5%86%85/786_Aspects%20of%20the%20architectural%20history%20of%20Kirkwall%20Cathedral/README.md) | 1998 | 建筑与室内 | https://doi.org/10.9750/psas.127.855.8 / 未提供 | 11728 |
+| 787 | [An Analysis of the Design Concept of Modern Urban ](%E8%AE%BE%E8%AE%A1%E5%8F%B2%E8%AE%BA%E6%96%B9%E6%B3%95/787_An%20Analysis%20of%20the%20Design%20Concept%20of%20Modern%20Urban%20History%20Museums%20from%20the%20Contr/README.md) | 2022 | 设计史论方法 | https://doi.org/10.2991/aebmr.k.220502 / cc-by-nc | 16222 |
+| 788 | [THE FURNITURE DESIGN HISTORY OF TURKEY, 1800-2000](%E8%AE%BE%E8%AE%A1%E5%8F%B2%E8%AE%BA%E6%96%B9%E6%B3%95/788_THE%20FURNITURE%20DESIGN%20HISTORY%20OF%20TURKEY%2C%201800-2000/README.md) | 2021 | 设计史论方法 | https://doi.org/10.7456/11103100/015 / 未提供 | 1597 |
+| 789 | [Art-needlework for decorative embroidery](%E5%B7%A5%E8%89%BA%E7%BE%8E%E6%9C%AF%E9%80%9A%E8%AE%BA/789_Art-needlework%20for%20decorative%20embroidery/README.md) | 1879 | 工艺美术通论 | 未提供 / Public Domain（Internet Archive 公版馆藏） | 3809 |
+| 790 | [Metal-work; a handbook for teachers and students](%E9%87%91%E5%B1%9E%E5%B7%A5%E8%89%BA/790_Metal-work%3B%20a%20handbook%20for%20teachers%20and%20students/README.md) | 1914 | 金属工艺 | 未提供 / Public Domain（Internet Archive 公版馆藏） | 2646 |
+| 791 | [The ceramic art : a compendium of the history and ](%E9%99%B6%E7%93%B7%E7%8E%BB%E7%92%83/791_The%20ceramic%20art%20a%20compendium%20of%20the%20history%20and%20manufacture%20of%20pottery%20and%20porce/README.md) | 1878 | 陶瓷玻璃 | 未提供 / Public Domain（Internet Archive 公版馆藏） | 5230 |
+| 792 | [The textile manufactures and the costumes of the p](%E7%BA%BA%E7%BB%87%E6%9C%8D%E9%A5%B0/792_The%20textile%20manufactures%20and%20the%20costumes%20of%20the%20people%20of%20India/README.md) | 1866 | 纺织服饰 | 未提供 / Public Domain（Internet Archive 公版馆藏） | 490 |
+| 793 | [Art of the book: a brief history of decorative boo](%E5%8D%B0%E5%88%B7%E4%B8%8E%E4%B9%A6%E7%B1%8D/793_Art%20of%20the%20book%20a%20brief%20history%20of%20decorative%20book%20binding/README.md) | 2020 | 印刷与书籍 | https://doi.org/10.21659/cjad.42.v4n20 / public-domain | 12792 |
+| 794 | [The History of Printing and Print Culture: Context](%E5%8D%B0%E5%88%B7%E4%B8%8E%E4%B9%A6%E7%B1%8D/794_The%20History%20of%20Printing%20and%20Print%20Culture%20Contexts%20and%20Controversies/README.md) | 2020 | 印刷与书籍 | https://doi.org/10.1080/0047729x.2020. / 未提供 | 12559 |
+| 795 | [The pottery and porcelain of the United States; an](%E9%99%B6%E7%93%B7%E7%8E%BB%E7%92%83/795_The%20pottery%20and%20porcelain%20of%20the%20United%20States%3B%20an%20historical%20review%20of%20American/README.md) | 1893 | 陶瓷玻璃 | 未提供 / Public Domain（Internet Archive 公版馆藏） | 3295 |
+| 796 | [Pottery & porcelain, a guide to collectors; contai](%E9%99%B6%E7%93%B7%E7%8E%BB%E7%92%83/796_Pottery%20%26%20porcelain%2C%20a%20guide%20to%20collectors%3B%20containing%20nearly%20two%20hundred%20illust/README.md) | 1912 | 陶瓷玻璃 | 未提供 / Public Domain（Internet Archive 公版馆藏） | 425 |
+| 797 | [The ceramic art of Great Britain from pre-historic](%E9%99%B6%E7%93%B7%E7%8E%BB%E7%92%83/797_The%20ceramic%20art%20of%20Great%20Britain%20from%20pre-historic%20times%20down%20to%20the%20present%20day/README.md) | 1878 | 陶瓷玻璃 | 未提供 / Public Domain（Internet Archive 公版馆藏） | 4199 |
+
+**联读建议**：见 [联读建议_2026-12-07.md](联读建议_2026-12-07.md)。
+
+**受阻说明**：
+1. 百度网盘「彭昕知识库」同步受阻：`~/.config/bdpan/config.json` 的 access_token / refresh_token 为空，未上传、不声称已上传。
+2. OpenAlex 批量下载在取得足量合规全文后主动终止，失败明细随进程未落盘；未取得有效 PDF 的候选均未进入选片；盗版站命中 0。
+3. 存量 backlog 256 项有 README 无 parse_report.json，叶子条目含 PDF 者 0；按流程三不得把既有纯文本冒充 VLM+OCR，本批不虚报补全。
+4. OCR 为代表性页抽样（≤6 页／篇），逐篇 parse_report 标注页码与总页数；缺失字段写「未提供」。

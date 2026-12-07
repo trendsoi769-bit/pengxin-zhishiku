@@ -1,0 +1,66 @@
+{
+  "title": "Costume of prelates of the Catholic church, according to Roman etiquette",
+  "year": 1909,
+  "authors": [
+    "Nainfa, John Abel Felix Prosper, 1878-"
+  ],
+  "openalex_id": null,
+  "doi": null,
+  "source": "Internet Archive 公版馆藏",
+  "license": "Public Domain（Internet Archive 公版馆藏）",
+  "license_verified": "Public Domain（Internet Archive 公版馆藏）",
+  "version": "公版原书扫描",
+  "work_type": "book",
+  "ia_identifier": "costumeofprelate00nainuoft",
+  "landing_page_url": "https://archive.org/details/costumeofprelate00nainuoft",
+  "pdf_url": "https://archive.org/download/costumeofprelate00nainuoft/costumeofprelate00nainuoft.pdf",
+  "used_url": "https://archive.org/download/costumeofprelate00nainuoft/costumeofprelate00nainuoft.pdf",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v7\\Costume of prelates of the Catholic church, according to Roman etiquette.pdf",
+  "pdf_bytes": 18725462,
+  "primary_category": "纺织服饰",
+  "source_nature": "一手（公版原著）",
+  "boundary_note": "设计史论核心范畴（工艺手册/图录/原著）；Internet Archive 公版馆藏，非泛视觉文化、纯美术鉴赏与盗版来源。",
+  "verification": "Internet Archive 馆藏编号 costumeofprelate00nainuoft；公版；2006-06-27T05:56:00Z",
+  "query": "IA public-domain 纺织服饰",
+  "id": "782",
+  "library_id": 782,
+  "title_zh_work": "天主教高级神职人员的服饰，根据罗马礼仪",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "Costume of prelates of the Catholic church, according to Roman etiquette.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/346 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 2703,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0116.png",
+    "page-0231.png",
+    "page-0345.png",
+    "page-0346.png"
+  ],
+  "total_pdf_pages": 346,
+  "knowledge_units": [
+    "纺织服饰/782_Costume of prelates of the Catholic church, according to Roman etiquette/knowledge_units/ku00_page-0001.md",
+    "纺织服饰/782_Costume of prelates of the Catholic church, according to Roman etiquette/knowledge_units/ku01_page-0002.md",
+    "纺织服饰/782_Costume of prelates of the Catholic church, according to Roman etiquette/knowledge_units/ku02_page-0116.md",
+    "纺织服饰/782_Costume of prelates of the Catholic church, according to Roman etiquette/knowledge_units/ku03_page-0231.md",
+    "纺织服饰/782_Costume of prelates of the Catholic church, according to Roman etiquette/knowledge_units/ku04_page-0345.md",
+    "纺织服饰/782_Costume of prelates of the Catholic church, according to Roman etiquette/knowledge_units/ku05_page-0346.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 782,
+      "to_id": 779,
+      "type": "互补对立",
+      "basis": "与主类「纺织服饰」的库内有效 ID 779 构成同主题互补关系（依题名主题归类，非悬空引用）。"
+    }
+  ],
+  "relation_count": 1,
+  "secondary_category": "未提供"
+}

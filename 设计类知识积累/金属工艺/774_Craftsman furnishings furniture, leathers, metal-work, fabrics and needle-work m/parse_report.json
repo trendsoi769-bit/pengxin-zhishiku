@@ -1,0 +1,72 @@
+{
+  "title": "Craftsman furnishings : furniture, leathers, metal-work, fabrics and needle-work / made only by Gustav Stickley.",
+  "year": 1905,
+  "authors": [
+    "Stickley, Gustav, 1858-1942"
+  ],
+  "openalex_id": null,
+  "doi": null,
+  "source": "Internet Archive 公版馆藏",
+  "license": "Public Domain（Internet Archive 公版馆藏）",
+  "license_verified": "Public Domain（Internet Archive 公版馆藏）",
+  "version": "公版原书扫描",
+  "work_type": "book",
+  "ia_identifier": "craftsmanfurni00stic",
+  "landing_page_url": "https://archive.org/details/craftsmanfurni00stic",
+  "pdf_url": "https://archive.org/download/craftsmanfurni00stic/craftsmanfurni00stic.pdf",
+  "used_url": "https://archive.org/download/craftsmanfurni00stic/craftsmanfurni00stic.pdf",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v7\\Craftsman furnishings furniture, leathers, metal-work, fabrics and needle-work made only by Gustav Stickl.pdf",
+  "pdf_bytes": 3288443,
+  "primary_category": "金属工艺",
+  "source_nature": "一手（公版原著）",
+  "boundary_note": "设计史论核心范畴（工艺手册/图录/原著）；Internet Archive 公版馆藏，非泛视觉文化、纯美术鉴赏与盗版来源。",
+  "verification": "Internet Archive 馆藏编号 craftsmanfurni00stic；公版；2011-05-16T17:04:27Z",
+  "query": "IA public-domain 金属工艺",
+  "id": "774",
+  "library_id": 774,
+  "title_zh_work": "工匠家具与室内陈设：马尔希尔的复制品",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "Craftsman furnishings furniture, leathers, metal-work, fabrics and needle-work m.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/82 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 1493,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0028.png",
+    "page-0055.png",
+    "page-0081.png",
+    "page-0082.png"
+  ],
+  "total_pdf_pages": 82,
+  "knowledge_units": [
+    "金属工艺/774_Craftsman furnishings furniture, leathers, metal-work, fabrics and needle-work m/knowledge_units/ku00_page-0001.md",
+    "金属工艺/774_Craftsman furnishings furniture, leathers, metal-work, fabrics and needle-work m/knowledge_units/ku01_page-0002.md",
+    "金属工艺/774_Craftsman furnishings furniture, leathers, metal-work, fabrics and needle-work m/knowledge_units/ku02_page-0028.md",
+    "金属工艺/774_Craftsman furnishings furniture, leathers, metal-work, fabrics and needle-work m/knowledge_units/ku03_page-0055.md",
+    "金属工艺/774_Craftsman furnishings furniture, leathers, metal-work, fabrics and needle-work m/knowledge_units/ku04_page-0081.md",
+    "金属工艺/774_Craftsman furnishings furniture, leathers, metal-work, fabrics and needle-work m/knowledge_units/ku05_page-0082.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 774,
+      "to_id": 773,
+      "type": "提出阐释",
+      "basis": "分析稿⑩节建立的主题关系，指向库内有效 ID 773；依据见该节题名说明。"
+    },
+    {
+      "from_id": 774,
+      "to_id": 797,
+      "type": "提出阐释",
+      "basis": "分析稿⑩节建立的主题关系，指向库内有效 ID 797；依据见该节题名说明。"
+    }
+  ],
+  "relation_count": 2,
+  "secondary_category": "纺织服饰"
+}

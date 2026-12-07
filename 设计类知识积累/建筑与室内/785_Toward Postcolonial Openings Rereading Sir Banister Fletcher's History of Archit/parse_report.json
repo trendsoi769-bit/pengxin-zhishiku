@@ -1,0 +1,68 @@
+{
+  "openalex_id": "https://openalex.org/W2801645720",
+  "doi": "https://doi.org/10.2307/3171235",
+  "title": "Toward Postcolonial Openings: Rereading Sir Banister Fletcher's \"History of Architecture\"",
+  "year": 1998,
+  "authors": [
+    "Gülsüm Baydar",
+    "Nalbantoḡlu"
+  ],
+  "pdf_url": "https://repository.bilkent.edu.tr/bitstreams/ff430612-4557-4b76-8432-33b5c158842d/download",
+  "landing_page_url": "http://hdl.handle.net/11693/48488",
+  "source": "Bilkent University Institutional Repository (Bilkent University)",
+  "license": null,
+  "version": "submittedVersion",
+  "oa_status": "green",
+  "work_type": "article",
+  "cited_by_count": 41,
+  "primary_category": "建筑与室内",
+  "query": "architectural history",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v7\\Toward Postcolonial Openings Rereading Sir Banister Fletcher's History of Architecture.pdf",
+  "used_url": "https://repository.bilkent.edu.tr/bitstreams/ff430612-4557-4b76-8432-33b5c158842d/download",
+  "pdf_bytes": 1991408,
+  "license_verified": "未提供（开放获取位置未标注许可）",
+  "source_nature": "二手（研究文献）",
+  "boundary_note": "设计史论核心范畴（按主类归类）；合法开放获取研究文献；非泛视觉文化、纯美术鉴赏与盗版来源。",
+  "verification": "OpenAlex https://openalex.org/W2801645720；DOI https://doi.org/10.2307/3171235；Bilkent University Institutional Repository (Bilkent University)",
+  "id": "785",
+  "library_id": 785,
+  "title_zh_work": "迈向后殖民的开口：重读班尼斯特·弗莱彻的《建筑史",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "Toward Postcolonial Openings Rereading Sir Banister Fletcher's History of Archit.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/12 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 19483,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0005.png",
+    "page-0008.png",
+    "page-0011.png",
+    "page-0012.png"
+  ],
+  "total_pdf_pages": 12,
+  "knowledge_units": [
+    "建筑与室内/785_Toward Postcolonial Openings Rereading Sir Banister Fletcher's History of Archit/knowledge_units/ku00_page-0001.md",
+    "建筑与室内/785_Toward Postcolonial Openings Rereading Sir Banister Fletcher's History of Archit/knowledge_units/ku01_page-0002.md",
+    "建筑与室内/785_Toward Postcolonial Openings Rereading Sir Banister Fletcher's History of Archit/knowledge_units/ku02_page-0005.md",
+    "建筑与室内/785_Toward Postcolonial Openings Rereading Sir Banister Fletcher's History of Archit/knowledge_units/ku03_page-0008.md",
+    "建筑与室内/785_Toward Postcolonial Openings Rereading Sir Banister Fletcher's History of Archit/knowledge_units/ku04_page-0011.md",
+    "建筑与室内/785_Toward Postcolonial Openings Rereading Sir Banister Fletcher's History of Archit/knowledge_units/ku05_page-0012.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 785,
+      "to_id": 783,
+      "type": "互补对立",
+      "basis": "与主类「建筑与室内」的库内有效 ID 783 构成同主题互补关系（依题名主题归类，非悬空引用）。"
+    }
+  ],
+  "relation_count": 1,
+  "secondary_category": "未提供"
+}

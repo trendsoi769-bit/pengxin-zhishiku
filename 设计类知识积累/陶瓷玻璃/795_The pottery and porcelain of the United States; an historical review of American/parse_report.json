@@ -1,0 +1,66 @@
+{
+  "title": "The pottery and porcelain of the United States; an historical review of American ceramic art from the earliest times to the present day",
+  "year": 1893,
+  "authors": [
+    "Barber, Edwin Atlee, 1851-1916"
+  ],
+  "openalex_id": null,
+  "doi": null,
+  "source": "Internet Archive 公版馆藏",
+  "license": "Public Domain（Internet Archive 公版馆藏）",
+  "license_verified": "Public Domain（Internet Archive 公版馆藏）",
+  "version": "公版原书扫描",
+  "work_type": "book",
+  "ia_identifier": "potteryporcelain00barb",
+  "landing_page_url": "https://archive.org/details/potteryporcelain00barb",
+  "pdf_url": "https://archive.org/download/potteryporcelain00barb/potteryporcelain00barb.pdf",
+  "used_url": "https://archive.org/download/potteryporcelain00barb/potteryporcelain00barb.pdf",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v7\\The pottery and porcelain of the United States; an historical review of American ceramic art from the ear.pdf",
+  "pdf_bytes": 30534147,
+  "primary_category": "陶瓷玻璃",
+  "source_nature": "一手（公版原著）",
+  "boundary_note": "设计史论核心范畴（工艺手册/图录/原著）；Internet Archive 公版馆藏，非泛视觉文化、纯美术鉴赏与盗版来源。",
+  "verification": "Internet Archive 馆藏编号 potteryporcelain00barb；公版；2008-04-08T01:03:03Z",
+  "query": "IA public-domain 陶瓷玻璃",
+  "id": "795",
+  "library_id": 795,
+  "title_zh_work": "美国陶器与瓷器：自最早时期至今的装饰陶瓷历史回顾",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "The pottery and porcelain of the United States; an historical review of American.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/480 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 3295,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0161.png",
+    "page-0320.png",
+    "page-0479.png",
+    "page-0480.png"
+  ],
+  "total_pdf_pages": 480,
+  "knowledge_units": [
+    "陶瓷玻璃/795_The pottery and porcelain of the United States; an historical review of American/knowledge_units/ku00_page-0001.md",
+    "陶瓷玻璃/795_The pottery and porcelain of the United States; an historical review of American/knowledge_units/ku01_page-0002.md",
+    "陶瓷玻璃/795_The pottery and porcelain of the United States; an historical review of American/knowledge_units/ku02_page-0161.md",
+    "陶瓷玻璃/795_The pottery and porcelain of the United States; an historical review of American/knowledge_units/ku03_page-0320.md",
+    "陶瓷玻璃/795_The pottery and porcelain of the United States; an historical review of American/knowledge_units/ku04_page-0479.md",
+    "陶瓷玻璃/795_The pottery and porcelain of the United States; an historical review of American/knowledge_units/ku05_page-0480.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 795,
+      "to_id": 775,
+      "type": "提出阐释",
+      "basis": "分析稿⑩节建立的主题关系，指向库内有效 ID 775；依据见该节题名说明。"
+    }
+  ],
+  "relation_count": 1,
+  "secondary_category": "未提供"
+}

@@ -1,0 +1,68 @@
+{
+  "title": "A history of costume",
+  "year": 1930,
+  "authors": [
+    "Köhler, Karl, 1825-1876",
+    "Sichart, Emma von",
+    "Dallas, Alexander K. (Alexander Kennedy), b. 1867"
+  ],
+  "openalex_id": null,
+  "doi": null,
+  "source": "Internet Archive 公版馆藏",
+  "license": "Public Domain（Internet Archive 公版馆藏）",
+  "license_verified": "Public Domain（Internet Archive 公版馆藏）",
+  "version": "公版原书扫描",
+  "work_type": "book",
+  "ia_identifier": "historyofcostume00khle",
+  "landing_page_url": "https://archive.org/details/historyofcostume00khle",
+  "pdf_url": "https://archive.org/download/historyofcostume00khle/historyofcostume00khle.pdf",
+  "used_url": "https://archive.org/download/historyofcostume00khle/historyofcostume00khle.pdf",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v7\\A history of costume.pdf",
+  "pdf_bytes": 31206962,
+  "primary_category": "纺织服饰",
+  "source_nature": "一手（公版原著）",
+  "boundary_note": "设计史论核心范畴（工艺手册/图录/原著）；Internet Archive 公版馆藏，非泛视觉文化、纯美术鉴赏与盗版来源。",
+  "verification": "Internet Archive 馆藏编号 historyofcostume00khle；公版；2011-09-26T15:45:08Z",
+  "query": "IA public-domain 纺织服饰",
+  "id": "779",
+  "library_id": 779,
+  "title_zh_work": "服饰史",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "A history of costume.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/504 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 3385,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0169.png",
+    "page-0336.png",
+    "page-0503.png",
+    "page-0504.png"
+  ],
+  "total_pdf_pages": 504,
+  "knowledge_units": [
+    "纺织服饰/779_A history of costume/knowledge_units/ku00_page-0001.md",
+    "纺织服饰/779_A history of costume/knowledge_units/ku01_page-0002.md",
+    "纺织服饰/779_A history of costume/knowledge_units/ku02_page-0169.md",
+    "纺织服饰/779_A history of costume/knowledge_units/ku03_page-0336.md",
+    "纺织服饰/779_A history of costume/knowledge_units/ku04_page-0503.md",
+    "纺织服饰/779_A history of costume/knowledge_units/ku05_page-0504.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 779,
+      "to_id": 648,
+      "type": "互补对立",
+      "basis": "与主类「纺织服饰」的库内有效 ID 648 构成同主题互补关系（依题名主题归类，非悬空引用）。"
+    }
+  ],
+  "relation_count": 1,
+  "secondary_category": "未提供"
+}

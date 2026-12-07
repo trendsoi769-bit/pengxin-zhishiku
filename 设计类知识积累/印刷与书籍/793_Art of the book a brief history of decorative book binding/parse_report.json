@@ -1,0 +1,67 @@
+{
+  "openalex_id": "https://openalex.org/W3205555479",
+  "doi": "https://doi.org/10.21659/cjad.42.v4n204",
+  "title": "Art of the book: a brief history of decorative book binding",
+  "year": 2020,
+  "authors": [
+    "Soma Ghosh"
+  ],
+  "pdf_url": "https://chitrolekha.com/ns/v4n2/v4n204.pdf",
+  "landing_page_url": "https://doi.org/10.21659/cjad.42.v4n204",
+  "source": "The Chitrolekha Journal on Art and Design",
+  "license": "public-domain",
+  "version": "publishedVersion",
+  "oa_status": "diamond",
+  "work_type": "article",
+  "cited_by_count": 4,
+  "primary_category": "印刷与书籍",
+  "query": "book history",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v7\\Art of the book a brief history of decorative book binding.pdf",
+  "used_url": "https://chitrolekha.com/ns/v4n2/v4n204.pdf",
+  "pdf_bytes": 1539743,
+  "license_verified": "public-domain",
+  "source_nature": "二手（研究文献）",
+  "boundary_note": "设计史论核心范畴（按主类归类）；合法开放获取研究文献；非泛视觉文化、纯美术鉴赏与盗版来源。",
+  "verification": "OpenAlex https://openalex.org/W3205555479；DOI https://doi.org/10.21659/cjad.42.v4n204；The Chitrolekha Journal on Art and Design",
+  "id": "793",
+  "library_id": 793,
+  "title_zh_work": "书的艺术：装饰性书籍装帧简史",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "Art of the book a brief history of decorative book binding.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/19 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 12792,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0007.png",
+    "page-0013.png",
+    "page-0018.png",
+    "page-0019.png"
+  ],
+  "total_pdf_pages": 19,
+  "knowledge_units": [
+    "印刷与书籍/793_Art of the book a brief history of decorative book binding/knowledge_units/ku00_page-0001.md",
+    "印刷与书籍/793_Art of the book a brief history of decorative book binding/knowledge_units/ku01_page-0002.md",
+    "印刷与书籍/793_Art of the book a brief history of decorative book binding/knowledge_units/ku02_page-0007.md",
+    "印刷与书籍/793_Art of the book a brief history of decorative book binding/knowledge_units/ku03_page-0013.md",
+    "印刷与书籍/793_Art of the book a brief history of decorative book binding/knowledge_units/ku04_page-0018.md",
+    "印刷与书籍/793_Art of the book a brief history of decorative book binding/knowledge_units/ku05_page-0019.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 793,
+      "to_id": 648,
+      "type": "互补对立",
+      "basis": "与主类「印刷与书籍」的库内有效 ID 648 构成同主题互补关系（依题名主题归类，非悬空引用）。"
+    }
+  ],
+  "relation_count": 1,
+  "secondary_category": "未提供"
+}

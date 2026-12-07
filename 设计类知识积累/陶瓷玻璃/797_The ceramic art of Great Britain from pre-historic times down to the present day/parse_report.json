@@ -1,0 +1,72 @@
+{
+  "title": "The ceramic art of Great Britain from pre-historic times down to the present day : being a history of the ancient and modern pottery and porcelain works of the Kingdom, and of their productions of every class",
+  "year": 1878,
+  "authors": [
+    "Jewitt, Llewellynn Frederick William, 1816-1886"
+  ],
+  "openalex_id": null,
+  "doi": null,
+  "source": "Internet Archive 公版馆藏",
+  "license": "Public Domain（Internet Archive 公版馆藏）",
+  "license_verified": "Public Domain（Internet Archive 公版馆藏）",
+  "version": "公版原书扫描",
+  "work_type": "book",
+  "ia_identifier": "ceramicartofgrea02jewiuoft",
+  "landing_page_url": "https://archive.org/details/ceramicartofgrea02jewiuoft",
+  "pdf_url": "https://archive.org/download/ceramicartofgrea02jewiuoft/ceramicartofgrea02jewiuoft.pdf",
+  "used_url": "https://archive.org/download/ceramicartofgrea02jewiuoft/ceramicartofgrea02jewiuoft.pdf",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v7\\The ceramic art of Great Britain from pre-historic times down to the present day being a history of the a.pdf",
+  "pdf_bytes": 49690861,
+  "primary_category": "陶瓷玻璃",
+  "source_nature": "一手（公版原著）",
+  "boundary_note": "设计史论核心范畴（工艺手册/图录/原著）；Internet Archive 公版馆藏，非泛视觉文化、纯美术鉴赏与盗版来源。",
+  "verification": "Internet Archive 馆藏编号 ceramicartofgrea02jewiuoft；公版；2007-02-07T06:50:51Z",
+  "query": "IA public-domain 陶瓷玻璃",
+  "id": "797",
+  "library_id": 797,
+  "title_zh_work": "未提供（工作译名待补）",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "The ceramic art of Great Britain from pre-historic times down to the present day.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/594 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 4199,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0199.png",
+    "page-0396.png",
+    "page-0593.png",
+    "page-0594.png"
+  ],
+  "total_pdf_pages": 594,
+  "knowledge_units": [
+    "陶瓷玻璃/797_The ceramic art of Great Britain from pre-historic times down to the present day/knowledge_units/ku00_page-0001.md",
+    "陶瓷玻璃/797_The ceramic art of Great Britain from pre-historic times down to the present day/knowledge_units/ku01_page-0002.md",
+    "陶瓷玻璃/797_The ceramic art of Great Britain from pre-historic times down to the present day/knowledge_units/ku02_page-0199.md",
+    "陶瓷玻璃/797_The ceramic art of Great Britain from pre-historic times down to the present day/knowledge_units/ku03_page-0396.md",
+    "陶瓷玻璃/797_The ceramic art of Great Britain from pre-historic times down to the present day/knowledge_units/ku04_page-0593.md",
+    "陶瓷玻璃/797_The ceramic art of Great Britain from pre-historic times down to the present day/knowledge_units/ku05_page-0594.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 797,
+      "to_id": 146,
+      "type": "提出阐释",
+      "basis": "分析稿⑩节建立的主题关系，指向库内有效 ID 146；依据见该节题名说明。"
+    },
+    {
+      "from_id": 797,
+      "to_id": 162,
+      "type": "提出阐释",
+      "basis": "分析稿⑩节建立的主题关系，指向库内有效 ID 162；依据见该节题名说明。"
+    }
+  ],
+  "relation_count": 2,
+  "secondary_category": "工业设计与产品"
+}

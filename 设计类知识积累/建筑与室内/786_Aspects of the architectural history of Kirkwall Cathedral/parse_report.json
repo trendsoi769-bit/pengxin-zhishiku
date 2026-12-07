@@ -1,0 +1,67 @@
+{
+  "openalex_id": "https://openalex.org/W2503199341",
+  "doi": "https://doi.org/10.9750/psas.127.855.888",
+  "title": "Aspects of the architectural history of Kirkwall Cathedral",
+  "year": 1998,
+  "authors": [
+    "Malcolm Thurlby"
+  ],
+  "pdf_url": "http://journals.socantscot.org/index.php/psas/article/download/9988/9955",
+  "landing_page_url": "http://dx.doi.org/10.9750/psas.127.855.888",
+  "source": "Proceedings of the Society of Antiquaries of Scotland",
+  "license": null,
+  "version": "publishedVersion",
+  "oa_status": "bronze",
+  "work_type": "article",
+  "cited_by_count": 35,
+  "primary_category": "建筑与室内",
+  "query": "architectural history",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v7\\Aspects of the architectural history of Kirkwall Cathedral.pdf",
+  "used_url": "http://journals.socantscot.org/index.php/psas/article/download/9988/9955",
+  "pdf_bytes": 6830362,
+  "license_verified": "未提供（开放获取位置未标注许可）",
+  "source_nature": "二手（研究文献）",
+  "boundary_note": "设计史论核心范畴（按主类归类）；合法开放获取研究文献；非泛视觉文化、纯美术鉴赏与盗版来源。",
+  "verification": "OpenAlex https://openalex.org/W2503199341；DOI https://doi.org/10.9750/psas.127.855.888；Proceedings of the Society of Antiquaries of Scotland",
+  "id": "786",
+  "library_id": 786,
+  "title_zh_work": "柯克沃尔大教堂建筑史研究",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "Aspects of the architectural history of Kirkwall Cathedral.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/34 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 11728,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0012.png",
+    "page-0023.png",
+    "page-0033.png",
+    "page-0034.png"
+  ],
+  "total_pdf_pages": 34,
+  "knowledge_units": [
+    "建筑与室内/786_Aspects of the architectural history of Kirkwall Cathedral/knowledge_units/ku00_page-0001.md",
+    "建筑与室内/786_Aspects of the architectural history of Kirkwall Cathedral/knowledge_units/ku01_page-0002.md",
+    "建筑与室内/786_Aspects of the architectural history of Kirkwall Cathedral/knowledge_units/ku02_page-0012.md",
+    "建筑与室内/786_Aspects of the architectural history of Kirkwall Cathedral/knowledge_units/ku03_page-0023.md",
+    "建筑与室内/786_Aspects of the architectural history of Kirkwall Cathedral/knowledge_units/ku04_page-0033.md",
+    "建筑与室内/786_Aspects of the architectural history of Kirkwall Cathedral/knowledge_units/ku05_page-0034.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 786,
+      "to_id": 783,
+      "type": "互补对立",
+      "basis": "与主类「建筑与室内」的库内有效 ID 783 构成同主题互补关系（依题名主题归类，非悬空引用）。"
+    }
+  ],
+  "relation_count": 1,
+  "secondary_category": "未提供"
+}

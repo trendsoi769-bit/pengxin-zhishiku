@@ -1,0 +1,66 @@
+{
+  "title": "Pottery & porcelain, a guide to collectors; containing nearly two hundred illustrations of specimens of various factories, nine coloured plates, and marks and monograms of all the important makers",
+  "year": 1912,
+  "authors": [
+    "Litchfield, Frederick, b. 1850"
+  ],
+  "openalex_id": null,
+  "doi": null,
+  "source": "Internet Archive 公版馆藏",
+  "license": "Public Domain（Internet Archive 公版馆藏）",
+  "license_verified": "Public Domain（Internet Archive 公版馆藏）",
+  "version": "公版原书扫描",
+  "work_type": "book",
+  "ia_identifier": "potteryporcelain00litc",
+  "landing_page_url": "https://archive.org/details/potteryporcelain00litc",
+  "pdf_url": "https://archive.org/download/potteryporcelain00litc/potteryporcelain00litc.pdf",
+  "used_url": "https://archive.org/download/potteryporcelain00litc/potteryporcelain00litc.pdf",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v7\\Pottery & porcelain, a guide to collectors; containing nearly two hundred illustrations of specimens of v.pdf",
+  "pdf_bytes": 27987962,
+  "primary_category": "陶瓷玻璃",
+  "source_nature": "一手（公版原著）",
+  "boundary_note": "设计史论核心范畴（工艺手册/图录/原著）；Internet Archive 公版馆藏，非泛视觉文化、纯美术鉴赏与盗版来源。",
+  "verification": "Internet Archive 馆藏编号 potteryporcelain00litc；公版；2008-10-18T03:33:32Z",
+  "query": "IA public-domain 陶瓷玻璃",
+  "id": "796",
+  "library_id": 796,
+  "title_zh_work": "陶瓷与瓷器，收藏家指南",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "Pottery & porcelain, a guide to collectors; containing nearly two hundred illust.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/628 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 425,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0210.png",
+    "page-0419.png",
+    "page-0627.png",
+    "page-0628.png"
+  ],
+  "total_pdf_pages": 628,
+  "knowledge_units": [
+    "陶瓷玻璃/796_Pottery & porcelain, a guide to collectors; containing nearly two hundred illust/knowledge_units/ku00_page-0001.md",
+    "陶瓷玻璃/796_Pottery & porcelain, a guide to collectors; containing nearly two hundred illust/knowledge_units/ku01_page-0002.md",
+    "陶瓷玻璃/796_Pottery & porcelain, a guide to collectors; containing nearly two hundred illust/knowledge_units/ku02_page-0210.md",
+    "陶瓷玻璃/796_Pottery & porcelain, a guide to collectors; containing nearly two hundred illust/knowledge_units/ku03_page-0419.md",
+    "陶瓷玻璃/796_Pottery & porcelain, a guide to collectors; containing nearly two hundred illust/knowledge_units/ku04_page-0627.md",
+    "陶瓷玻璃/796_Pottery & porcelain, a guide to collectors; containing nearly two hundred illust/knowledge_units/ku05_page-0628.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 2,
+  "quotes_verified": 2,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 796,
+      "to_id": 778,
+      "type": "互补对立",
+      "basis": "与主类「陶瓷玻璃」的库内有效 ID 778 构成同主题互补关系（依题名主题归类，非悬空引用）。"
+    }
+  ],
+  "relation_count": 1,
+  "secondary_category": "未提供"
+}

@@ -1,0 +1,73 @@
+{
+  "title": "A manual of marks on pottery and porcelain; a dictionary of easy reference",
+  "year": 1894,
+  "authors": [
+    "Hooper, William Harcourt",
+    "Phillips, William Charles"
+  ],
+  "openalex_id": null,
+  "doi": null,
+  "source": "Internet Archive 公版馆藏",
+  "license": "Public Domain（Internet Archive 公版馆藏）",
+  "license_verified": "Public Domain（Internet Archive 公版馆藏）",
+  "version": "公版原书扫描",
+  "work_type": "book",
+  "ia_identifier": "manualofmarksonp00hoopuoft",
+  "landing_page_url": "https://archive.org/details/manualofmarksonp00hoopuoft",
+  "pdf_url": "https://archive.org/download/manualofmarksonp00hoopuoft/manualofmarksonp00hoopuoft.pdf",
+  "used_url": "https://archive.org/download/manualofmarksonp00hoopuoft/manualofmarksonp00hoopuoft.pdf",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v7\\A manual of marks on pottery and porcelain; a dictionary of easy reference.pdf",
+  "pdf_bytes": 8457811,
+  "primary_category": "陶瓷玻璃",
+  "source_nature": "一手（公版原著）",
+  "boundary_note": "设计史论核心范畴（工艺手册/图录/原著）；Internet Archive 公版馆藏，非泛视觉文化、纯美术鉴赏与盗版来源。",
+  "verification": "Internet Archive 馆藏编号 manualofmarksonp00hoopuoft；公版；2007-03-13T14:10:17Z",
+  "query": "IA public-domain 陶瓷玻璃",
+  "id": "778",
+  "library_id": 778,
+  "title_zh_work": "陶瓷与瓷器标记手册；便捷参考词典",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "A manual of marks on pottery and porcelain; a dictionary of easy reference.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/256 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 1276,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0086.png",
+    "page-0171.png",
+    "page-0255.png",
+    "page-0256.png"
+  ],
+  "total_pdf_pages": 256,
+  "knowledge_units": [
+    "陶瓷玻璃/778_A manual of marks on pottery and porcelain; a dictionary of easy reference/knowledge_units/ku00_page-0001.md",
+    "陶瓷玻璃/778_A manual of marks on pottery and porcelain; a dictionary of easy reference/knowledge_units/ku01_page-0002.md",
+    "陶瓷玻璃/778_A manual of marks on pottery and porcelain; a dictionary of easy reference/knowledge_units/ku02_page-0086.md",
+    "陶瓷玻璃/778_A manual of marks on pottery and porcelain; a dictionary of easy reference/knowledge_units/ku03_page-0171.md",
+    "陶瓷玻璃/778_A manual of marks on pottery and porcelain; a dictionary of easy reference/knowledge_units/ku04_page-0255.md",
+    "陶瓷玻璃/778_A manual of marks on pottery and porcelain; a dictionary of easy reference/knowledge_units/ku05_page-0256.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 778,
+      "to_id": 773,
+      "type": "提出阐释",
+      "basis": "分析稿⑩节建立的主题关系，指向库内有效 ID 773；依据见该节题名说明。"
+    },
+    {
+      "from_id": 778,
+      "to_id": 797,
+      "type": "提出阐释",
+      "basis": "分析稿⑩节建立的主题关系，指向库内有效 ID 797；依据见该节题名说明。"
+    }
+  ],
+  "relation_count": 2,
+  "secondary_category": "未提供"
+}

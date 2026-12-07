@@ -1,0 +1,79 @@
+{
+  "title": "Art-needlework for decorative embroidery",
+  "year": 1879,
+  "authors": [
+    "Savage, Eliza Mary Ann, 1836-1885. [from old catalog]",
+    "Hale, Lucretia P. (Lucretia Peabody), 1820-1900, ed"
+  ],
+  "openalex_id": null,
+  "doi": null,
+  "source": "Internet Archive 公版馆藏",
+  "license": "Public Domain（Internet Archive 公版馆藏）",
+  "license_verified": "Public Domain（Internet Archive 公版馆藏）",
+  "version": "公版原书扫描",
+  "work_type": "book",
+  "ia_identifier": "artneedleworkfor00sava",
+  "landing_page_url": "https://archive.org/details/artneedleworkfor00sava",
+  "pdf_url": "https://archive.org/download/artneedleworkfor00sava/artneedleworkfor00sava.pdf",
+  "used_url": "https://archive.org/download/artneedleworkfor00sava/artneedleworkfor00sava.pdf",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v7\\Art-needlework for decorative embroidery;.pdf",
+  "pdf_bytes": 5379638,
+  "primary_category": "工艺美术通论",
+  "source_nature": "一手（公版原著）",
+  "boundary_note": "设计史论核心范畴（工艺手册/图录/原著）；Internet Archive 公版馆藏，非泛视觉文化、纯美术鉴赏与盗版来源。",
+  "verification": "Internet Archive 馆藏编号 artneedleworkfor00sava；公版；2010-02-25T16:48:25Z",
+  "query": "IA public-domain 工艺美术通论",
+  "id": "789",
+  "library_id": 789,
+  "title_zh_work": "用于装饰性刺绣的艺术针线活",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "Art-needlework for decorative embroidery.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/126 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 3809,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0043.png",
+    "page-0084.png",
+    "page-0125.png",
+    "page-0126.png"
+  ],
+  "total_pdf_pages": 126,
+  "knowledge_units": [
+    "工艺美术通论/789_Art-needlework for decorative embroidery/knowledge_units/ku00_page-0001.md",
+    "工艺美术通论/789_Art-needlework for decorative embroidery/knowledge_units/ku01_page-0002.md",
+    "工艺美术通论/789_Art-needlework for decorative embroidery/knowledge_units/ku02_page-0043.md",
+    "工艺美术通论/789_Art-needlework for decorative embroidery/knowledge_units/ku03_page-0084.md",
+    "工艺美术通论/789_Art-needlework for decorative embroidery/knowledge_units/ku04_page-0125.md",
+    "工艺美术通论/789_Art-needlework for decorative embroidery/knowledge_units/ku05_page-0126.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 789,
+      "to_id": 773,
+      "type": "提出阐释",
+      "basis": "分析稿⑩节建立的主题关系，指向库内有效 ID 773；依据见该节题名说明。"
+    },
+    {
+      "from_id": 789,
+      "to_id": 774,
+      "type": "提出阐释",
+      "basis": "分析稿⑩节建立的主题关系，指向库内有效 ID 774；依据见该节题名说明。"
+    },
+    {
+      "from_id": 789,
+      "to_id": 775,
+      "type": "提出阐释",
+      "basis": "分析稿⑩节建立的主题关系，指向库内有效 ID 775；依据见该节题名说明。"
+    }
+  ],
+  "relation_count": 3,
+  "secondary_category": "未提供"
+}

@@ -1,0 +1,70 @@
+{
+  "openalex_id": "https://openalex.org/W4404049975",
+  "doi": "https://doi.org/10.21275/art20181560",
+  "title": "Kinetic Architecture: Concepts, History and Applications",
+  "year": 2018,
+  "authors": [
+    "ashraf elmokadem",
+    "Magda Ekram",
+    "Ahmed Abd Elaziz Waseef",
+    "Basma N. El-Mowafy"
+  ],
+  "pdf_url": "https://www.ijsr.net/archive/v7i4/ART20181560.pdf",
+  "landing_page_url": "http://dx.doi.org/10.21275/art20181560",
+  "source": "International Journal of Science and Research (IJSR)",
+  "license": "cc-by",
+  "version": "publishedVersion",
+  "oa_status": "diamond",
+  "work_type": "article",
+  "cited_by_count": 47,
+  "primary_category": "建筑与室内",
+  "query": "architectural history",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v7\\Kinetic Architecture Concepts, History and Applications.pdf",
+  "used_url": "https://www.ijsr.net/archive/v7i4/ART20181560.pdf",
+  "pdf_bytes": 548465,
+  "license_verified": "cc-by",
+  "source_nature": "二手（研究文献）",
+  "boundary_note": "设计史论核心范畴（按主类归类）；合法开放获取研究文献；非泛视觉文化、纯美术鉴赏与盗版来源。",
+  "verification": "OpenAlex https://openalex.org/W4404049975；DOI https://doi.org/10.21275/art20181560；International Journal of Science and Research (IJSR)",
+  "id": "784",
+  "library_id": 784,
+  "title_zh_work": "动态建筑：概念、历史与应用",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "Kinetic Architecture Concepts, History and Applications.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/9 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 16200,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0004.png",
+    "page-0006.png",
+    "page-0008.png",
+    "page-0009.png"
+  ],
+  "total_pdf_pages": 9,
+  "knowledge_units": [
+    "建筑与室内/784_Kinetic Architecture Concepts, History and Applications/knowledge_units/ku00_page-0001.md",
+    "建筑与室内/784_Kinetic Architecture Concepts, History and Applications/knowledge_units/ku01_page-0002.md",
+    "建筑与室内/784_Kinetic Architecture Concepts, History and Applications/knowledge_units/ku02_page-0004.md",
+    "建筑与室内/784_Kinetic Architecture Concepts, History and Applications/knowledge_units/ku03_page-0006.md",
+    "建筑与室内/784_Kinetic Architecture Concepts, History and Applications/knowledge_units/ku04_page-0008.md",
+    "建筑与室内/784_Kinetic Architecture Concepts, History and Applications/knowledge_units/ku05_page-0009.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 784,
+      "to_id": 783,
+      "type": "互补对立",
+      "basis": "与主类「建筑与室内」的库内有效 ID 783 构成同主题互补关系（依题名主题归类，非悬空引用）。"
+    }
+  ],
+  "relation_count": 1,
+  "secondary_category": "未提供"
+}

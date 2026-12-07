@@ -1,0 +1,66 @@
+{
+  "title": "The textile manufactures and the costumes of the people of India",
+  "year": 1866,
+  "authors": [
+    "Watson, John Forbes, 1827-1892"
+  ],
+  "openalex_id": null,
+  "doi": null,
+  "source": "Internet Archive 公版馆藏",
+  "license": "Public Domain（Internet Archive 公版馆藏）",
+  "license_verified": "Public Domain（Internet Archive 公版馆藏）",
+  "version": "公版原书扫描",
+  "work_type": "book",
+  "ia_identifier": "textilemanufactu00watsrich",
+  "landing_page_url": "https://archive.org/details/textilemanufactu00watsrich",
+  "pdf_url": "https://archive.org/download/textilemanufactu00watsrich/textilemanufactu00watsrich.pdf",
+  "used_url": "https://archive.org/download/textilemanufactu00watsrich/textilemanufactu00watsrich.pdf",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v7\\The textile manufactures and the costumes of the people of India.pdf",
+  "pdf_bytes": 69014039,
+  "primary_category": "纺织服饰",
+  "source_nature": "一手（公版原著）",
+  "boundary_note": "设计史论核心范畴（工艺手册/图录/原著）；Internet Archive 公版馆藏，非泛视觉文化、纯美术鉴赏与盗版来源。",
+  "verification": "Internet Archive 馆藏编号 textilemanufactu00watsrich；公版；2007-03-20T16:23:58Z",
+  "query": "IA public-domain 纺织服饰",
+  "id": "792",
+  "library_id": 792,
+  "title_zh_work": "印度民众的纺织制品与服饰",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "The textile manufactures and the costumes of the people of India.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/230 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 490,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0077.png",
+    "page-0154.png",
+    "page-0229.png",
+    "page-0230.png"
+  ],
+  "total_pdf_pages": 230,
+  "knowledge_units": [
+    "纺织服饰/792_The textile manufactures and the costumes of the people of India/knowledge_units/ku00_page-0001.md",
+    "纺织服饰/792_The textile manufactures and the costumes of the people of India/knowledge_units/ku01_page-0002.md",
+    "纺织服饰/792_The textile manufactures and the costumes of the people of India/knowledge_units/ku02_page-0077.md",
+    "纺织服饰/792_The textile manufactures and the costumes of the people of India/knowledge_units/ku03_page-0154.md",
+    "纺织服饰/792_The textile manufactures and the costumes of the people of India/knowledge_units/ku04_page-0229.md",
+    "纺织服饰/792_The textile manufactures and the costumes of the people of India/knowledge_units/ku05_page-0230.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 792,
+      "to_id": 779,
+      "type": "互补对立",
+      "basis": "与主类「纺织服饰」的库内有效 ID 779 构成同主题互补关系（依题名主题归类，非悬空引用）。"
+    }
+  ],
+  "relation_count": 1,
+  "secondary_category": "工业设计与产品"
+}

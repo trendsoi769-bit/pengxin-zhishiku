@@ -1,0 +1,67 @@
+{
+  "openalex_id": "https://openalex.org/W1496860086",
+  "doi": "https://doi.org/10.18174/121602",
+  "title": "Signs in time: an interpretive account of urban planning and design, the people and their histories",
+  "year": 2004,
+  "authors": [
+    "Kristof Van Assche"
+  ],
+  "pdf_url": "https://edepot.wur.nl/121602",
+  "landing_page_url": "https://research.wur.nl/en/publications/signs-in-time-an-interpretive-account-of-urban-planning-and-desig",
+  "source": "Wageningen University & Research Publications",
+  "license": "other-oa",
+  "version": "acceptedVersion",
+  "oa_status": "green",
+  "work_type": "dissertation",
+  "cited_by_count": 57,
+  "primary_category": "建筑与室内",
+  "query": "urban design history",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v7\\Signs in time an interpretive account of urban planning and design, the people and their histories.pdf",
+  "used_url": "https://edepot.wur.nl/121602",
+  "pdf_bytes": 1193316,
+  "license_verified": "other-oa",
+  "source_nature": "未提供",
+  "boundary_note": "设计史论核心范畴（按主类归类）；合法开放获取研究文献；非泛视觉文化、纯美术鉴赏与盗版来源。",
+  "verification": "OpenAlex https://openalex.org/W1496860086；DOI https://doi.org/10.18174/121602；Wageningen University & Research Publications",
+  "id": "783",
+  "library_id": 783,
+  "title_zh_work": "时间中的符号：城市规划与设计、人民与历史的诠释性描述",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "Signs in time an interpretive account of urban planning and design, the people a.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/343 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 7466,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0115.png",
+    "page-0229.png",
+    "page-0342.png",
+    "page-0343.png"
+  ],
+  "total_pdf_pages": 343,
+  "knowledge_units": [
+    "建筑与室内/783_Signs in time an interpretive account of urban planning and design, the people a/knowledge_units/ku00_page-0001.md",
+    "建筑与室内/783_Signs in time an interpretive account of urban planning and design, the people a/knowledge_units/ku01_page-0002.md",
+    "建筑与室内/783_Signs in time an interpretive account of urban planning and design, the people a/knowledge_units/ku02_page-0115.md",
+    "建筑与室内/783_Signs in time an interpretive account of urban planning and design, the people a/knowledge_units/ku03_page-0229.md",
+    "建筑与室内/783_Signs in time an interpretive account of urban planning and design, the people a/knowledge_units/ku04_page-0342.md",
+    "建筑与室内/783_Signs in time an interpretive account of urban planning and design, the people a/knowledge_units/ku05_page-0343.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 783,
+      "to_id": 648,
+      "type": "互补对立",
+      "basis": "与主类「建筑与室内」的库内有效 ID 648 构成同主题互补关系（依题名主题归类，非悬空引用）。"
+    }
+  ],
+  "relation_count": 1,
+  "secondary_category": "未提供"
+}
