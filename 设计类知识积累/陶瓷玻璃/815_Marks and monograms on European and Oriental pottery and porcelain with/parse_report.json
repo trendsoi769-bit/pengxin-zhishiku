@@ -1,0 +1,66 @@
+{
+  "title": "Marks and monograms on European and Oriental pottery and porcelain with historical notices of each manufactory : Preceded by an introductory essay on the vasa fictilia of the Greek, Romane-British, and mediaeval eras",
+  "year": 1891,
+  "authors": [
+    "Chaffers, William, 1811-1892"
+  ],
+  "openalex_id": null,
+  "doi": null,
+  "source": "Internet Archive 公版馆藏",
+  "license": "Public Domain（Internet Archive 公版馆藏）",
+  "license_verified": "Public Domain（Internet Archive 公版馆藏）",
+  "version": "公版原书扫描",
+  "work_type": "book",
+  "ia_identifier": "marksmonogramson00chaf",
+  "landing_page_url": "https://archive.org/details/marksmonogramson00chaf",
+  "pdf_url": "https://archive.org/download/marksmonogramson00chaf/marksmonogramson00chaf.pdf",
+  "used_url": "https://archive.org/download/marksmonogramson00chaf/marksmonogramson00chaf.pdf",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v8\\Marks and monograms on European and Oriental pottery and porcelain with historical notices of each manufactory Preceded.pdf",
+  "pdf_bytes": 62274623,
+  "primary_category": "陶瓷玻璃",
+  "source_nature": "一手（公版原著）",
+  "boundary_note": "设计史论核心范畴（陶瓷工艺史/ mark 与图录/原料与产业史）；Internet Archive 公版馆藏，非泛视觉文化、纯美术鉴赏与盗版来源。",
+  "verification": "Internet Archive 馆藏编号 marksmonogramson00chaf；公版；2009-08-17T13:42:51Z",
+  "query": "IA public-domain 陶瓷玻璃",
+  "id": "815",
+  "library_id": 815,
+  "title_zh_work": "欧洲与东方陶瓷瓷器上的标记与单子：附每家制造厂的历史说明及希腊、罗马-不列颠和中世纪陶器的导论",
+  "author_lifespan": "1811—1892",
+  "renamed_pdf": "Marks and monograms on European and Oriental pottery and porcelain with.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/944 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 3416,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0315.png",
+    "page-0630.png",
+    "page-0943.png",
+    "page-0944.png"
+  ],
+  "total_pdf_pages": 944,
+  "knowledge_units": [
+    "陶瓷玻璃/815_Marks and monograms on European and Oriental pottery and porcelain with/knowledge_units/ku00_page-0001.md",
+    "陶瓷玻璃/815_Marks and monograms on European and Oriental pottery and porcelain with/knowledge_units/ku01_page-0002.md",
+    "陶瓷玻璃/815_Marks and monograms on European and Oriental pottery and porcelain with/knowledge_units/ku02_page-0315.md",
+    "陶瓷玻璃/815_Marks and monograms on European and Oriental pottery and porcelain with/knowledge_units/ku03_page-0630.md",
+    "陶瓷玻璃/815_Marks and monograms on European and Oriental pottery and porcelain with/knowledge_units/ku04_page-0943.md",
+    "陶瓷玻璃/815_Marks and monograms on European and Oriental pottery and porcelain with/knowledge_units/ku05_page-0944.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 815,
+      "to_id": 812,
+      "type": "互补对立",
+      "basis": "与主类「陶瓷玻璃」的库内有效 ID 812 构成同主题互补关系（依题名主题归类，非悬空引用）。"
+    }
+  ],
+  "relation_count": 1,
+  "secondary_category": "未提供"
+}

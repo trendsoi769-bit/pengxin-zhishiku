@@ -1,0 +1,66 @@
+{
+  "title": "The draper's dictionary : a manual of textile fabrics : their history and applications",
+  "year": 1882,
+  "authors": [
+    "Beck, S. William"
+  ],
+  "openalex_id": null,
+  "doi": null,
+  "source": "Internet Archive 公版馆藏",
+  "license": "Public Domain（Internet Archive 公版馆藏）",
+  "license_verified": "Public Domain（Internet Archive 公版馆藏）",
+  "version": "公版原书扫描",
+  "work_type": "book",
+  "ia_identifier": "drapersdictionar00beck",
+  "landing_page_url": "https://archive.org/details/drapersdictionar00beck",
+  "pdf_url": "https://archive.org/download/drapersdictionar00beck/drapersdictionar00beck.pdf",
+  "used_url": "https://archive.org/download/drapersdictionar00beck/drapersdictionar00beck.pdf",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v8\\The draper's dictionary a manual of textile fabrics their history and applications.pdf",
+  "pdf_bytes": 27650809,
+  "primary_category": "纺织服饰",
+  "source_nature": "一手（公版原著）",
+  "boundary_note": "设计史论核心范畴（纺织设计/织物史/服饰史图录）；Internet Archive 公版馆藏，非泛视觉文化、纯美术鉴赏与盗版来源。",
+  "verification": "Internet Archive 馆藏编号 drapersdictionar00beck；公版；2012-11-03T14:30:35Z",
+  "query": "IA public-domain 纺织服饰",
+  "id": "818",
+  "library_id": 818,
+  "title_zh_work": "织布商词典：织物手册：历史与应用",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "The draper's dictionary a manual of textile fabrics their history and ap.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/392 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 6712,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0131.png",
+    "page-0262.png",
+    "page-0391.png",
+    "page-0392.png"
+  ],
+  "total_pdf_pages": 392,
+  "knowledge_units": [
+    "纺织服饰/818_The draper's dictionary a manual of textile fabrics their history and ap/knowledge_units/ku00_page-0001.md",
+    "纺织服饰/818_The draper's dictionary a manual of textile fabrics their history and ap/knowledge_units/ku01_page-0002.md",
+    "纺织服饰/818_The draper's dictionary a manual of textile fabrics their history and ap/knowledge_units/ku02_page-0131.md",
+    "纺织服饰/818_The draper's dictionary a manual of textile fabrics their history and ap/knowledge_units/ku03_page-0262.md",
+    "纺织服饰/818_The draper's dictionary a manual of textile fabrics their history and ap/knowledge_units/ku04_page-0391.md",
+    "纺织服饰/818_The draper's dictionary a manual of textile fabrics their history and ap/knowledge_units/ku05_page-0392.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 818,
+      "to_id": 817,
+      "type": "互补对立",
+      "basis": "与主类「纺织服饰」的库内有效 ID 817 构成同主题互补关系（依题名主题归类，非悬空引用）。"
+    }
+  ],
+  "relation_count": 1,
+  "secondary_category": "未提供"
+}

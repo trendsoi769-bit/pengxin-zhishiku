@@ -1,0 +1,59 @@
+{
+  "openalex_id": "https://openalex.org/W2018676920",
+  "doi": "https://doi.org/10.2307/1920312",
+  "title": "A History of Printing in Colonial Maryland, 1686-1776",
+  "year": 1922,
+  "authors": [
+    "Lawrence C. Wroth"
+  ],
+  "pdf_url": "https://archive.org/download/jstor-1920312/1920312.pdf",
+  "landing_page_url": "https://archive.org/download/jstor-1920312/1920312.pdf",
+  "source": "Internet Archive (Internet Archive)",
+  "license": "public-domain",
+  "version": "publishedVersion",
+  "oa_status": "green",
+  "work_type": "article",
+  "cited_by_count": 12,
+  "primary_category": "印刷与书籍",
+  "query": "本地已核验 OpenAlex OA 池（2026-12-07 批次未使用）",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v8\\A History of Printing in Colonial Maryland, 1686-1776.pdf",
+  "used_url": "https://archive.org/download/jstor-1920312/1920312.pdf",
+  "pdf_bytes": 125904,
+  "license_verified": "public-domain",
+  "source_nature": "一手（公版原著）",
+  "boundary_note": "设计史论核心范畴（印刷技术史/书籍史/装帧与出版史）；来源为 OpenAlex 检出的开放获取或公版馆藏，剔除泛视觉文化、纯美术鉴赏与宗教文本史。",
+  "verification": "OpenAlex ID https://openalex.org/W2018676920；DOI https://doi.org/10.2307/1920312；OA 状态 green；许可 public-domain",
+  "id": "798",
+  "library_id": 798,
+  "title_zh_work": "马里兰殖民地印刷史（1686-1776）",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "A History of Printing in Colonial Maryland, 1686-1776.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 2/2 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 3383,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png"
+  ],
+  "total_pdf_pages": 2,
+  "knowledge_units": [
+    "印刷与书籍/798_A History of Printing in Colonial Maryland, 1686-1776/knowledge_units/ku00_page-0001.md",
+    "印刷与书籍/798_A History of Printing in Colonial Maryland, 1686-1776/knowledge_units/ku01_page-0002.md"
+  ],
+  "knowledge_unit_count": 2,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 798,
+      "to_id": 773,
+      "type": "互补对立",
+      "basis": "与主类「印刷与书籍」的库内有效 ID 773 构成同主题互补关系（依题名主题归类，非悬空引用）。"
+    }
+  ],
+  "relation_count": 1,
+  "secondary_category": "未提供"
+}

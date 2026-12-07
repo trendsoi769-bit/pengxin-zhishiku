@@ -1,0 +1,78 @@
+{
+  "title": "Le costume historique. Cinq cents planches, trois cents en couleurs, or et argent, deux cents en camaieu. Types principaux du vêtement et de la parure, rapprochés de ceux de l'intérieur de l'habitation dans tous les temps et chez tous les peuples, avec de nombreux détails sur le mobilier, les armes, les objets usuels, les moyens de transport, etc",
+  "year": 1888,
+  "authors": [
+    "Racinet, A. (Auguste), 1825-1893"
+  ],
+  "openalex_id": null,
+  "doi": null,
+  "source": "Internet Archive 公版馆藏",
+  "license": "Public Domain（Internet Archive 公版馆藏）",
+  "license_verified": "Public Domain（Internet Archive 公版馆藏）",
+  "version": "公版原书扫描",
+  "work_type": "book",
+  "ia_identifier": "lecostumehistori01raci",
+  "landing_page_url": "https://archive.org/details/lecostumehistori01raci",
+  "pdf_url": "https://archive.org/download/lecostumehistori01raci/lecostumehistori01raci.pdf",
+  "used_url": "https://archive.org/download/lecostumehistori01raci/lecostumehistori01raci.pdf",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v8\\Le costume historique. Cinq cents planches, trois cents en couleurs, or et argent, deux cents en camaieu. Types principa.pdf",
+  "pdf_bytes": 34512623,
+  "primary_category": "纺织服饰",
+  "source_nature": "一手（公版原著）",
+  "boundary_note": "设计史论核心范畴（纺织设计/织物史/服饰史图录）；Internet Archive 公版馆藏，非泛视觉文化、纯美术鉴赏与盗版来源。",
+  "verification": "Internet Archive 馆藏编号 lecostumehistori01raci；公版；2010-11-19T14:32:53Z",
+  "query": "IA public-domain 纺织服饰",
+  "id": "819",
+  "library_id": 819,
+  "title_zh_work": "历史服饰",
+  "author_lifespan": "1825—1893",
+  "renamed_pdf": "Le costume historique. Cinq cents planches, trois cents en couleurs, or.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/578 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 460,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0193.png",
+    "page-0386.png",
+    "page-0577.png",
+    "page-0578.png"
+  ],
+  "total_pdf_pages": 578,
+  "knowledge_units": [
+    "纺织服饰/819_Le costume historique. Cinq cents planches, trois cents en couleurs, or/knowledge_units/ku00_page-0001.md",
+    "纺织服饰/819_Le costume historique. Cinq cents planches, trois cents en couleurs, or/knowledge_units/ku01_page-0002.md",
+    "纺织服饰/819_Le costume historique. Cinq cents planches, trois cents en couleurs, or/knowledge_units/ku02_page-0193.md",
+    "纺织服饰/819_Le costume historique. Cinq cents planches, trois cents en couleurs, or/knowledge_units/ku03_page-0386.md",
+    "纺织服饰/819_Le costume historique. Cinq cents planches, trois cents en couleurs, or/knowledge_units/ku04_page-0577.md",
+    "纺织服饰/819_Le costume historique. Cinq cents planches, trois cents en couleurs, or/knowledge_units/ku05_page-0578.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 819,
+      "to_id": 820,
+      "type": "提出阐释",
+      "basis": "分析稿⑩节建立的主题关系，指向库内有效 ID 820；依据见该节题名说明。"
+    },
+    {
+      "from_id": 819,
+      "to_id": 431,
+      "type": "提出阐释",
+      "basis": "分析稿⑩节建立的主题关系，指向库内有效 ID 431；依据见该节题名说明。"
+    },
+    {
+      "from_id": 819,
+      "to_id": 810,
+      "type": "提出阐释",
+      "basis": "分析稿⑩节建立的主题关系，指向库内有效 ID 810；依据见该节题名说明。"
+    }
+  ],
+  "relation_count": 3,
+  "secondary_category": "未提供"
+}

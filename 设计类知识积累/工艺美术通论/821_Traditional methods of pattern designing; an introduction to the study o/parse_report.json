@@ -1,0 +1,66 @@
+{
+  "title": "Traditional methods of pattern designing; an introduction to the study of the decorative art",
+  "year": 1910,
+  "authors": [
+    "Christie, Archibald H"
+  ],
+  "openalex_id": null,
+  "doi": null,
+  "source": "Internet Archive 公版馆藏",
+  "license": "Public Domain（Internet Archive 公版馆藏）",
+  "license_verified": "Public Domain（Internet Archive 公版馆藏）",
+  "version": "公版原书扫描",
+  "work_type": "book",
+  "ia_identifier": "traditionalmetho00chririch",
+  "landing_page_url": "https://archive.org/details/traditionalmetho00chririch",
+  "pdf_url": "https://archive.org/download/traditionalmetho00chririch/traditionalmetho00chririch.pdf",
+  "used_url": "https://archive.org/download/traditionalmetho00chririch/traditionalmetho00chririch.pdf",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v8\\Traditional methods of pattern designing; an introduction to the study of the decorative art.pdf",
+  "pdf_bytes": 30108877,
+  "primary_category": "工艺美术通论",
+  "source_nature": "一手（公版原著）",
+  "boundary_note": "设计史论核心范畴（装饰艺术、纹样与图案设计通论）；Internet Archive 公版馆藏，非泛视觉文化、纯美术鉴赏与盗版来源。",
+  "verification": "Internet Archive 馆藏编号 traditionalmetho00chririch；公版；2007-07-20T20:58:32Z",
+  "query": "IA public-domain 工艺美术通论",
+  "id": "821",
+  "library_id": 821,
+  "title_zh_work": "传统图案设计方法；装饰艺术导论",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "Traditional methods of pattern designing; an introduction to the study o.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/368 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 1635,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0123.png",
+    "page-0246.png",
+    "page-0367.png",
+    "page-0368.png"
+  ],
+  "total_pdf_pages": 368,
+  "knowledge_units": [
+    "工艺美术通论/821_Traditional methods of pattern designing; an introduction to the study o/knowledge_units/ku00_page-0001.md",
+    "工艺美术通论/821_Traditional methods of pattern designing; an introduction to the study o/knowledge_units/ku01_page-0002.md",
+    "工艺美术通论/821_Traditional methods of pattern designing; an introduction to the study o/knowledge_units/ku02_page-0123.md",
+    "工艺美术通论/821_Traditional methods of pattern designing; an introduction to the study o/knowledge_units/ku03_page-0246.md",
+    "工艺美术通论/821_Traditional methods of pattern designing; an introduction to the study o/knowledge_units/ku04_page-0367.md",
+    "工艺美术通论/821_Traditional methods of pattern designing; an introduction to the study o/knowledge_units/ku05_page-0368.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 821,
+      "to_id": 820,
+      "type": "互补对立",
+      "basis": "与主类「工艺美术通论」的库内有效 ID 820 构成同主题互补关系（依题名主题归类，非悬空引用）。"
+    }
+  ],
+  "relation_count": 1,
+  "secondary_category": "设计史论方法"
+}

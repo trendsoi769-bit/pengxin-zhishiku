@@ -1,0 +1,67 @@
+{
+  "openalex_id": "https://openalex.org/W2891522791",
+  "doi": "https://doi.org/10.1017/arh.2018.8",
+  "title": "Dance Halls: Towards an Architectural and Spatial History,c. 1918–65",
+  "year": 2018,
+  "authors": [
+    "James Nott"
+  ],
+  "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/B7585648A64F14572B2AE6BF11775F6F/S0066622X18000084a.pdf/div-class-title-dance-halls-towards-an-architectural-and-spatial-history-span-class-italic-c-span-1918-65-div.pdf",
+  "landing_page_url": "https://doi.org/10.1017/arh.2018.8",
+  "source": "Architectural History",
+  "license": "public-domain",
+  "version": "publishedVersion",
+  "oa_status": "hybrid",
+  "work_type": "article",
+  "cited_by_count": 8,
+  "primary_category": "建筑与室内",
+  "query": "本地已核验 OpenAlex OA 池（2026-12-07 批次未使用）",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v8\\Dance Halls Towards an Architectural and Spatial History,c. 1918–65.pdf",
+  "used_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/B7585648A64F14572B2AE6BF11775F6F/S0066622X18000084a.pdf/div-class-title-dance-halls-towards-an-architectural-and-spatial-history-span-class-italic-c-span-1918-65-div.pdf",
+  "pdf_bytes": 2285605,
+  "license_verified": "public-domain",
+  "source_nature": "二手（研究文献）",
+  "boundary_note": "设计史论核心范畴（建筑史/空间史/景观与室内脉络）；来源为 OpenAlex 检出的开放获取文献，剔除信息架构、生物/计算架构与纯工程材料指标。",
+  "verification": "OpenAlex ID https://openalex.org/W2891522791；DOI https://doi.org/10.1017/arh.2018.8；OA 状态 hybrid；许可 public-domain",
+  "id": "802",
+  "library_id": 802,
+  "title_zh_work": "舞厅：迈向建筑与空间史，约1918–1965",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "Dance Halls Towards an Architectural and Spatial History,c. 1918–65.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/29 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 16382,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0010.png",
+    "page-0020.png",
+    "page-0028.png",
+    "page-0029.png"
+  ],
+  "total_pdf_pages": 29,
+  "knowledge_units": [
+    "建筑与室内/802_Dance Halls Towards an Architectural and Spatial History,c. 1918–65/knowledge_units/ku00_page-0001.md",
+    "建筑与室内/802_Dance Halls Towards an Architectural and Spatial History,c. 1918–65/knowledge_units/ku01_page-0002.md",
+    "建筑与室内/802_Dance Halls Towards an Architectural and Spatial History,c. 1918–65/knowledge_units/ku02_page-0010.md",
+    "建筑与室内/802_Dance Halls Towards an Architectural and Spatial History,c. 1918–65/knowledge_units/ku03_page-0020.md",
+    "建筑与室内/802_Dance Halls Towards an Architectural and Spatial History,c. 1918–65/knowledge_units/ku04_page-0028.md",
+    "建筑与室内/802_Dance Halls Towards an Architectural and Spatial History,c. 1918–65/knowledge_units/ku05_page-0029.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 802,
+      "to_id": 773,
+      "type": "互补对立",
+      "basis": "与主类「建筑与室内」的库内有效 ID 773 构成同主题互补关系（依题名主题归类，非悬空引用）。"
+    }
+  ],
+  "relation_count": 1,
+  "secondary_category": "未提供"
+}

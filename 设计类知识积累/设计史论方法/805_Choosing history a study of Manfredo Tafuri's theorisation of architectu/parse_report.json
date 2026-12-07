@@ -1,0 +1,67 @@
+{
+  "openalex_id": "https://openalex.org/W112917804",
+  "doi": null,
+  "title": "Choosing history: a study of Manfredo Tafuri's theorisation of architectural history and architectural history research",
+  "year": 2006,
+  "authors": [
+    "Andrew J. Leach"
+  ],
+  "pdf_url": "https://biblio.ugent.be/publication/472249/file/1877922.pdf",
+  "landing_page_url": "https://biblio.ugent.be/publication/472249",
+  "source": "Ghent University Academic Bibliography (Ghent University)",
+  "license": "other-oa",
+  "version": "publishedVersion",
+  "oa_status": "green",
+  "work_type": "dissertation",
+  "cited_by_count": 19,
+  "primary_category": "设计史论方法",
+  "query": "本地已核验 OpenAlex OA 池（2026-12-07 批次未使用）",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v8\\Choosing history a study of Manfredo Tafuri's theorisation of architectural history and architectural history research.pdf",
+  "used_url": "https://biblio.ugent.be/publication/472249/file/1877922.pdf",
+  "pdf_bytes": 5301278,
+  "license_verified": "other-oa",
+  "source_nature": "二手（研究文献）",
+  "boundary_note": "设计史论核心范畴（建筑史史学、设计史方法论与教学研究）；来源为 OpenAlex 检出的开放获取文献，剔除一般教育技术与纯理论物理/计算伪命中。",
+  "verification": "OpenAlex ID https://openalex.org/W112917804；DOI 未提供；OA 状态 green；许可 other-oa",
+  "id": "805",
+  "library_id": 805,
+  "title_zh_work": "选择历史：曼弗雷多·塔佛里建筑史理论与实践研究",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "Choosing history a study of Manfredo Tafuri's theorisation of architectu.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/383 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 7637,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0128.png",
+    "page-0256.png",
+    "page-0382.png",
+    "page-0383.png"
+  ],
+  "total_pdf_pages": 383,
+  "knowledge_units": [
+    "设计史论方法/805_Choosing history a study of Manfredo Tafuri's theorisation of architectu/knowledge_units/ku00_page-0001.md",
+    "设计史论方法/805_Choosing history a study of Manfredo Tafuri's theorisation of architectu/knowledge_units/ku01_page-0002.md",
+    "设计史论方法/805_Choosing history a study of Manfredo Tafuri's theorisation of architectu/knowledge_units/ku02_page-0128.md",
+    "设计史论方法/805_Choosing history a study of Manfredo Tafuri's theorisation of architectu/knowledge_units/ku03_page-0256.md",
+    "设计史论方法/805_Choosing history a study of Manfredo Tafuri's theorisation of architectu/knowledge_units/ku04_page-0382.md",
+    "设计史论方法/805_Choosing history a study of Manfredo Tafuri's theorisation of architectu/knowledge_units/ku05_page-0383.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 805,
+      "to_id": 773,
+      "type": "互补对立",
+      "basis": "与主类「设计史论方法」的库内有效 ID 773 构成同主题互补关系（依题名主题归类，非悬空引用）。"
+    }
+  ],
+  "relation_count": 1,
+  "secondary_category": "建筑与室内"
+}

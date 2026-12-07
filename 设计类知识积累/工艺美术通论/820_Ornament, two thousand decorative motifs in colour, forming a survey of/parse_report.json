@@ -1,0 +1,78 @@
+{
+  "title": "Ornament, two thousand decorative motifs in colour, forming a survey of the applied art of all ages and all countries",
+  "year": 1924,
+  "authors": [
+    "Bossert, Helmuth Theodor, 1889-1961, ed"
+  ],
+  "openalex_id": null,
+  "doi": null,
+  "source": "Internet Archive 公版馆藏",
+  "license": "Public Domain（Internet Archive 公版馆藏）",
+  "license_verified": "Public Domain（Internet Archive 公版馆藏）",
+  "version": "公版原书扫描",
+  "work_type": "book",
+  "ia_identifier": "ornamenttwothous00bossuoft",
+  "landing_page_url": "https://archive.org/details/ornamenttwothous00bossuoft",
+  "pdf_url": "https://archive.org/download/ornamenttwothous00bossuoft/ornamenttwothous00bossuoft.pdf",
+  "used_url": "https://archive.org/download/ornamenttwothous00bossuoft/ornamenttwothous00bossuoft.pdf",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v8\\Ornament, two thousand decorative motifs in colour, forming a survey of the applied art of all ages and all countries.pdf",
+  "pdf_bytes": 9063257,
+  "primary_category": "工艺美术通论",
+  "source_nature": "一手（公版原著）",
+  "boundary_note": "设计史论核心范畴（装饰艺术、纹样与图案设计通论）；Internet Archive 公版馆藏，非泛视觉文化、纯美术鉴赏与盗版来源。",
+  "verification": "Internet Archive 馆藏编号 ornamenttwothous00bossuoft；公版；2009-07-29T14:27:38Z",
+  "query": "IA public-domain 工艺美术通论",
+  "id": "820",
+  "library_id": 820,
+  "title_zh_work": "装饰：两千种彩色装饰母题，形成对所有时代和所有国家的实用艺术的调查",
+  "author_lifespan": "1889—1961",
+  "renamed_pdf": "Ornament, two thousand decorative motifs in colour, forming a survey of.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/296 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 430,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0099.png",
+    "page-0198.png",
+    "page-0295.png",
+    "page-0296.png"
+  ],
+  "total_pdf_pages": 296,
+  "knowledge_units": [
+    "工艺美术通论/820_Ornament, two thousand decorative motifs in colour, forming a survey of/knowledge_units/ku00_page-0001.md",
+    "工艺美术通论/820_Ornament, two thousand decorative motifs in colour, forming a survey of/knowledge_units/ku01_page-0002.md",
+    "工艺美术通论/820_Ornament, two thousand decorative motifs in colour, forming a survey of/knowledge_units/ku02_page-0099.md",
+    "工艺美术通论/820_Ornament, two thousand decorative motifs in colour, forming a survey of/knowledge_units/ku03_page-0198.md",
+    "工艺美术通论/820_Ornament, two thousand decorative motifs in colour, forming a survey of/knowledge_units/ku04_page-0295.md",
+    "工艺美术通论/820_Ornament, two thousand decorative motifs in colour, forming a survey of/knowledge_units/ku05_page-0296.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 820,
+      "to_id": 798,
+      "type": "提出阐释",
+      "basis": "分析稿⑩节建立的主题关系，指向库内有效 ID 798；依据见该节题名说明。"
+    },
+    {
+      "from_id": 820,
+      "to_id": 822,
+      "type": "提出阐释",
+      "basis": "分析稿⑩节建立的主题关系，指向库内有效 ID 822；依据见该节题名说明。"
+    },
+    {
+      "from_id": 820,
+      "to_id": 802,
+      "type": "提出阐释",
+      "basis": "分析稿⑩节建立的主题关系，指向库内有效 ID 802；依据见该节题名说明。"
+    }
+  ],
+  "relation_count": 3,
+  "secondary_category": "未提供"
+}

@@ -1,0 +1,67 @@
+{
+  "title": "The new metal worker pattern book. A treatise on the principles and practice of pattern cutting as applied to sheet metal work",
+  "year": 1896,
+  "authors": [
+    "Kittredge, George Watson, 1856-",
+    "Kittredge, Anson O"
+  ],
+  "openalex_id": null,
+  "doi": null,
+  "source": "Internet Archive 公版馆藏",
+  "license": "Public Domain（Internet Archive 公版馆藏）",
+  "license_verified": "Public Domain（Internet Archive 公版馆藏）",
+  "version": "公版原书扫描",
+  "work_type": "book",
+  "ia_identifier": "newmetalworkerpa00kittrich",
+  "landing_page_url": "https://archive.org/details/newmetalworkerpa00kittrich",
+  "pdf_url": "https://archive.org/download/newmetalworkerpa00kittrich/newmetalworkerpa00kittrich.pdf",
+  "used_url": "https://archive.org/download/newmetalworkerpa00kittrich/newmetalworkerpa00kittrich.pdf",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v8\\The new metal worker pattern book. A treatise on the principles and practice of pattern cutting as applied to sheet meta.pdf",
+  "pdf_bytes": 55091007,
+  "primary_category": "金属工艺",
+  "source_nature": "一手（公版原著）",
+  "boundary_note": "设计史论核心范畴（金属工艺手册/图录/原著）；Internet Archive 公版馆藏，非泛视觉文化、纯美术鉴赏与盗版来源。",
+  "verification": "Internet Archive 馆藏编号 newmetalworkerpa00kittrich；公版；2007-03-16T09:47:30Z",
+  "query": "IA public-domain 金属工艺",
+  "id": "807",
+  "library_id": 807,
+  "title_zh_work": "未提供",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "The new metal worker pattern book. A treatise on the principles and prac.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/446 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 4889,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0149.png",
+    "page-0298.png",
+    "page-0445.png",
+    "page-0446.png"
+  ],
+  "total_pdf_pages": 446,
+  "knowledge_units": [
+    "金属工艺/807_The new metal worker pattern book. A treatise on the principles and prac/knowledge_units/ku00_page-0001.md",
+    "金属工艺/807_The new metal worker pattern book. A treatise on the principles and prac/knowledge_units/ku01_page-0002.md",
+    "金属工艺/807_The new metal worker pattern book. A treatise on the principles and prac/knowledge_units/ku02_page-0149.md",
+    "金属工艺/807_The new metal worker pattern book. A treatise on the principles and prac/knowledge_units/ku03_page-0298.md",
+    "金属工艺/807_The new metal worker pattern book. A treatise on the principles and prac/knowledge_units/ku04_page-0445.md",
+    "金属工艺/807_The new metal worker pattern book. A treatise on the principles and prac/knowledge_units/ku05_page-0446.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 807,
+      "to_id": 822,
+      "type": "提出阐释",
+      "basis": "分析稿⑩节建立的主题关系，指向库内有效 ID 822；依据见该节题名说明。"
+    }
+  ],
+  "relation_count": 1,
+  "secondary_category": "印刷与书籍"
+}

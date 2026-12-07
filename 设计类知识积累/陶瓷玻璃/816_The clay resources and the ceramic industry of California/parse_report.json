@@ -1,0 +1,66 @@
+{
+  "title": "The clay resources and the ceramic industry of California",
+  "year": 1928,
+  "authors": [
+    "Dietrich, Waldemar F. (Waldemar Fenn), b. 1892"
+  ],
+  "openalex_id": null,
+  "doi": null,
+  "source": "Internet Archive 公版馆藏",
+  "license": "Public Domain（Internet Archive 公版馆藏）",
+  "license_verified": "Public Domain（Internet Archive 公版馆藏）",
+  "version": "公版原书扫描",
+  "work_type": "book",
+  "ia_identifier": "clayresourcescer00dietrich",
+  "landing_page_url": "https://archive.org/details/clayresourcescer00dietrich",
+  "pdf_url": "https://archive.org/download/clayresourcescer00dietrich/clayresourcescer00dietrich.pdf",
+  "used_url": "https://archive.org/download/clayresourcescer00dietrich/clayresourcescer00dietrich.pdf",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v8\\The clay resources and the ceramic industry of California.pdf",
+  "pdf_bytes": 31048322,
+  "primary_category": "陶瓷玻璃",
+  "source_nature": "一手（公版原著）",
+  "boundary_note": "设计史论核心范畴（陶瓷工艺史/ mark 与图录/原料与产业史）；Internet Archive 公版馆藏，非泛视觉文化、纯美术鉴赏与盗版来源。",
+  "verification": "Internet Archive 馆藏编号 clayresourcescer00dietrich；公版；2008-12-01T20:28:08Z",
+  "query": "IA public-domain 陶瓷玻璃",
+  "id": "816",
+  "library_id": 816,
+  "title_zh_work": "加利福尼亚的粘土资源与陶瓷工业",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "The clay resources and the ceramic industry of California.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/418 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 3269,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0140.png",
+    "page-0279.png",
+    "page-0417.png",
+    "page-0418.png"
+  ],
+  "total_pdf_pages": 418,
+  "knowledge_units": [
+    "陶瓷玻璃/816_The clay resources and the ceramic industry of California/knowledge_units/ku00_page-0001.md",
+    "陶瓷玻璃/816_The clay resources and the ceramic industry of California/knowledge_units/ku01_page-0002.md",
+    "陶瓷玻璃/816_The clay resources and the ceramic industry of California/knowledge_units/ku02_page-0140.md",
+    "陶瓷玻璃/816_The clay resources and the ceramic industry of California/knowledge_units/ku03_page-0279.md",
+    "陶瓷玻璃/816_The clay resources and the ceramic industry of California/knowledge_units/ku04_page-0417.md",
+    "陶瓷玻璃/816_The clay resources and the ceramic industry of California/knowledge_units/ku05_page-0418.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 816,
+      "to_id": 812,
+      "type": "互补对立",
+      "basis": "与主类「陶瓷玻璃」的库内有效 ID 812 构成同主题互补关系（依题名主题归类，非悬空引用）。"
+    }
+  ],
+  "relation_count": 1,
+  "secondary_category": "未提供"
+}

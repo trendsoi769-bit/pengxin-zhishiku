@@ -1267,3 +1267,50 @@
 2. OpenAlex 批量下载在取得足量合规全文后主动终止，失败明细随进程未落盘；未取得有效 PDF 的候选均未进入选片；盗版站命中 0。
 3. 存量 backlog 256 项有 README 无 parse_report.json，叶子条目含 PDF 者 0；按流程三不得把既有纯文本冒充 VLM+OCR，本批不虚报补全。
 4. OCR 为代表性页抽样（≤6 页／篇），逐篇 parse_report 标注页码与总页数；缺失字段写「未提供」。
+
+
+## 2026-12-08 批次（第 38 批 · 薄弱主题补齐 · ID 798—822）
+
+> 本批新增 **25 篇**设计史论核心文献，重点补齐金属工艺、陶瓷玻璃、纺织服饰、工艺美术通论与设计史论方法。全部经高精度 VLM+OCR 解析与 11 节分析，投放前检查 16/16 项通过。
+
+**主题分布**：金属工艺 5、陶瓷玻璃 5、印刷与书籍 4、建筑与室内 3、纺织服饰 3、工艺美术通论 3、设计史论方法 2
+
+**解析统计**：解析字符合计 204,012；知识元 142 个；关系链 29 条（悬空 0）；摘录逐字命中 75/75。
+
+**累计口径**：唯一 ID 822，parse_report 文件 822，解析字符 3,430,930，VLM/OCR 225/225 篇。
+
+| ID | 题名（原文缩写） | 年份 | 主类 | 许可 | 解析字符 |
+|---|---|---|---|---|---|
+| 798 | [A History of Printing in Colonial Maryland, 1686-1776](%E5%8D%B0%E5%88%B7%E4%B8%8E%E4%B9%A6%E7%B1%8D/798_A%20History%20of%20Printing%20in%20Colonial%20Maryland%2C%201686-1776/README.md) | 1922 | 印刷与书籍 | public-domain | 3383 |
+| 799 | [A Sketch of the History of Music-Printing, from the Fiftee](%E5%8D%B0%E5%88%B7%E4%B8%8E%E4%B9%A6%E7%B1%8D/799_A%20Sketch%20of%20the%20History%20of%20Music-Printing%2C%20from%20the%20Fifteenth%20to%20the%20Nin/README.md) | 1877 | 印刷与书籍 | public-domain | 32878 |
+| 800 | [Ad Stijnman and Elizabeth Savage, eds., Printing Colour 14](%E5%8D%B0%E5%88%B7%E4%B8%8E%E4%B9%A6%E7%B1%8D/800_Ad%20Stijnman%20and%20Elizabeth%20Savage%2C%20eds.%2C%20Printing%20Colour%201400-1700%20Histor/README.md) | 2019 | 印刷与书籍 | cc-by | 10695 |
+| 801 | [Fingerprints of British Book History: A Feminist Labor His](%E5%8D%B0%E5%88%B7%E4%B8%8E%E4%B9%A6%E7%B1%8D/801_Fingerprints%20of%20British%20Book%20History%20A%20Feminist%20Labor%20History%20of%20EEBO/README.md) | 2024 | 印刷与书籍 | cc-by-nd | 16947 |
+| 802 | [Dance Halls: Towards an Architectural and Spatial History,](%E5%BB%BA%E7%AD%91%E4%B8%8E%E5%AE%A4%E5%86%85/802_Dance%20Halls%20Towards%20an%20Architectural%20and%20Spatial%20History%2Cc.%201918%E2%80%9365/README.md) | 2018 | 建筑与室内 | public-domain | 16382 |
+| 803 | [Drawing and Drafting in Architecture Architectural History](%E5%BB%BA%E7%AD%91%E4%B8%8E%E5%AE%A4%E5%86%85/803_Drawing%20and%20Drafting%20in%20Architecture%20Architectural%20History%20as%20a%20Part%20of/README.md) | 2017 | 建筑与室内 | cc-by | 35519 |
+| 804 | [HISTORY OF GARDEN ART AND LANDSCAPE ARCHITECTURE](%E5%BB%BA%E7%AD%91%E4%B8%8E%E5%AE%A4%E5%86%85/804_HISTORY%20OF%20GARDEN%20ART%20AND%20LANDSCAPE%20ARCHITECTURE/README.md) | 2023 | 建筑与室内 | cc-by | 15408 |
+| 805 | [Choosing history: a study of Manfredo Tafuri's theorisatio](%E8%AE%BE%E8%AE%A1%E5%8F%B2%E8%AE%BA%E6%96%B9%E6%B3%95/805_Choosing%20history%20a%20study%20of%20Manfredo%20Tafuri%27s%20theorisation%20of%20architectu/README.md) | 2006 | 设计史论方法 | other-oa | 7637 |
+| 806 | [Teaching History of Architecture: Moving from a Knowledge ](%E8%AE%BE%E8%AE%A1%E5%8F%B2%E8%AE%BA%E6%96%B9%E6%B3%95/806_Teaching%20History%20of%20Architecture%20Moving%20from%20a%20Knowledge%20Transfer%20to%20a%20m/README.md) | 2014 | 设计史论方法 | cc-by | 15175 |
+| 807 | [The new metal worker pattern book. A treatise on the princ](%E9%87%91%E5%B1%9E%E5%B7%A5%E8%89%BA/807_The%20new%20metal%20worker%20pattern%20book.%20A%20treatise%20on%20the%20principles%20and%20prac/README.md) | 1896 | 金属工艺 | Public Domain（Internet Archive 公版馆藏） | 4889 |
+| 808 | [Ornamental iron : reproductions from photographs of orname](%E9%87%91%E5%B1%9E%E5%B7%A5%E8%89%BA/808_Ornamental%20iron%20reproductions%20from%20photographs%20of%20ornamental%20iron%20and%20ar/README.md) | 1894 | 金属工艺 | Public Domain（Internet Archive 公版馆藏） | 606 |
+| 809 | [Practical sheet and plate metal work; for the use of boile](%E9%87%91%E5%B1%9E%E5%B7%A5%E8%89%BA/809_Practical%20sheet%20and%20plate%20metal%20work%3B%20for%20the%20use%20of%20boilermakers%2C%20brazi/README.md) | 1912 | 金属工艺 | Public Domain（Internet Archive 公版馆藏） | 2206 |
+| 810 | [Silverwork and jewelery; a text-book for students and work](%E9%87%91%E5%B1%9E%E5%B7%A5%E8%89%BA/810_Silverwork%20and%20jewelery%3B%20a%20text-book%20for%20students%20and%20workers%20in%20metal%2C/README.md) | 1903 | 金属工艺 | Public Domain（Internet Archive 公版馆藏） | 2078 |
+| 811 | [Oriental silverwork, Malay and Chinese, with over 250 orig](%E9%87%91%E5%B1%9E%E5%B7%A5%E8%89%BA/811_Oriental%20silverwork%2C%20Malay%20and%20Chinese%2C%20with%20over%20250%20original%20illustrat/README.md) | 1910 | 金属工艺 | Public Domain（Internet Archive 公版馆藏） | 1114 |
+| 812 | [Nineteenth-century English ceramic art](%E9%99%B6%E7%93%B7%E7%8E%BB%E7%92%83/812_Nineteenth-century%20English%20ceramic%20art/README.md) | 1912 | 陶瓷玻璃 | Public Domain（Internet Archive 公版馆藏） | 2371 |
+| 813 | [Ceramic literature: an analytical index to the works publi](%E9%99%B6%E7%93%B7%E7%8E%BB%E7%92%83/813_Ceramic%20literature%20an%20analytical%20index%20to%20the%20works%20published%20in%20all%20lan/README.md) | 1910 | 陶瓷玻璃 | Public Domain（Internet Archive 公版馆藏） | 7547 |
+| 814 | [Leadless decorative tiles, faience, and mosaic, comprising](%E9%99%B6%E7%93%B7%E7%8E%BB%E7%92%83/814_Leadless%20decorative%20tiles%2C%20faience%2C%20and%20mosaic%2C%20comprising%20notes%20and%20exc/README.md) | 1904 | 陶瓷玻璃 | Public Domain（Internet Archive 公版馆藏） | 5619 |
+| 815 | [Marks and monograms on European and Oriental pottery and p](%E9%99%B6%E7%93%B7%E7%8E%BB%E7%92%83/815_Marks%20and%20monograms%20on%20European%20and%20Oriental%20pottery%20and%20porcelain%20with/README.md) | 1891 | 陶瓷玻璃 | Public Domain（Internet Archive 公版馆藏） | 3416 |
+| 816 | [The clay resources and the ceramic industry of California](%E9%99%B6%E7%93%B7%E7%8E%BB%E7%92%83/816_The%20clay%20resources%20and%20the%20ceramic%20industry%20of%20California/README.md) | 1928 | 陶瓷玻璃 | Public Domain（Internet Archive 公版馆藏） | 3269 |
+| 817 | [Textile design and colour; elementary weaves and figured f](%E7%BA%BA%E7%BB%87%E6%9C%8D%E9%A5%B0/817_Textile%20design%20and%20colour%3B%20elementary%20weaves%20and%20figured%20fabrics/README.md) | 1921 | 纺织服饰 | Public Domain（Internet Archive 公版馆藏） | 4492 |
+| 818 | [The draper's dictionary : a manual of textile fabrics : th](%E7%BA%BA%E7%BB%87%E6%9C%8D%E9%A5%B0/818_The%20draper%27s%20dictionary%20a%20manual%20of%20textile%20fabrics%20their%20history%20and%20ap/README.md) | 1882 | 纺织服饰 | Public Domain（Internet Archive 公版馆藏） | 6712 |
+| 819 | [Le costume historique. Cinq cents planches, trois cents en](%E7%BA%BA%E7%BB%87%E6%9C%8D%E9%A5%B0/819_Le%20costume%20historique.%20Cinq%20cents%20planches%2C%20trois%20cents%20en%20couleurs%2C%20or/README.md) | 1888 | 纺织服饰 | Public Domain（Internet Archive 公版馆藏） | 460 |
+| 820 | [Ornament, two thousand decorative motifs in colour, formin](%E5%B7%A5%E8%89%BA%E7%BE%8E%E6%9C%AF%E9%80%9A%E8%AE%BA/820_Ornament%2C%20two%20thousand%20decorative%20motifs%20in%20colour%2C%20forming%20a%20survey%20of/README.md) | 1924 | 工艺美术通论 | Public Domain（Internet Archive 公版馆藏） | 430 |
+| 821 | [Traditional methods of pattern designing; an introduction ](%E5%B7%A5%E8%89%BA%E7%BE%8E%E6%9C%AF%E9%80%9A%E8%AE%BA/821_Traditional%20methods%20of%20pattern%20designing%3B%20an%20introduction%20to%20the%20study%20o/README.md) | 1910 | 工艺美术通论 | Public Domain（Internet Archive 公版馆藏） | 1635 |
+| 822 | [Theory and practice of design, and advanced text-book on d](%E5%B7%A5%E8%89%BA%E7%BE%8E%E6%9C%AF%E9%80%9A%E8%AE%BA/822_Theory%20and%20practice%20of%20design%2C%20and%20advanced%20text-book%20on%20decorative%20art/README.md) | 1894 | 工艺美术通论 | Public Domain（Internet Archive 公版馆藏） | 3144 |
+
+**联读建议**：见 [联读建议_2026-12-08.md](联读建议_2026-12-08.md)。
+
+**受阻说明**：
+1. 百度网盘「彭昕知识库」同步受阻：`~/.config/bdpan/config.json` 的 `auth.access_token` / `auth.refresh_token` 为空（`pending_authorization` 为真但未生效），无写入通道；未上传、不声称已上传。
+2. 存量未整理条目：255 项有 README 但无 parse_report，且叶子条目均无 PDF；按红线不得把既有纯文本降级标为 VLM+OCR，本批补全 0 篇，已列入优先补全清单。
+3. OCR 为代表性页抽样（≤6 页/篇），非全页逐字；解析字符数不代表全文逐字总量。
+4. 缺失字段（DOI、许可、作者生卒）一律登记「未提供」；历史遗留 280 个重复数字 ID，统计按唯一 ID 口径。

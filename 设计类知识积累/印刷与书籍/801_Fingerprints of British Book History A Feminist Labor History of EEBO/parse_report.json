@@ -1,0 +1,67 @@
+{
+  "openalex_id": "https://openalex.org/W7139911224",
+  "doi": "https://doi.org/10.63744/4c9n5tkrpqeq",
+  "title": "Fingerprints of British Book History: A Feminist Labor History of EEBO",
+  "year": 2024,
+  "authors": [
+    "Ana Quiring"
+  ],
+  "pdf_url": "https://dhq-static.digitalhumanities.org/pdf/000718.pdf",
+  "landing_page_url": "https://doi.org/10.63744/4c9n5tkrpqeq",
+  "source": "Digital humanities quarterly",
+  "license": "cc-by-nd",
+  "version": "publishedVersion",
+  "oa_status": "diamond",
+  "work_type": "article",
+  "cited_by_count": 7,
+  "primary_category": "印刷与书籍",
+  "query": "本地已核验 OpenAlex OA 池（2026-12-07 批次未使用）",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v8\\Fingerprints of British Book History A Feminist Labor History of EEBO.pdf",
+  "used_url": "https://dhq-static.digitalhumanities.org/pdf/000718.pdf",
+  "pdf_bytes": 924342,
+  "license_verified": "cc-by-nd",
+  "source_nature": "二手（研究文献）",
+  "boundary_note": "设计史论核心范畴（印刷技术史/书籍史/装帧与出版史）；来源为 OpenAlex 检出的开放获取或公版馆藏，剔除泛视觉文化、纯美术鉴赏与宗教文本史。",
+  "verification": "OpenAlex ID https://openalex.org/W7139911224；DOI https://doi.org/10.63744/4c9n5tkrpqeq；OA 状态 diamond；许可 cc-by-nd",
+  "id": "801",
+  "library_id": 801,
+  "title_zh_work": "英国书籍史的指纹：EEBO的女性主义劳动史",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "Fingerprints of British Book History A Feminist Labor History of EEBO.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/16 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 16947,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0006.png",
+    "page-0011.png",
+    "page-0015.png",
+    "page-0016.png"
+  ],
+  "total_pdf_pages": 16,
+  "knowledge_units": [
+    "印刷与书籍/801_Fingerprints of British Book History A Feminist Labor History of EEBO/knowledge_units/ku00_page-0001.md",
+    "印刷与书籍/801_Fingerprints of British Book History A Feminist Labor History of EEBO/knowledge_units/ku01_page-0002.md",
+    "印刷与书籍/801_Fingerprints of British Book History A Feminist Labor History of EEBO/knowledge_units/ku02_page-0006.md",
+    "印刷与书籍/801_Fingerprints of British Book History A Feminist Labor History of EEBO/knowledge_units/ku03_page-0011.md",
+    "印刷与书籍/801_Fingerprints of British Book History A Feminist Labor History of EEBO/knowledge_units/ku04_page-0015.md",
+    "印刷与书籍/801_Fingerprints of British Book History A Feminist Labor History of EEBO/knowledge_units/ku05_page-0016.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 801,
+      "to_id": 798,
+      "type": "互补对立",
+      "basis": "与主类「印刷与书籍」的库内有效 ID 798 构成同主题互补关系（依题名主题归类，非悬空引用）。"
+    }
+  ],
+  "relation_count": 1,
+  "secondary_category": "未提供"
+}

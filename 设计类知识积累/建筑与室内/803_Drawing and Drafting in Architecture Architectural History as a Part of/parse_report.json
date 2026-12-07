@@ -1,0 +1,67 @@
+{
+  "openalex_id": "https://openalex.org/W2744418890",
+  "doi": "https://doi.org/10.3311/ppar.11310",
+  "title": "Drawing and Drafting in Architecture Architectural History as a Part of Future Studies",
+  "year": 2017,
+  "authors": [
+    "Martin Pilsitz"
+  ],
+  "pdf_url": "https://pp.bme.hu/ar/article/download/11310/7803",
+  "landing_page_url": "https://pp.bme.hu/ar/article/view/11310",
+  "source": "Periodica Polytechnica Architecture",
+  "license": "cc-by",
+  "version": "publishedVersion",
+  "oa_status": "diamond",
+  "work_type": "article",
+  "cited_by_count": 12,
+  "primary_category": "建筑与室内",
+  "query": "本地已核验 OpenAlex OA 池（2026-12-07 批次未使用）",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v8\\Drawing and Drafting in Architecture Architectural History as a Part of Future Studies.pdf",
+  "used_url": "https://pp.bme.hu/ar/article/download/11310/7803",
+  "pdf_bytes": 323392,
+  "license_verified": "cc-by",
+  "source_nature": "二手（研究文献）",
+  "boundary_note": "设计史论核心范畴（建筑史/空间史/景观与室内脉络）；来源为 OpenAlex 检出的开放获取文献，剔除信息架构、生物/计算架构与纯工程材料指标。",
+  "verification": "OpenAlex ID https://openalex.org/W2744418890；DOI https://doi.org/10.3311/ppar.11310；OA 状态 diamond；许可 cc-by",
+  "id": "803",
+  "library_id": 803,
+  "title_zh_work": "建筑中的绘图与起草：作为未来学一部分的建筑史",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "Drawing and Drafting in Architecture Architectural History as a Part of.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/7 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 35519,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0003.png",
+    "page-0005.png",
+    "page-0006.png",
+    "page-0007.png"
+  ],
+  "total_pdf_pages": 7,
+  "knowledge_units": [
+    "建筑与室内/803_Drawing and Drafting in Architecture Architectural History as a Part of/knowledge_units/ku00_page-0001.md",
+    "建筑与室内/803_Drawing and Drafting in Architecture Architectural History as a Part of/knowledge_units/ku01_page-0002.md",
+    "建筑与室内/803_Drawing and Drafting in Architecture Architectural History as a Part of/knowledge_units/ku02_page-0003.md",
+    "建筑与室内/803_Drawing and Drafting in Architecture Architectural History as a Part of/knowledge_units/ku03_page-0005.md",
+    "建筑与室内/803_Drawing and Drafting in Architecture Architectural History as a Part of/knowledge_units/ku04_page-0006.md",
+    "建筑与室内/803_Drawing and Drafting in Architecture Architectural History as a Part of/knowledge_units/ku05_page-0007.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 803,
+      "to_id": 822,
+      "type": "提出阐释",
+      "basis": "分析稿⑩节建立的主题关系，指向库内有效 ID 822；依据见该节题名说明。"
+    }
+  ],
+  "relation_count": 1,
+  "secondary_category": "未提供"
+}
