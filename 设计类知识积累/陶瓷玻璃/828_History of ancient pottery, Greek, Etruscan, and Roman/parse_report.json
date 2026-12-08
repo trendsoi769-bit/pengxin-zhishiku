@@ -1,0 +1,80 @@
+{
+  "title": "History of ancient pottery, Greek, Etruscan, and Roman",
+  "year": 1905,
+  "authors": [
+    "Walters, Henry Beauchamp, 1867-1944",
+    "Birch, Samuel, 1813-1885",
+    "Birch, Samuel, 1813-1885. History of ancient pottery"
+  ],
+  "openalex_id": null,
+  "doi": null,
+  "source": "Internet Archive 公版馆藏",
+  "license": "Public Domain（Internet Archive 公版馆藏）",
+  "license_verified": "Public Domain（Internet Archive 公版馆藏）",
+  "version": "公版原书扫描",
+  "work_type": "book",
+  "ia_identifier": "historyancientp06bircgoog",
+  "landing_page_url": "https://archive.org/details/historyancientp06bircgoog",
+  "pdf_url": "https://archive.org/download/historyancientp06bircgoog/historyancientp06bircgoog.pdf",
+  "used_url": "https://archive.org/download/historyancientp06bircgoog/historyancientp06bircgoog.pdf",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v10\\History of ancient pottery, Greek, Etruscan, and Roman.pdf",
+  "pdf_bytes": 10575630,
+  "primary_category": "陶瓷玻璃",
+  "source_nature": "一手（公版原著）",
+  "boundary_note": "设计史论核心范畴（陶瓷玻璃工艺史/图录/原著）；Internet Archive 公版馆藏，出版年份 ≤1928。",
+  "verification": "Internet Archive 馆藏编号 historyancientp06bircgoog；公版；出版年 1905",
+  "query": "IA public-domain 陶瓷玻璃",
+  "id": "828",
+  "library_id": 828,
+  "title_zh_work": "古代希腊、伊特鲁里亚及罗马陶器史",
+  "author_lifespan": "1867—1944；1813—1885",
+  "renamed_pdf": "History of ancient pottery, Greek, Etruscan, and Roman.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/463 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 6508,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0155.png",
+    "page-0309.png",
+    "page-0462.png",
+    "page-0463.png"
+  ],
+  "total_pdf_pages": 463,
+  "knowledge_units": [
+    "陶瓷玻璃/828_History of ancient pottery, Greek, Etruscan, and Roman/knowledge_units/ku00_page-0001.md",
+    "陶瓷玻璃/828_History of ancient pottery, Greek, Etruscan, and Roman/knowledge_units/ku01_page-0002.md",
+    "陶瓷玻璃/828_History of ancient pottery, Greek, Etruscan, and Roman/knowledge_units/ku02_page-0155.md",
+    "陶瓷玻璃/828_History of ancient pottery, Greek, Etruscan, and Roman/knowledge_units/ku03_page-0309.md",
+    "陶瓷玻璃/828_History of ancient pottery, Greek, Etruscan, and Roman/knowledge_units/ku04_page-0462.md",
+    "陶瓷玻璃/828_History of ancient pottery, Greek, Etruscan, and Roman/knowledge_units/ku05_page-0463.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 828,
+      "to_id": 829,
+      "type": "提出阐释",
+      "basis": "分析稿⑩节建立的主题关系，指向库内有效 ID 829；依据见该节题名说明。"
+    },
+    {
+      "from_id": 828,
+      "to_id": 821,
+      "type": "提出阐释",
+      "basis": "分析稿⑩节建立的主题关系，指向库内有效 ID 821；依据见该节题名说明。"
+    },
+    {
+      "from_id": 828,
+      "to_id": 847,
+      "type": "提出阐释",
+      "basis": "分析稿⑩节建立的主题关系，指向库内有效 ID 847；依据见该节题名说明。"
+    }
+  ],
+  "relation_count": 3,
+  "secondary_category": "未提供"
+}

@@ -1,0 +1,79 @@
+{
+  "openalex_id": "https://openalex.org/W1969598095",
+  "doi": "https://doi.org/10.5130/portal.v9i3.2645",
+  "title": "History Writ Large: Big-character Posters, Red Logorrhoea and the Art of Words",
+  "year": 2012,
+  "authors": [
+    "Geremie Barmé"
+  ],
+  "pdf_url": "https://epress.lib.uts.edu.au/journals/index.php/portal/article/download/2645/3352",
+  "landing_page_url": "https://doi.org/10.5130/portal.v9i3.2645",
+  "source": "PORTAL Journal of Multidisciplinary International Studies",
+  "license": "cc-by",
+  "version": "publishedVersion",
+  "oa_status": "diamond",
+  "work_type": "article",
+  "cited_by_count": 9,
+  "primary_category": "印刷与书籍",
+  "query": "本地已核验 OpenAlex OA 池（2026-12-08 批次未使用）",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v10\\History Writ Large Big-character Posters, Red Logorrhoea and the Art of Words.pdf",
+  "used_url": "https://epress.lib.uts.edu.au/journals/index.php/portal/article/download/2645/3352",
+  "pdf_bytes": 3489723,
+  "license_verified": "cc-by",
+  "source_nature": "二手（研究文献）",
+  "boundary_note": "设计史论核心范畴（印刷技术史/书籍史/装帧与平面设计史）；来源为 OpenAlex 检出的开放获取文献或 Internet Archive 公版馆藏，剔除泛视觉文化、纯美术鉴赏与神学文本史。",
+  "verification": "OpenAlex ID https://openalex.org/W1969598095；DOI https://doi.org/10.5130/portal.v9i3.2645；OA 状态 diamond；许可 cc-by",
+  "id": "835",
+  "library_id": 835,
+  "title_zh_work": "历史写在巨大处：大字报、红色啰唆与文字的艺术",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "History Writ Large Big-character Posters, Red Logorrhoea and the Art of.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/35 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 14229,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0012.png",
+    "page-0024.png",
+    "page-0034.png",
+    "page-0035.png"
+  ],
+  "total_pdf_pages": 35,
+  "knowledge_units": [
+    "印刷与书籍/835_History Writ Large Big-character Posters, Red Logorrhoea and the Art of/knowledge_units/ku00_page-0001.md",
+    "印刷与书籍/835_History Writ Large Big-character Posters, Red Logorrhoea and the Art of/knowledge_units/ku01_page-0002.md",
+    "印刷与书籍/835_History Writ Large Big-character Posters, Red Logorrhoea and the Art of/knowledge_units/ku02_page-0012.md",
+    "印刷与书籍/835_History Writ Large Big-character Posters, Red Logorrhoea and the Art of/knowledge_units/ku03_page-0024.md",
+    "印刷与书籍/835_History Writ Large Big-character Posters, Red Logorrhoea and the Art of/knowledge_units/ku04_page-0034.md",
+    "印刷与书籍/835_History Writ Large Big-character Posters, Red Logorrhoea and the Art of/knowledge_units/ku05_page-0035.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 835,
+      "to_id": 264,
+      "type": "提出阐释",
+      "basis": "分析稿⑩节建立的主题关系，指向库内有效 ID 264；依据见该节题名说明。"
+    },
+    {
+      "from_id": 835,
+      "to_id": 272,
+      "type": "提出阐释",
+      "basis": "分析稿⑩节建立的主题关系，指向库内有效 ID 272；依据见该节题名说明。"
+    },
+    {
+      "from_id": 835,
+      "to_id": 364,
+      "type": "提出阐释",
+      "basis": "分析稿⑩节建立的主题关系，指向库内有效 ID 364；依据见该节题名说明。"
+    }
+  ],
+  "relation_count": 3,
+  "secondary_category": "未提供"
+}

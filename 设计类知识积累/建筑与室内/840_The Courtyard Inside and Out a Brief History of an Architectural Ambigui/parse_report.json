@@ -1,0 +1,67 @@
+{
+  "openalex_id": "https://openalex.org/W2058673778",
+  "doi": "https://doi.org/10.17831/enq:arcc.v11i1.206",
+  "title": "The Courtyard Inside and Out: a Brief History of an Architectural Ambiguity",
+  "year": 2014,
+  "authors": [
+    "Robert H. Nelson"
+  ],
+  "pdf_url": "https://arcc-journal.org/index.php/arccjournal/article/download/206/313",
+  "landing_page_url": "https://doi.org/10.17831/enq:arcc.v11i1.206",
+  "source": "Enquiry The ARCC Journal for Architectural Research",
+  "license": "cc-by-nc-sa",
+  "version": "publishedVersion",
+  "oa_status": "diamond",
+  "work_type": "article",
+  "cited_by_count": 16,
+  "primary_category": "建筑与室内",
+  "query": "本地已核验 OpenAlex OA 池（2026-12-08 批次未使用）",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v10\\The Courtyard Inside and Out a Brief History of an Architectural Ambiguity.pdf",
+  "used_url": "https://arcc-journal.org/index.php/arccjournal/article/download/206/313",
+  "pdf_bytes": 421532,
+  "license_verified": "cc-by-nc-sa",
+  "source_nature": "二手（研究文献）",
+  "boundary_note": "设计史论核心范畴（建筑史/空间史/景观与室内脉络）；来源为 OpenAlex 检出的开放获取文献，剔除信息架构、生物/计算架构与纯工程材料指标。",
+  "verification": "OpenAlex ID https://openalex.org/W2058673778；DOI https://doi.org/10.17831/enq:arcc.v11i1.206；OA 状态 diamond；许可 cc-by-nc-sa",
+  "id": "840",
+  "library_id": 840,
+  "title_zh_work": "庭院里外：一种建筑模糊性的简要历史",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "The Courtyard Inside and Out a Brief History of an Architectural Ambigui.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/10 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 30372,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0004.png",
+    "page-0007.png",
+    "page-0009.png",
+    "page-0010.png"
+  ],
+  "total_pdf_pages": 10,
+  "knowledge_units": [
+    "建筑与室内/840_The Courtyard Inside and Out a Brief History of an Architectural Ambigui/knowledge_units/ku00_page-0001.md",
+    "建筑与室内/840_The Courtyard Inside and Out a Brief History of an Architectural Ambigui/knowledge_units/ku01_page-0002.md",
+    "建筑与室内/840_The Courtyard Inside and Out a Brief History of an Architectural Ambigui/knowledge_units/ku02_page-0004.md",
+    "建筑与室内/840_The Courtyard Inside and Out a Brief History of an Architectural Ambigui/knowledge_units/ku03_page-0007.md",
+    "建筑与室内/840_The Courtyard Inside and Out a Brief History of an Architectural Ambigui/knowledge_units/ku04_page-0009.md",
+    "建筑与室内/840_The Courtyard Inside and Out a Brief History of an Architectural Ambigui/knowledge_units/ku05_page-0010.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 840,
+      "to_id": 836,
+      "type": "互补对立",
+      "basis": "与主类「建筑与室内」的库内有效 ID 836 构成同主题互补关系（依题名主题归类，非悬空引用）。"
+    }
+  ],
+  "relation_count": 1,
+  "secondary_category": "未提供"
+}

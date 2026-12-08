@@ -1,0 +1,66 @@
+{
+  "title": "Art Metal Work with inexpensive Equipment",
+  "year": 1914,
+  "authors": [
+    "ARthur F. Payne"
+  ],
+  "openalex_id": null,
+  "doi": null,
+  "source": "Internet Archive 公版馆藏",
+  "license": "Public Domain（Internet Archive 公版馆藏）",
+  "license_verified": "Public Domain（Internet Archive 公版馆藏）",
+  "version": "公版原书扫描",
+  "work_type": "book",
+  "ia_identifier": "bwb_P9-DUM-697",
+  "landing_page_url": "https://archive.org/details/bwb_P9-DUM-697",
+  "pdf_url": "https://archive.org/download/bwb_P9-DUM-697/bwb_P9-DUM-697.pdf",
+  "used_url": "https://archive.org/download/bwb_P9-DUM-697/bwb_P9-DUM-697.pdf",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v10\\Art Metal Work with inexpensive Equipment.pdf",
+  "pdf_bytes": 12686694,
+  "primary_category": "金属工艺",
+  "source_nature": "一手（公版原著）",
+  "boundary_note": "设计史论核心范畴（金属工艺手册/图录/原著）；Internet Archive 公版馆藏，出版年份 ≤1928。",
+  "verification": "Internet Archive 馆藏编号 bwb_P9-DUM-697；公版；出版年 1914",
+  "query": "IA public-domain 金属工艺",
+  "id": "824",
+  "library_id": 824,
+  "title_zh_work": "用廉价设备制作 art 金属工艺",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "Art Metal Work with inexpensive Equipment.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/200 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 3037,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0067.png",
+    "page-0134.png",
+    "page-0199.png",
+    "page-0200.png"
+  ],
+  "total_pdf_pages": 200,
+  "knowledge_units": [
+    "金属工艺/824_Art Metal Work with inexpensive Equipment/knowledge_units/ku00_page-0001.md",
+    "金属工艺/824_Art Metal Work with inexpensive Equipment/knowledge_units/ku01_page-0002.md",
+    "金属工艺/824_Art Metal Work with inexpensive Equipment/knowledge_units/ku02_page-0067.md",
+    "金属工艺/824_Art Metal Work with inexpensive Equipment/knowledge_units/ku03_page-0134.md",
+    "金属工艺/824_Art Metal Work with inexpensive Equipment/knowledge_units/ku04_page-0199.md",
+    "金属工艺/824_Art Metal Work with inexpensive Equipment/knowledge_units/ku05_page-0200.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 824,
+      "to_id": 823,
+      "type": "互补对立",
+      "basis": "与主类「金属工艺」的库内有效 ID 823 构成同主题互补关系（依题名主题归类，非悬空引用）。"
+    }
+  ],
+  "relation_count": 1,
+  "secondary_category": "未提供"
+}

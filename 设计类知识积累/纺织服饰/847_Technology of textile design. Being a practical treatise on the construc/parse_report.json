@@ -1,0 +1,66 @@
+{
+  "title": "Technology of textile design. Being a practical treatise on the construction and application of weaves for all textile fabrics, with minute reference to the latest inventions for weaving. Containing also an appendix showing the analysis and giving the calculations necessary for the manufacture of the various textile fabrics",
+  "year": 1889,
+  "authors": [
+    "Posselt, E. A. (Emanuel Anthony), 1858-1921"
+  ],
+  "openalex_id": null,
+  "doi": null,
+  "source": "Internet Archive 公版馆藏",
+  "license": "Public Domain（Internet Archive 公版馆藏）",
+  "license_verified": "Public Domain（Internet Archive 公版馆藏）",
+  "version": "公版原书扫描",
+  "work_type": "book",
+  "ia_identifier": "technologyoftext1889poss2",
+  "landing_page_url": "https://archive.org/details/technologyoftext1889poss2",
+  "pdf_url": "https://archive.org/download/technologyoftext1889poss2/technologyoftext1889poss2.pdf",
+  "used_url": "https://archive.org/download/technologyoftext1889poss2/technologyoftext1889poss2.pdf",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v10\\Technology of textile design. Being a practical treatise on the construction and application of weaves for all textile f.pdf",
+  "pdf_bytes": 29696114,
+  "primary_category": "纺织服饰",
+  "source_nature": "一手（公版原著）",
+  "boundary_note": "设计史论核心范畴（纺织设计/织物史/服饰史）；来源为 Internet Archive 公版馆藏，非泛视觉文化与盗版来源。",
+  "verification": "Internet Archive 馆藏编号 technologyoftext1889poss2；公版；2012-05-02T12:59:23Z",
+  "query": "本地已核验 OpenAlex OA 池（2026-12-08 批次未使用）",
+  "id": "847",
+  "library_id": 847,
+  "title_zh_work": "纺织设计技术",
+  "author_lifespan": "1858—1921",
+  "renamed_pdf": "Technology of textile design. Being a practical treatise on the construc.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/316 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 6701,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0106.png",
+    "page-0211.png",
+    "page-0315.png",
+    "page-0316.png"
+  ],
+  "total_pdf_pages": 316,
+  "knowledge_units": [
+    "纺织服饰/847_Technology of textile design. Being a practical treatise on the construc/knowledge_units/ku00_page-0001.md",
+    "纺织服饰/847_Technology of textile design. Being a practical treatise on the construc/knowledge_units/ku01_page-0002.md",
+    "纺织服饰/847_Technology of textile design. Being a practical treatise on the construc/knowledge_units/ku02_page-0106.md",
+    "纺织服饰/847_Technology of textile design. Being a practical treatise on the construc/knowledge_units/ku03_page-0211.md",
+    "纺织服饰/847_Technology of textile design. Being a practical treatise on the construc/knowledge_units/ku04_page-0315.md",
+    "纺织服饰/847_Technology of textile design. Being a practical treatise on the construc/knowledge_units/ku05_page-0316.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 847,
+      "to_id": 831,
+      "type": "互补对立",
+      "basis": "与主类「纺织服饰」的库内有效 ID 831 构成同主题互补关系（依题名主题归类，非悬空引用）。"
+    }
+  ],
+  "relation_count": 1,
+  "secondary_category": "工业设计与产品"
+}

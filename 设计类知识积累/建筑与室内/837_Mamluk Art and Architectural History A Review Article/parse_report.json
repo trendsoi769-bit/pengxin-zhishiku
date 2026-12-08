@@ -1,0 +1,67 @@
+{
+  "openalex_id": "https://openalex.org/W2800688225",
+  "doi": "https://doi.org/10.6082/m15d8q07",
+  "title": "Mamluk Art and Architectural History: A Review Article",
+  "year": 1999,
+  "authors": [
+    "Jonathan M. Bloom"
+  ],
+  "pdf_url": "https://knowledge.uchicago.edu/record/998/files/MSR_III_1999-Bloom.pdf",
+  "landing_page_url": "https://doi.org/10.6082/m15d8q07",
+  "source": "Mamlūk studies review",
+  "license": "cc-by",
+  "version": null,
+  "oa_status": "diamond",
+  "work_type": "book-review",
+  "cited_by_count": 12,
+  "primary_category": "建筑与室内",
+  "query": "本地已核验 OpenAlex OA 池（2026-12-08 批次未使用）",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v10\\Mamluk Art and Architectural History A Review Article.pdf",
+  "used_url": "https://knowledge.uchicago.edu/record/998/files/MSR_III_1999-Bloom.pdf",
+  "pdf_bytes": 241072,
+  "license_verified": "cc-by",
+  "source_nature": "二手（研究文献）",
+  "boundary_note": "设计史论核心范畴（建筑史/空间史/景观与室内脉络）；来源为 OpenAlex 检出的开放获取文献，剔除信息架构、生物/计算架构与纯工程材料指标。",
+  "verification": "OpenAlex ID https://openalex.org/W2800688225；DOI https://doi.org/10.6082/m15d8q07；OA 状态 diamond；许可 cc-by",
+  "id": "837",
+  "library_id": 837,
+  "title_zh_work": "马穆鲁克艺术与建筑史：一篇综述文章",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "Mamluk Art and Architectural History A Review Article.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/28 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 19514,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0010.png",
+    "page-0019.png",
+    "page-0027.png",
+    "page-0028.png"
+  ],
+  "total_pdf_pages": 28,
+  "knowledge_units": [
+    "建筑与室内/837_Mamluk Art and Architectural History A Review Article/knowledge_units/ku00_page-0001.md",
+    "建筑与室内/837_Mamluk Art and Architectural History A Review Article/knowledge_units/ku01_page-0002.md",
+    "建筑与室内/837_Mamluk Art and Architectural History A Review Article/knowledge_units/ku02_page-0010.md",
+    "建筑与室内/837_Mamluk Art and Architectural History A Review Article/knowledge_units/ku03_page-0019.md",
+    "建筑与室内/837_Mamluk Art and Architectural History A Review Article/knowledge_units/ku04_page-0027.md",
+    "建筑与室内/837_Mamluk Art and Architectural History A Review Article/knowledge_units/ku05_page-0028.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 837,
+      "to_id": 836,
+      "type": "互补对立",
+      "basis": "与主类「建筑与室内」的库内有效 ID 836 构成同主题互补关系（依题名主题归类，非悬空引用）。"
+    }
+  ],
+  "relation_count": 1,
+  "secondary_category": "未提供"
+}

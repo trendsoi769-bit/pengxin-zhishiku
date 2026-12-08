@@ -1314,3 +1314,50 @@
 2. 存量未整理条目：255 项有 README 但无 parse_report，且叶子条目均无 PDF；按红线不得把既有纯文本降级标为 VLM+OCR，本批补全 0 篇，已列入优先补全清单。
 3. OCR 为代表性页抽样（≤6 页/篇），非全页逐字；解析字符数不代表全文逐字总量。
 4. 缺失字段（DOI、许可、作者生卒）一律登记「未提供」；历史遗留 280 个重复数字 ID，统计按唯一 ID 口径。
+
+
+## 2026-12-08 批次（第 39 批 · 薄弱主题继续补齐 · ID 823—847）
+
+> 本批新增 **25 篇**设计史论核心文献，重点补齐金属工艺、陶瓷玻璃、纺织服饰与工艺美术通论。全部经高精度 VLM+OCR 解析与 11 节分析，投放前检查 16/16 项通过。
+
+**主题分布**：工艺美术通论 6、建筑与室内 5、金属工艺 4、陶瓷玻璃 4、纺织服饰 3、印刷与书籍 3
+
+**解析统计**：解析字符合计 262,829；知识元 168 个；关系链 39 条（悬空 0）；摘录逐字命中 75/75。
+
+**累计口径**：唯一 ID 847，parse_report 文件 847，解析字符 3,693,759，VLM/OCR 250/250 篇。
+
+| ID | 题名（原文缩写） | 年份 | 主类 | 许可 | 解析字符 |
+|---|---|---|---|---|---|
+| 823 | [Hammered Metal Work](%E9%87%91%E5%B1%9E%E5%B7%A5%E8%89%BA/823_Hammered%20Metal%20Work/README.md) | 1884 | 金属工艺 | Public Domain（Internet Archive 公版馆藏） | 11446 |
+| 824 | [Art Metal Work with inexpensive Equipment](%E9%87%91%E5%B1%9E%E5%B7%A5%E8%89%BA/824_Art%20Metal%20Work%20with%20inexpensive%20Equipment/README.md) | 1914 | 金属工艺 | Public Domain（Internet Archive 公版馆藏） | 3037 |
+| 825 | [Technical art series of illustrations of Indian metal work](%E9%87%91%E5%B1%9E%E5%B7%A5%E8%89%BA/825_Technical%20art%20series%20of%20illustrations%20of%20Indian%20metal%20work%20for%20the%20use%20o/README.md) | 1900 | 金属工艺 | Public Domain（Internet Archive 公版馆藏） | 1803 |
+| 826 | [Illustrations of Metal Work in Brass and Copper, mostly So](%E9%87%91%E5%B1%9E%E5%B7%A5%E8%89%BA/826_Illustrations%20of%20Metal%20Work%20in%20Brass%20and%20Copper%2C%20mostly%20South%20Indian/README.md) | 1913 | 金属工艺 | Public Domain（Internet Archive 公版馆藏） | 6516 |
+| 827 | [A collector's sale. Old Chinese porcelain; single color Ch](%E9%99%B6%E7%93%B7%E7%8E%BB%E7%92%83/827_A%20collector%27s%20sale.%20Old%20Chinese%20porcelain%3B%20single%20color%20Chinese%20porcelai/README.md) | 1918 | 陶瓷玻璃 | Public Domain（Internet Archive 公版馆藏） | 4107 |
+| 828 | [History of ancient pottery, Greek, Etruscan, and Roman](%E9%99%B6%E7%93%B7%E7%8E%BB%E7%92%83/828_History%20of%20ancient%20pottery%2C%20Greek%2C%20Etruscan%2C%20and%20Roman/README.md) | 1905 | 陶瓷玻璃 | Public Domain（Internet Archive 公版馆藏） | 6508 |
+| 829 | [The ABC of collecting old English pottery [microform]](%E9%99%B6%E7%93%B7%E7%8E%BB%E7%92%83/829_The%20ABC%20of%20collecting%20old%20English%20pottery%20%5Bmicroform%5D/README.md) | 1919 | 陶瓷玻璃 | Public Domain（Internet Archive 公版馆藏） | 1696 |
+| 830 | [Illustrated catalogue of...Chinese porcelains : jades, roc](%E9%99%B6%E7%93%B7%E7%8E%BB%E7%92%83/830_Illustrated%20catalogue%20of...Chinese%20porcelains%20jades%2C%20rock%20crystal%2C%20Sung/README.md) | 1910 | 陶瓷玻璃 | Public Domain（Internet Archive 公版馆藏） | 12198 |
+| 831 | [Come vestivano gli uomini del "Decameron": saggio di stori](%E7%BA%BA%E7%BB%87%E6%9C%8D%E9%A5%B0/831_Come%20vestivano%20gli%20uomini%20del%20Decameron%20saggio%20di%20storia%20del%20costume/README.md) | 1898 | 纺织服饰 | Public Domain（Internet Archive 公版馆藏） | 12505 |
+| 832 | [Histoire du costume antique d'après des études sur le modè](%E7%BA%BA%E7%BB%87%E6%9C%8D%E9%A5%B0/832_Histoire%20du%20costume%20antique%20d%27apr%C3%A8s%20des%20%C3%A9tudes%20sur%20le%20mod%C3%A8le%20vivant/README.md) | 1922 | 纺织服饰 | Public Domain（Internet Archive 公版馆藏） | 2933 |
+| 833 | [From the history of Polish printing : a series of articles](%E5%8D%B0%E5%88%B7%E4%B8%8E%E4%B9%A6%E7%B1%8D/833_From%20the%20history%20of%20Polish%20printing%20a%20series%20of%20articles%20from%20Biuletyn%20P/README.md) | 2020 | 印刷与书籍 | other-oa | 21019 |
+| 834 | [Princely libraries, the readings of common man and the ent](%E5%8D%B0%E5%88%B7%E4%B8%8E%E4%B9%A6%E7%B1%8D/834_Princely%20libraries%2C%20the%20readings%20of%20common%20man%20and%20the%20entry%20of%20the%20book/README.md) | 2013 | 印刷与书籍 | other-oa | 12360 |
+| 835 | [History Writ Large: Big-character Posters, Red Logorrhoea ](%E5%8D%B0%E5%88%B7%E4%B8%8E%E4%B9%A6%E7%B1%8D/835_History%20Writ%20Large%20Big-character%20Posters%2C%20Red%20Logorrhoea%20and%20the%20Art%20of/README.md) | 2012 | 印刷与书籍 | cc-by | 14229 |
+| 836 | [A Second History of Architecture](%E5%BB%BA%E7%AD%91%E4%B8%8E%E5%AE%A4%E5%86%85/836_A%20Second%20History%20of%20Architecture/README.md) | 2026 | 建筑与室内 | cc-by-nc-nd | 10304 |
+| 837 | [Mamluk Art and Architectural History: A Review Article](%E5%BB%BA%E7%AD%91%E4%B8%8E%E5%AE%A4%E5%86%85/837_Mamluk%20Art%20and%20Architectural%20History%20A%20Review%20Article/README.md) | 1999 | 建筑与室内 | cc-by | 19514 |
+| 838 | [Research on Art Nouveau Architecture in Riga in the Twenti](%E5%BB%BA%E7%AD%91%E4%B8%8E%E5%AE%A4%E5%86%85/838_Research%20on%20Art%20Nouveau%20Architecture%20in%20Riga%20in%20the%20Twentieth%20and%20Twenty/README.md) | 2026 | 建筑与室内 | cc-by | 12919 |
+| 839 | [Stereotomy and the Mediterranean: Notes Toward an Architec](%E5%BB%BA%E7%AD%91%E4%B8%8E%E5%AE%A4%E5%86%85/839_Stereotomy%20and%20the%20Mediterranean%20Notes%20Toward%20an%20Architectural%20History/README.md) | 2017 | 建筑与室内 | cc-by | 14403 |
+| 840 | [The Courtyard Inside and Out: a Brief History of an Archit](%E5%BB%BA%E7%AD%91%E4%B8%8E%E5%AE%A4%E5%86%85/840_The%20Courtyard%20Inside%20and%20Out%20a%20Brief%20History%20of%20an%20Architectural%20Ambigui/README.md) | 2014 | 建筑与室内 | cc-by-nc-sa | 30372 |
+| 841 | [Bibliography of the arts and crafts movement in America](%E5%B7%A5%E8%89%BA%E7%BE%8E%E6%9C%AF%E9%80%9A%E8%AE%BA/841_Bibliography%20of%20the%20arts%20and%20crafts%20movement%20in%20America/README.md) | 1904 | 工艺美术通论 | public-domain | 5563 |
+| 842 | [The Arts and Crafts Movement in Indianapolis](%E5%B7%A5%E8%89%BA%E7%BE%8E%E6%9C%AF%E9%80%9A%E8%AE%BA/842_The%20Arts%20and%20Crafts%20Movement%20in%20Indianapolis/README.md) | 1899 | 工艺美术通论 | public-domain | 9761 |
+| 843 | [The Arts and Crafts movement: exchanges between Greece and](%E5%B7%A5%E8%89%BA%E7%BE%8E%E6%9C%AF%E9%80%9A%E8%AE%BA/843_The%20Arts%20and%20Crafts%20movement%20exchanges%20between%20Greece%20and%20Britain%20%281876-/README.md) | 2010 | 工艺美术通论 | public-domain | 7906 |
+| 844 | [Studies in the decorative art of Japan](%E5%B7%A5%E8%89%BA%E7%BE%8E%E6%9C%AF%E9%80%9A%E8%AE%BA/844_Studies%20in%20the%20decorative%20art%20of%20Japan/README.md) | 1910 | 工艺美术通论 | Public Domain（Internet Archive 公版馆藏） | 2356 |
+| 845 | [Teaching the Craft History of Uzbekistan through Digitised](%E5%B7%A5%E8%89%BA%E7%BE%8E%E6%9C%AF%E9%80%9A%E8%AE%BA/845_Teaching%20the%20Craft%20History%20of%20Uzbekistan%20through%20Digitised%20Photographs%20o/README.md) | 2026 | 工艺美术通论 | cc-by | 11888 |
+| 846 | [Arts and Crafts of Building in al-Maghrib al-Aqṣā and al-A](%E5%B7%A5%E8%89%BA%E7%BE%8E%E6%9C%AF%E9%80%9A%E8%AE%BA/846_Arts%20and%20Crafts%20of%20Building%20in%20al-Maghrib%20al-Aq%E1%B9%A3%C4%81%20and%20al-Andalus%20Fragmen/README.md) | 2025 | 工艺美术通论 | cc-by | 20785 |
+| 847 | [Technology of textile design. Being a practical treatise o](%E7%BA%BA%E7%BB%87%E6%9C%8D%E9%A5%B0/847_Technology%20of%20textile%20design.%20Being%20a%20practical%20treatise%20on%20the%20construc/README.md) | 1889 | 纺织服饰 | Public Domain（Internet Archive 公版馆藏） | 6701 |
+
+**联读建议**：见 [联读建议_2026-12-08_第39批.md](联读建议_2026-12-08_第39批.md)。
+
+**受阻说明**：
+1. 百度网盘「彭昕知识库」上传：`~/.config/bdpan/config.json` 的 `auth.access_token` / `auth.refresh_token` 为空，无写入通道；未上传、不声称已上传。
+2. 存量条目：全库 849 项 README 未齐备 11 节标准模板（其中 629 项含 PDF），本批未把这些既有多以纯文本解析的条目冒充 VLM+OCR；已列优先补全清单。
+3. OCR 为代表性页抽样（≤6 页/篇），非全页逐字；解析字符数不代表全文逐字总量。
+4. 缺失字段（DOI、许可、作者生卒）一律登记「未提供」；历史遗留 280 个重复数字 ID，统计按唯一 ID 口径。

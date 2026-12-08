@@ -1,0 +1,58 @@
+{
+  "title": "Hammered Metal Work",
+  "year": 1884,
+  "authors": [
+    "E. T. L."
+  ],
+  "openalex_id": null,
+  "doi": null,
+  "source": "Internet Archive 公版馆藏",
+  "license": "Public Domain（Internet Archive 公版馆藏）",
+  "license_verified": "Public Domain（Internet Archive 公版馆藏）",
+  "version": "公版原书扫描",
+  "work_type": "book",
+  "ia_identifier": "jstor-25583827",
+  "landing_page_url": "https://archive.org/details/jstor-25583827",
+  "pdf_url": "https://archive.org/download/jstor-25583827/25583827.pdf",
+  "used_url": "https://archive.org/download/jstor-25583827/25583827.pdf",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v10\\Hammered Metal Work.pdf",
+  "pdf_bytes": 1037452,
+  "primary_category": "金属工艺",
+  "source_nature": "一手（公版原著）",
+  "boundary_note": "设计史论核心范畴（金属工艺手册/图录/原著）；Internet Archive 公版馆藏，出版年份 ≤1928。",
+  "verification": "Internet Archive 馆藏编号 jstor-25583827；公版；出版年 1884",
+  "query": "IA public-domain 金属工艺",
+  "id": "823",
+  "library_id": 823,
+  "title_zh_work": "锤击金属工艺",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "Hammered Metal Work.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 2/2 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 11446,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png"
+  ],
+  "total_pdf_pages": 2,
+  "knowledge_units": [
+    "金属工艺/823_Hammered Metal Work/knowledge_units/ku00_page-0001.md",
+    "金属工艺/823_Hammered Metal Work/knowledge_units/ku01_page-0002.md"
+  ],
+  "knowledge_unit_count": 2,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 823,
+      "to_id": 798,
+      "type": "互补对立",
+      "basis": "与主类「金属工艺」的库内有效 ID 798 构成同主题互补关系（依题名主题归类，非悬空引用）。"
+    }
+  ],
+  "relation_count": 1,
+  "secondary_category": "未提供"
+}

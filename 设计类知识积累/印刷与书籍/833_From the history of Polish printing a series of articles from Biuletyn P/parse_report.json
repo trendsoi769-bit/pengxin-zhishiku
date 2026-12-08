@@ -1,0 +1,73 @@
+{
+  "openalex_id": "https://openalex.org/W7139685452",
+  "doi": null,
+  "title": "From the history of Polish printing : a series of articles from \"Biuletyn Poligraficzny\"",
+  "year": 2020,
+  "authors": [
+    "Klaudia Socha"
+  ],
+  "pdf_url": "http://www.cobrpp.com.pl/actapoligraphica/uploads/pdf/AP2020_2_Socha.pdf",
+  "landing_page_url": "https://ruj.uj.edu.pl/xmlui/handle/item/262054",
+  "source": "Jagiellonian University Repository (Jagiellonian University)",
+  "license": "other-oa",
+  "version": "submittedVersion",
+  "oa_status": "green",
+  "work_type": "article",
+  "cited_by_count": 0,
+  "primary_category": "印刷与书籍",
+  "query": "本地已核验 OpenAlex OA 池（2026-12-08 批次未使用）",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v10\\From the history of Polish printing a series of articles from Biuletyn Poligraficzny.pdf",
+  "used_url": "http://www.cobrpp.com.pl/actapoligraphica/uploads/pdf/AP2020_2_Socha.pdf",
+  "pdf_bytes": 949145,
+  "license_verified": "other-oa",
+  "source_nature": "二手（研究文献）",
+  "boundary_note": "设计史论核心范畴（印刷技术史/书籍史/装帧与平面设计史）；来源为 OpenAlex 检出的开放获取文献或 Internet Archive 公版馆藏，剔除泛视觉文化、纯美术鉴赏与神学文本史。",
+  "verification": "OpenAlex ID https://openalex.org/W7139685452；DOI 未提供；OA 状态 green；许可 other-oa",
+  "id": "833",
+  "library_id": 833,
+  "title_zh_work": "波兰印刷史：来自《印刷业公报》的文章系列",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "From the history of Polish printing a series of articles from Biuletyn P.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/32 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 21019,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0011.png",
+    "page-0022.png",
+    "page-0031.png",
+    "page-0032.png"
+  ],
+  "total_pdf_pages": 32,
+  "knowledge_units": [
+    "印刷与书籍/833_From the history of Polish printing a series of articles from Biuletyn P/knowledge_units/ku00_page-0001.md",
+    "印刷与书籍/833_From the history of Polish printing a series of articles from Biuletyn P/knowledge_units/ku01_page-0002.md",
+    "印刷与书籍/833_From the history of Polish printing a series of articles from Biuletyn P/knowledge_units/ku02_page-0011.md",
+    "印刷与书籍/833_From the history of Polish printing a series of articles from Biuletyn P/knowledge_units/ku03_page-0022.md",
+    "印刷与书籍/833_From the history of Polish printing a series of articles from Biuletyn P/knowledge_units/ku04_page-0031.md",
+    "印刷与书籍/833_From the history of Polish printing a series of articles from Biuletyn P/knowledge_units/ku05_page-0032.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 833,
+      "to_id": 186,
+      "type": "提出阐释",
+      "basis": "分析稿⑩节建立的主题关系，指向库内有效 ID 186；依据见该节题名说明。"
+    },
+    {
+      "from_id": 833,
+      "to_id": 207,
+      "type": "提出阐释",
+      "basis": "分析稿⑩节建立的主题关系，指向库内有效 ID 207；依据见该节题名说明。"
+    }
+  ],
+  "relation_count": 2,
+  "secondary_category": "未提供"
+}

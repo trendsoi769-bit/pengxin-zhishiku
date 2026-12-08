@@ -1,0 +1,79 @@
+{
+  "openalex_id": "https://openalex.org/W138394966",
+  "doi": null,
+  "title": "The Arts and Crafts movement: exchanges between Greece and Britain (1876-1930)",
+  "year": 2010,
+  "authors": [
+    "Mary Greensted"
+  ],
+  "pdf_url": "https://etheses.bham.ac.uk/1110/1/Greensted10MPhil_A1a.pdf",
+  "landing_page_url": "http://etheses.bham.ac.uk/1110/1/Greensted10MPhil_A1a.pdf",
+  "source": "University of Birmingham Institutional Research Archive (University of Birmingham)",
+  "license": "public-domain",
+  "version": "acceptedVersion",
+  "oa_status": "green",
+  "work_type": "dissertation",
+  "cited_by_count": 6,
+  "primary_category": "工艺美术通论",
+  "query": "本地已核验 OpenAlex OA 池（2026-12-08 批次未使用）",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v10\\The Arts and Crafts movement exchanges between Greece and Britain (1876-1930).pdf",
+  "used_url": "https://etheses.bham.ac.uk/1110/1/Greensted10MPhil_A1a.pdf",
+  "pdf_bytes": 11390019,
+  "license_verified": "public-domain",
+  "source_nature": "二手（研究文献）",
+  "boundary_note": "设计史论核心范畴（装饰艺术、工艺美术运动与图案设计通论）；来源为 OpenAlex 开放获取或 Internet Archive 公版馆藏。",
+  "verification": "OpenAlex ID https://openalex.org/W138394966；DOI 未提供；OA 状态 green；许可 public-domain",
+  "id": "843",
+  "library_id": 843,
+  "title_zh_work": "工艺美术运动：1876-1930年希腊与英国之间的交流",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "The Arts and Crafts movement exchanges between Greece and Britain (1876-.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/165 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 7906,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0056.png",
+    "page-0110.png",
+    "page-0164.png",
+    "page-0165.png"
+  ],
+  "total_pdf_pages": 165,
+  "knowledge_units": [
+    "工艺美术通论/843_The Arts and Crafts movement exchanges between Greece and Britain (1876-/knowledge_units/ku00_page-0001.md",
+    "工艺美术通论/843_The Arts and Crafts movement exchanges between Greece and Britain (1876-/knowledge_units/ku01_page-0002.md",
+    "工艺美术通论/843_The Arts and Crafts movement exchanges between Greece and Britain (1876-/knowledge_units/ku02_page-0056.md",
+    "工艺美术通论/843_The Arts and Crafts movement exchanges between Greece and Britain (1876-/knowledge_units/ku03_page-0110.md",
+    "工艺美术通论/843_The Arts and Crafts movement exchanges between Greece and Britain (1876-/knowledge_units/ku04_page-0164.md",
+    "工艺美术通论/843_The Arts and Crafts movement exchanges between Greece and Britain (1876-/knowledge_units/ku05_page-0165.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 843,
+      "to_id": 841,
+      "type": "提出阐释",
+      "basis": "分析稿⑩节建立的主题关系，指向库内有效 ID 841；依据见该节题名说明。"
+    },
+    {
+      "from_id": 843,
+      "to_id": 842,
+      "type": "提出阐释",
+      "basis": "分析稿⑩节建立的主题关系，指向库内有效 ID 842；依据见该节题名说明。"
+    },
+    {
+      "from_id": 843,
+      "to_id": 844,
+      "type": "提出阐释",
+      "basis": "分析稿⑩节建立的主题关系，指向库内有效 ID 844；依据见该节题名说明。"
+    }
+  ],
+  "relation_count": 3,
+  "secondary_category": "未提供"
+}

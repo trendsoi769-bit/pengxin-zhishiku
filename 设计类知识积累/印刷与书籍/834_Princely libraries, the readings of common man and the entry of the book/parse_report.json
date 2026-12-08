@@ -1,0 +1,67 @@
+{
+  "openalex_id": "https://openalex.org/W3106588735",
+  "doi": null,
+  "title": "Princely libraries, the readings of common man and the entry of the book cover into literary studies. Trends in book history research in Denmark",
+  "year": 2013,
+  "authors": [
+    "Anders Toftgaard"
+  ],
+  "pdf_url": "https://pure.kb.dk/ws/files/121629248/_jaa008201301_01.pdf",
+  "landing_page_url": "https://pure.kb.dk/da/publications/b3ec36d2-b715-4cbe-a1ae-19f9461e3554",
+  "source": "Ministry of Culture Research Portal",
+  "license": "other-oa",
+  "version": "publishedVersion",
+  "oa_status": "green",
+  "work_type": "article",
+  "cited_by_count": 5,
+  "primary_category": "印刷与书籍",
+  "query": "本地已核验 OpenAlex OA 池（2026-12-08 批次未使用）",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v10\\Princely libraries, the readings of common man and the entry of the book cover into literary studies. Trends in book his.pdf",
+  "used_url": "https://pure.kb.dk/ws/files/121629248/_jaa008201301_01.pdf",
+  "pdf_bytes": 6048244,
+  "license_verified": "other-oa",
+  "source_nature": "二手（研究文献）",
+  "boundary_note": "设计史论核心范畴（印刷技术史/书籍史/装帧与平面设计史）；来源为 OpenAlex 检出的开放获取文献或 Internet Archive 公版馆藏，剔除泛视觉文化、纯美术鉴赏与神学文本史。",
+  "verification": "OpenAlex ID https://openalex.org/W3106588735；DOI 未提供；OA 状态 green；许可 other-oa",
+  "id": "834",
+  "library_id": 834,
+  "title_zh_work": "王公图书馆、平民阅读与书籍封面进入文学研究：丹麦书籍史研究趋势",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "Princely libraries, the readings of common man and the entry of the book.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/248 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 12360,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0083.png",
+    "page-0166.png",
+    "page-0247.png",
+    "page-0248.png"
+  ],
+  "total_pdf_pages": 248,
+  "knowledge_units": [
+    "印刷与书籍/834_Princely libraries, the readings of common man and the entry of the book/knowledge_units/ku00_page-0001.md",
+    "印刷与书籍/834_Princely libraries, the readings of common man and the entry of the book/knowledge_units/ku01_page-0002.md",
+    "印刷与书籍/834_Princely libraries, the readings of common man and the entry of the book/knowledge_units/ku02_page-0083.md",
+    "印刷与书籍/834_Princely libraries, the readings of common man and the entry of the book/knowledge_units/ku03_page-0166.md",
+    "印刷与书籍/834_Princely libraries, the readings of common man and the entry of the book/knowledge_units/ku04_page-0247.md",
+    "印刷与书籍/834_Princely libraries, the readings of common man and the entry of the book/knowledge_units/ku05_page-0248.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 834,
+      "to_id": 833,
+      "type": "互补对立",
+      "basis": "与主类「印刷与书籍」的库内有效 ID 833 构成同主题互补关系（依题名主题归类，非悬空引用）。"
+    }
+  ],
+  "relation_count": 1,
+  "secondary_category": "设计史论方法"
+}

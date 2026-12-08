@@ -1,0 +1,67 @@
+{
+  "openalex_id": "https://openalex.org/W2607728746",
+  "doi": null,
+  "title": "Bibliography of the arts and crafts movement in America",
+  "year": 1904,
+  "authors": [
+    "Alice Burland Coy"
+  ],
+  "pdf_url": "https://www.ideals.illinois.edu/items/94410/bitstreams/306040/data.pdf",
+  "landing_page_url": "http://hdl.handle.net/2142/91992",
+  "source": "Illinois Digital Environment for Access to Learning and Scholarship (University of Illinois at Urbana-Champaign)",
+  "license": "public-domain",
+  "version": "submittedVersion",
+  "oa_status": "green",
+  "work_type": "paratext",
+  "cited_by_count": 0,
+  "primary_category": "工艺美术通论",
+  "query": "本地已核验 OpenAlex OA 池（2026-12-08 批次未使用）",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v10\\Bibliography of the arts and crafts movement in America.pdf",
+  "used_url": "https://www.ideals.illinois.edu/items/94410/bitstreams/306040/data.pdf",
+  "pdf_bytes": 11453341,
+  "license_verified": "public-domain",
+  "source_nature": "二手（研究文献）",
+  "boundary_note": "设计史论核心范畴（装饰艺术、工艺美术运动与图案设计通论）；来源为 OpenAlex 开放获取或 Internet Archive 公版馆藏。",
+  "verification": "OpenAlex ID https://openalex.org/W2607728746；DOI 未提供；OA 状态 green；许可 public-domain",
+  "id": "841",
+  "library_id": 841,
+  "title_zh_work": "美国工艺美术运动文献目录",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "Bibliography of the arts and crafts movement in America.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/481 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 5563,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0161.png",
+    "page-0321.png",
+    "page-0480.png",
+    "page-0481.png"
+  ],
+  "total_pdf_pages": 481,
+  "knowledge_units": [
+    "工艺美术通论/841_Bibliography of the arts and crafts movement in America/knowledge_units/ku00_page-0001.md",
+    "工艺美术通论/841_Bibliography of the arts and crafts movement in America/knowledge_units/ku01_page-0002.md",
+    "工艺美术通论/841_Bibliography of the arts and crafts movement in America/knowledge_units/ku02_page-0161.md",
+    "工艺美术通论/841_Bibliography of the arts and crafts movement in America/knowledge_units/ku03_page-0321.md",
+    "工艺美术通论/841_Bibliography of the arts and crafts movement in America/knowledge_units/ku04_page-0480.md",
+    "工艺美术通论/841_Bibliography of the arts and crafts movement in America/knowledge_units/ku05_page-0481.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 841,
+      "to_id": 798,
+      "type": "互补对立",
+      "basis": "与主类「工艺美术通论」的库内有效 ID 798 构成同主题互补关系（依题名主题归类，非悬空引用）。"
+    }
+  ],
+  "relation_count": 1,
+  "secondary_category": "未提供"
+}

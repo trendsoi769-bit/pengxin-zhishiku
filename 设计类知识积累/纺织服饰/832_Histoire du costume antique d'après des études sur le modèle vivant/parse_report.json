@@ -1,0 +1,66 @@
+{
+  "title": "Histoire du costume antique d'après des études sur le modèle vivant",
+  "year": 1922,
+  "authors": [
+    "Heuzey, Léon Alexandre, 1831-1922"
+  ],
+  "openalex_id": null,
+  "doi": null,
+  "source": "Internet Archive 公版馆藏",
+  "license": "Public Domain（Internet Archive 公版馆藏）",
+  "license_verified": "Public Domain（Internet Archive 公版馆藏）",
+  "version": "公版原书扫描",
+  "work_type": "book",
+  "ia_identifier": "histoireducostum00heuzuoft",
+  "landing_page_url": "https://archive.org/details/histoireducostum00heuzuoft",
+  "pdf_url": "https://archive.org/download/histoireducostum00heuzuoft/histoireducostum00heuzuoft.pdf",
+  "used_url": "https://archive.org/download/histoireducostum00heuzuoft/histoireducostum00heuzuoft.pdf",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v10\\Histoire du costume antique d'après des études sur le modèle vivant.pdf",
+  "pdf_bytes": 12282076,
+  "primary_category": "纺织服饰",
+  "source_nature": "一手（公版原著）",
+  "boundary_note": "设计史论核心范畴（纺织设计/织物史/服饰史）；来源为 Internet Archive 公版馆藏，非泛视觉文化与盗版来源。",
+  "verification": "Internet Archive 馆藏编号 histoireducostum00heuzuoft；公版；出版年 1922",
+  "query": "IA public-domain 纺织服饰",
+  "id": "832",
+  "library_id": 832,
+  "title_zh_work": "依据活体模特研究编撰的古代服饰史",
+  "author_lifespan": "1831—1922",
+  "renamed_pdf": "Histoire du costume antique d'après des études sur le modèle vivant.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/348 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 2933,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0117.png",
+    "page-0232.png",
+    "page-0347.png",
+    "page-0348.png"
+  ],
+  "total_pdf_pages": 348,
+  "knowledge_units": [
+    "纺织服饰/832_Histoire du costume antique d'après des études sur le modèle vivant/knowledge_units/ku00_page-0001.md",
+    "纺织服饰/832_Histoire du costume antique d'après des études sur le modèle vivant/knowledge_units/ku01_page-0002.md",
+    "纺织服饰/832_Histoire du costume antique d'après des études sur le modèle vivant/knowledge_units/ku02_page-0117.md",
+    "纺织服饰/832_Histoire du costume antique d'après des études sur le modèle vivant/knowledge_units/ku03_page-0232.md",
+    "纺织服饰/832_Histoire du costume antique d'après des études sur le modèle vivant/knowledge_units/ku04_page-0347.md",
+    "纺织服饰/832_Histoire du costume antique d'après des études sur le modèle vivant/knowledge_units/ku05_page-0348.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 832,
+      "to_id": 831,
+      "type": "互补对立",
+      "basis": "与主类「纺织服饰」的库内有效 ID 831 构成同主题互补关系（依题名主题归类，非悬空引用）。"
+    }
+  ],
+  "relation_count": 1,
+  "secondary_category": "未提供"
+}
