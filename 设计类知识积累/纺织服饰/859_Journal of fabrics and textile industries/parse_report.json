@@ -1,0 +1,60 @@
+{
+  "title": "Journal of fabrics and textile industries",
+  "year": 1882,
+  "authors": [],
+  "openalex_id": null,
+  "doi": null,
+  "source": "Internet Archive 公版馆藏",
+  "license": "Public Domain（Internet Archive 公版馆藏）",
+  "license_verified": "Public Domain（Internet Archive 公版馆藏）",
+  "version": "公版原书扫描",
+  "work_type": "book",
+  "ia_identifier": "journaloffabrics01unse",
+  "landing_page_url": "https://archive.org/details/journaloffabrics01unse",
+  "pdf_url": "https://archive.org/download/journaloffabrics01unse/journaloffabrics01unse.pdf",
+  "used_url": "https://archive.org/download/journaloffabrics01unse/journaloffabrics01unse.pdf",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v11\\Journal of fabrics and textile industries.pdf",
+  "pdf_bytes": 37579873,
+  "primary_category": "纺织服饰",
+  "source_nature": "一手（公版原著）",
+  "boundary_note": "设计史论核心范畴（纺织设计/织物史/服饰史）；Internet Archive 公版馆藏，非泛视觉文化与盗版来源。",
+  "verification": "Internet Archive 馆藏编号 journaloffabrics01unse；公版；2019-07-10T14:46:42Z",
+  "query": "本地已核验 OpenAlex OA 池（2026-12-12 批次未使用）",
+  "id": "859",
+  "library_id": 859,
+  "title_zh_work": "织物与纺织工业杂志",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "Journal of fabrics and textile industries.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 4/198 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 2284,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0197.png",
+    "page-0198.png"
+  ],
+  "total_pdf_pages": 198,
+  "knowledge_units": [
+    "纺织服饰/859_Journal of fabrics and textile industries/knowledge_units/ku00_page-0001.md",
+    "纺织服饰/859_Journal of fabrics and textile industries/knowledge_units/ku01_page-0002.md",
+    "纺织服饰/859_Journal of fabrics and textile industries/knowledge_units/ku02_page-0197.md",
+    "纺织服饰/859_Journal of fabrics and textile industries/knowledge_units/ku03_page-0198.md"
+  ],
+  "knowledge_unit_count": 4,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 859,
+      "to_id": 848,
+      "type": "提出阐释",
+      "basis": "分析稿⑩节建立的主题关系，指向库内有效 ID 848；依据见该节题名说明。"
+    }
+  ],
+  "relation_count": 1,
+  "secondary_category": "未提供"
+}

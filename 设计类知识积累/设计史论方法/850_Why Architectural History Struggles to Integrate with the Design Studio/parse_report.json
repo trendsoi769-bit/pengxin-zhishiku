@@ -1,0 +1,68 @@
+{
+  "openalex_id": "https://openalex.org/W7168084100",
+  "doi": "https://doi.org/10.38027/iccaua2026en0239",
+  "title": "Why Architectural History Struggles to Integrate with the Design Studio",
+  "year": 2026,
+  "authors": [
+    "Shalini Sheoran",
+    "Manoj Panwar"
+  ],
+  "pdf_url": "https://journal.iccaua.com/jiccaua/article/download/743/684",
+  "landing_page_url": "https://doi.org/10.38027/iccaua2026en0239",
+  "source": "Proceedings of the international conference of contemporary affairs in architecture and urbanism-ICCAUA.",
+  "license": "cc-by",
+  "version": "publishedVersion",
+  "oa_status": "diamond",
+  "work_type": "conference-paper",
+  "cited_by_count": 0,
+  "primary_category": "设计史论方法",
+  "query": "本地已核验 OpenAlex OA 池（2026-12-12 批次未使用）",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v11\\Why Architectural History Struggles to Integrate with the Design Studio.pdf",
+  "used_url": "https://journal.iccaua.com/jiccaua/article/download/743/684",
+  "pdf_bytes": 375775,
+  "license_verified": "cc-by",
+  "source_nature": "二手（研究文献）",
+  "boundary_note": "设计史论核心范畴（设计史书写方法、史学史、 canon 与性别/族群批判）；来源为 OpenAlex 检出的开放获取研究文献，剔除泛视觉文化、纯美术鉴赏与非设计学科方法论。",
+  "verification": "OpenAlex ID https://openalex.org/W7168084100；DOI https://doi.org/10.38027/iccaua2026en0239；OA 状态 diamond；许可 cc-by",
+  "id": "850",
+  "library_id": 850,
+  "title_zh_work": "建筑史为何难以与设计工作室融合",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "Why Architectural History Struggles to Integrate with the Design Studio.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/12 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 30425,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0005.png",
+    "page-0008.png",
+    "page-0011.png",
+    "page-0012.png"
+  ],
+  "total_pdf_pages": 12,
+  "knowledge_units": [
+    "设计史论方法/850_Why Architectural History Struggles to Integrate with the Design Studio/knowledge_units/ku00_page-0001.md",
+    "设计史论方法/850_Why Architectural History Struggles to Integrate with the Design Studio/knowledge_units/ku01_page-0002.md",
+    "设计史论方法/850_Why Architectural History Struggles to Integrate with the Design Studio/knowledge_units/ku02_page-0005.md",
+    "设计史论方法/850_Why Architectural History Struggles to Integrate with the Design Studio/knowledge_units/ku03_page-0008.md",
+    "设计史论方法/850_Why Architectural History Struggles to Integrate with the Design Studio/knowledge_units/ku04_page-0011.md",
+    "设计史论方法/850_Why Architectural History Struggles to Integrate with the Design Studio/knowledge_units/ku05_page-0012.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 850,
+      "to_id": 848,
+      "type": "互补对立",
+      "basis": "与主类「设计史论方法」的库内有效 ID 848 构成同主题互补关系（依题名主题归类，非悬空引用）。"
+    }
+  ],
+  "relation_count": 1,
+  "secondary_category": "建筑与室内"
+}

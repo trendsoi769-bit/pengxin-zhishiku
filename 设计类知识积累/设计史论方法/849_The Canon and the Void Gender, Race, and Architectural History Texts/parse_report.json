@@ -1,0 +1,74 @@
+{
+  "openalex_id": "https://openalex.org/W2145315507",
+  "doi": "https://doi.org/10.1111/j.1531-314x.2006.00036.x",
+  "title": "The Canon and the Void: Gender, Race, and Architectural History Texts",
+  "year": 2006,
+  "authors": [
+    "Meltem Ö. Gürel",
+    "Kathryn H. Anthony"
+  ],
+  "pdf_url": "https://repository.bilkent.edu.tr/bitstreams/4e938196-b68e-4122-94b5-fc56ed7c6303/download",
+  "landing_page_url": "http://hdl.handle.net/11693/38258",
+  "source": "Bilkent University Institutional Repository (Bilkent University)",
+  "license": null,
+  "version": "submittedVersion",
+  "oa_status": "green",
+  "work_type": "article",
+  "cited_by_count": 41,
+  "primary_category": "设计史论方法",
+  "query": "本地已核验 OpenAlex OA 池（2026-12-12 批次未使用）",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v11\\The Canon and the Void Gender, Race, and Architectural History Texts.pdf",
+  "used_url": "https://repository.bilkent.edu.tr/bitstreams/4e938196-b68e-4122-94b5-fc56ed7c6303/download",
+  "pdf_bytes": 103452,
+  "license_verified": "未提供（开放获取位置未标注许可）",
+  "source_nature": "二手（研究文献）",
+  "boundary_note": "设计史论核心范畴（设计史书写方法、史学史、 canon 与性别/族群批判）；来源为 OpenAlex 检出的开放获取研究文献，剔除泛视觉文化、纯美术鉴赏与非设计学科方法论。",
+  "verification": "OpenAlex ID https://openalex.org/W2145315507；DOI https://doi.org/10.1111/j.1531-314x.2006.00036.x；OA 状态 green；许可 未提供（开放获取位置未标注许可）",
+  "id": "849",
+  "library_id": 849,
+  "title_zh_work": "经典与虚空：性别、种族与建筑史文本",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "The Canon and the Void Gender, Race, and Architectural History Texts.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/11 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 36272,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0004.png",
+    "page-0008.png",
+    "page-0010.png",
+    "page-0011.png"
+  ],
+  "total_pdf_pages": 11,
+  "knowledge_units": [
+    "设计史论方法/849_The Canon and the Void Gender, Race, and Architectural History Texts/knowledge_units/ku00_page-0001.md",
+    "设计史论方法/849_The Canon and the Void Gender, Race, and Architectural History Texts/knowledge_units/ku01_page-0002.md",
+    "设计史论方法/849_The Canon and the Void Gender, Race, and Architectural History Texts/knowledge_units/ku02_page-0004.md",
+    "设计史论方法/849_The Canon and the Void Gender, Race, and Architectural History Texts/knowledge_units/ku03_page-0008.md",
+    "设计史论方法/849_The Canon and the Void Gender, Race, and Architectural History Texts/knowledge_units/ku04_page-0010.md",
+    "设计史论方法/849_The Canon and the Void Gender, Race, and Architectural History Texts/knowledge_units/ku05_page-0011.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 849,
+      "to_id": 848,
+      "type": "提出阐释",
+      "basis": "分析稿⑩节建立的主题关系，指向库内有效 ID 848；依据见该节题名说明。"
+    },
+    {
+      "from_id": 849,
+      "to_id": 872,
+      "type": "提出阐释",
+      "basis": "分析稿⑩节建立的主题关系，指向库内有效 ID 872；依据见该节题名说明。"
+    }
+  ],
+  "relation_count": 2,
+  "secondary_category": "建筑与室内"
+}

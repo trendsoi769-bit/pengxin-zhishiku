@@ -1,0 +1,77 @@
+{
+  "openalex_id": "https://openalex.org/W2072815561",
+  "doi": "https://doi.org/10.1093/library/s4-ii.1.59",
+  "title": "FRANKFORT AND THE HISTORY OF EARLY PRINTING",
+  "year": 1921,
+  "authors": [
+    "V. Scholderer"
+  ],
+  "pdf_url": "https://archive.org/download/crossref-pre-1923-scholarly-works/10.1093%252Flibrary%252Fs3-1.3.260.zip/10.1093%252Flibrary%252Fs4-ii.1.59.pdf",
+  "landing_page_url": "https://archive.org/download/crossref-pre-1923-scholarly-works/10.1093%252Flibrary%252Fs3-1.3.260.zip/10.1093%252Flibrary%252Fs4-ii.1.59.pdf",
+  "source": "Internet Archive (Internet Archive)",
+  "license": "public-domain",
+  "version": "publishedVersion",
+  "oa_status": "green",
+  "work_type": "article",
+  "cited_by_count": 0,
+  "primary_category": "印刷与书籍",
+  "query": "本地已核验 OpenAlex OA 池（2026-12-12 批次未使用）",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v11\\FRANKFORT AND THE HISTORY OF EARLY PRINTING.pdf",
+  "used_url": "https://archive.org/download/crossref-pre-1923-scholarly-works/10.1093%252Flibrary%252Fs3-1.3.260.zip/10.1093%252Flibrary%252Fs4-ii.1.59.pdf",
+  "pdf_bytes": 224035,
+  "license_verified": "public-domain",
+  "source_nature": "一手（公版原著）",
+  "boundary_note": "设计史论核心范畴（印刷技术史/书籍史）；Internet Archive 公版馆藏或 OpenAlex 开放获取，剔除泛视觉文化与神学文本史。",
+  "verification": "OpenAlex ID https://openalex.org/W2072815561；DOI https://doi.org/10.1093/library/s4-ii.1.59；OA 状态 green；许可 public-domain",
+  "id": "867",
+  "library_id": 867,
+  "title_zh_work": "法兰克福与早期印刷史",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "FRANKFORT AND THE HISTORY OF EARLY PRINTING.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 5/5 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 9710,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0003.png",
+    "page-0004.png",
+    "page-0005.png"
+  ],
+  "total_pdf_pages": 5,
+  "knowledge_units": [
+    "印刷与书籍/867_FRANKFORT AND THE HISTORY OF EARLY PRINTING/knowledge_units/ku00_page-0001.md",
+    "印刷与书籍/867_FRANKFORT AND THE HISTORY OF EARLY PRINTING/knowledge_units/ku01_page-0002.md",
+    "印刷与书籍/867_FRANKFORT AND THE HISTORY OF EARLY PRINTING/knowledge_units/ku02_page-0003.md",
+    "印刷与书籍/867_FRANKFORT AND THE HISTORY OF EARLY PRINTING/knowledge_units/ku03_page-0004.md",
+    "印刷与书籍/867_FRANKFORT AND THE HISTORY OF EARLY PRINTING/knowledge_units/ku04_page-0005.md"
+  ],
+  "knowledge_unit_count": 5,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 867,
+      "to_id": 114,
+      "type": "提出阐释",
+      "basis": "分析稿⑩节建立的主题关系，指向库内有效 ID 114；依据见该节题名说明。"
+    },
+    {
+      "from_id": 867,
+      "to_id": 115,
+      "type": "提出阐释",
+      "basis": "分析稿⑩节建立的主题关系，指向库内有效 ID 115；依据见该节题名说明。"
+    },
+    {
+      "from_id": 867,
+      "to_id": 129,
+      "type": "提出阐释",
+      "basis": "分析稿⑩节建立的主题关系，指向库内有效 ID 129；依据见该节题名说明。"
+    }
+  ],
+  "relation_count": 3,
+  "secondary_category": "未提供"
+}

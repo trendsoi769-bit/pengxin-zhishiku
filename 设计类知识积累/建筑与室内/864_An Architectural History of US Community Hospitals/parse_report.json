@@ -1,0 +1,67 @@
+{
+  "openalex_id": "https://openalex.org/W2921084661",
+  "doi": "https://doi.org/10.1001/amajethics.2019.288",
+  "title": "An Architectural History of US Community Hospitals",
+  "year": 2019,
+  "authors": [
+    "Jeanne Kisacky"
+  ],
+  "pdf_url": "https://journalofethics.ama-assn.org/sites/journalofethics.ama-assn.org/files/2019-02/mhst1-1903_0.pdf",
+  "landing_page_url": "https://doi.org/10.1001/amajethics.2019.288",
+  "source": "The AMA Journal of Ethic",
+  "license": null,
+  "version": "publishedVersion",
+  "oa_status": "diamond",
+  "work_type": "article",
+  "cited_by_count": 10,
+  "primary_category": "建筑与室内",
+  "query": "本地已核验 OpenAlex OA 池（2026-12-12 批次未使用）",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v11\\An Architectural History of US Community Hospitals.pdf",
+  "used_url": "https://journalofethics.ama-assn.org/sites/journalofethics.ama-assn.org/files/2019-02/mhst1-1903_0.pdf",
+  "pdf_bytes": 97591,
+  "license_verified": "未提供（开放获取位置未标注许可）",
+  "source_nature": "二手（研究文献）",
+  "boundary_note": "设计史论核心范畴（建筑史/空间史/建筑史学）；来源为 OpenAlex 检出的开放获取文献，剔除信息架构、生物/计算架构与纯工程材料指标。",
+  "verification": "OpenAlex ID https://openalex.org/W2921084661；DOI https://doi.org/10.1001/amajethics.2019.288；OA 状态 diamond；许可 未提供（开放获取位置未标注许可）",
+  "id": "864",
+  "library_id": 864,
+  "title_zh_work": "美国社区医院的建筑历史",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "An Architectural History of US Community Hospitals.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/9 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 15188,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0004.png",
+    "page-0006.png",
+    "page-0008.png",
+    "page-0009.png"
+  ],
+  "total_pdf_pages": 9,
+  "knowledge_units": [
+    "建筑与室内/864_An Architectural History of US Community Hospitals/knowledge_units/ku00_page-0001.md",
+    "建筑与室内/864_An Architectural History of US Community Hospitals/knowledge_units/ku01_page-0002.md",
+    "建筑与室内/864_An Architectural History of US Community Hospitals/knowledge_units/ku02_page-0004.md",
+    "建筑与室内/864_An Architectural History of US Community Hospitals/knowledge_units/ku03_page-0006.md",
+    "建筑与室内/864_An Architectural History of US Community Hospitals/knowledge_units/ku04_page-0008.md",
+    "建筑与室内/864_An Architectural History of US Community Hospitals/knowledge_units/ku05_page-0009.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 864,
+      "to_id": 848,
+      "type": "提出阐释",
+      "basis": "分析稿⑩节建立的主题关系，指向库内有效 ID 848；依据见该节题名说明。"
+    }
+  ],
+  "relation_count": 1,
+  "secondary_category": "未提供"
+}

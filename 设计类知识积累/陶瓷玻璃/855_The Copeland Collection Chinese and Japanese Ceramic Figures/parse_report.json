@@ -1,0 +1,66 @@
+{
+  "title": "The Copeland Collection: Chinese and Japanese Ceramic Figures",
+  "year": 1991,
+  "authors": [
+    "Sargent, William R. (William Robert), 1945-"
+  ],
+  "openalex_id": null,
+  "doi": null,
+  "source": "Internet Archive 公版馆藏",
+  "license": "Public Domain（Internet Archive 公版馆藏）",
+  "license_verified": "Public Domain（Internet Archive 公版馆藏）",
+  "version": "公版原书扫描",
+  "work_type": "book",
+  "ia_identifier": "copelandcollecti00sarg",
+  "landing_page_url": "https://archive.org/details/copelandcollecti00sarg",
+  "pdf_url": "https://archive.org/download/copelandcollecti00sarg/copelandcollecti00sarg.pdf",
+  "used_url": "https://archive.org/download/copelandcollecti00sarg/copelandcollecti00sarg.pdf",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v11\\The Copeland Collection Chinese and Japanese Ceramic Figures.pdf",
+  "pdf_bytes": 32191372,
+  "primary_category": "陶瓷玻璃",
+  "source_nature": "一手（公版原著）",
+  "boundary_note": "设计史论核心范畴（陶瓷玻璃工艺史/图录/原著）；Internet Archive 公版馆藏，出版年份 ≤1928 或机构开放馆藏。",
+  "verification": "Internet Archive 馆藏编号 copelandcollecti00sarg；公版；2022-01-27T18:58:36Z",
+  "query": "本地已核验 OpenAlex OA 池（2026-12-12 批次未使用）",
+  "id": "855",
+  "library_id": 855,
+  "title_zh_work": "科普兰收藏：中日陶瓷人像",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "The Copeland Collection Chinese and Japanese Ceramic Figures.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/300 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 6240,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0101.png",
+    "page-0200.png",
+    "page-0299.png",
+    "page-0300.png"
+  ],
+  "total_pdf_pages": 300,
+  "knowledge_units": [
+    "陶瓷玻璃/855_The Copeland Collection Chinese and Japanese Ceramic Figures/knowledge_units/ku00_page-0001.md",
+    "陶瓷玻璃/855_The Copeland Collection Chinese and Japanese Ceramic Figures/knowledge_units/ku01_page-0002.md",
+    "陶瓷玻璃/855_The Copeland Collection Chinese and Japanese Ceramic Figures/knowledge_units/ku02_page-0101.md",
+    "陶瓷玻璃/855_The Copeland Collection Chinese and Japanese Ceramic Figures/knowledge_units/ku03_page-0200.md",
+    "陶瓷玻璃/855_The Copeland Collection Chinese and Japanese Ceramic Figures/knowledge_units/ku04_page-0299.md",
+    "陶瓷玻璃/855_The Copeland Collection Chinese and Japanese Ceramic Figures/knowledge_units/ku05_page-0300.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 855,
+      "to_id": 798,
+      "type": "互补对立",
+      "basis": "与主类「陶瓷玻璃」的库内有效 ID 798 构成同主题互补关系（依题名主题归类，非悬空引用）。"
+    }
+  ],
+  "relation_count": 1,
+  "secondary_category": "未提供"
+}

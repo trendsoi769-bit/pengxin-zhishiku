@@ -1,0 +1,66 @@
+{
+  "title": "Il costume antico e moderno, o, storia del governo, della milizia, della religione, delle arti, scienze ed usanze di tutti i popoli antichi e moderni, provata coi monumenti dell'antichità e rappresentata cogli analoghi disegni dal dottor Giulio Ferrario : Europa",
+  "year": 1826,
+  "authors": [
+    "Ferrario, Giulio, 1767-1847"
+  ],
+  "openalex_id": null,
+  "doi": null,
+  "source": "Internet Archive 公版馆藏",
+  "license": "Public Domain（Internet Archive 公版馆藏）",
+  "license_verified": "Public Domain（Internet Archive 公版馆藏）",
+  "version": "公版原书扫描",
+  "work_type": "book",
+  "ia_identifier": "ilcostumeanticoe05ferr",
+  "landing_page_url": "https://archive.org/details/ilcostumeanticoe05ferr",
+  "pdf_url": "https://archive.org/download/ilcostumeanticoe05ferr/ilcostumeanticoe05ferr.pdf",
+  "used_url": "https://archive.org/download/ilcostumeanticoe05ferr/ilcostumeanticoe05ferr.pdf",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v11\\Il costume antico e moderno, o, storia del governo, della milizia, della religione, delle arti, scienze ed usanze di tut.pdf",
+  "pdf_bytes": 49055368,
+  "primary_category": "纺织服饰",
+  "source_nature": "一手（公版原著）",
+  "boundary_note": "设计史论核心范畴（纺织设计/织物史/服饰史）；Internet Archive 公版馆藏，非泛视觉文化与盗版来源。",
+  "verification": "Internet Archive 馆藏编号 ilcostumeanticoe05ferr；公版；出版年 1826",
+  "query": "IA public-domain 纺织服饰",
+  "id": "872",
+  "library_id": 872,
+  "title_zh_work": "古今服饰，或古今各国政府、军事、宗教、艺术、科学及习俗之历史，以古代遗迹证实并以类似图画表现",
+  "author_lifespan": "1767—1847",
+  "renamed_pdf": "Il costume antico e moderno, o, storia del governo, della milizia, della.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/848 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 2948,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0283.png",
+    "page-0566.png",
+    "page-0847.png",
+    "page-0848.png"
+  ],
+  "total_pdf_pages": 848,
+  "knowledge_units": [
+    "纺织服饰/872_Il costume antico e moderno, o, storia del governo, della milizia, della/knowledge_units/ku00_page-0001.md",
+    "纺织服饰/872_Il costume antico e moderno, o, storia del governo, della milizia, della/knowledge_units/ku01_page-0002.md",
+    "纺织服饰/872_Il costume antico e moderno, o, storia del governo, della milizia, della/knowledge_units/ku02_page-0283.md",
+    "纺织服饰/872_Il costume antico e moderno, o, storia del governo, della milizia, della/knowledge_units/ku03_page-0566.md",
+    "纺织服饰/872_Il costume antico e moderno, o, storia del governo, della milizia, della/knowledge_units/ku04_page-0847.md",
+    "纺织服饰/872_Il costume antico e moderno, o, storia del governo, della milizia, della/knowledge_units/ku05_page-0848.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 872,
+      "to_id": 858,
+      "type": "互补对立",
+      "basis": "与主类「纺织服饰」的库内有效 ID 858 构成同主题互补关系（依题名主题归类，非悬空引用）。"
+    }
+  ],
+  "relation_count": 1,
+  "secondary_category": "未提供"
+}

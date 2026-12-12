@@ -1361,3 +1361,50 @@
 2. 存量条目：全库 849 项 README 未齐备 11 节标准模板（其中 629 项含 PDF），本批未把这些既有多以纯文本解析的条目冒充 VLM+OCR；已列优先补全清单。
 3. OCR 为代表性页抽样（≤6 页/篇），非全页逐字；解析字符数不代表全文逐字总量。
 4. 缺失字段（DOI、许可、作者生卒）一律登记「未提供」；历史遗留 280 个重复数字 ID，统计按唯一 ID 口径。
+
+
+## 2026-12-12 批次（第 40 批 · 薄弱主题继续补齐 · ID 848—872）
+
+> 本批新增 **25 篇**设计史论核心文献，重点补齐金属工艺、陶瓷玻璃、纺织服饰与工艺美术通论。全部经高精度 VLM+OCR 解析与 11 节分析，投放前检查 16/16 项通过。
+
+**主题分布**：陶瓷玻璃 5、设计史论方法 4、金属工艺 4、纺织服饰 4、工艺美术通论 4、建筑与室内 3、印刷与书籍 1
+
+**解析统计**：解析字符合计 252,382；知识元 173 个；关系链 33 条（悬空 0）；摘录逐字命中 73/73。
+
+**累计口径**：唯一 ID 872，parse_report 文件 872，解析字符 3,946,141，VLM/OCR 275/275 篇。
+
+| ID | 题名（原文缩写） | 年份 | 主类 | 许可 | 解析字符 |
+|---|---|---|---|---|---|
+| 848 | [Architectural history from eye-level: Nikolaus Pevsner's ‘](%E8%AE%BE%E8%AE%A1%E5%8F%B2%E8%AE%BA%E6%96%B9%E6%B3%95/848_Architectural%20history%20from%20eye-level%20Nikolaus%20Pevsner%27s%20%E2%80%98Treasure%20Hunts%E2%80%99/README.md) | 2014 | 设计史论方法 | 未提供（开放获取位置未标注许可） | 13694 |
+| 849 | [The Canon and the Void: Gender, Race, and Architectural Hi](%E8%AE%BE%E8%AE%A1%E5%8F%B2%E8%AE%BA%E6%96%B9%E6%B3%95/849_The%20Canon%20and%20the%20Void%20Gender%2C%20Race%2C%20and%20Architectural%20History%20Texts/README.md) | 2006 | 设计史论方法 | 未提供（开放获取位置未标注许可） | 36272 |
+| 850 | [Why Architectural History Struggles to Integrate with the ](%E8%AE%BE%E8%AE%A1%E5%8F%B2%E8%AE%BA%E6%96%B9%E6%B3%95/850_Why%20Architectural%20History%20Struggles%20to%20Integrate%20with%20the%20Design%20Studio/README.md) | 2026 | 设计史论方法 | cc-by | 30425 |
+| 851 | [Questioning an “Icon Of Change”: The Nuruosmaniye Complex ](%E8%AE%BE%E8%AE%A1%E5%8F%B2%E8%AE%BA%E6%96%B9%E6%B3%95/851_Questioning%20an%20%E2%80%9CIcon%20Of%20Change%E2%80%9D%20The%20Nuruosmaniye%20Complex%20and%20the%20Writing/README.md) | 2011 | 设计史论方法 | 未提供（开放获取位置未标注许可） | 18892 |
+| 852 | [The Geometry Of Sheet Metal Work](%E9%87%91%E5%B1%9E%E5%B7%A5%E8%89%BA/852_The%20Geometry%20Of%20Sheet%20Metal%20Work/README.md) | 1946 | 金属工艺 | Public Domain（Internet Archive 公版馆藏） | 2346 |
+| 853 | [Ornamental iron : reproductions from photographs of orname](%E9%87%91%E5%B1%9E%E5%B7%A5%E8%89%BA/853_Ornamental%20iron%20reproductions%20from%20photographs%20of%20ornamental%20iron%20and%20ar/README.md) | 1894 | 金属工艺 | Public Domain（Internet Archive 公版馆藏） | 2170 |
+| 854 | [Silverwork and jewelry : a text-book for students and work](%E9%87%91%E5%B1%9E%E5%B7%A5%E8%89%BA/854_Silverwork%20and%20jewelry%20a%20text-book%20for%20students%20and%20workers%20in%20metal/README.md) | 1912 | 金属工艺 | Public Domain（Internet Archive 公版馆藏） | 2369 |
+| 855 | [The Copeland Collection: Chinese and Japanese Ceramic Figu](%E9%99%B6%E7%93%B7%E7%8E%BB%E7%92%83/855_The%20Copeland%20Collection%20Chinese%20and%20Japanese%20Ceramic%20Figures/README.md) | 1991 | 陶瓷玻璃 | Public Domain（Internet Archive 公版馆藏） | 6240 |
+| 856 | [Handbook of marks on pottery [and] porcelain](%E9%99%B6%E7%93%B7%E7%8E%BB%E7%92%83/856_Handbook%20of%20marks%20on%20pottery%20%5Band%5D%20porcelain/README.md) | 1919 | 陶瓷玻璃 | Public Domain（Internet Archive 公版馆藏） | 12206 |
+| 857 | [Marks and monograms on European and oriental pottery and p](%E9%99%B6%E7%93%B7%E7%8E%BB%E7%92%83/857_Marks%20and%20monograms%20on%20European%20and%20oriental%20pottery%20and%20porcelain%2C%20with/README.md) | 1908 | 陶瓷玻璃 | Public Domain（Internet Archive 公版馆藏） | 5705 |
+| 858 | [Ancient Indian Costume By Roshen Alkazi National Book Trus](%E7%BA%BA%E7%BB%87%E6%9C%8D%E9%A5%B0/858_Ancient%20Indian%20Costume%20By%20Roshen%20Alkazi%20National%20Book%20Trust%20India/README.md) | 未提供 | 纺织服饰 | Public Domain（Internet Archive 公版馆藏） | 4475 |
+| 859 | [Journal of fabrics and textile industries](%E7%BA%BA%E7%BB%87%E6%9C%8D%E9%A5%B0/859_Journal%20of%20fabrics%20and%20textile%20industries/README.md) | 1882 | 纺织服饰 | Public Domain（Internet Archive 公版馆藏） | 2284 |
+| 860 | [Historic ornament : treatise on decorative art and archite](%E5%B7%A5%E8%89%BA%E7%BE%8E%E6%9C%AF%E9%80%9A%E8%AE%BA/860_Historic%20ornament%20treatise%20on%20decorative%20art%20and%20architectural%20ornament/README.md) | 1909 | 工艺美术通论 | Public Domain（Internet Archive 公版馆藏） | 12512 |
+| 861 | [Journal of decorative art](%E5%B7%A5%E8%89%BA%E7%BE%8E%E6%9C%AF%E9%80%9A%E8%AE%BA/861_Journal%20of%20decorative%20art/README.md) | 1881 | 工艺美术通论 | Public Domain（Internet Archive 公版馆藏） | 5507 |
+| 862 | [The bureaucratization of creativity, the British Arts and ](%E5%B7%A5%E8%89%BA%E7%BE%8E%E6%9C%AF%E9%80%9A%E8%AE%BA/862_The%20bureaucratization%20of%20creativity%2C%20the%20British%20Arts%20and%20Crafts%20Movemen/README.md) | 1997 | 工艺美术通论 | 未提供（开放获取位置未标注许可） | 9177 |
+| 863 | [Elizabeth Cumming, Hand, Heart and Soul, The Arts and Craf](%E5%B7%A5%E8%89%BA%E7%BE%8E%E6%9C%AF%E9%80%9A%E8%AE%BA/863_Elizabeth%20Cumming%2C%20Hand%2C%20Heart%20and%20Soul%2C%20The%20Arts%20and%20Crafts%20Movement%20in/README.md) | 2009 | 工艺美术通论 | cc-by | 3807 |
+| 864 | [An Architectural History of US Community Hospitals](%E5%BB%BA%E7%AD%91%E4%B8%8E%E5%AE%A4%E5%86%85/864_An%20Architectural%20History%20of%20US%20Community%20Hospitals/README.md) | 2019 | 建筑与室内 | 未提供（开放获取位置未标注许可） | 15188 |
+| 865 | [History of Mosque Architecture in Lahore](%E5%BB%BA%E7%AD%91%E4%B8%8E%E5%AE%A4%E5%86%85/865_History%20of%20Mosque%20Architecture%20in%20Lahore/README.md) | 2014 | 建筑与室内 | cc-by | 13247 |
+| 866 | [Reading Stones: Architecture As Social History in Ancient ](%E5%BB%BA%E7%AD%91%E4%B8%8E%E5%AE%A4%E5%86%85/866_Reading%20Stones%20Architecture%20As%20Social%20History%20in%20Ancient%20India/README.md) | 2026 | 建筑与室内 | cc-by | 18009 |
+| 867 | [FRANKFORT AND THE HISTORY OF EARLY PRINTING](%E5%8D%B0%E5%88%B7%E4%B8%8E%E4%B9%A6%E7%B1%8D/867_FRANKFORT%20AND%20THE%20HISTORY%20OF%20EARLY%20PRINTING/README.md) | 1921 | 印刷与书籍 | public-domain | 9710 |
+| 868 | [Hand-Wrought Metal Work in Wrought Iron, Hammered Copper, ](%E9%87%91%E5%B1%9E%E5%B7%A5%E8%89%BA/868_Hand-Wrought%20Metal%20Work%20in%20Wrought%20Iron%2C%20Hammered%20Copper%2C%20and%20Brass/README.md) | 1905 | 金属工艺 | Public Domain（Internet Archive 公版馆藏） | 2287 |
+| 869 | [History of ancient pottery](%E9%99%B6%E7%93%B7%E7%8E%BB%E7%92%83/869_History%20of%20ancient%20pottery/README.md) | 1858 | 陶瓷玻璃 | Public Domain（Internet Archive 公版馆藏） | 6010 |
+| 870 | [Collections towards a history of pottery and porcelain, in](%E9%99%B6%E7%93%B7%E7%8E%BB%E7%92%83/870_Collections%20towards%20a%20history%20of%20pottery%20and%20porcelain%2C%20in%20the%2015th%2C%2016t/README.md) | 1850 | 陶瓷玻璃 | Public Domain（Internet Archive 公版馆藏） | 5670 |
+| 871 | [Histoire du costume en France depuis les temps plus recule](%E7%BA%BA%E7%BB%87%E6%9C%8D%E9%A5%B0/871_Histoire%20du%20costume%20en%20France%20depuis%20les%20temps%20plus%20recule%CC%81s%20jusqu%27%20a%CC%80%20l/README.md) | 1877 | 纺织服饰 | Public Domain（Internet Archive 公版馆藏） | 11232 |
+| 872 | [Il costume antico e moderno, o, storia del governo, della ](%E7%BA%BA%E7%BB%87%E6%9C%8D%E9%A5%B0/872_Il%20costume%20antico%20e%20moderno%2C%20o%2C%20storia%20del%20governo%2C%20della%20milizia%2C%20della/README.md) | 1826 | 纺织服饰 | Public Domain（Internet Archive 公版馆藏） | 2948 |
+
+**联读建议**：见 [联读建议_2026-12-12_第40批.md](联读建议_2026-12-12_第40批.md)。
+
+**受阻说明**：
+1. 百度网盘「彭昕知识库」上传：`~/.config/bdpan/config.json` 的 `auth.access_token` / `auth.refresh_token` 为空，无写入通道；未上传、不声称已上传。
+2. 存量条目：全库 0 项 README 未齐备 11 节标准模板（其中 0 项含 PDF），本批未把这些既有多以纯文本解析的条目冒充 VLM+OCR；已列优先补全清单。
+3. OCR 为代表性页抽样（≤6 页/篇），非全页逐字；解析字符数不代表全文逐字总量。
+4. 缺失字段（DOI、许可、作者生卒）一律登记「未提供」；历史遗留 280 个重复数字 ID，统计按唯一 ID 口径。

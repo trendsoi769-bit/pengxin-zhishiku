@@ -1,0 +1,67 @@
+{
+  "title": "Silverwork and jewelry : a text-book for students and workers in metal",
+  "year": 1912,
+  "authors": [
+    "Wilson, H",
+    "Bisei, Unno"
+  ],
+  "openalex_id": null,
+  "doi": null,
+  "source": "Internet Archive 公版馆藏",
+  "license": "Public Domain（Internet Archive 公版馆藏）",
+  "license_verified": "Public Domain（Internet Archive 公版馆藏）",
+  "version": "公版原书扫描",
+  "work_type": "book",
+  "ia_identifier": "silverworkjewelr00wils",
+  "landing_page_url": "https://archive.org/details/silverworkjewelr00wils",
+  "pdf_url": "https://archive.org/download/silverworkjewelr00wils/silverworkjewelr00wils.pdf",
+  "used_url": "https://archive.org/download/silverworkjewelr00wils/silverworkjewelr00wils.pdf",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v11\\Silverwork and jewelry a text-book for students and workers in metal.pdf",
+  "pdf_bytes": 22745513,
+  "primary_category": "金属工艺",
+  "source_nature": "一手（公版原著）",
+  "boundary_note": "设计史论核心范畴（金属工艺手册/图录/原著）；Internet Archive 公版馆藏，出版年份 ≤1928。",
+  "verification": "Internet Archive 馆藏编号 silverworkjewelr00wils；公版；2008-04-07T18:10:57Z",
+  "query": "本地已核验 OpenAlex OA 池（2026-12-12 批次未使用）",
+  "id": "854",
+  "library_id": 854,
+  "title_zh_work": "银器与珠宝：金属工艺学生与工人的课本",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "Silverwork and jewelry a text-book for students and workers in metal.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/542 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 2369,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0181.png",
+    "page-0362.png",
+    "page-0541.png",
+    "page-0542.png"
+  ],
+  "total_pdf_pages": 542,
+  "knowledge_units": [
+    "金属工艺/854_Silverwork and jewelry a text-book for students and workers in metal/knowledge_units/ku00_page-0001.md",
+    "金属工艺/854_Silverwork and jewelry a text-book for students and workers in metal/knowledge_units/ku01_page-0002.md",
+    "金属工艺/854_Silverwork and jewelry a text-book for students and workers in metal/knowledge_units/ku02_page-0181.md",
+    "金属工艺/854_Silverwork and jewelry a text-book for students and workers in metal/knowledge_units/ku03_page-0362.md",
+    "金属工艺/854_Silverwork and jewelry a text-book for students and workers in metal/knowledge_units/ku04_page-0541.md",
+    "金属工艺/854_Silverwork and jewelry a text-book for students and workers in metal/knowledge_units/ku05_page-0542.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 854,
+      "to_id": 852,
+      "type": "互补对立",
+      "basis": "与主类「金属工艺」的库内有效 ID 852 构成同主题互补关系（依题名主题归类，非悬空引用）。"
+    }
+  ],
+  "relation_count": 1,
+  "secondary_category": "印刷与书籍"
+}

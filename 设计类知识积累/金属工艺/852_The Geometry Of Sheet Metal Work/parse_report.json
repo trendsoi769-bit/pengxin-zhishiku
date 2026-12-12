@@ -1,0 +1,66 @@
+{
+  "title": "The Geometry Of Sheet Metal Work",
+  "year": 1946,
+  "authors": [
+    "Dickason A."
+  ],
+  "openalex_id": null,
+  "doi": null,
+  "source": "Internet Archive 公版馆藏",
+  "license": "Public Domain（Internet Archive 公版馆藏）",
+  "license_verified": "Public Domain（Internet Archive 公版馆藏）",
+  "version": "公版原书扫描",
+  "work_type": "book",
+  "ia_identifier": "in.ernet.dli.2015.19698",
+  "landing_page_url": "https://archive.org/details/in.ernet.dli.2015.19698",
+  "pdf_url": "https://archive.org/download/in.ernet.dli.2015.19698/2015.19698.The-Geometry-Of-Sheet-Metal-Work_text.pdf",
+  "used_url": "https://archive.org/download/in.ernet.dli.2015.19698/2015.19698.The-Geometry-Of-Sheet-Metal-Work_text.pdf",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v11\\The Geometry Of Sheet Metal Work.pdf",
+  "pdf_bytes": 26221744,
+  "primary_category": "金属工艺",
+  "source_nature": "一手（公版原著）",
+  "boundary_note": "设计史论核心范畴（金属工艺手册/图录/原著）；Internet Archive 公版馆藏，出版年份 ≤1928。",
+  "verification": "Internet Archive 馆藏编号 in.ernet.dli.2015.19698；公版；2017-01-17T19:58:55Z",
+  "query": "本地已核验 OpenAlex OA 池（2026-12-12 批次未使用）",
+  "id": "852",
+  "library_id": 852,
+  "title_zh_work": "钣金几何学",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "The Geometry Of Sheet Metal Work.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/342 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 2346,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0115.png",
+    "page-0228.png",
+    "page-0341.png",
+    "page-0342.png"
+  ],
+  "total_pdf_pages": 342,
+  "knowledge_units": [
+    "金属工艺/852_The Geometry Of Sheet Metal Work/knowledge_units/ku00_page-0001.md",
+    "金属工艺/852_The Geometry Of Sheet Metal Work/knowledge_units/ku01_page-0002.md",
+    "金属工艺/852_The Geometry Of Sheet Metal Work/knowledge_units/ku02_page-0115.md",
+    "金属工艺/852_The Geometry Of Sheet Metal Work/knowledge_units/ku03_page-0228.md",
+    "金属工艺/852_The Geometry Of Sheet Metal Work/knowledge_units/ku04_page-0341.md",
+    "金属工艺/852_The Geometry Of Sheet Metal Work/knowledge_units/ku05_page-0342.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 852,
+      "to_id": 798,
+      "type": "互补对立",
+      "basis": "与主类「金属工艺」的库内有效 ID 798 构成同主题互补关系（依题名主题归类，非悬空引用）。"
+    }
+  ],
+  "relation_count": 1,
+  "secondary_category": "未提供"
+}
