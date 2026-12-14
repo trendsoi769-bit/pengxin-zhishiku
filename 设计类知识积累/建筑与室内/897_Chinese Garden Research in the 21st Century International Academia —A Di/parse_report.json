@@ -1,0 +1,69 @@
+{
+  "openalex_id": "https://openalex.org/W3183463200",
+  "doi": "https://doi.org/10.15302/j-laf-1-020045",
+  "title": "Chinese Garden Research in the 21st Century International Academia —A Diachronic Analysis of Journal Studies in the History of Gardens Designed Landscapes and Dumbarton Oaks Library and Collection",
+  "year": 2021,
+  "authors": [
+    "Yichi Zhang",
+    "Junzhe Wang"
+  ],
+  "pdf_url": "https://journal.hep.com.cn/laf/EN/PDF/10.15302/J-LAF-1-020045",
+  "landing_page_url": "https://doi.org/10.15302/j-laf-1-020045",
+  "source": "Landscape Architecture Frontiers",
+  "license": null,
+  "version": "publishedVersion",
+  "oa_status": "diamond",
+  "work_type": "article",
+  "cited_by_count": 2,
+  "primary_category": "建筑与室内",
+  "query": "garden design history",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v12\\Chinese Garden Research in the 21st Century International Academia —A Diachronic Analysis of Journal Studies in the Hist.pdf",
+  "used_url": "https://journal.hep.com.cn/laf/EN/PDF/10.15302/J-LAF-1-020045",
+  "pdf_bytes": 2579250,
+  "license_verified": "未提供（开放获取位置未标注许可）",
+  "source_nature": "二手（研究文献）",
+  "boundary_note": "设计史论核心范畴（建筑史学史、园林史、工艺美术运动与建筑互动）；开放获取研究文献，剔除信息架构、生物／计算架构与纯工程材料指标。",
+  "verification": "OpenAlex ID https://openalex.org/W3183463200；DOI https://doi.org/10.15302/j-laf-1-020045；OA 状态 diamond；许可 未提供（开放获取位置未标注许可）；获取 URL https://doi.org/10.15302/j-laf-1-020045",
+  "selection_code": "建筑024",
+  "id": "897",
+  "library_id": 897,
+  "title_zh_work": "21世纪以来国际视野下的中国园林研究——基于《园林与设计景观史》与敦巴顿橡树园的历时性考察",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "Chinese Garden Research in the 21st Century International Academia —A Di.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/10 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 23810,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0004.png",
+    "page-0007.png",
+    "page-0009.png",
+    "page-0010.png"
+  ],
+  "total_pdf_pages": 10,
+  "knowledge_units": [
+    "建筑与室内/897_Chinese Garden Research in the 21st Century International Academia —A Di/knowledge_units/ku00_page-0001.md",
+    "建筑与室内/897_Chinese Garden Research in the 21st Century International Academia —A Di/knowledge_units/ku01_page-0002.md",
+    "建筑与室内/897_Chinese Garden Research in the 21st Century International Academia —A Di/knowledge_units/ku02_page-0004.md",
+    "建筑与室内/897_Chinese Garden Research in the 21st Century International Academia —A Di/knowledge_units/ku03_page-0007.md",
+    "建筑与室内/897_Chinese Garden Research in the 21st Century International Academia —A Di/knowledge_units/ku04_page-0009.md",
+    "建筑与室内/897_Chinese Garden Research in the 21st Century International Academia —A Di/knowledge_units/ku05_page-0010.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 897,
+      "to_id": 896,
+      "type": "互补对立",
+      "basis": "与主类「建筑与室内」的库内有效 ID 896 构成同主题互补关系（依题名主题归类，非悬空引用）。"
+    }
+  ],
+  "relation_count": 1,
+  "secondary_category": "设计史论方法"
+}

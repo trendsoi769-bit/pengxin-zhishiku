@@ -1,0 +1,67 @@
+{
+  "title": "The Colonial Andes: Tapestries and Silverwork, 1530-1830",
+  "year": 2004,
+  "authors": [
+    "Phipps, Elena, Johanna Hecht, and Cristina Esteras Mart�n, with contributions by Thomas B. F. Cummins, Sabine MacCormack, Frank Salomon, and Luisa Elena Alcal�"
+  ],
+  "openalex_id": null,
+  "doi": null,
+  "source": "Internet Archive 公版馆藏",
+  "license": "Public Domain（Internet Archive 公版馆藏）",
+  "license_verified": "Public Domain（Internet Archive 公版馆藏）",
+  "version": "公版原书扫描",
+  "work_type": "book",
+  "ia_identifier": "TheColonialAndesTapestriesandSilverwork15301830",
+  "landing_page_url": "https://archive.org/details/TheColonialAndesTapestriesandSilverwork15301830",
+  "pdf_url": "https://archive.org/download/TheColonialAndesTapestriesandSilverwork15301830/TheColonialAndesTapestriesandSilverwork15301830_text.pdf",
+  "used_url": "https://archive.org/download/TheColonialAndesTapestriesandSilverwork15301830/TheColonialAndesTapestriesandSilverwork15301830_text.pdf",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v12\\The Colonial Andes Tapestries and Silverwork, 1530�1830.pdf",
+  "pdf_bytes": 55208252,
+  "primary_category": "金属工艺",
+  "source_nature": "二手（研究文献）",
+  "boundary_note": "设计史论核心范畴（金属工艺图录、金银器与装饰金属史）；Internet Archive 公版馆藏或机构开放馆藏，许可按馆藏元数据原样登记。",
+  "verification": "OpenAlex ID 未提供；DOI 未提供；OA 状态 未提供；许可 Public Domain（Internet Archive 公版馆藏）；获取 URL https://archive.org/details/TheColonialAndesTapestriesandSilverwork15301830",
+  "query": "IA public-domain 金属工艺",
+  "selection_code": "金属000",
+  "id": "881",
+  "library_id": 881,
+  "title_zh_work": "殖民时期的安第斯：1530–1830年的挂毯与银器",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "The Colonial Andes Tapestries and Silverwork, 1530-1830.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/414 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 14714,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0139.png",
+    "page-0276.png",
+    "page-0413.png",
+    "page-0414.png"
+  ],
+  "total_pdf_pages": 414,
+  "knowledge_units": [
+    "金属工艺/881_The Colonial Andes Tapestries and Silverwork, 1530-1830/knowledge_units/ku00_page-0001.md",
+    "金属工艺/881_The Colonial Andes Tapestries and Silverwork, 1530-1830/knowledge_units/ku01_page-0002.md",
+    "金属工艺/881_The Colonial Andes Tapestries and Silverwork, 1530-1830/knowledge_units/ku02_page-0139.md",
+    "金属工艺/881_The Colonial Andes Tapestries and Silverwork, 1530-1830/knowledge_units/ku03_page-0276.md",
+    "金属工艺/881_The Colonial Andes Tapestries and Silverwork, 1530-1830/knowledge_units/ku04_page-0413.md",
+    "金属工艺/881_The Colonial Andes Tapestries and Silverwork, 1530-1830/knowledge_units/ku05_page-0414.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 881,
+      "to_id": 848,
+      "type": "互补对立",
+      "basis": "与主类「金属工艺」的库内有效 ID 848 构成同主题互补关系（依题名主题归类，非悬空引用）。"
+    }
+  ],
+  "relation_count": 1,
+  "secondary_category": "未提供"
+}

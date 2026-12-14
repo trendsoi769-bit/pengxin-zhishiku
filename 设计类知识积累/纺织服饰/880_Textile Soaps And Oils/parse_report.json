@@ -1,0 +1,67 @@
+{
+  "title": "Textile Soaps And Oils",
+  "year": 1904,
+  "authors": [
+    "George H. Hurst"
+  ],
+  "openalex_id": null,
+  "doi": null,
+  "source": "Internet Archive 公版馆藏",
+  "license": "Public Domain（Internet Archive 公版馆藏）",
+  "license_verified": "Public Domain（Internet Archive 公版馆藏）",
+  "version": "公版原书扫描",
+  "work_type": "book",
+  "ia_identifier": "TextileSoapsAndOils",
+  "landing_page_url": "https://archive.org/details/TextileSoapsAndOils",
+  "pdf_url": "https://archive.org/download/TextileSoapsAndOils/TextileSoapsAndOils.pdf",
+  "used_url": "https://archive.org/download/TextileSoapsAndOils/TextileSoapsAndOils.pdf",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v12\\Textile Soaps And Oils.pdf",
+  "pdf_bytes": 20820951,
+  "primary_category": "纺织服饰",
+  "source_nature": "一手（公版原著）",
+  "boundary_note": "设计史论核心范畴（纺织原料史、织物纹样传播、织染工艺与棉纺工业史）；合法开放获取或 Internet Archive 公版馆藏，剔除泛视觉文化。",
+  "verification": "OpenAlex ID 未提供；DOI 未提供；OA 状态 未提供；许可 Public Domain（Internet Archive 公版馆藏）；获取 URL https://archive.org/details/TextileSoapsAndOils",
+  "query": "IA public-domain 纺织服饰",
+  "selection_code": "纺织004",
+  "id": "880",
+  "library_id": 880,
+  "title_zh_work": "纺织肥皂与油脂手册",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "Textile Soaps And Oils.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/198 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 9485,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0067.png",
+    "page-0132.png",
+    "page-0197.png",
+    "page-0198.png"
+  ],
+  "total_pdf_pages": 198,
+  "knowledge_units": [
+    "纺织服饰/880_Textile Soaps And Oils/knowledge_units/ku00_page-0001.md",
+    "纺织服饰/880_Textile Soaps And Oils/knowledge_units/ku01_page-0002.md",
+    "纺织服饰/880_Textile Soaps And Oils/knowledge_units/ku02_page-0067.md",
+    "纺织服饰/880_Textile Soaps And Oils/knowledge_units/ku03_page-0132.md",
+    "纺织服饰/880_Textile Soaps And Oils/knowledge_units/ku04_page-0197.md",
+    "纺织服饰/880_Textile Soaps And Oils/knowledge_units/ku05_page-0198.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 880,
+      "to_id": 877,
+      "type": "互补对立",
+      "basis": "与主类「纺织服饰」的库内有效 ID 877 构成同主题互补关系（依题名主题归类，非悬空引用）。"
+    }
+  ],
+  "relation_count": 1,
+  "secondary_category": "未提供"
+}

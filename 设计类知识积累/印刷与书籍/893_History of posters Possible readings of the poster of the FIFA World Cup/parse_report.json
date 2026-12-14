@@ -1,0 +1,81 @@
+{
+  "openalex_id": "https://openalex.org/W4400390279",
+  "doi": "https://doi.org/10.56238/sevened2024.014-014",
+  "title": "History of posters: Possible readings of the poster of the FIFA World Cup in Germany in 1974 and 2006",
+  "year": 2024,
+  "authors": [
+    "Karen Cristina Kraemer Abreu",
+    "José Antonio Meira da Rocha"
+  ],
+  "pdf_url": "https://sevenpubl.com.br/editora/article/download/4893/8885",
+  "landing_page_url": "https://doi.org/10.56238/sevened2024.014-014",
+  "source": "Seven Editora eBooks",
+  "license": "cc-by-nc",
+  "version": "publishedVersion",
+  "oa_status": "hybrid",
+  "work_type": "book-chapter",
+  "cited_by_count": 0,
+  "primary_category": "印刷与书籍",
+  "query": "poster history",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v12\\History of posters Possible readings of the poster of the FIFA World Cup in Germany in 1974 and 2006.pdf",
+  "used_url": "https://sevenpubl.com.br/editora/article/download/4893/8885",
+  "pdf_bytes": 429237,
+  "license_verified": "cc-by-nc",
+  "source_nature": "二手（研究文献）",
+  "boundary_note": "设计史论核心范畴（印刷技术史、书籍史、字体与海报史、书目学）；Internet Archive 公版馆藏或开放获取研究文献，剔除泛视觉文化与神学文本史。",
+  "verification": "OpenAlex ID https://openalex.org/W4400390279；DOI https://doi.org/10.56238/sevened2024.014-014；OA 状态 hybrid；许可 cc-by-nc；获取 URL https://doi.org/10.56238/sevened2024.014-014",
+  "selection_code": "印刷041",
+  "id": "893",
+  "library_id": 893,
+  "title_zh_work": "海报史：1974年和2006年德国FIFA世界杯海报的可能解读",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "History of posters Possible readings of the poster of the FIFA World Cup.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/17 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 15674,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0006.png",
+    "page-0012.png",
+    "page-0016.png",
+    "page-0017.png"
+  ],
+  "total_pdf_pages": 17,
+  "knowledge_units": [
+    "印刷与书籍/893_History of posters Possible readings of the poster of the FIFA World Cup/knowledge_units/ku00_page-0001.md",
+    "印刷与书籍/893_History of posters Possible readings of the poster of the FIFA World Cup/knowledge_units/ku01_page-0002.md",
+    "印刷与书籍/893_History of posters Possible readings of the poster of the FIFA World Cup/knowledge_units/ku02_page-0006.md",
+    "印刷与书籍/893_History of posters Possible readings of the poster of the FIFA World Cup/knowledge_units/ku03_page-0012.md",
+    "印刷与书籍/893_History of posters Possible readings of the poster of the FIFA World Cup/knowledge_units/ku04_page-0016.md",
+    "印刷与书籍/893_History of posters Possible readings of the poster of the FIFA World Cup/knowledge_units/ku05_page-0017.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 893,
+      "to_id": 897,
+      "type": "提出阐释",
+      "basis": "分析稿⑩节建立的主题关系，指向库内有效 ID 897；依据见该节题名说明。"
+    },
+    {
+      "from_id": 893,
+      "to_id": 103,
+      "type": "提出阐释",
+      "basis": "分析稿⑩节建立的主题关系，指向库内有效 ID 103；依据见该节题名说明。"
+    },
+    {
+      "from_id": 893,
+      "to_id": 108,
+      "type": "提出阐释",
+      "basis": "分析稿⑩节建立的主题关系，指向库内有效 ID 108；依据见该节题名说明。"
+    }
+  ],
+  "relation_count": 3,
+  "secondary_category": "未提供"
+}

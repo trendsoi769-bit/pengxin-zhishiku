@@ -1,0 +1,72 @@
+{
+  "openalex_id": "https://openalex.org/W2138385666",
+  "doi": "https://doi.org/10.1371/journal.pone.0014810",
+  "title": "Testing for Divergent Transmission Histories among Cultural Characters: A Study Using Bayesian Phylogenetic Methods and Iranian Tribal Textile Data",
+  "year": 2011,
+  "authors": [
+    "Luke J. Matthews",
+    "Jamshid Johari Tehrani",
+    "Fiona M. Jordan",
+    "Mark Collard",
+    "Charles L. Nunn"
+  ],
+  "pdf_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0014810&type=printable",
+  "landing_page_url": "https://doi.org/10.1371/journal.pone.0014810",
+  "source": "PLoS ONE",
+  "license": "cc-by",
+  "version": "publishedVersion",
+  "oa_status": "gold",
+  "work_type": "article",
+  "cited_by_count": 70,
+  "primary_category": "纺织服饰",
+  "query": "textile history",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v12\\Testing for Divergent Transmission Histories among Cultural Characters A Study Using Bayesian Phylogenetic Methods and I.pdf",
+  "used_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0014810&type=printable",
+  "pdf_bytes": 397516,
+  "license_verified": "cc-by",
+  "source_nature": "二手（研究文献）",
+  "boundary_note": "设计史论核心范畴（纺织原料史、织物纹样传播、织染工艺与棉纺工业史）；合法开放获取或 Internet Archive 公版馆藏，剔除泛视觉文化。",
+  "verification": "OpenAlex ID https://openalex.org/W2138385666；DOI https://doi.org/10.1371/journal.pone.0014810；OA 状态 gold；许可 cc-by；获取 URL https://doi.org/10.1371/journal.pone.0014810",
+  "selection_code": "纺织001",
+  "id": "878",
+  "library_id": 878,
+  "title_zh_work": "测试文化特征间的分歧传播历史：使用贝叶斯系统发育方法和伊朗部落纺织数据的研究",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "Testing for Divergent Transmission Histories among Cultural Characters A.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/10 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 29411,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0004.png",
+    "page-0007.png",
+    "page-0009.png",
+    "page-0010.png"
+  ],
+  "total_pdf_pages": 10,
+  "knowledge_units": [
+    "纺织服饰/878_Testing for Divergent Transmission Histories among Cultural Characters A/knowledge_units/ku00_page-0001.md",
+    "纺织服饰/878_Testing for Divergent Transmission Histories among Cultural Characters A/knowledge_units/ku01_page-0002.md",
+    "纺织服饰/878_Testing for Divergent Transmission Histories among Cultural Characters A/knowledge_units/ku02_page-0004.md",
+    "纺织服饰/878_Testing for Divergent Transmission Histories among Cultural Characters A/knowledge_units/ku03_page-0007.md",
+    "纺织服饰/878_Testing for Divergent Transmission Histories among Cultural Characters A/knowledge_units/ku04_page-0009.md",
+    "纺织服饰/878_Testing for Divergent Transmission Histories among Cultural Characters A/knowledge_units/ku05_page-0010.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 878,
+      "to_id": 877,
+      "type": "互补对立",
+      "basis": "与主类「纺织服饰」的库内有效 ID 877 构成同主题互补关系（依题名主题归类，非悬空引用）。"
+    }
+  ],
+  "relation_count": 1,
+  "secondary_category": "设计史论方法"
+}

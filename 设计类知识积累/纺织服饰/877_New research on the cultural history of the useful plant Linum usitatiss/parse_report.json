@@ -1,0 +1,60 @@
+{
+  "openalex_id": "https://openalex.org/W2087657526",
+  "doi": "https://doi.org/10.1007/s00334-011-0326-y",
+  "title": "New research on the cultural history of the useful plant Linum usitatissimum L. (flax), a resource for food and textiles for 8,000 years",
+  "year": 2011,
+  "authors": [
+    "Sabine Karg"
+  ],
+  "pdf_url": "https://link.springer.com/content/pdf/10.1007/s00334-011-0326-y.pdf",
+  "landing_page_url": "https://doi.org/10.1007/s00334-011-0326-y",
+  "source": "Vegetation History and Archaeobotany",
+  "license": null,
+  "version": "publishedVersion",
+  "oa_status": "bronze",
+  "work_type": "editorial",
+  "cited_by_count": 51,
+  "primary_category": "纺织服饰",
+  "query": "textile history",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v12\\New research on the cultural history of the useful plant Linum usitatissimum L. (flax), a resource for food and textiles.pdf",
+  "used_url": "https://link.springer.com/content/pdf/10.1007/s00334-011-0326-y.pdf",
+  "pdf_bytes": 1732787,
+  "license_verified": "未提供（开放获取位置未标注许可）",
+  "source_nature": "二手（研究文献）",
+  "boundary_note": "设计史论核心范畴（纺织原料史、织物纹样传播、织染工艺与棉纺工业史）；合法开放获取或 Internet Archive 公版馆藏，剔除泛视觉文化。",
+  "verification": "OpenAlex ID https://openalex.org/W2087657526；DOI https://doi.org/10.1007/s00334-011-0326-y；OA 状态 bronze；许可 未提供（开放获取位置未标注许可）；获取 URL https://doi.org/10.1007/s00334-011-0326-y",
+  "selection_code": "纺织000",
+  "id": "877",
+  "library_id": 877,
+  "title_zh_work": "未提供",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "New research on the cultural history of the useful plant Linum usitatiss.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 2/2 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 6399,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png"
+  ],
+  "total_pdf_pages": 2,
+  "knowledge_units": [
+    "纺织服饰/877_New research on the cultural history of the useful plant Linum usitatiss/knowledge_units/ku00_page-0001.md",
+    "纺织服饰/877_New research on the cultural history of the useful plant Linum usitatiss/knowledge_units/ku01_page-0002.md"
+  ],
+  "knowledge_unit_count": 2,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 877,
+      "to_id": 848,
+      "type": "互补对立",
+      "basis": "与主类「纺织服饰」的库内有效 ID 848 构成同主题互补关系（依题名主题归类，非悬空引用）。"
+    }
+  ],
+  "relation_count": 1,
+  "secondary_category": "设计史论方法"
+}

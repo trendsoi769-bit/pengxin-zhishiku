@@ -1408,3 +1408,50 @@
 2. 存量条目：全库 0 项 README 未齐备 11 节标准模板（其中 0 项含 PDF），本批未把这些既有多以纯文本解析的条目冒充 VLM+OCR；已列优先补全清单。
 3. OCR 为代表性页抽样（≤6 页/篇），非全页逐字；解析字符数不代表全文逐字总量。
 4. 缺失字段（DOI、许可、作者生卒）一律登记「未提供」；历史遗留 280 个重复数字 ID，统计按唯一 ID 口径。
+
+
+## 2026-12-14 批次（第 41 批 · 薄弱主题继续补齐 · ID 873—897）
+
+> 本批新增 **25 篇**设计史论核心文献，重点补齐金属工艺、陶瓷玻璃、纺织服饰与工艺美术通论。全部经高精度 VLM+OCR 解析与 11 节分析，投放前检查 16/16 项通过。
+
+**主题分布**：印刷与书籍 9、工艺美术通论 4、纺织服饰 4、设计史论方法 3、陶瓷玻璃 2、建筑与室内 2、金属工艺 1
+
+**解析统计**：解析字符合计 287,189；知识元 132 个；关系链 36 条（悬空 0）；摘录逐字命中 75/75。
+
+**累计口径**：唯一 ID 897，parse_report 文件 897，解析字符 4,233,330，VLM/OCR 300/300 篇。
+
+| ID | 题名（原文缩写） | 年份 | 主类 | 许可 | 解析字符 |
+|---|---|---|---|---|---|
+| 873 | [Arts And Crafts Movement (Inglaterra, 1861)](%E5%B7%A5%E8%89%BA%E7%BE%8E%E6%9C%AF%E9%80%9A%E8%AE%BA/873_Arts%20And%20Crafts%20Movement%20%28Inglaterra%2C%201861%29/README.md) | 2022 | 工艺美术通论 | 未提供（开放获取位置未标注许可） | 7072 |
+| 874 | [Comfortable, Honest and Unpretentious: A Cultural History ](%E5%B7%A5%E8%89%BA%E7%BE%8E%E6%9C%AF%E9%80%9A%E8%AE%BA/874_Comfortable%2C%20Honest%20and%20Unpretentious%20A%20Cultural%20History%20of%20Canadian%20Art/README.md) | 2020 | 工艺美术通论 | 未提供（开放获取位置未标注许可） | 7896 |
+| 875 | [Lektionen der Vergangenheit - Das Arts and Crafts Movement](%E5%B7%A5%E8%89%BA%E7%BE%8E%E6%9C%AF%E9%80%9A%E8%AE%BA/875_Lektionen%20der%20Vergangenheit%20-%20Das%20Arts%20and%20Crafts%20Movement%20x%20Nachhaltigk/README.md) | 2022 | 工艺美术通论 | 未提供（开放获取位置未标注许可） | 6207 |
+| 876 | [Young Poland: The Polish Arts and Crafts Movement, 1890–19](%E5%B7%A5%E8%89%BA%E7%BE%8E%E6%9C%AF%E9%80%9A%E8%AE%BA/876_Young%20Poland%20The%20Polish%20Arts%20and%20Crafts%20Movement%2C%201890%E2%80%931918%20edited%20by%20Ju/README.md) | 2021 | 工艺美术通论 | cc-by-nc | 16561 |
+| 877 | [New research on the cultural history of the useful plant L](%E7%BA%BA%E7%BB%87%E6%9C%8D%E9%A5%B0/877_New%20research%20on%20the%20cultural%20history%20of%20the%20useful%20plant%20Linum%20usitatiss/README.md) | 2011 | 纺织服饰 | 未提供（开放获取位置未标注许可） | 6399 |
+| 878 | [Testing for Divergent Transmission Histories among Cultura](%E7%BA%BA%E7%BB%87%E6%9C%8D%E9%A5%B0/878_Testing%20for%20Divergent%20Transmission%20Histories%20among%20Cultural%20Characters%20A/README.md) | 2011 | 纺织服饰 | cc-by | 29411 |
+| 879 | [The Indian Cotton Textile Industry: Its Past Present And F](%E7%BA%BA%E7%BB%87%E6%9C%8D%E9%A5%B0/879_The%20Indian%20Cotton%20Textile%20Industry%20Its%20Past%20Present%20And%20Future/README.md) | 1930 | 纺织服饰 | Public Domain（Internet Archive 公版馆藏） | 4500 |
+| 880 | [Textile Soaps And Oils](%E7%BA%BA%E7%BB%87%E6%9C%8D%E9%A5%B0/880_Textile%20Soaps%20And%20Oils/README.md) | 1904 | 纺织服饰 | Public Domain（Internet Archive 公版馆藏） | 9485 |
+| 881 | [The Colonial Andes: Tapestries and Silverwork, 1530-1830](%E9%87%91%E5%B1%9E%E5%B7%A5%E8%89%BA/881_The%20Colonial%20Andes%20Tapestries%20and%20Silverwork%2C%201530-1830/README.md) | 2004 | 金属工艺 | Public Domain（Internet Archive 公版馆藏） | 14714 |
+| 882 | [Hand-BOOK OF Marks And MonograMs ON POTTERY & PORCELAIN](%E9%99%B6%E7%93%B7%E7%8E%BB%E7%92%83/882_Hand-BOOK%20OF%20Marks%20And%20MonograMs%20ON%20POTTERY%20%26%20PORCELAIN/README.md) | 1901 | 陶瓷玻璃 | Public Domain（Internet Archive 公版馆藏） | 2669 |
+| 883 | [Handbook of marks on pottery & porcelain](%E9%99%B6%E7%93%B7%E7%8E%BB%E7%92%83/883_Handbook%20of%20marks%20on%20pottery%20%26%20porcelain/README.md) | 1909 | 陶瓷玻璃 | Public Domain（Internet Archive 公版馆藏） | 10447 |
+| 884 | [Deconstruction and Graphic Design: History Meets Theory](%E8%AE%BE%E8%AE%A1%E5%8F%B2%E8%AE%BA%E6%96%B9%E6%B3%95/884_Deconstruction%20and%20Graphic%20Design%20History%20Meets%20Theory/README.md) | 2025 | 设计史论方法 | 未提供（开放获取位置未标注许可） | 11342 |
+| 885 | [Building the Women in Book History Bibliography, or Digita](%E8%AE%BE%E8%AE%A1%E5%8F%B2%E8%AE%BA%E6%96%B9%E6%B3%95/885_Building%20the%20Women%20in%20Book%20History%20Bibliography%2C%20or%20Digital%20Enumerative/README.md) | 2019 | 设计史论方法 | cc-by-nd | 17443 |
+| 886 | [Winckelmann, Greek masterpieces, and architectural sculptu](%E8%AE%BE%E8%AE%A1%E5%8F%B2%E8%AE%BA%E6%96%B9%E6%B3%95/886_Winckelmann%2C%20Greek%20masterpieces%2C%20and%20architectural%20sculpture.%20Prolegomen/README.md) | 2017 | 设计史论方法 | 未提供（开放获取位置未标注许可） | 8514 |
+| 887 | [On native ground : from the history of printing to the his](%E5%8D%B0%E5%88%B7%E4%B8%8E%E4%B9%A6%E7%B1%8D/887_On%20native%20ground%20from%20the%20history%20of%20printing%20to%20the%20history%20of%20the%20book/README.md) | 1984 | 印刷与书籍 | 未提供（开放获取位置未标注许可） | 11207 |
+| 888 | [Record of Bibliograpy and Library Literature Printers' Mar](%E5%8D%B0%E5%88%B7%E4%B8%8E%E4%B9%A6%E7%B1%8D/888_Record%20of%20Bibliograpy%20and%20Library%20Literature%20Printers%27%20Marks%20a%20Chapter%20i/README.md) | 1894 | 印刷与书籍 | public-domain | 7339 |
+| 889 | [Technology and Canadian Printing: A History from Lead Type](%E5%8D%B0%E5%88%B7%E4%B8%8E%E4%B9%A6%E7%B1%8D/889_Technology%20and%20Canadian%20Printing%20A%20History%20from%20Lead%20Type%20to%20Lasers%2C%20by/README.md) | 1996 | 印刷与书籍 | cc-by | 13031 |
+| 890 | [The Cambridge Press, 1638-1692: A History of the First Pri](%E5%8D%B0%E5%88%B7%E4%B8%8E%E4%B9%A6%E7%B1%8D/890_The%20Cambridge%20Press%2C%201638-1692%20A%20History%20of%20the%20First%20Printing%20Press%20Est/README.md) | 1906 | 印刷与书籍 | public-domain | 5824 |
+| 891 | [The Kelmscott/Goudy Printing Press: Printing History as a ](%E5%8D%B0%E5%88%B7%E4%B8%8E%E4%B9%A6%E7%B1%8D/891_The%20Kelmscott%20Goudy%20Printing%20Press%20Printing%20History%20as%20a%20Living%20History/README.md) | 2016 | 印刷与书籍 | cc-by-nc | 3666 |
+| 892 | [Evolution of planographic method of printing in the histor](%E5%8D%B0%E5%88%B7%E4%B8%8E%E4%B9%A6%E7%B1%8D/892_Evolution%20of%20planographic%20method%20of%20printing%20in%20the%20history%20of%20graphic%20a/README.md) | 2024 | 印刷与书籍 | 未提供（开放获取位置未标注许可） | 11536 |
+| 893 | [History of posters: Possible readings of the poster of the](%E5%8D%B0%E5%88%B7%E4%B8%8E%E4%B9%A6%E7%B1%8D/893_History%20of%20posters%20Possible%20readings%20of%20the%20poster%20of%20the%20FIFA%20World%20Cup/README.md) | 2024 | 印刷与书籍 | cc-by-nc | 15674 |
+| 894 | [The History of Early Printing in New Mexico, with a Biblio](%E5%8D%B0%E5%88%B7%E4%B8%8E%E4%B9%A6%E7%B1%8D/894_The%20History%20of%20Early%20Printing%20in%20New%20Mexico%2C%20with%20a%20Bibliography%20of%20the/README.md) | 1929 | 印刷与书籍 | 未提供（开放获取位置未标注许可） | 3909 |
+| 895 | [Who are our “Freuds”? A review of images in the history bo](%E5%8D%B0%E5%88%B7%E4%B8%8E%E4%B9%A6%E7%B1%8D/895_Who%20are%20our%20%E2%80%9CFreuds%E2%80%9D%20A%20review%20of%20images%20in%20the%20history%20books%20of%20graphic/README.md) | 2014 | 印刷与书籍 | 未提供（开放获取位置未标注许可） | 14577 |
+| 896 | [STUDY ON RALPH ADAMS CRAM'S VIEW OF JAPANESE ARCHITECTURE ](%E5%BB%BA%E7%AD%91%E4%B8%8E%E5%AE%A4%E5%86%85/896_STUDY%20ON%20RALPH%20ADAMS%20CRAM%27S%20VIEW%20OF%20JAPANESE%20ARCHITECTURE%20AND%20THE%20RECEPT/README.md) | 2013 | 建筑与室内 | 未提供（开放获取位置未标注许可） | 23956 |
+| 897 | [Chinese Garden Research in the 21st Century International ](%E5%BB%BA%E7%AD%91%E4%B8%8E%E5%AE%A4%E5%86%85/897_Chinese%20Garden%20Research%20in%20the%2021st%20Century%20International%20Academia%20%E2%80%94A%20Di/README.md) | 2021 | 建筑与室内 | 未提供（开放获取位置未标注许可） | 23810 |
+
+**联读建议**：见 [联读建议_2026-12-14_第41批.md](联读建议_2026-12-14_第41批.md)。
+
+**受阻说明**：
+1. 百度网盘「彭昕知识库」上传：`~/.config/bdpan/config.json` 的 `auth.access_token` / `auth.refresh_token` 为空，无写入通道；未上传、不声称已上传。
+2. 存量条目：全库 0 项 README 未齐备 11 节标准模板（其中 0 项含 PDF），本批未把这些既有多以纯文本解析的条目冒充 VLM+OCR；已列优先补全清单。
+3. OCR 为代表性页抽样（≤6 页/篇），非全页逐字；解析字符数不代表全文逐字总量。
+4. 缺失字段（DOI、许可、作者生卒）一律登记「未提供」；历史遗留 280 个重复数字 ID，统计按唯一 ID 口径。

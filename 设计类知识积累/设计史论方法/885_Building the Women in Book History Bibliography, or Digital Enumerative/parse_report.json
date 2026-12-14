@@ -1,0 +1,81 @@
+{
+  "openalex_id": "https://openalex.org/W3004235006",
+  "doi": "https://doi.org/10.63744/fruakh8rq2g9",
+  "title": "Building the Women in Book History Bibliography, or Digital Enumerative Bibliography as Preservation of Feminist Labor.",
+  "year": 2019,
+  "authors": [
+    "Cait Coker",
+    "Kate Ozment"
+  ],
+  "pdf_url": "https://dhq-static.digitalhumanities.org/pdf/000428.pdf",
+  "landing_page_url": "https://doi.org/10.63744/fruakh8rq2g9",
+  "source": "Digital humanities quarterly",
+  "license": "cc-by-nd",
+  "version": "publishedVersion",
+  "oa_status": "diamond",
+  "work_type": "article",
+  "cited_by_count": 10,
+  "primary_category": "设计史论方法",
+  "query": "book history",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v12\\Building the Women in Book History Bibliography, or Digital Enumerative Bibliography as Preservation of Feminist Labor.pdf",
+  "used_url": "https://dhq-static.digitalhumanities.org/pdf/000428.pdf",
+  "pdf_bytes": 1387440,
+  "license_verified": "cc-by-nd",
+  "source_nature": "二手（研究文献）",
+  "boundary_note": "设计史论核心范畴（设计史书写方法、书目控制、图像证史、博物馆与考古学史）；来源为 OpenAlex / 机构知识库检出的开放获取研究文献，剔除泛视觉文化、纯美术鉴赏与非设计学科方法论。",
+  "verification": "OpenAlex ID https://openalex.org/W3004235006；DOI https://doi.org/10.63744/fruakh8rq2g9；OA 状态 diamond；许可 cc-by-nd；获取 URL https://doi.org/10.63744/fruakh8rq2g9",
+  "selection_code": "印刷021",
+  "id": "885",
+  "library_id": 885,
+  "title_zh_work": "未提供",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "Building the Women in Book History Bibliography, or Digital Enumerative.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/15 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 17443,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0006.png",
+    "page-0010.png",
+    "page-0014.png",
+    "page-0015.png"
+  ],
+  "total_pdf_pages": 15,
+  "knowledge_units": [
+    "设计史论方法/885_Building the Women in Book History Bibliography, or Digital Enumerative/knowledge_units/ku00_page-0001.md",
+    "设计史论方法/885_Building the Women in Book History Bibliography, or Digital Enumerative/knowledge_units/ku01_page-0002.md",
+    "设计史论方法/885_Building the Women in Book History Bibliography, or Digital Enumerative/knowledge_units/ku02_page-0006.md",
+    "设计史论方法/885_Building the Women in Book History Bibliography, or Digital Enumerative/knowledge_units/ku03_page-0010.md",
+    "设计史论方法/885_Building the Women in Book History Bibliography, or Digital Enumerative/knowledge_units/ku04_page-0014.md",
+    "设计史论方法/885_Building the Women in Book History Bibliography, or Digital Enumerative/knowledge_units/ku05_page-0015.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 885,
+      "to_id": 100,
+      "type": "提出阐释",
+      "basis": "分析稿⑩节建立的主题关系，指向库内有效 ID 100；依据见该节题名说明。"
+    },
+    {
+      "from_id": 885,
+      "to_id": 101,
+      "type": "提出阐释",
+      "basis": "分析稿⑩节建立的主题关系，指向库内有效 ID 101；依据见该节题名说明。"
+    },
+    {
+      "from_id": 885,
+      "to_id": 102,
+      "type": "提出阐释",
+      "basis": "分析稿⑩节建立的主题关系，指向库内有效 ID 102；依据见该节题名说明。"
+    }
+  ],
+  "relation_count": 3,
+  "secondary_category": "印刷与书籍"
+}

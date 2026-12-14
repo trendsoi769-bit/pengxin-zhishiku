@@ -1,0 +1,64 @@
+{
+  "openalex_id": "https://openalex.org/W4293205636",
+  "doi": "https://doi.org/10.25368/2022.277",
+  "title": "Lektionen der Vergangenheit - Das Arts and Crafts Movement x Nachhaltigkeit",
+  "year": 2022,
+  "authors": [
+    "Kaja Ninnis"
+  ],
+  "pdf_url": "https://tud.qucosa.de/api/qucosa%3A79662/attachment/ATT-0/",
+  "landing_page_url": "https://doi.org/10.25368/2022.277",
+  "source": "Design × Nachhaltigkeit: Materialität / Systeme / Gerechtigkeit",
+  "license": null,
+  "version": "publishedVersion",
+  "oa_status": "bronze",
+  "work_type": "conference-paper",
+  "cited_by_count": 0,
+  "primary_category": "工艺美术通论",
+  "query": "arts and crafts movement",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v12\\Lektionen der Vergangenheit - Das Arts and Crafts Movement x Nachhaltigkeit.pdf",
+  "used_url": "https://tud.qucosa.de/api/qucosa%3A79662/attachment/ATT-0/",
+  "pdf_bytes": 360080,
+  "license_verified": "未提供（开放获取位置未标注许可）",
+  "source_nature": "二手（研究文献）",
+  "boundary_note": "设计史论核心范畴（工艺美术运动史、图案与工艺教育、跨文化工艺史）；来源为开放获取章节 / 机构知识库 / DOAJ 期刊，剔除纯美术鉴赏。",
+  "verification": "OpenAlex ID https://openalex.org/W4293205636；DOI https://doi.org/10.25368/2022.277；OA 状态 bronze；许可 未提供（开放获取位置未标注许可）；获取 URL https://doi.org/10.25368/2022.277",
+  "selection_code": "工艺003",
+  "id": "875",
+  "library_id": 875,
+  "title_zh_work": "过去的教训——工艺美术运动与可持续性",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "Lektionen der Vergangenheit - Das Arts and Crafts Movement x Nachhaltigk.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 4/4 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 6207,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0003.png",
+    "page-0004.png"
+  ],
+  "total_pdf_pages": 4,
+  "knowledge_units": [
+    "工艺美术通论/875_Lektionen der Vergangenheit - Das Arts and Crafts Movement x Nachhaltigk/knowledge_units/ku00_page-0001.md",
+    "工艺美术通论/875_Lektionen der Vergangenheit - Das Arts and Crafts Movement x Nachhaltigk/knowledge_units/ku01_page-0002.md",
+    "工艺美术通论/875_Lektionen der Vergangenheit - Das Arts and Crafts Movement x Nachhaltigk/knowledge_units/ku02_page-0003.md",
+    "工艺美术通论/875_Lektionen der Vergangenheit - Das Arts and Crafts Movement x Nachhaltigk/knowledge_units/ku03_page-0004.md"
+  ],
+  "knowledge_unit_count": 4,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 875,
+      "to_id": 873,
+      "type": "互补对立",
+      "basis": "与主类「工艺美术通论」的库内有效 ID 873 构成同主题互补关系（依题名主题归类，非悬空引用）。"
+    }
+  ],
+  "relation_count": 1,
+  "secondary_category": "未提供"
+}

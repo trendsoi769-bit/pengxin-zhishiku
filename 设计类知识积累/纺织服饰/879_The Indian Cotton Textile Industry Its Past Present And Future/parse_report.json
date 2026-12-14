@@ -1,0 +1,79 @@
+{
+  "title": "The Indian Cotton Textile Industry: Its Past Present And Future",
+  "year": 1930,
+  "authors": [
+    "Gandhi, M.P"
+  ],
+  "openalex_id": null,
+  "doi": null,
+  "source": "Internet Archive 公版馆藏",
+  "license": "Public Domain（Internet Archive 公版馆藏）",
+  "license_verified": "Public Domain（Internet Archive 公版馆藏）",
+  "version": "公版原书扫描",
+  "work_type": "book",
+  "ia_identifier": "indiancottontext031792mbp",
+  "landing_page_url": "https://archive.org/details/indiancottontext031792mbp",
+  "pdf_url": "https://archive.org/download/indiancottontext031792mbp/indiancottontext031792mbp.pdf",
+  "used_url": "https://archive.org/download/indiancottontext031792mbp/indiancottontext031792mbp.pdf",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v12\\['The Indian Cotton Textile Industry', 'Its Past Present And Future'].pdf",
+  "pdf_bytes": 14563381,
+  "primary_category": "纺织服饰",
+  "source_nature": "一手（公版原著）",
+  "boundary_note": "设计史论核心范畴（纺织原料史、织物纹样传播、织染工艺与棉纺工业史）；合法开放获取或 Internet Archive 公版馆藏，剔除泛视觉文化。",
+  "verification": "OpenAlex ID 未提供；DOI 未提供；OA 状态 未提供；许可 Public Domain（Internet Archive 公版馆藏）；获取 URL https://archive.org/details/indiancottontext031792mbp",
+  "query": "IA public-domain 纺织服饰",
+  "selection_code": "纺织003",
+  "id": "879",
+  "library_id": 879,
+  "title_zh_work": "印度棉花纺织工业：过去、现在与未来",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "The Indian Cotton Textile Industry Its Past Present And Future.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/177 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 4500,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0060.png",
+    "page-0118.png",
+    "page-0176.png",
+    "page-0177.png"
+  ],
+  "total_pdf_pages": 177,
+  "knowledge_units": [
+    "纺织服饰/879_The Indian Cotton Textile Industry Its Past Present And Future/knowledge_units/ku00_page-0001.md",
+    "纺织服饰/879_The Indian Cotton Textile Industry Its Past Present And Future/knowledge_units/ku01_page-0002.md",
+    "纺织服饰/879_The Indian Cotton Textile Industry Its Past Present And Future/knowledge_units/ku02_page-0060.md",
+    "纺织服饰/879_The Indian Cotton Textile Industry Its Past Present And Future/knowledge_units/ku03_page-0118.md",
+    "纺织服饰/879_The Indian Cotton Textile Industry Its Past Present And Future/knowledge_units/ku04_page-0176.md",
+    "纺织服饰/879_The Indian Cotton Textile Industry Its Past Present And Future/knowledge_units/ku05_page-0177.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 879,
+      "to_id": 894,
+      "type": "提出阐释",
+      "basis": "分析稿⑩节建立的主题关系，指向库内有效 ID 894；依据见该节题名说明。"
+    },
+    {
+      "from_id": 879,
+      "to_id": 891,
+      "type": "提出阐释",
+      "basis": "分析稿⑩节建立的主题关系，指向库内有效 ID 891；依据见该节题名说明。"
+    },
+    {
+      "from_id": 879,
+      "to_id": 887,
+      "type": "提出阐释",
+      "basis": "分析稿⑩节建立的主题关系，指向库内有效 ID 887；依据见该节题名说明。"
+    }
+  ],
+  "relation_count": 3,
+  "secondary_category": "未提供"
+}

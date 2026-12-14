@@ -1,0 +1,68 @@
+{
+  "openalex_id": "https://openalex.org/W587910551",
+  "doi": null,
+  "title": "On native ground : from the history of printing to the history of the book",
+  "year": 1984,
+  "authors": [
+    "David D. Hall"
+  ],
+  "pdf_url": "https://www.americanantiquarian.org/proceedings/44517716.pdf",
+  "landing_page_url": "https://www.americanantiquarian.org/proceedings/44517716.pdf",
+  "source": "American Antiquarian Society eBooks",
+  "license": null,
+  "version": null,
+  "oa_status": "green",
+  "work_type": "book",
+  "cited_by_count": 8,
+  "primary_category": "印刷与书籍",
+  "query": "book history",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v12\\On native ground from the history of printing to the history of the book.pdf",
+  "used_url": "https://www.americanantiquarian.org/proceedings/44517716.pdf",
+  "pdf_bytes": 1321437,
+  "license_verified": "未提供（开放获取位置未标注许可）",
+  "source_nature": "二手（研究文献）",
+  "boundary_note": "设计史论核心范畴（印刷技术史、书籍史、字体与海报史、书目学）；Internet Archive 公版馆藏或开放获取研究文献，剔除泛视觉文化与神学文本史。",
+  "verification": "OpenAlex ID https://openalex.org/W587910551；DOI 未提供；OA 状态 green；许可 未提供（开放获取位置未标注许可）；获取 URL https://www.americanantiquarian.org/proceedings/44517716.pdf",
+  "selection_code": "印刷067",
+  "id": "887",
+  "library_id": 887,
+  "title_zh_work": "立足本土：从印刷史到书籍史",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "On native ground from the history of printing to the history of the book.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/25 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 11207,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0009.png",
+    "page-0017.png",
+    "page-0024.png",
+    "page-0025.png"
+  ],
+  "total_pdf_pages": 25,
+  "knowledge_units": [
+    "印刷与书籍/887_On native ground from the history of printing to the history of the book/knowledge_units/ku00_page-0001.md",
+    "印刷与书籍/887_On native ground from the history of printing to the history of the book/knowledge_units/ku01_page-0002.md",
+    "印刷与书籍/887_On native ground from the history of printing to the history of the book/knowledge_units/ku02_page-0009.md",
+    "印刷与书籍/887_On native ground from the history of printing to the history of the book/knowledge_units/ku03_page-0017.md",
+    "印刷与书籍/887_On native ground from the history of printing to the history of the book/knowledge_units/ku04_page-0024.md",
+    "印刷与书籍/887_On native ground from the history of printing to the history of the book/knowledge_units/ku05_page-0025.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 887,
+      "to_id": 338,
+      "type": "提出阐释",
+      "basis": "分析稿⑩节建立的主题关系，指向库内有效 ID 338；依据见该节题名说明。"
+    }
+  ],
+  "relation_count": 1,
+  "secondary_category": "未提供"
+}

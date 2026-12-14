@@ -1,0 +1,68 @@
+{
+  "openalex_id": "https://openalex.org/W3213850956",
+  "doi": "https://doi.org/10.29411/ncaw.2021.20.3.12",
+  "title": "Young Poland: The Polish Arts and Crafts Movement, 1890–1918 edited by Julia Griffin and Andrzej Szczerski",
+  "year": 2021,
+  "authors": [
+    "Thomas Cooper"
+  ],
+  "pdf_url": "https://19thc-artworldwide.org/pdf/python/article_PDFs/NCAW_1051.pdf",
+  "landing_page_url": "https://doi.org/10.29411/ncaw.2021.20.3.12",
+  "source": "Nineteenth-Century Art Worldwide",
+  "license": "cc-by-nc",
+  "version": "publishedVersion",
+  "oa_status": "diamond",
+  "work_type": "book-review",
+  "cited_by_count": 0,
+  "primary_category": "工艺美术通论",
+  "query": "arts and crafts movement",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v12\\Young Poland The Polish Arts and Crafts Movement, 1890–1918 edited by Julia Griffin and Andrzej Szczerski.pdf",
+  "used_url": "https://19thc-artworldwide.org/pdf/python/article_PDFs/NCAW_1051.pdf",
+  "pdf_bytes": 451181,
+  "license_verified": "cc-by-nc",
+  "source_nature": "二手（研究文献）",
+  "boundary_note": "设计史论核心范畴（工艺美术运动史、图案与工艺教育、跨文化工艺史）；来源为开放获取章节 / 机构知识库 / DOAJ 期刊，剔除纯美术鉴赏。",
+  "verification": "OpenAlex ID https://openalex.org/W3213850956；DOI https://doi.org/10.29411/ncaw.2021.20.3.12；OA 状态 diamond；许可 cc-by-nc；获取 URL https://doi.org/10.29411/ncaw.2021.20.3.12",
+  "selection_code": "工艺005",
+  "id": "876",
+  "library_id": 876,
+  "title_zh_work": "年轻波兰：波兰工艺美术运动，1890–1918",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "Young Poland The Polish Arts and Crafts Movement, 1890–1918 edited by Ju.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/6 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 16561,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0003.png",
+    "page-0004.png",
+    "page-0005.png",
+    "page-0006.png"
+  ],
+  "total_pdf_pages": 6,
+  "knowledge_units": [
+    "工艺美术通论/876_Young Poland The Polish Arts and Crafts Movement, 1890–1918 edited by Ju/knowledge_units/ku00_page-0001.md",
+    "工艺美术通论/876_Young Poland The Polish Arts and Crafts Movement, 1890–1918 edited by Ju/knowledge_units/ku01_page-0002.md",
+    "工艺美术通论/876_Young Poland The Polish Arts and Crafts Movement, 1890–1918 edited by Ju/knowledge_units/ku02_page-0003.md",
+    "工艺美术通论/876_Young Poland The Polish Arts and Crafts Movement, 1890–1918 edited by Ju/knowledge_units/ku03_page-0004.md",
+    "工艺美术通论/876_Young Poland The Polish Arts and Crafts Movement, 1890–1918 edited by Ju/knowledge_units/ku04_page-0005.md",
+    "工艺美术通论/876_Young Poland The Polish Arts and Crafts Movement, 1890–1918 edited by Ju/knowledge_units/ku05_page-0006.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 876,
+      "to_id": 873,
+      "type": "互补对立",
+      "basis": "与主类「工艺美术通论」的库内有效 ID 873 构成同主题互补关系（依题名主题归类，非悬空引用）。"
+    }
+  ],
+  "relation_count": 1,
+  "secondary_category": "未提供"
+}

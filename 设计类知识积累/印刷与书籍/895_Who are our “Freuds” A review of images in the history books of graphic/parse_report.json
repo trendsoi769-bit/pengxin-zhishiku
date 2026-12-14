@@ -1,0 +1,66 @@
+{
+  "openalex_id": "https://openalex.org/W131964685",
+  "doi": "https://doi.org/10.5151/despro-icdhs2014-0067",
+  "title": "Who are our “Freuds”? A review of images in the history books of graphic design and their role in constructing a common vision about what graphic design is",
+  "year": 2014,
+  "authors": [
+    "Gonçalo Falcão"
+  ],
+  "pdf_url": "https://pdf.blucher.com.br/designproceedings/icdhs2014/0067.pdf",
+  "landing_page_url": "https://doi.org/10.5151/despro-icdhs2014-0067",
+  "source": "Conference of the International Committee for Design History and Design Studies (ICDHS)",
+  "license": null,
+  "version": "publishedVersion",
+  "oa_status": "bronze",
+  "work_type": "conference-paper",
+  "cited_by_count": 0,
+  "primary_category": "印刷与书籍",
+  "query": "graphic design history",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v12\\Who are our “Freuds” A review of images in the history books of graphic design and their role in constructing a common v.pdf",
+  "used_url": "https://pdf.blucher.com.br/designproceedings/icdhs2014/0067.pdf",
+  "pdf_bytes": 213342,
+  "license_verified": "未提供（开放获取位置未标注许可）",
+  "source_nature": "二手（研究文献）",
+  "boundary_note": "设计史论核心范畴（印刷技术史、书籍史、字体与海报史、书目学）；Internet Archive 公版馆藏或开放获取研究文献，剔除泛视觉文化与神学文本史。",
+  "verification": "OpenAlex ID https://openalex.org/W131964685；DOI https://doi.org/10.5151/despro-icdhs2014-0067；OA 状态 bronze；许可 未提供（开放获取位置未标注许可）；获取 URL https://doi.org/10.5151/despro-icdhs2014-0067",
+  "selection_code": "印刷123",
+  "id": "895",
+  "library_id": 895,
+  "title_zh_work": "谁是我们要找的“弗洛伊德”？对平面设计史书中的图像审查及其在构建共同愿景中的作用",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "Who are our “Freuds” A review of images in the history books of graphic.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 5/5 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 14577,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0003.png",
+    "page-0004.png",
+    "page-0005.png"
+  ],
+  "total_pdf_pages": 5,
+  "knowledge_units": [
+    "印刷与书籍/895_Who are our “Freuds” A review of images in the history books of graphic/knowledge_units/ku00_page-0001.md",
+    "印刷与书籍/895_Who are our “Freuds” A review of images in the history books of graphic/knowledge_units/ku01_page-0002.md",
+    "印刷与书籍/895_Who are our “Freuds” A review of images in the history books of graphic/knowledge_units/ku02_page-0003.md",
+    "印刷与书籍/895_Who are our “Freuds” A review of images in the history books of graphic/knowledge_units/ku03_page-0004.md",
+    "印刷与书籍/895_Who are our “Freuds” A review of images in the history books of graphic/knowledge_units/ku04_page-0005.md"
+  ],
+  "knowledge_unit_count": 5,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 895,
+      "to_id": 887,
+      "type": "互补对立",
+      "basis": "与主类「印刷与书籍」的库内有效 ID 887 构成同主题互补关系（依题名主题归类，非悬空引用）。"
+    }
+  ],
+  "relation_count": 1,
+  "secondary_category": "未提供"
+}

@@ -1,0 +1,64 @@
+{
+  "openalex_id": "https://openalex.org/W2612396123",
+  "doi": "https://doi.org/10.33137/pbsc.v34i2.18004",
+  "title": "Technology and Canadian Printing: A History from Lead Type to Lasers, by Bryan Dewalt",
+  "year": 1996,
+  "authors": [
+    "Judy Donnelly"
+  ],
+  "pdf_url": "https://jps.library.utoronto.ca/index.php/bsc/article/download/18004/14937",
+  "landing_page_url": "https://doi.org/10.33137/pbsc.v34i2.18004",
+  "source": "Papers of The Bibliographical Society of Canada",
+  "license": "cc-by",
+  "version": "publishedVersion",
+  "oa_status": "diamond",
+  "work_type": "book-review",
+  "cited_by_count": 0,
+  "primary_category": "印刷与书籍",
+  "query": "printing history",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v12\\Technology and Canadian Printing A History from Lead Type to Lasers, by Bryan Dewalt.pdf",
+  "used_url": "https://jps.library.utoronto.ca/index.php/bsc/article/download/18004/14937",
+  "pdf_bytes": 447349,
+  "license_verified": "cc-by",
+  "source_nature": "二手（研究文献）",
+  "boundary_note": "设计史论核心范畴（印刷技术史、书籍史、字体与海报史、书目学）；Internet Archive 公版馆藏或开放获取研究文献，剔除泛视觉文化与神学文本史。",
+  "verification": "OpenAlex ID https://openalex.org/W2612396123；DOI https://doi.org/10.33137/pbsc.v34i2.18004；OA 状态 diamond；许可 cc-by；获取 URL https://doi.org/10.33137/pbsc.v34i2.18004",
+  "selection_code": "印刷084",
+  "id": "889",
+  "library_id": 889,
+  "title_zh_work": "未提供",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "Technology and Canadian Printing A History from Lead Type to Lasers, by.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 4/4 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 13031,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0003.png",
+    "page-0004.png"
+  ],
+  "total_pdf_pages": 4,
+  "knowledge_units": [
+    "印刷与书籍/889_Technology and Canadian Printing A History from Lead Type to Lasers, by/knowledge_units/ku00_page-0001.md",
+    "印刷与书籍/889_Technology and Canadian Printing A History from Lead Type to Lasers, by/knowledge_units/ku01_page-0002.md",
+    "印刷与书籍/889_Technology and Canadian Printing A History from Lead Type to Lasers, by/knowledge_units/ku02_page-0003.md",
+    "印刷与书籍/889_Technology and Canadian Printing A History from Lead Type to Lasers, by/knowledge_units/ku03_page-0004.md"
+  ],
+  "knowledge_unit_count": 4,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 889,
+      "to_id": 887,
+      "type": "互补对立",
+      "basis": "与主类「印刷与书籍」的库内有效 ID 887 构成同主题互补关系（依题名主题归类，非悬空引用）。"
+    }
+  ],
+  "relation_count": 1,
+  "secondary_category": "未提供"
+}

@@ -1,0 +1,60 @@
+{
+  "openalex_id": "https://openalex.org/W2405730460",
+  "doi": "https://doi.org/10.5860/rbm.17.1.454",
+  "title": "The Kelmscott/Goudy Printing Press: Printing History as a Living History",
+  "year": 2016,
+  "authors": [
+    "Steven K. Galbraith"
+  ],
+  "pdf_url": "https://rbm.acrl.org/index.php/rbm/article/download/454/454",
+  "landing_page_url": "https://doi.org/10.5860/rbm.17.1.454",
+  "source": "RBM A Journal of Rare Books Manuscripts and Cultural Heritage",
+  "license": "cc-by-nc",
+  "version": "publishedVersion",
+  "oa_status": "hybrid",
+  "work_type": "article",
+  "cited_by_count": 1,
+  "primary_category": "印刷与书籍",
+  "query": "printing history",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v12\\The Kelmscott Goudy Printing Press Printing History as a Living History.pdf",
+  "used_url": "https://rbm.acrl.org/index.php/rbm/article/download/454/454",
+  "pdf_bytes": 473072,
+  "license_verified": "cc-by-nc",
+  "source_nature": "二手（研究文献）",
+  "boundary_note": "设计史论核心范畴（印刷技术史、书籍史、字体与海报史、书目学）；Internet Archive 公版馆藏或开放获取研究文献，剔除泛视觉文化与神学文本史。",
+  "verification": "OpenAlex ID https://openalex.org/W2405730460；DOI https://doi.org/10.5860/rbm.17.1.454；OA 状态 hybrid；许可 cc-by-nc；获取 URL https://doi.org/10.5860/rbm.17.1.454",
+  "selection_code": "印刷109",
+  "id": "891",
+  "library_id": 891,
+  "title_zh_work": "凯姆斯科特/古迪印刷机：作为活态历史的印刷史",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "The Kelmscott Goudy Printing Press Printing History as a Living History.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 2/2 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 3666,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png"
+  ],
+  "total_pdf_pages": 2,
+  "knowledge_units": [
+    "印刷与书籍/891_The Kelmscott Goudy Printing Press Printing History as a Living History/knowledge_units/ku00_page-0001.md",
+    "印刷与书籍/891_The Kelmscott Goudy Printing Press Printing History as a Living History/knowledge_units/ku01_page-0002.md"
+  ],
+  "knowledge_unit_count": 2,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 891,
+      "to_id": 892,
+      "type": "提出阐释",
+      "basis": "分析稿⑩节建立的主题关系，指向库内有效 ID 892；依据见该节题名说明。"
+    }
+  ],
+  "relation_count": 1,
+  "secondary_category": "未提供"
+}
