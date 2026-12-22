@@ -1,0 +1,67 @@
+{
+  "title": "Sheet-metal work; a manual of practical self-instruction in the art of pattern drafting and construction work in light and heavy gauge metal, including skylights, roofing, cornice work, etc",
+  "authors": [
+    "Neubecker, William, 1864-",
+    "American Technical Society"
+  ],
+  "year": 1917,
+  "doi": null,
+  "openalex_id": null,
+  "pdf_url": "https://archive.org/download/sheetmetalworka00socigoog/sheetmetalworka00socigoog.pdf",
+  "landing_page_url": "https://archive.org/details/sheetmetalworka00socigoog",
+  "used_url": "https://archive.org/download/sheetmetalworka00socigoog/sheetmetalworka00socigoog.pdf",
+  "source": "Internet Archive 公版馆藏",
+  "license": "Public Domain（Internet Archive 公版馆藏）",
+  "license_verified": "Public Domain（Internet Archive 公版馆藏）",
+  "oa_status": "public_domain",
+  "work_type": "book",
+  "ia_identifier": "sheetmetalworka00socigoog",
+  "pdf_bytes": 8227038,
+  "primary_category": "金属工艺",
+  "source_nature": "一手（公版原著）",
+  "selection_code": "IA:sheetmetalworka00socigoog",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v13\\Sheet-metal work; a manual of practical self-instruction in the art of pattern drafting and construction work in light a.pdf",
+  "boundary_note": "设计史论核心范畴（金属板金展开与钣金工艺手册原著）；Internet Archive 公版馆藏（1929 年前出版），剔除纯工程材料指标。",
+  "verification": "DOI 未提供；OpenAlex 未提供；IA 馆藏编号 sheetmetalworka00socigoog；OA 状态 public_domain；许可 Public Domain（Internet Archive 公版馆藏）；获取 URL https://archive.org/details/sheetmetalworka00socigoog",
+  "id": "921",
+  "library_id": 921,
+  "title_zh_work": "钣金工作；轻、重规格金属板型展开与构造实践的自我指导手册",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "Sheet-metal work; a manual of practical self-instruction in the art of p.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/295 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 7029,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0099.png",
+    "page-0197.png",
+    "page-0294.png",
+    "page-0295.png"
+  ],
+  "total_pdf_pages": 295,
+  "knowledge_units": [
+    "金属工艺/921_Sheet-metal work; a manual of practical self-instruction in the art of p/knowledge_units/ku00_page-0001.md",
+    "金属工艺/921_Sheet-metal work; a manual of practical self-instruction in the art of p/knowledge_units/ku01_page-0002.md",
+    "金属工艺/921_Sheet-metal work; a manual of practical self-instruction in the art of p/knowledge_units/ku02_page-0099.md",
+    "金属工艺/921_Sheet-metal work; a manual of practical self-instruction in the art of p/knowledge_units/ku03_page-0197.md",
+    "金属工艺/921_Sheet-metal work; a manual of practical self-instruction in the art of p/knowledge_units/ku04_page-0294.md",
+    "金属工艺/921_Sheet-metal work; a manual of practical self-instruction in the art of p/knowledge_units/ku05_page-0295.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 921,
+      "to_id": 873,
+      "type": "互补对立",
+      "basis": "与主类「金属工艺」的库内有效 ID 873 构成同主题互补关系（依题名主题归类，非悬空引用）。"
+    }
+  ],
+  "relation_count": 1,
+  "secondary_category": "未提供"
+}

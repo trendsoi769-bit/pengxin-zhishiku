@@ -1,0 +1,68 @@
+{
+  "openalex_id": "https://openalex.org/W3001324360",
+  "doi": "https://doi.org/10.1007/978-3-030-30833-9_9",
+  "title": "Borrowers and Innovators in the History of Printing Sacrobosco: The Case of the In-Octavo Tradition",
+  "year": 2020,
+  "authors": [
+    "Isabelle Pantin"
+  ],
+  "pdf_url": "https://link.springer.com/content/pdf/10.1007%2F978-3-030-30833-9_9.pdf",
+  "landing_page_url": "https://doi.org/10.1007/978-3-030-30833-9_9",
+  "source": "Springer eBooks",
+  "license": "cc-by",
+  "version": "publishedVersion",
+  "oa_status": "hybrid",
+  "work_type": "book-chapter",
+  "cited_by_count": 13,
+  "primary_category": "印刷与书籍",
+  "query": "printing history",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v13\\Borrowers and Innovators in the History of Printing Sacrobosco The Case of the In-Octavo Tradition.pdf",
+  "used_url": "https://link.springer.com/content/pdf/10.1007%2F978-3-030-30833-9_9.pdf",
+  "pdf_bytes": 2994441,
+  "license_verified": "cc-by",
+  "source_nature": "二手（研究文献）",
+  "boundary_note": "设计史论核心范畴（印刷技术史、书籍史、阅读史、海报史与印刷书目学）；开放获取研究文献或公版原著，剔除泛视觉文化与神学文本史。",
+  "verification": "DOI https://doi.org/10.1007/978-3-030-30833-9_9；OpenAlex https://openalex.org/W3001324360；IA 馆藏编号 未提供；OA 状态 hybrid；许可 cc-by；获取 URL https://doi.org/10.1007/978-3-030-30833-9_9",
+  "selection_code": "印刷020",
+  "id": "904",
+  "library_id": 904,
+  "title_zh_work": "萨克罗博斯科印刷史中的借鉴者与革新者：八开本传统案例研究",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "Borrowers and Innovators in the History of Printing Sacrobosco The Case.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/48 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 19421,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0017.png",
+    "page-0032.png",
+    "page-0047.png",
+    "page-0048.png"
+  ],
+  "total_pdf_pages": 48,
+  "knowledge_units": [
+    "印刷与书籍/904_Borrowers and Innovators in the History of Printing Sacrobosco The Case/knowledge_units/ku00_page-0001.md",
+    "印刷与书籍/904_Borrowers and Innovators in the History of Printing Sacrobosco The Case/knowledge_units/ku01_page-0002.md",
+    "印刷与书籍/904_Borrowers and Innovators in the History of Printing Sacrobosco The Case/knowledge_units/ku02_page-0017.md",
+    "印刷与书籍/904_Borrowers and Innovators in the History of Printing Sacrobosco The Case/knowledge_units/ku03_page-0032.md",
+    "印刷与书籍/904_Borrowers and Innovators in the History of Printing Sacrobosco The Case/knowledge_units/ku04_page-0047.md",
+    "印刷与书籍/904_Borrowers and Innovators in the History of Printing Sacrobosco The Case/knowledge_units/ku05_page-0048.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 904,
+      "to_id": 922,
+      "type": "提出阐释",
+      "basis": "分析稿⑩节建立的主题关系，指向库内有效 ID 922；依据见该节题名说明。"
+    }
+  ],
+  "relation_count": 1,
+  "secondary_category": "未提供"
+}

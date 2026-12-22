@@ -1,0 +1,80 @@
+{
+  "openalex_id": "https://openalex.org/W2088152187",
+  "doi": "https://doi.org/10.1093/library/s3-1.4.424",
+  "title": "WATSON'S ‘HISTORY OF PRINTING.’",
+  "year": 1910,
+  "authors": [
+    "W. J. COUPER"
+  ],
+  "pdf_url": "https://archive.org/download/crossref-pre-1923-scholarly-works/10.1093%252Flibrary%252Fs3-1.3.260.zip/10.1093%252Flibrary%252Fs3-1.4.424.pdf",
+  "landing_page_url": "https://archive.org/download/crossref-pre-1923-scholarly-works/10.1093%252Flibrary%252Fs3-1.3.260.zip/10.1093%252Flibrary%252Fs3-1.4.424.pdf",
+  "source": "Internet Archive (Internet Archive)",
+  "license": "public-domain",
+  "version": "publishedVersion",
+  "oa_status": "green",
+  "work_type": "book-review",
+  "cited_by_count": 0,
+  "primary_category": "印刷与书籍",
+  "query": "printing history",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v13\\WATSON'S ‘HISTORY OF PRINTING.’.pdf",
+  "used_url": "https://archive.org/download/crossref-pre-1923-scholarly-works/10.1093%252Flibrary%252Fs3-1.3.260.zip/10.1093%252Flibrary%252Fs3-1.4.424.pdf",
+  "pdf_bytes": 513757,
+  "license_verified": "public-domain",
+  "source_nature": "一手（公版原著）",
+  "boundary_note": "设计史论核心范畴（印刷技术史、书籍史、阅读史、海报史与印刷书目学）；开放获取研究文献或公版原著，剔除泛视觉文化与神学文本史。",
+  "verification": "DOI https://doi.org/10.1093/library/s3-1.4.424；OpenAlex https://openalex.org/W2088152187；IA 馆藏编号 未提供；OA 状态 green；许可 public-domain；获取 URL https://archive.org/download/crossref-pre-1923-scholarly-works/10.1093%252Flibrary%252Fs3-1.3.260.zip/10.1093%252Flibrary%252Fs3-1.4.424.pdf",
+  "selection_code": "印刷111",
+  "id": "910",
+  "library_id": 910,
+  "title_zh_work": "沃森《印刷史》书评",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "WATSON'S ‘HISTORY OF PRINTING.’.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/13 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 9080,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0005.png",
+    "page-0009.png",
+    "page-0012.png",
+    "page-0013.png"
+  ],
+  "total_pdf_pages": 13,
+  "knowledge_units": [
+    "印刷与书籍/910_WATSON'S ‘HISTORY OF PRINTING.’/knowledge_units/ku00_page-0001.md",
+    "印刷与书籍/910_WATSON'S ‘HISTORY OF PRINTING.’/knowledge_units/ku01_page-0002.md",
+    "印刷与书籍/910_WATSON'S ‘HISTORY OF PRINTING.’/knowledge_units/ku02_page-0005.md",
+    "印刷与书籍/910_WATSON'S ‘HISTORY OF PRINTING.’/knowledge_units/ku03_page-0009.md",
+    "印刷与书籍/910_WATSON'S ‘HISTORY OF PRINTING.’/knowledge_units/ku04_page-0012.md",
+    "印刷与书籍/910_WATSON'S ‘HISTORY OF PRINTING.’/knowledge_units/ku05_page-0013.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 910,
+      "to_id": 647,
+      "type": "提出阐释",
+      "basis": "分析稿⑩节建立的主题关系，指向库内有效 ID 647；依据见该节题名说明。"
+    },
+    {
+      "from_id": 910,
+      "to_id": 222,
+      "type": "提出阐释",
+      "basis": "分析稿⑩节建立的主题关系，指向库内有效 ID 222；依据见该节题名说明。"
+    },
+    {
+      "from_id": 910,
+      "to_id": 626,
+      "type": "提出阐释",
+      "basis": "分析稿⑩节建立的主题关系，指向库内有效 ID 626；依据见该节题名说明。"
+    }
+  ],
+  "relation_count": 3,
+  "secondary_category": "未提供"
+}

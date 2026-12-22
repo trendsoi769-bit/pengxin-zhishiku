@@ -1,0 +1,75 @@
+{
+  "openalex_id": "https://openalex.org/W2995950431",
+  "doi": "https://doi.org/10.37113/ideaj.v0i0.132",
+  "title": "Enhancement of Critical and Analytical Thinking in the Context of Interior Design History",
+  "year": 2010,
+  "authors": [
+    "Kyuho Ahn",
+    "Mihyun Kang"
+  ],
+  "pdf_url": "https://journal.idea-edu.com/index.php/home/article/download/132/89",
+  "landing_page_url": "https://doi.org/10.37113/ideaj.v0i0.132",
+  "source": "IDEA JOURNAL",
+  "license": null,
+  "version": "publishedVersion",
+  "oa_status": "diamond",
+  "work_type": "article",
+  "cited_by_count": 1,
+  "primary_category": "建筑与室内",
+  "query": "interior design history",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v13\\Enhancement of Critical and Analytical Thinking in the Context of Interior Design History.pdf",
+  "used_url": "https://journal.idea-edu.com/index.php/home/article/download/132/89",
+  "pdf_bytes": 399956,
+  "license_verified": "未提供（开放获取位置未标注许可）",
+  "source_nature": "二手（研究文献）",
+  "boundary_note": "设计史论核心范畴（室内设计史、建筑史学史、传统建筑设计与装饰工艺、建筑遗产公版文献）；开放获取研究文献或公版原著，剔除信息架构、生物／计算架构与纯工程材料指标。",
+  "verification": "DOI https://doi.org/10.37113/ideaj.v0i0.132；OpenAlex https://openalex.org/W2995950431；IA 馆藏编号 未提供；OA 状态 diamond；许可 未提供（开放获取位置未标注许可）；获取 URL https://doi.org/10.37113/ideaj.v0i0.132",
+  "selection_code": "建筑045",
+  "id": "912",
+  "library_id": 912,
+  "title_zh_work": "室内设计史语境中批判性思维与分析能力的提升",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "Enhancement of Critical and Analytical Thinking in the Context of Interi.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/6 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 40256,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0003.png",
+    "page-0004.png",
+    "page-0005.png",
+    "page-0006.png"
+  ],
+  "total_pdf_pages": 6,
+  "knowledge_units": [
+    "建筑与室内/912_Enhancement of Critical and Analytical Thinking in the Context of Interi/knowledge_units/ku00_page-0001.md",
+    "建筑与室内/912_Enhancement of Critical and Analytical Thinking in the Context of Interi/knowledge_units/ku01_page-0002.md",
+    "建筑与室内/912_Enhancement of Critical and Analytical Thinking in the Context of Interi/knowledge_units/ku02_page-0003.md",
+    "建筑与室内/912_Enhancement of Critical and Analytical Thinking in the Context of Interi/knowledge_units/ku03_page-0004.md",
+    "建筑与室内/912_Enhancement of Critical and Analytical Thinking in the Context of Interi/knowledge_units/ku04_page-0005.md",
+    "建筑与室内/912_Enhancement of Critical and Analytical Thinking in the Context of Interi/knowledge_units/ku05_page-0006.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 912,
+      "to_id": 910,
+      "type": "提出阐释",
+      "basis": "分析稿⑩节建立的主题关系，指向库内有效 ID 910；依据见该节题名说明。"
+    },
+    {
+      "from_id": 912,
+      "to_id": 113,
+      "type": "提出阐释",
+      "basis": "分析稿⑩节建立的主题关系，指向库内有效 ID 113；依据见该节题名说明。"
+    }
+  ],
+  "relation_count": 2,
+  "secondary_category": "未提供"
+}

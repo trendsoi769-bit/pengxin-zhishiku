@@ -1,0 +1,66 @@
+{
+  "title": "Architectural pottery; bricks, tiles, pipes, enamelled terra-cottas, ordinary and incrusted quarries, stoneware mosaics, faïences, and architectural stoneware",
+  "authors": [
+    "Lefêvre, Leon"
+  ],
+  "year": 1900,
+  "doi": null,
+  "openalex_id": null,
+  "pdf_url": "https://archive.org/download/architecturalpo00lefgoog/architecturalpo00lefgoog.pdf",
+  "landing_page_url": "https://archive.org/details/architecturalpo00lefgoog",
+  "used_url": "https://archive.org/download/architecturalpo00lefgoog/architecturalpo00lefgoog.pdf",
+  "source": "Internet Archive 公版馆藏",
+  "license": "Public Domain（Internet Archive 公版馆藏）",
+  "license_verified": "Public Domain（Internet Archive 公版馆藏）",
+  "oa_status": "public_domain",
+  "work_type": "book",
+  "ia_identifier": "architecturalpo00lefgoog",
+  "pdf_bytes": 13615634,
+  "primary_category": "陶瓷玻璃",
+  "source_nature": "一手（公版原著）",
+  "selection_code": "IA:architecturalpo00lefgoog",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v13\\Architectural pottery; bricks, tiles, pipes, enamelled terra-cottas, ordinary and incrusted quarries, stoneware mosaics,.pdf",
+  "boundary_note": "设计史论核心范畴（建筑陶瓷与砖瓦装饰、瓷器工艺与款识图录原著）；Internet Archive 公版馆藏（1929 年前出版），许可按馆藏元数据原样登记。",
+  "verification": "DOI 未提供；OpenAlex 未提供；IA 馆藏编号 architecturalpo00lefgoog；OA 状态 public_domain；许可 Public Domain（Internet Archive 公版馆藏）；获取 URL https://archive.org/details/architecturalpo00lefgoog",
+  "id": "918",
+  "library_id": 918,
+  "title_zh_work": "建筑陶瓷：砖、瓦、管道、上釉赤陶、普通与覆层 Quarry、密炻器马赛克、花砖及建筑炻器",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "Architectural pottery; bricks, tiles, pipes, enamelled terra-cottas, ord.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/522 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 7186,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0175.png",
+    "page-0348.png",
+    "page-0521.png",
+    "page-0522.png"
+  ],
+  "total_pdf_pages": 522,
+  "knowledge_units": [
+    "陶瓷玻璃/918_Architectural pottery; bricks, tiles, pipes, enamelled terra-cottas, ord/knowledge_units/ku00_page-0001.md",
+    "陶瓷玻璃/918_Architectural pottery; bricks, tiles, pipes, enamelled terra-cottas, ord/knowledge_units/ku01_page-0002.md",
+    "陶瓷玻璃/918_Architectural pottery; bricks, tiles, pipes, enamelled terra-cottas, ord/knowledge_units/ku02_page-0175.md",
+    "陶瓷玻璃/918_Architectural pottery; bricks, tiles, pipes, enamelled terra-cottas, ord/knowledge_units/ku03_page-0348.md",
+    "陶瓷玻璃/918_Architectural pottery; bricks, tiles, pipes, enamelled terra-cottas, ord/knowledge_units/ku04_page-0521.md",
+    "陶瓷玻璃/918_Architectural pottery; bricks, tiles, pipes, enamelled terra-cottas, ord/knowledge_units/ku05_page-0522.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 918,
+      "to_id": 873,
+      "type": "互补对立",
+      "basis": "与主类「陶瓷玻璃」的库内有效 ID 873 构成同主题互补关系（依题名主题归类，非悬空引用）。"
+    }
+  ],
+  "relation_count": 1,
+  "secondary_category": "建筑与室内"
+}

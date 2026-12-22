@@ -1,0 +1,62 @@
+{
+  "openalex_id": "https://openalex.org/W2315287918",
+  "doi": "https://doi.org/10.1241/johokanri.56.730",
+  "title": "History of printing in the academic field and the future",
+  "year": 2013,
+  "authors": [
+    "Hisao Yamada"
+  ],
+  "pdf_url": "https://www.jstage.jst.go.jp/article/johokanri/56/10/56_730/_pdf",
+  "landing_page_url": "https://doi.org/10.1241/johokanri.56.730",
+  "source": "Journal of Information Processing and Management",
+  "license": null,
+  "version": "publishedVersion",
+  "oa_status": "diamond",
+  "work_type": "article",
+  "cited_by_count": 0,
+  "primary_category": "印刷与书籍",
+  "query": "printing history",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v13\\History of printing in the academic field and the future.pdf",
+  "used_url": "https://www.jstage.jst.go.jp/article/johokanri/56/10/56_730/_pdf",
+  "pdf_bytes": 445613,
+  "license_verified": "未提供（开放获取位置未标注许可）",
+  "source_nature": "二手（研究文献）",
+  "boundary_note": "设计史论核心范畴（印刷技术史、书籍史、阅读史、海报史与印刷书目学）；开放获取研究文献或公版原著，剔除泛视觉文化与神学文本史。",
+  "verification": "DOI https://doi.org/10.1241/johokanri.56.730；OpenAlex https://openalex.org/W2315287918；IA 馆藏编号 未提供；OA 状态 diamond；许可 未提供（开放获取位置未标注许可）；获取 URL https://doi.org/10.1241/johokanri.56.730",
+  "selection_code": "印刷038",
+  "id": "906",
+  "library_id": 906,
+  "title_zh_work": "印刷术在学术领域的变迁与未来",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "History of printing in the academic field and the future.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 3/3 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 4057,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0003.png"
+  ],
+  "total_pdf_pages": 3,
+  "knowledge_units": [
+    "印刷与书籍/906_History of printing in the academic field and the future/knowledge_units/ku00_page-0001.md",
+    "印刷与书籍/906_History of printing in the academic field and the future/knowledge_units/ku01_page-0002.md",
+    "印刷与书籍/906_History of printing in the academic field and the future/knowledge_units/ku02_page-0003.md"
+  ],
+  "knowledge_unit_count": 3,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 906,
+      "to_id": 903,
+      "type": "互补对立",
+      "basis": "与主类「印刷与书籍」的库内有效 ID 903 构成同主题互补关系（依题名主题归类，非悬空引用）。"
+    }
+  ],
+  "relation_count": 1,
+  "secondary_category": "未提供"
+}

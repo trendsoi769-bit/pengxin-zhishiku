@@ -1,0 +1,70 @@
+{
+  "openalex_id": "https://openalex.org/W7223985077",
+  "doi": "https://doi.org/10.66224/ciauj.11.1.554",
+  "title": "Epistemic levels of cultural history and its Application in architectural history",
+  "year": 2026,
+  "authors": [
+    "Marzieh Sabet Eghlidi",
+    "Ahad Nejad Ebrahimi",
+    "Leila Medghalchi"
+  ],
+  "pdf_url": "https://ciauj-tabriziau.ir/files/site1/user_files_61db76/a_ebrahimi-A-10-24-7-5478eac.pdf",
+  "landing_page_url": "https://doi.org/10.66224/ciauj.11.1.554",
+  "source": "Culture of Islamic Architecture and Urbanism",
+  "license": "cc-by-nc",
+  "version": "publishedVersion",
+  "oa_status": "hybrid",
+  "work_type": "article",
+  "cited_by_count": 0,
+  "primary_category": "设计史论方法",
+  "query": "architectural history",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v13\\Epistemic levels of cultural history and its Application in architectural history.pdf",
+  "used_url": "https://ciauj-tabriziau.ir/files/site1/user_files_61db76/a_ebrahimi-A-10-24-7-5478eac.pdf",
+  "pdf_bytes": 1306946,
+  "license_verified": "cc-by-nc",
+  "source_nature": "二手（研究文献）",
+  "boundary_note": "设计史论核心范畴（印刷书目控制、设计史书写与建筑史认识论、图像与实物证史）；来源为 OpenAlex 检出的金色/绿色/青铜开放获取研究文献与公版书评，剔除泛视觉文化与纯美术鉴赏。",
+  "verification": "DOI https://doi.org/10.66224/ciauj.11.1.554；OpenAlex https://openalex.org/W7223985077；IA 馆藏编号 未提供；OA 状态 hybrid；许可 cc-by-nc；获取 URL https://doi.org/10.66224/ciauj.11.1.554",
+  "selection_code": "建筑046",
+  "id": "901",
+  "library_id": 901,
+  "title_zh_work": "文化史的认识论层级及其在建筑史中的应用",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "Epistemic levels of cultural history and its Application in architectura.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/22 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 15631,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0008.png",
+    "page-0015.png",
+    "page-0021.png",
+    "page-0022.png"
+  ],
+  "total_pdf_pages": 22,
+  "knowledge_units": [
+    "设计史论方法/901_Epistemic levels of cultural history and its Application in architectura/knowledge_units/ku00_page-0001.md",
+    "设计史论方法/901_Epistemic levels of cultural history and its Application in architectura/knowledge_units/ku01_page-0002.md",
+    "设计史论方法/901_Epistemic levels of cultural history and its Application in architectura/knowledge_units/ku02_page-0008.md",
+    "设计史论方法/901_Epistemic levels of cultural history and its Application in architectura/knowledge_units/ku03_page-0015.md",
+    "设计史论方法/901_Epistemic levels of cultural history and its Application in architectura/knowledge_units/ku04_page-0021.md",
+    "设计史论方法/901_Epistemic levels of cultural history and its Application in architectura/knowledge_units/ku05_page-0022.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 901,
+      "to_id": 899,
+      "type": "互补对立",
+      "basis": "与主类「设计史论方法」的库内有效 ID 899 构成同主题互补关系（依题名主题归类，非悬空引用）。"
+    }
+  ],
+  "relation_count": 1,
+  "secondary_category": "建筑与室内"
+}

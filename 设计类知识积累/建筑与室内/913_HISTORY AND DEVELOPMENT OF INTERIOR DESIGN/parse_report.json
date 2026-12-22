@@ -1,0 +1,61 @@
+{
+  "openalex_id": "https://openalex.org/W4411871803",
+  "doi": "https://doi.org/10.36629/2686-9896-2025-1-131-132",
+  "title": "HISTORY AND DEVELOPMENT OF INTERIOR DESIGN",
+  "year": 2025,
+  "authors": [
+    "Alena Bessonova",
+    "Arina Khramtsova"
+  ],
+  "pdf_url": "https://angtu.editorum.ru/en/storage/download/200217",
+  "landing_page_url": "https://doi.org/10.36629/2686-9896-2025-1-131-132",
+  "source": "Modern Technologies and Scientific and Technological Progress",
+  "license": null,
+  "version": "publishedVersion",
+  "oa_status": "diamond",
+  "work_type": "article",
+  "cited_by_count": 0,
+  "primary_category": "建筑与室内",
+  "query": "interior design history",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v13\\HISTORY AND DEVELOPMENT OF INTERIOR DESIGN.pdf",
+  "used_url": "https://angtu.editorum.ru/en/storage/download/200217",
+  "pdf_bytes": 231371,
+  "license_verified": "未提供（开放获取位置未标注许可）",
+  "source_nature": "二手（研究文献）",
+  "boundary_note": "设计史论核心范畴（室内设计史、建筑史学史、传统建筑设计与装饰工艺、建筑遗产公版文献）；开放获取研究文献或公版原著，剔除信息架构、生物／计算架构与纯工程材料指标。",
+  "verification": "DOI https://doi.org/10.36629/2686-9896-2025-1-131-132；OpenAlex https://openalex.org/W4411871803；IA 馆藏编号 未提供；OA 状态 diamond；许可 未提供（开放获取位置未标注许可）；获取 URL https://doi.org/10.36629/2686-9896-2025-1-131-132",
+  "selection_code": "建筑058",
+  "id": "913",
+  "library_id": 913,
+  "title_zh_work": "未提供",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "HISTORY AND DEVELOPMENT OF INTERIOR DESIGN.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 2/2 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 4806,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png"
+  ],
+  "total_pdf_pages": 2,
+  "knowledge_units": [
+    "建筑与室内/913_HISTORY AND DEVELOPMENT OF INTERIOR DESIGN/knowledge_units/ku00_page-0001.md",
+    "建筑与室内/913_HISTORY AND DEVELOPMENT OF INTERIOR DESIGN/knowledge_units/ku01_page-0002.md"
+  ],
+  "knowledge_unit_count": 2,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 913,
+      "to_id": 922,
+      "type": "提出阐释",
+      "basis": "分析稿⑩节建立的主题关系，指向库内有效 ID 922；依据见该节题名说明。"
+    }
+  ],
+  "relation_count": 1,
+  "secondary_category": "未提供"
+}

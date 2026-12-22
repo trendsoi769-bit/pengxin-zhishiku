@@ -1,0 +1,68 @@
+{
+  "openalex_id": "https://openalex.org/W4405318423",
+  "doi": "https://doi.org/10.51678/2073-316x-2024-2-296-323",
+  "title": "The Leonardo da Vinci Society’s “Exhibition of Posters and Placards” (1906): History, Context, Impact",
+  "year": 2024,
+  "authors": [
+    "Аграновский Никита Сергеевич"
+  ],
+  "pdf_url": "https://doi.org/10.51678/2073-316x-2024-2-296-323",
+  "landing_page_url": "https://doi.org/10.51678/2073-316x-2024-2-296-323",
+  "source": "Art Studies Journal",
+  "license": null,
+  "version": "publishedVersion",
+  "oa_status": "bronze",
+  "work_type": "article",
+  "cited_by_count": 0,
+  "primary_category": "印刷与书籍",
+  "query": "poster history",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v13\\The Leonardo da Vinci Society’s “Exhibition of Posters and Placards” (1906) History, Context, Impact.pdf",
+  "used_url": "https://doi.org/10.51678/2073-316x-2024-2-296-323",
+  "pdf_bytes": 3005228,
+  "license_verified": "未提供（开放获取位置未标注许可）",
+  "source_nature": "二手（研究文献）",
+  "boundary_note": "设计史论核心范畴（印刷技术史、书籍史、阅读史、海报史与印刷书目学）；开放获取研究文献或公版原著，剔除泛视觉文化与神学文本史。",
+  "verification": "DOI https://doi.org/10.51678/2073-316x-2024-2-296-323；OpenAlex https://openalex.org/W4405318423；IA 馆藏编号 未提供；OA 状态 bronze；许可 未提供（开放获取位置未标注许可）；获取 URL https://doi.org/10.51678/2073-316x-2024-2-296-323",
+  "selection_code": "印刷100",
+  "id": "909",
+  "library_id": 909,
+  "title_zh_work": "达·芬奇学会“海报与传单图画展”（1906年）：历史、语境与影响",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "The Leonardo da Vinci Society’s “Exhibition of Posters and Placards” (19.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/14 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 19911,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0005.png",
+    "page-0010.png",
+    "page-0013.png",
+    "page-0014.png"
+  ],
+  "total_pdf_pages": 14,
+  "knowledge_units": [
+    "印刷与书籍/909_The Leonardo da Vinci Society’s “Exhibition of Posters and Placards” (19/knowledge_units/ku00_page-0001.md",
+    "印刷与书籍/909_The Leonardo da Vinci Society’s “Exhibition of Posters and Placards” (19/knowledge_units/ku01_page-0002.md",
+    "印刷与书籍/909_The Leonardo da Vinci Society’s “Exhibition of Posters and Placards” (19/knowledge_units/ku02_page-0005.md",
+    "印刷与书籍/909_The Leonardo da Vinci Society’s “Exhibition of Posters and Placards” (19/knowledge_units/ku03_page-0010.md",
+    "印刷与书籍/909_The Leonardo da Vinci Society’s “Exhibition of Posters and Placards” (19/knowledge_units/ku04_page-0013.md",
+    "印刷与书籍/909_The Leonardo da Vinci Society’s “Exhibition of Posters and Placards” (19/knowledge_units/ku05_page-0014.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 909,
+      "to_id": 903,
+      "type": "互补对立",
+      "basis": "与主类「印刷与书籍」的库内有效 ID 903 构成同主题互补关系（依题名主题归类，非悬空引用）。"
+    }
+  ],
+  "relation_count": 1,
+  "secondary_category": "未提供"
+}

@@ -1,0 +1,66 @@
+{
+  "openalex_id": "https://openalex.org/W2913701079",
+  "doi": "https://doi.org/10.32839/2304-5809/2018-12-64-6",
+  "title": "CONCEPT, HISTORY AND STYLE DESIGN INTERIOR",
+  "year": 2018,
+  "authors": [
+    "L.V. Krasnikova"
+  ],
+  "pdf_url": "https://doi.org/10.32839/2304-5809/2018-12-64-6",
+  "landing_page_url": "https://doi.org/10.32839/2304-5809/2018-12-64-6",
+  "source": "Молодий вчений",
+  "license": null,
+  "version": "publishedVersion",
+  "oa_status": "diamond",
+  "work_type": "article",
+  "cited_by_count": 2,
+  "primary_category": "建筑与室内",
+  "query": "interior design history",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v13\\CONCEPT, HISTORY AND STYLE DESIGN INTERIOR.pdf",
+  "used_url": "https://doi.org/10.32839/2304-5809/2018-12-64-6",
+  "pdf_bytes": 165650,
+  "license_verified": "未提供（开放获取位置未标注许可）",
+  "source_nature": "二手（研究文献）",
+  "boundary_note": "设计史论核心范畴（室内设计史、建筑史学史、传统建筑设计与装饰工艺、建筑遗产公版文献）；开放获取研究文献或公版原著，剔除信息架构、生物／计算架构与纯工程材料指标。",
+  "verification": "DOI https://doi.org/10.32839/2304-5809/2018-12-64-6；OpenAlex https://openalex.org/W2913701079；IA 馆藏编号 未提供；OA 状态 diamond；许可 未提供（开放获取位置未标注许可）；获取 URL https://doi.org/10.32839/2304-5809/2018-12-64-6",
+  "selection_code": "建筑029",
+  "id": "911",
+  "library_id": 911,
+  "title_zh_work": "概念、历史与设计风格的室内设计",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "CONCEPT, HISTORY AND STYLE DESIGN INTERIOR.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 5/5 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 13180,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0003.png",
+    "page-0004.png",
+    "page-0005.png"
+  ],
+  "total_pdf_pages": 5,
+  "knowledge_units": [
+    "建筑与室内/911_CONCEPT, HISTORY AND STYLE DESIGN INTERIOR/knowledge_units/ku00_page-0001.md",
+    "建筑与室内/911_CONCEPT, HISTORY AND STYLE DESIGN INTERIOR/knowledge_units/ku01_page-0002.md",
+    "建筑与室内/911_CONCEPT, HISTORY AND STYLE DESIGN INTERIOR/knowledge_units/ku02_page-0003.md",
+    "建筑与室内/911_CONCEPT, HISTORY AND STYLE DESIGN INTERIOR/knowledge_units/ku03_page-0004.md",
+    "建筑与室内/911_CONCEPT, HISTORY AND STYLE DESIGN INTERIOR/knowledge_units/ku04_page-0005.md"
+  ],
+  "knowledge_unit_count": 5,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 911,
+      "to_id": 922,
+      "type": "提出阐释",
+      "basis": "分析稿⑩节建立的主题关系，指向库内有效 ID 922；依据见该节题名说明。"
+    }
+  ],
+  "relation_count": 1,
+  "secondary_category": "未提供"
+}

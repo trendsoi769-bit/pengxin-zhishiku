@@ -1,0 +1,66 @@
+{
+  "title": "Textiles for commercial, industrial, and domestic arts schools ; also adapted to those engaged in wholesale and retail dry goods, wool, cotton, and dressmaker's trades",
+  "authors": [
+    "Dooley, William H. (William Henry), 1880-"
+  ],
+  "year": 1914,
+  "doi": null,
+  "openalex_id": null,
+  "pdf_url": "https://archive.org/download/textilesforcomm02doolgoog/textilesforcomm02doolgoog.pdf",
+  "landing_page_url": "https://archive.org/details/textilesforcomm02doolgoog",
+  "used_url": "https://archive.org/download/textilesforcomm02doolgoog/textilesforcomm02doolgoog.pdf",
+  "source": "Internet Archive 公版馆藏",
+  "license": "Public Domain（Internet Archive 公版馆藏）",
+  "license_verified": "Public Domain（Internet Archive 公版馆藏）",
+  "oa_status": "public_domain",
+  "work_type": "book",
+  "ia_identifier": "textilesforcomm02doolgoog",
+  "pdf_bytes": 4663149,
+  "primary_category": "纺织服饰",
+  "source_nature": "一手（公版原著）",
+  "selection_code": "IA:textilesforcomm02doolgoog",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v13\\Textiles for commercial, industrial, and domestic arts schools ; also adapted to those engaged in wholesale and retail d.pdf",
+  "boundary_note": "设计史论核心范畴（纺织原料、织造与染整工艺教科书原著）；Internet Archive 公版馆藏（1929 年前出版），剔除泛视觉文化与服饰消费评论。",
+  "verification": "DOI 未提供；OpenAlex 未提供；IA 馆藏编号 textilesforcomm02doolgoog；OA 状态 public_domain；许可 Public Domain（Internet Archive 公版馆藏）；获取 URL https://archive.org/details/textilesforcomm02doolgoog",
+  "id": "920",
+  "library_id": 920,
+  "title_zh_work": "商业、工业与家政艺术学校纺织教材；亦适用干杂货、羊毛、棉花及裁缝贸易从业者",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "Textiles for commercial, industrial, and domestic arts schools ; also ad.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/347 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 9516,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0116.png",
+    "page-0232.png",
+    "page-0346.png",
+    "page-0347.png"
+  ],
+  "total_pdf_pages": 347,
+  "knowledge_units": [
+    "纺织服饰/920_Textiles for commercial, industrial, and domestic arts schools ; also ad/knowledge_units/ku00_page-0001.md",
+    "纺织服饰/920_Textiles for commercial, industrial, and domestic arts schools ; also ad/knowledge_units/ku01_page-0002.md",
+    "纺织服饰/920_Textiles for commercial, industrial, and domestic arts schools ; also ad/knowledge_units/ku02_page-0116.md",
+    "纺织服饰/920_Textiles for commercial, industrial, and domestic arts schools ; also ad/knowledge_units/ku03_page-0232.md",
+    "纺织服饰/920_Textiles for commercial, industrial, and domestic arts schools ; also ad/knowledge_units/ku04_page-0346.md",
+    "纺织服饰/920_Textiles for commercial, industrial, and domestic arts schools ; also ad/knowledge_units/ku05_page-0347.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 920,
+      "to_id": 922,
+      "type": "提出阐释",
+      "basis": "分析稿⑩节建立的主题关系，指向库内有效 ID 922；依据见该节题名说明。"
+    }
+  ],
+  "relation_count": 1,
+  "secondary_category": "工业设计与产品"
+}

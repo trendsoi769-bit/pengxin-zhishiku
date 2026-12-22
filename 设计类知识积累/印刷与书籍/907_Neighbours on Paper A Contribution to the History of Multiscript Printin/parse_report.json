@@ -1,0 +1,74 @@
+{
+  "openalex_id": "https://openalex.org/W3005068427",
+  "doi": null,
+  "title": "Neighbours on Paper: A Contribution to the History of Multiscript Printing in Colonial Cyprus",
+  "year": 2019,
+  "authors": [
+    "Niki Sioki"
+  ],
+  "pdf_url": "https://cyprusreview.org/index.php/cr/article/download/656/553",
+  "landing_page_url": "https://cyprusreview.org/index.php/cr/article/view/656",
+  "source": "The Cyprus review",
+  "license": null,
+  "version": "publishedVersion",
+  "oa_status": "diamond",
+  "work_type": "article",
+  "cited_by_count": 2,
+  "primary_category": "印刷与书籍",
+  "query": "printing history",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v13\\Neighbours on Paper A Contribution to the History of Multiscript Printing in Colonial Cyprus.pdf",
+  "used_url": "https://cyprusreview.org/index.php/cr/article/download/656/553",
+  "pdf_bytes": 3050615,
+  "license_verified": "未提供（开放获取位置未标注许可）",
+  "source_nature": "二手（研究文献）",
+  "boundary_note": "设计史论核心范畴（印刷技术史、书籍史、阅读史、海报史与印刷书目学）；开放获取研究文献或公版原著，剔除泛视觉文化与神学文本史。",
+  "verification": "DOI 未提供；OpenAlex https://openalex.org/W3005068427；IA 馆藏编号 未提供；OA 状态 diamond；许可 未提供（开放获取位置未标注许可）；获取 URL https://cyprusreview.org/index.php/cr/article/view/656",
+  "selection_code": "印刷060",
+  "id": "907",
+  "library_id": 907,
+  "title_zh_work": "纸上的邻居：殖民时期塞浦路斯多语印刷史初探",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "Neighbours on Paper A Contribution to the History of Multiscript Printin.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/22 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 24633,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0008.png",
+    "page-0015.png",
+    "page-0021.png",
+    "page-0022.png"
+  ],
+  "total_pdf_pages": 22,
+  "knowledge_units": [
+    "印刷与书籍/907_Neighbours on Paper A Contribution to the History of Multiscript Printin/knowledge_units/ku00_page-0001.md",
+    "印刷与书籍/907_Neighbours on Paper A Contribution to the History of Multiscript Printin/knowledge_units/ku01_page-0002.md",
+    "印刷与书籍/907_Neighbours on Paper A Contribution to the History of Multiscript Printin/knowledge_units/ku02_page-0008.md",
+    "印刷与书籍/907_Neighbours on Paper A Contribution to the History of Multiscript Printin/knowledge_units/ku03_page-0015.md",
+    "印刷与书籍/907_Neighbours on Paper A Contribution to the History of Multiscript Printin/knowledge_units/ku04_page-0021.md",
+    "印刷与书籍/907_Neighbours on Paper A Contribution to the History of Multiscript Printin/knowledge_units/ku05_page-0022.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 907,
+      "to_id": 229,
+      "type": "提出阐释",
+      "basis": "分析稿⑩节建立的主题关系，指向库内有效 ID 229；依据见该节题名说明。"
+    },
+    {
+      "from_id": 907,
+      "to_id": 247,
+      "type": "提出阐释",
+      "basis": "分析稿⑩节建立的主题关系，指向库内有效 ID 247；依据见该节题名说明。"
+    }
+  ],
+  "relation_count": 2,
+  "secondary_category": "未提供"
+}

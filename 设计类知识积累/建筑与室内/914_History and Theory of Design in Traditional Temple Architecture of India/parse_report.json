@@ -1,0 +1,70 @@
+{
+  "openalex_id": "https://openalex.org/W4399261876",
+  "doi": "https://doi.org/10.36948/ijfmr.2024.v06i03.21509",
+  "title": "History and Theory of Design in Traditional Temple Architecture of India",
+  "year": 2024,
+  "authors": [
+    "Jasmeet Kaur -",
+    "Naveena Verma -",
+    "Tamma Bhanu Chandra Reddy -"
+  ],
+  "pdf_url": "https://www.ijfmr.com/papers/2024/3/21509.pdf",
+  "landing_page_url": "https://doi.org/10.36948/ijfmr.2024.v06i03.21509",
+  "source": "International Journal For Multidisciplinary Research",
+  "license": "cc-by-sa",
+  "version": "publishedVersion",
+  "oa_status": "hybrid",
+  "work_type": "article",
+  "cited_by_count": 2,
+  "primary_category": "建筑与室内",
+  "query": "design history theory",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v13\\History and Theory of Design in Traditional Temple Architecture of India.pdf",
+  "used_url": "https://www.ijfmr.com/papers/2024/3/21509.pdf",
+  "pdf_bytes": 1091140,
+  "license_verified": "cc-by-sa",
+  "source_nature": "二手（研究文献）",
+  "boundary_note": "设计史论核心范畴（室内设计史、建筑史学史、传统建筑设计与装饰工艺、建筑遗产公版文献）；开放获取研究文献或公版原著，剔除信息架构、生物／计算架构与纯工程材料指标。",
+  "verification": "DOI https://doi.org/10.36948/ijfmr.2024.v06i03.21509；OpenAlex https://openalex.org/W4399261876；IA 馆藏编号 未提供；OA 状态 hybrid；许可 cc-by-sa；获取 URL https://doi.org/10.36948/ijfmr.2024.v06i03.21509",
+  "selection_code": "建筑059",
+  "id": "914",
+  "library_id": 914,
+  "title_zh_work": "印度传统寺庙建筑的设计历史与理论",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "History and Theory of Design in Traditional Temple Architecture of India.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/13 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 14290,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0005.png",
+    "page-0009.png",
+    "page-0012.png",
+    "page-0013.png"
+  ],
+  "total_pdf_pages": 13,
+  "knowledge_units": [
+    "建筑与室内/914_History and Theory of Design in Traditional Temple Architecture of India/knowledge_units/ku00_page-0001.md",
+    "建筑与室内/914_History and Theory of Design in Traditional Temple Architecture of India/knowledge_units/ku01_page-0002.md",
+    "建筑与室内/914_History and Theory of Design in Traditional Temple Architecture of India/knowledge_units/ku02_page-0005.md",
+    "建筑与室内/914_History and Theory of Design in Traditional Temple Architecture of India/knowledge_units/ku03_page-0009.md",
+    "建筑与室内/914_History and Theory of Design in Traditional Temple Architecture of India/knowledge_units/ku04_page-0012.md",
+    "建筑与室内/914_History and Theory of Design in Traditional Temple Architecture of India/knowledge_units/ku05_page-0013.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 914,
+      "to_id": 922,
+      "type": "提出阐释",
+      "basis": "分析稿⑩节建立的主题关系，指向库内有效 ID 922；依据见该节题名说明。"
+    }
+  ],
+  "relation_count": 1,
+  "secondary_category": "设计史论方法"
+}

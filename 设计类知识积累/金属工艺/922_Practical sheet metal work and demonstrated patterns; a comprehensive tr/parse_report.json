@@ -1,0 +1,66 @@
+{
+  "title": "Practical sheet metal work and demonstrated patterns; a comprehensive treatise",
+  "authors": [
+    "Teschmacher, John Henry, 1881-"
+  ],
+  "year": 1910,
+  "doi": null,
+  "openalex_id": null,
+  "pdf_url": "https://archive.org/download/practicalsheetm00tescgoog/practicalsheetm00tescgoog.pdf",
+  "landing_page_url": "https://archive.org/details/practicalsheetm00tescgoog",
+  "used_url": "https://archive.org/download/practicalsheetm00tescgoog/practicalsheetm00tescgoog.pdf",
+  "source": "Internet Archive 公版馆藏",
+  "license": "Public Domain（Internet Archive 公版馆藏）",
+  "license_verified": "Public Domain（Internet Archive 公版馆藏）",
+  "oa_status": "public_domain",
+  "work_type": "book",
+  "ia_identifier": "practicalsheetm00tescgoog",
+  "pdf_bytes": 4339230,
+  "primary_category": "金属工艺",
+  "source_nature": "一手（公版原著）",
+  "selection_code": "IA:practicalsheetm00tescgoog",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v13\\Practical sheet metal work and demonstrated patterns; a comprehensive treatise.pdf",
+  "boundary_note": "设计史论核心范畴（金属板金展开与钣金工艺手册原著）；Internet Archive 公版馆藏（1929 年前出版），剔除纯工程材料指标。",
+  "verification": "DOI 未提供；OpenAlex 未提供；IA 馆藏编号 practicalsheetm00tescgoog；OA 状态 public_domain；许可 Public Domain（Internet Archive 公版馆藏）；获取 URL https://archive.org/details/practicalsheetm00tescgoog",
+  "id": "922",
+  "library_id": 922,
+  "title_zh_work": "实用钣金工作与示范图案；综合论著",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "Practical sheet metal work and demonstrated patterns; a comprehensive tr.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/155 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 6441,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0052.png",
+    "page-0104.png",
+    "page-0154.png",
+    "page-0155.png"
+  ],
+  "total_pdf_pages": 155,
+  "knowledge_units": [
+    "金属工艺/922_Practical sheet metal work and demonstrated patterns; a comprehensive tr/knowledge_units/ku00_page-0001.md",
+    "金属工艺/922_Practical sheet metal work and demonstrated patterns; a comprehensive tr/knowledge_units/ku01_page-0002.md",
+    "金属工艺/922_Practical sheet metal work and demonstrated patterns; a comprehensive tr/knowledge_units/ku02_page-0052.md",
+    "金属工艺/922_Practical sheet metal work and demonstrated patterns; a comprehensive tr/knowledge_units/ku03_page-0104.md",
+    "金属工艺/922_Practical sheet metal work and demonstrated patterns; a comprehensive tr/knowledge_units/ku04_page-0154.md",
+    "金属工艺/922_Practical sheet metal work and demonstrated patterns; a comprehensive tr/knowledge_units/ku05_page-0155.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 922,
+      "to_id": 921,
+      "type": "互补对立",
+      "basis": "与主类「金属工艺」的库内有效 ID 921 构成同主题互补关系（依题名主题归类，非悬空引用）。"
+    }
+  ],
+  "relation_count": 1,
+  "secondary_category": "未提供"
+}

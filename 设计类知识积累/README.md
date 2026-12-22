@@ -1455,3 +1455,50 @@
 2. 存量条目：全库 0 项 README 未齐备 11 节标准模板（其中 0 项含 PDF），本批未把这些既有多以纯文本解析的条目冒充 VLM+OCR；已列优先补全清单。
 3. OCR 为代表性页抽样（≤6 页/篇），非全页逐字；解析字符数不代表全文逐字总量。
 4. 缺失字段（DOI、许可、作者生卒）一律登记「未提供」；历史遗留 280 个重复数字 ID，统计按唯一 ID 口径。
+
+
+## 2026-12-22 批次（第 42 批 · 薄弱主题与公版工艺原著 · ID 898—922）
+
+> 本批新增 **25 篇**设计史论核心文献，重点补齐设计史论方法、金属工艺、陶瓷玻璃、纺织服饰与工艺美术通论，并继续建设印刷与书籍、建筑与室内。全部经高精度 VLM+OCR 解析与 11 节分析，投放前检查 16/16 项通过。
+
+**主题分布**：印刷与书籍 8、建筑与室内 7、设计史论方法 4、陶瓷玻璃 2、金属工艺 2、工艺美术通论 1、纺织服饰 1
+
+**解析统计**：解析字符合计 350,379；知识元 134 个；关系链 31 条（悬空 0）；摘录逐字命中 75/75。
+
+**累计口径**：唯一 ID 922，parse_report 文件 922，解析字符 4,583,709，VLM/OCR 325/325 篇。
+
+| ID | 题名（原文缩写） | 年份 | 主类 | 许可 | 解析字符 |
+|---|---|---|---|---|---|
+| 898 | [Review: Young Poland: The Polish Arts and Crafts Movement ](%E5%B7%A5%E8%89%BA%E7%BE%8E%E6%9C%AF%E9%80%9A%E8%AE%BA/898_Review%20Young%20Poland%20The%20Polish%20Arts%20and%20Crafts%20Movement%201890-1918%2C%20J.%20Gr/README.md) | 2021 | 工艺美术通论 | cc-by | 5296 |
+| 899 | [A Bibliography of Printing with Notes and Illustrations, b](%E8%AE%BE%E8%AE%A1%E5%8F%B2%E8%AE%BA%E6%96%B9%E6%B3%95/899_A%20Bibliography%20of%20Printing%20with%20Notes%20and%20Illustrations%2C%20by%20Edward%20Charl/README.md) | 2002 | 设计史论方法 | cc-by | 7626 |
+| 900 | [The History of Printing from its Beginnings to 1930: The S](%E8%AE%BE%E8%AE%A1%E5%8F%B2%E8%AE%BA%E6%96%B9%E6%B3%95/900_The%20History%20of%20Printing%20from%20its%20Beginnings%20to%201930%20The%20Subject%20Catalogu/README.md) | 1981 | 设计史论方法 | cc-by | 18033 |
+| 901 | [Epistemic levels of cultural history and its Application i](%E8%AE%BE%E8%AE%A1%E5%8F%B2%E8%AE%BA%E6%96%B9%E6%B3%95/901_Epistemic%20levels%20of%20cultural%20history%20and%20its%20Application%20in%20architectura/README.md) | 2026 | 设计史论方法 | cc-by-nc | 15631 |
+| 902 | [Writing Buddhist Histories from Landscape and Architecture](%E8%AE%BE%E8%AE%A1%E5%8F%B2%E8%AE%BA%E6%96%B9%E6%B3%95/902_Writing%20Buddhist%20Histories%20from%20Landscape%20and%20Architecture%20Sukhothai%20and/README.md) | 2007 | 设计史论方法 | 未提供（开放获取位置未标注许可） | 18789 |
+| 903 | [A History of Book Clubs](%E5%8D%B0%E5%88%B7%E4%B8%8E%E4%B9%A6%E7%B1%8D/903_A%20History%20of%20Book%20Clubs/README.md) | 2022 | 印刷与书籍 | cc-by-nc-nd | 16078 |
+| 904 | [Borrowers and Innovators in the History of Printing Sacrob](%E5%8D%B0%E5%88%B7%E4%B8%8E%E4%B9%A6%E7%B1%8D/904_Borrowers%20and%20Innovators%20in%20the%20History%20of%20Printing%20Sacrobosco%20The%20Case/README.md) | 2020 | 印刷与书籍 | cc-by | 19421 |
+| 905 | [Frenchness in the history of the book : from the history o](%E5%8D%B0%E5%88%B7%E4%B8%8E%E4%B9%A6%E7%B1%8D/905_Frenchness%20in%20the%20history%20of%20the%20book%20from%20the%20history%20of%20publishing%20to/README.md) | 1988 | 印刷与书籍 | 未提供（开放获取位置未标注许可） | 11657 |
+| 906 | [History of printing in the academic field and the future](%E5%8D%B0%E5%88%B7%E4%B8%8E%E4%B9%A6%E7%B1%8D/906_History%20of%20printing%20in%20the%20academic%20field%20and%20the%20future/README.md) | 2013 | 印刷与书籍 | 未提供（开放获取位置未标注许可） | 4057 |
+| 907 | [Neighbours on Paper: A Contribution to the History of Mult](%E5%8D%B0%E5%88%B7%E4%B8%8E%E4%B9%A6%E7%B1%8D/907_Neighbours%20on%20Paper%20A%20Contribution%20to%20the%20History%20of%20Multiscript%20Printin/README.md) | 2019 | 印刷与书籍 | 未提供（开放获取位置未标注许可） | 24633 |
+| 908 | [The appearance of the book: towards a history of the readi](%E5%8D%B0%E5%88%B7%E4%B8%8E%E4%B9%A6%E7%B1%8D/908_The%20appearance%20of%20the%20book%20towards%20a%20history%20of%20the%20reading%20lives%20and%20wo/README.md) | 2018 | 印刷与书籍 | 未提供（开放获取位置未标注许可） | 13189 |
+| 909 | [The Leonardo da Vinci Society’s “Exhibition of Posters and](%E5%8D%B0%E5%88%B7%E4%B8%8E%E4%B9%A6%E7%B1%8D/909_The%20Leonardo%20da%20Vinci%20Society%E2%80%99s%20%E2%80%9CExhibition%20of%20Posters%20and%20Placards%E2%80%9D%20%2819/README.md) | 2024 | 印刷与书籍 | 未提供（开放获取位置未标注许可） | 19911 |
+| 910 | [WATSON'S ‘HISTORY OF PRINTING.’](%E5%8D%B0%E5%88%B7%E4%B8%8E%E4%B9%A6%E7%B1%8D/910_WATSON%27S%20%E2%80%98HISTORY%20OF%20PRINTING.%E2%80%99/README.md) | 1910 | 印刷与书籍 | public-domain | 9080 |
+| 911 | [CONCEPT, HISTORY AND STYLE DESIGN INTERIOR](%E5%BB%BA%E7%AD%91%E4%B8%8E%E5%AE%A4%E5%86%85/911_CONCEPT%2C%20HISTORY%20AND%20STYLE%20DESIGN%20INTERIOR/README.md) | 2018 | 建筑与室内 | 未提供（开放获取位置未标注许可） | 13180 |
+| 912 | [Enhancement of Critical and Analytical Thinking in the Con](%E5%BB%BA%E7%AD%91%E4%B8%8E%E5%AE%A4%E5%86%85/912_Enhancement%20of%20Critical%20and%20Analytical%20Thinking%20in%20the%20Context%20of%20Interi/README.md) | 2010 | 建筑与室内 | 未提供（开放获取位置未标注许可） | 40256 |
+| 913 | [HISTORY AND DEVELOPMENT OF INTERIOR DESIGN](%E5%BB%BA%E7%AD%91%E4%B8%8E%E5%AE%A4%E5%86%85/913_HISTORY%20AND%20DEVELOPMENT%20OF%20INTERIOR%20DESIGN/README.md) | 2025 | 建筑与室内 | 未提供（开放获取位置未标注许可） | 4806 |
+| 914 | [History and Theory of Design in Traditional Temple Archite](%E5%BB%BA%E7%AD%91%E4%B8%8E%E5%AE%A4%E5%86%85/914_History%20and%20Theory%20of%20Design%20in%20Traditional%20Temple%20Architecture%20of%20India/README.md) | 2024 | 建筑与室内 | cc-by-sa | 14290 |
+| 915 | [History of formation and activity of decorative and intima](%E5%BB%BA%E7%AD%91%E4%B8%8E%E5%AE%A4%E5%86%85/915_History%20of%20formation%20and%20activity%20of%20decorative%20and%20intimate%20landscape%20w/README.md) | 2021 | 建筑与室内 | 未提供（开放获取位置未标注许可） | 26843 |
+| 916 | [Space, History and Power: Architectural History of Addis A](%E5%BB%BA%E7%AD%91%E4%B8%8E%E5%AE%A4%E5%86%85/916_Space%2C%20History%20and%20Power%20Architectural%20History%20of%20Addis%20Ababa%20in%20the%20Sec/README.md) | 2026 | 建筑与室内 | cc-by | 24907 |
+| 917 | [XX. Remarks on the architectural History of Westminster Ha](%E5%BB%BA%E7%AD%91%E4%B8%8E%E5%AE%A4%E5%86%85/917_XX.%20Remarks%20on%20the%20architectural%20History%20of%20Westminster%20Hall%20in%20a%20Letter/README.md) | 1836 | 建筑与室内 | public-domain | 10401 |
+| 918 | [Architectural pottery; bricks, tiles, pipes, enamelled ter](%E9%99%B6%E7%93%B7%E7%8E%BB%E7%92%83/918_Architectural%20pottery%3B%20bricks%2C%20tiles%2C%20pipes%2C%20enamelled%20terra-cottas%2C%20ord/README.md) | 1900 | 陶瓷玻璃 | Public Domain（Internet Archive 公版馆藏） | 7186 |
+| 919 | [Japanese porcelain](%E9%99%B6%E7%93%B7%E7%8E%BB%E7%92%83/919_Japanese%20porcelain/README.md) | 1909 | 陶瓷玻璃 | Public Domain（Internet Archive 公版馆藏） | 2123 |
+| 920 | [Textiles for commercial, industrial, and domestic arts sch](%E7%BA%BA%E7%BB%87%E6%9C%8D%E9%A5%B0/920_Textiles%20for%20commercial%2C%20industrial%2C%20and%20domestic%20arts%20schools%20%3B%20also%20ad/README.md) | 1914 | 纺织服饰 | Public Domain（Internet Archive 公版馆藏） | 9516 |
+| 921 | [Sheet-metal work; a manual of practical self-instruction i](%E9%87%91%E5%B1%9E%E5%B7%A5%E8%89%BA/921_Sheet-metal%20work%3B%20a%20manual%20of%20practical%20self-instruction%20in%20the%20art%20of%20p/README.md) | 1917 | 金属工艺 | Public Domain（Internet Archive 公版馆藏） | 7029 |
+| 922 | [Practical sheet metal work and demonstrated patterns; a co](%E9%87%91%E5%B1%9E%E5%B7%A5%E8%89%BA/922_Practical%20sheet%20metal%20work%20and%20demonstrated%20patterns%3B%20a%20comprehensive%20tr/README.md) | 1910 | 金属工艺 | Public Domain（Internet Archive 公版馆藏） | 6441 |
+
+**联读建议**：见 [联读建议_2026-12-22_第42批.md](联读建议_2026-12-22_第42批.md)。
+
+**受阻说明**：
+1. 百度网盘「彭昕知识库」上传：`~/.config/bdpan/config.json` 的 `auth.access_token` / `auth.refresh_token` 为空，处于待授权状态，无写入通道；未上传、不声称已上传。
+2. 存量条目：全库 0 项缺 parse_report；另有根目录 280 条 born-digital 纯文本 parse_report 的 vlm_flag=false，按红线不得改标为 VLM+OCR，已列优先补全清单。
+3. OCR 为代表性页抽样（≤6 页/篇），非全页逐字；解析字符数不代表全文逐字总量。
+4. 缺失字段（DOI、许可、作者生卒）一律登记「未提供」；历史遗留 280 个重复数字 ID，统计按唯一 ID 口径。

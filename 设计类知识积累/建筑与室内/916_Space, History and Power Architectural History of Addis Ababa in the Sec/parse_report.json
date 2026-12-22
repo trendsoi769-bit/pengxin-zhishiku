@@ -1,0 +1,81 @@
+{
+  "openalex_id": "https://openalex.org/W7225614892",
+  "doi": "https://doi.org/10.5897/ajhc2024.0594",
+  "title": "Space, History and Power: Architectural History of Addis Ababa in the Second Half of the 20th C. (1950-1960)",
+  "year": 2026,
+  "authors": [
+    "Alemu Mesfin",
+    "Tesfaye Dagmawie"
+  ],
+  "pdf_url": "https://academicjournals.org/journal/AJHC/article-full-text-pdf/029787274972",
+  "landing_page_url": "https://doi.org/10.5897/ajhc2024.0594",
+  "source": "African Journal of History and Culture",
+  "license": "cc-by",
+  "version": "publishedVersion",
+  "oa_status": "diamond",
+  "work_type": "article",
+  "cited_by_count": 0,
+  "primary_category": "建筑与室内",
+  "query": "architectural history",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v13\\Space, History and Power Architectural History of Addis Ababa in the Second Half of the 20th C. (1950-1960).pdf",
+  "used_url": "https://academicjournals.org/journal/AJHC/article-full-text-pdf/029787274972",
+  "pdf_bytes": 825226,
+  "license_verified": "cc-by",
+  "source_nature": "二手（研究文献）",
+  "boundary_note": "设计史论核心范畴（室内设计史、建筑史学史、传统建筑设计与装饰工艺、建筑遗产公版文献）；开放获取研究文献或公版原著，剔除信息架构、生物／计算架构与纯工程材料指标。",
+  "verification": "DOI https://doi.org/10.5897/ajhc2024.0594；OpenAlex https://openalex.org/W7225614892；IA 馆藏编号 未提供；OA 状态 diamond；许可 cc-by；获取 URL https://doi.org/10.5897/ajhc2024.0594",
+  "selection_code": "建筑091",
+  "id": "916",
+  "library_id": 916,
+  "title_zh_work": "空间、历史与权力：20世纪下半叶亚的斯亚贝巴的建筑史（1950-1960）",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "Space, History and Power Architectural History of Addis Ababa in the Sec.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/18 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 24907,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0007.png",
+    "page-0012.png",
+    "page-0017.png",
+    "page-0018.png"
+  ],
+  "total_pdf_pages": 18,
+  "knowledge_units": [
+    "建筑与室内/916_Space, History and Power Architectural History of Addis Ababa in the Sec/knowledge_units/ku00_page-0001.md",
+    "建筑与室内/916_Space, History and Power Architectural History of Addis Ababa in the Sec/knowledge_units/ku01_page-0002.md",
+    "建筑与室内/916_Space, History and Power Architectural History of Addis Ababa in the Sec/knowledge_units/ku02_page-0007.md",
+    "建筑与室内/916_Space, History and Power Architectural History of Addis Ababa in the Sec/knowledge_units/ku03_page-0012.md",
+    "建筑与室内/916_Space, History and Power Architectural History of Addis Ababa in the Sec/knowledge_units/ku04_page-0017.md",
+    "建筑与室内/916_Space, History and Power Architectural History of Addis Ababa in the Sec/knowledge_units/ku05_page-0018.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 916,
+      "to_id": 903,
+      "type": "提出阐释",
+      "basis": "分析稿⑩节建立的主题关系，指向库内有效 ID 903；依据见该节题名说明。"
+    },
+    {
+      "from_id": 916,
+      "to_id": 922,
+      "type": "提出阐释",
+      "basis": "分析稿⑩节建立的主题关系，指向库内有效 ID 922；依据见该节题名说明。"
+    },
+    {
+      "from_id": 916,
+      "to_id": 890,
+      "type": "提出阐释",
+      "basis": "分析稿⑩节建立的主题关系，指向库内有效 ID 890；依据见该节题名说明。"
+    }
+  ],
+  "relation_count": 3,
+  "secondary_category": "未提供"
+}

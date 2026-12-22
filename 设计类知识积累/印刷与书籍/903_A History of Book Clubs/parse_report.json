@@ -1,0 +1,68 @@
+{
+  "openalex_id": "https://openalex.org/W7216821797",
+  "doi": null,
+  "title": "A History of Book Clubs",
+  "year": 2022,
+  "authors": [
+    "Vanessa Martins"
+  ],
+  "pdf_url": "https://jps.library.utoronto.ca/index.php/nexj/article/download/38341/29253",
+  "landing_page_url": "https://jps.library.utoronto.ca/index.php/nexj/article/view/38341",
+  "source": "New Explorations",
+  "license": "cc-by-nc-nd",
+  "version": "publishedVersion",
+  "oa_status": "diamond",
+  "work_type": "article",
+  "cited_by_count": 5,
+  "primary_category": "印刷与书籍",
+  "query": "book history",
+  "local_pdf": "C:\\Users\\15450\\WorkBuddy\\automation-2026-12-04-20-47-00\\sources_v13\\A History of Book Clubs.pdf",
+  "used_url": "https://jps.library.utoronto.ca/index.php/nexj/article/download/38341/29253",
+  "pdf_bytes": 1109747,
+  "license_verified": "cc-by-nc-nd",
+  "source_nature": "二手（研究文献）",
+  "boundary_note": "设计史论核心范畴（印刷技术史、书籍史、阅读史、海报史与印刷书目学）；开放获取研究文献或公版原著，剔除泛视觉文化与神学文本史。",
+  "verification": "DOI 未提供；OpenAlex https://openalex.org/W7216821797；IA 馆藏编号 未提供；OA 状态 diamond；许可 cc-by-nc-nd；获取 URL https://jps.library.utoronto.ca/index.php/nexj/article/view/38341",
+  "selection_code": "印刷006",
+  "id": "903",
+  "library_id": 903,
+  "title_zh_work": "读书会历史",
+  "author_lifespan": "未提供",
+  "renamed_pdf": "A History of Book Clubs.pdf",
+  "parse_method": "高精度 VLM (kinfra-office-agent) 150dpi 抽样逐页 OCR 转录；OCR 覆盖 6/10 页",
+  "vlm_flag": true,
+  "ocr_flag": true,
+  "parsed_chars": 16078,
+  "ocr_pages": [
+    "page-0001.png",
+    "page-0002.png",
+    "page-0004.png",
+    "page-0007.png",
+    "page-0009.png",
+    "page-0010.png"
+  ],
+  "total_pdf_pages": 10,
+  "knowledge_units": [
+    "印刷与书籍/903_A History of Book Clubs/knowledge_units/ku00_page-0001.md",
+    "印刷与书籍/903_A History of Book Clubs/knowledge_units/ku01_page-0002.md",
+    "印刷与书籍/903_A History of Book Clubs/knowledge_units/ku02_page-0004.md",
+    "印刷与书籍/903_A History of Book Clubs/knowledge_units/ku03_page-0007.md",
+    "印刷与书籍/903_A History of Book Clubs/knowledge_units/ku04_page-0009.md",
+    "印刷与书籍/903_A History of Book Clubs/knowledge_units/ku05_page-0010.md"
+  ],
+  "knowledge_unit_count": 6,
+  "headings_ok": true,
+  "quotes_total": 3,
+  "quotes_verified": 3,
+  "sources_compliant": true,
+  "relations": [
+    {
+      "from_id": 903,
+      "to_id": 873,
+      "type": "互补对立",
+      "basis": "与主类「印刷与书籍」的库内有效 ID 873 构成同主题互补关系（依题名主题归类，非悬空引用）。"
+    }
+  ],
+  "relation_count": 1,
+  "secondary_category": "未提供"
+}
